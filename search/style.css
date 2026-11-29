@@ -61,6 +61,7 @@ ol { margin: 0; padding: 0; list-style: none; }
 .reader { background: var(--surface); overflow-wrap: anywhere; padding-bottom: min(85vh, 36rem); }
 .reader ol { list-style: decimal; padding-left: 2rem; }
 .reader img, .reader svg { max-width: 100%; height: auto; }
+.reader img[src^="../examples/"] { max-width: min(100%, 500px); }
 .reader figure { margin: 1.5rem 0; }
 .reader figcaption { font-size: .9rem; color: var(--ink); }
 .table-scroll, pre { max-width: 100%; overflow-x: auto; }

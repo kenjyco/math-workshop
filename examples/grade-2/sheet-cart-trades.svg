@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320" height="754" viewBox="0 0 320 754" role="img" aria-labelledby="title desc" font-family="system-ui, sans-serif" fill="#193644">
+  <title id="title">Two exchanges on a cart of 302 sheets</title>
+  <desc id="desc">A dashed box marks each pack to open. Three hundreds and two loose sheets become two hundreds, ten tens and two ones. One of those tens opens into ten loose sheets below the original pair. The cart now has two hundreds, nine tens and twelve ones. Taking one hundred, four tens and eight ones leaves one hundred, five tens and four ones.</desc>
+  <rect x="0" y="0" width="320" height="754" fill="white" />
+  <defs>
+    <g id="hundred">
+      <rect x="-9" y="-9" width="18" height="18" rx="1" fill="#e2f0ec" stroke="#193644" stroke-width="1.8" />
+      <path d="M -9,-2 H 9 M -9,2 H 9" stroke="#193644" fill="none" />
+    </g>
+    <g id="ten">
+      <rect x="-3.5" y="-8" width="7" height="16" rx="1" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+      <path d="M -3.5,0 H 3.5" stroke="#193644" />
+    </g>
+    <circle id="one" cx="0" cy="0" r="4.3" fill="#193644" />
+  </defs>
+  <g id="start" transform="translate(0 0)">
+    <rect x="2" y="1" width="316" height="143" rx="8" fill="#f4f8f7" stroke="#90a5a8" />
+    <text x="12" y="24" font-size="19" font-weight="bold">Start with 302 sheets</text>
+    <text x="55" y="49" font-size="16" font-weight="bold" text-anchor="middle">3 hundreds</text>
+    <text x="157" y="49" font-size="16" font-weight="bold" text-anchor="middle">0 tens</text>
+    <text x="266" y="49" font-size="16" font-weight="bold" text-anchor="middle">2 ones</text>
+    <path d="M 108,36 V 112 M 209,36 V 112" stroke="#b7c6c8" />
+    <use xlink:href="#hundred" x="28" y="71" />
+    <use xlink:href="#hundred" x="55" y="71" />
+    <use xlink:href="#hundred" x="82" y="71" />
+    <rect x="69.0" y="58" width="26" height="26" rx="2" fill="none" stroke="#193644" stroke-width="2" stroke-dasharray="4 2" />
+    <use xlink:href="#one" x="232" y="71" />
+    <use xlink:href="#one" x="247" y="71" />
+    <text x="12" y="134" font-size="15">Open the hundred in the dashed box.</text>
+  </g>
+  <g id="first-trade" transform="translate(0 152)">
+    <rect x="2" y="1" width="316" height="143" rx="8" fill="#f4f8f7" stroke="#90a5a8" />
+    <text x="12" y="24" font-size="19" font-weight="bold">One hundred becomes ten tens</text>
+    <text x="55" y="49" font-size="16" font-weight="bold" text-anchor="middle">2 hundreds</text>
+    <text x="157" y="49" font-size="16" font-weight="bold" text-anchor="middle">10 tens</text>
+    <text x="266" y="49" font-size="16" font-weight="bold" text-anchor="middle">2 ones</text>
+    <path d="M 108,36 V 112 M 209,36 V 112" stroke="#b7c6c8" />
+    <use xlink:href="#hundred" x="28" y="71" />
+    <use xlink:href="#hundred" x="55" y="71" />
+    <use xlink:href="#ten" x="126" y="71" />
+    <use xlink:href="#ten" x="141" y="71" />
+    <use xlink:href="#ten" x="156" y="71" />
+    <use xlink:href="#ten" x="171" y="71" />
+    <use xlink:href="#ten" x="186" y="71" />
+    <use xlink:href="#ten" x="126" y="94" />
+    <use xlink:href="#ten" x="141" y="94" />
+    <use xlink:href="#ten" x="156" y="94" />
+    <use xlink:href="#ten" x="171" y="94" />
+    <use xlink:href="#ten" x="186" y="94" />
+    <rect x="179.0" y="81" width="14" height="26" rx="2" fill="none" stroke="#193644" stroke-width="2" stroke-dasharray="4 2" />
+    <use xlink:href="#one" x="232" y="71" />
+    <use xlink:href="#one" x="247" y="71" />
+    <text x="12" y="134" font-size="15">Still 302 sheets. Open the boxed ten.</text>
+  </g>
+  <g id="second-trade" transform="translate(0 304)">
+    <rect x="2" y="1" width="316" height="143" rx="8" fill="#f4f8f7" stroke="#90a5a8" />
+    <text x="12" y="24" font-size="19" font-weight="bold">One ten becomes ten ones</text>
+    <text x="55" y="49" font-size="16" font-weight="bold" text-anchor="middle">2 hundreds</text>
+    <text x="157" y="49" font-size="16" font-weight="bold" text-anchor="middle">9 tens</text>
+    <text x="266" y="49" font-size="16" font-weight="bold" text-anchor="middle">12 ones</text>
+    <path d="M 108,36 V 112 M 209,36 V 112" stroke="#b7c6c8" />
+    <use xlink:href="#hundred" x="28" y="71" />
+    <use xlink:href="#hundred" x="55" y="71" />
+    <use xlink:href="#ten" x="126" y="71" />
+    <use xlink:href="#ten" x="141" y="71" />
+    <use xlink:href="#ten" x="156" y="71" />
+    <use xlink:href="#ten" x="171" y="71" />
+    <use xlink:href="#ten" x="186" y="71" />
+    <use xlink:href="#ten" x="126" y="94" />
+    <use xlink:href="#ten" x="141" y="94" />
+    <use xlink:href="#ten" x="156" y="94" />
+    <use xlink:href="#ten" x="171" y="94" />
+    <use xlink:href="#one" x="232" y="71" />
+    <use xlink:href="#one" x="247" y="71" />
+    <use xlink:href="#one" x="232" y="90" />
+    <use xlink:href="#one" x="247" y="90" />
+    <use xlink:href="#one" x="262" y="90" />
+    <use xlink:href="#one" x="277" y="90" />
+    <use xlink:href="#one" x="292" y="90" />
+    <use xlink:href="#one" x="232" y="107" />
+    <use xlink:href="#one" x="247" y="107" />
+    <use xlink:href="#one" x="262" y="107" />
+    <use xlink:href="#one" x="277" y="107" />
+    <use xlink:href="#one" x="292" y="107" />
+    <text x="12" y="134" font-size="15">Still 302. Ten new dots sit below the pair.</text>
+  </g>
+  <g id="removed" transform="translate(0 456)">
+    <rect x="2" y="1" width="316" height="143" rx="8" fill="#fcf6ec" stroke="#90a5a8" />
+    <text x="12" y="24" font-size="19" font-weight="bold">Take these 148 sheets away</text>
+    <text x="55" y="49" font-size="16" font-weight="bold" text-anchor="middle">1 hundred</text>
+    <text x="157" y="49" font-size="16" font-weight="bold" text-anchor="middle">4 tens</text>
+    <text x="266" y="49" font-size="16" font-weight="bold" text-anchor="middle">8 ones</text>
+    <path d="M 108,36 V 112 M 209,36 V 112" stroke="#b7c6c8" />
+    <use xlink:href="#hundred" x="55" y="71" />
+    <use xlink:href="#ten" x="126" y="94" />
+    <use xlink:href="#ten" x="141" y="94" />
+    <use xlink:href="#ten" x="156" y="94" />
+    <use xlink:href="#ten" x="171" y="94" />
+    <use xlink:href="#one" x="262" y="90" />
+    <use xlink:href="#one" x="277" y="90" />
+    <use xlink:href="#one" x="292" y="90" />
+    <use xlink:href="#one" x="232" y="107" />
+    <use xlink:href="#one" x="247" y="107" />
+    <use xlink:href="#one" x="262" y="107" />
+    <use xlink:href="#one" x="277" y="107" />
+    <use xlink:href="#one" x="292" y="107" />
+    <text x="12" y="134" font-size="15">100 + 40 + 8 = 148 sheets</text>
+  </g>
+  <g id="left" transform="translate(0 608)">
+    <rect x="2" y="1" width="316" height="143" rx="8" fill="#fcf6ec" stroke="#90a5a8" />
+    <text x="12" y="24" font-size="19" font-weight="bold">What stays on the cart?</text>
+    <text x="55" y="49" font-size="16" font-weight="bold" text-anchor="middle">1 hundred</text>
+    <text x="157" y="49" font-size="16" font-weight="bold" text-anchor="middle">5 tens</text>
+    <text x="266" y="49" font-size="16" font-weight="bold" text-anchor="middle">4 ones</text>
+    <path d="M 108,36 V 112 M 209,36 V 112" stroke="#b7c6c8" />
+    <use xlink:href="#hundred" x="28" y="71" />
+    <use xlink:href="#ten" x="126" y="71" />
+    <use xlink:href="#ten" x="141" y="71" />
+    <use xlink:href="#ten" x="156" y="71" />
+    <use xlink:href="#ten" x="171" y="71" />
+    <use xlink:href="#ten" x="186" y="71" />
+    <use xlink:href="#one" x="232" y="71" />
+    <use xlink:href="#one" x="247" y="71" />
+    <use xlink:href="#one" x="232" y="90" />
+    <use xlink:href="#one" x="247" y="90" />
+    <text x="12" y="134" font-size="15">100 + 50 + 4 = 154 sheets</text>
+  </g>
+</svg>

@@ -34,7 +34,11 @@ Each **partial sum** collects one place from every packet. Addition lets us chan
 
 ## Two trades across the empty tens place
 
-**[2.NBT.B.7](https://www.thecorestandards.org/Math/Content/2/NBT/B/7/) · [2.NBT.B.9](https://www.thecorestandards.org/Math/Content/2/NBT/B/9/).** A supply cart holds 302 sheets. A class takes 148. How many sheets stay? Each square represents a pack of 100 sheets, each bar a pack of ten and each dot a loose sheet. In a group of bars or dots, a space helps the eye count in fives.
+**[2.NBT.B.7](https://www.thecorestandards.org/Math/Content/2/NBT/B/7/) · [2.NBT.B.9](https://www.thecorestandards.org/Math/Content/2/NBT/B/9/).** A supply cart holds 302 sheets. A class takes 148. How many sheets stay? Each square represents a pack of 100 sheets, each bar a pack of ten and each dot a loose sheet. In a group of bars or dots, a space helps the eye count in fives. You need eight loose sheets and have only two. Which pack could you open first?
+
+[![A boxed hundred opens into ten tens. One boxed ten opens into ten dots below the two original loose sheets. Taking one hundred, four tens and eight ones leaves one hundred, five tens and four ones.](sheet-cart-trades.svg)](sheet-cart-trades.svg)
+
+*Follow the two loose sheets through both trades.*
 
 ```text
                          Hundreds    Tens             Ones
