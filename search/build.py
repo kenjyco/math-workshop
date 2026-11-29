@@ -1,6 +1,8 @@
 """Render the portable course and its section-level search index."""
 import argparse
 from collections import defaultdict
+from copy import deepcopy
+from functools import partial
 from html import escape
 import json
 import os
@@ -15,22 +17,13 @@ from urllib.parse import urlsplit, urlunsplit
 from xml.etree import ElementTree
 
 sys.dont_write_bytecode = True
+from lesson import nodes, marker, passages, render_lessons
 from verify import Page, check_site, load_standards, require, standard_urls
 
 SEARCH = Path(__file__).resolve().parent
 ROOT = SEARCH.parent
 COLLECTIONS = ('teaching', 'examples')
 READER = 'gfm-tex_math_dollars-tex_math_gfm'
-
-
-def nodes(item):
-    if isinstance(item, list):
-        for child in item:
-            yield from nodes(child)
-    elif isinstance(item, dict):
-        if 't' in item:
-            yield item
-        yield from nodes(item.get('c', []))
 
 
 def pandoc(data, source, target):
@@ -60,7 +53,7 @@ def goal_grades():
 
 def unique_object(pairs):
     result = dict(pairs)
-    require(len(result) == len(pairs), 'Duplicate key in worked evidence')
+    require(len(result) == len(pairs), 'Duplicate source key')
     return result
 
 
@@ -71,7 +64,7 @@ def normalize_headings(blocks, aliases):
     pending = None
     for block in blocks:
         raw = [node for node in nodes(block) if node['t'] in ('RawInline', 'RawBlock')]
-        if raw:
+        if raw and not marker(block):
             require(pending is None and block == {'t': 'Para', 'c': raw} and
                     len(raw) == 2 and all(n['t'] == 'RawInline' and n['c'][0] == 'html' for n in raw),
                     'Expected an empty historical anchor before a heading')
@@ -95,6 +88,7 @@ def normalize_headings(blocks, aliases):
 
 def course_inventory(grades):
     docs, headings, evidence, links = {}, {}, {}, defaultdict(set)
+    sections = {}
     mapping = json.loads((ROOT / 'goals/worked-evidence.json').read_text(encoding='utf-8'),
                          object_pairs_hook=unique_object)
     records = {p.relative_to(ROOT).as_posix() for p in (ROOT / 'examples').rglob('*.md') if p.name != 'README.md'}
@@ -120,6 +114,7 @@ def course_inventory(grades):
                 aliases = {'foundational-examples': 'worked-examples', 'grade-4-foundation': 'grade-4',
                            'grade-4-pilot': 'more-grade-4-examples'}
             ast['blocks'] = normalize_headings(ast['blocks'], aliases)
+            sections[src] = passages(src, ast)
             seen_slices = set()
             parents = []
             for block in ast['blocks']:
@@ -143,7 +138,7 @@ def course_inventory(grades):
                                 for _, frag in parents:
                                     links[src, frag].add((target, url.fragment))
             require(seen_slices == set(slices), f'{src}: orphan worked section')
-    return docs, headings, evidence, links
+    return docs, headings, evidence, links, sections
 
 
 def public_catalog(headings, evidence, links, grades):
@@ -314,39 +309,64 @@ def reader_navigation(src, up):
     return '<nav aria-label="Course" class="course-links">' + ' '.join(links) + '</nav>'
 
 
+def render_blocks(src, blocks, dest, local, *, docs, targets, out):
+    ast = dict(docs[src], blocks=deepcopy(blocks))
+    source_page = src[:-3] + '.html'
+    for node in nodes(ast['blocks']):
+        if node['t'] not in ('Link', 'Image'):
+            continue
+        pair = node['c'][-1]
+        url = urlsplit(pair[0])
+        if url.scheme in ('https', 'http') and node['t'] == 'Link':
+            continue
+        require(not url.scheme and not url.netloc and not url.path.startswith('/'), f'{src}: {pair[0]}')
+        target = posixpath.normpath(posixpath.join(posixpath.dirname(src), url.path)) if url.path else src
+        if target in docs:
+            require(not url.fragment or url.fragment in targets[target], f'{src}: missing {pair[0]}')
+            ref = target + '#' + url.fragment
+            if ref in local and not url.query:
+                pair[0] = '#' + local[ref]
+                continue
+            target = target[:-3] + '.html'
+        else:
+            asset = ROOT / target
+            require(target.startswith('examples/') and asset.suffix == '.svg' and asset.is_file(),
+                    f'{src}: missing or unsupported target {pair[0]}')
+            (out / target).parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(asset, out / target)
+        path = posixpath.relpath(target, posixpath.dirname(dest)) if url.path or source_page != dest else ''
+        pair[0] = urlunsplit(('', '', path, url.query, url.fragment))
+    html = pandoc(json.dumps(ast).encode(), 'json', 'html5').decode()
+    return re.sub(r'<table(?=[ >])', '<div class="table-scroll"><table', html).replace('</table>', '</table></div>')
+
+
 def render(out):
     grades = goal_grades()
-    docs, headings, evidence, links = course_inventory(grades)
+    docs, headings, evidence, links, sections = course_inventory(grades)
     catalog = public_catalog(headings, evidence, links, grades)
     inventory = load_standards()
     catalog['standards'] = resolve_standards(inventory, docs, evidence, links, grades, catalog)
     catalog['phrases'] = inventory['phrases']
     for src, ast in docs.items():
-        page = out / (src[:-3] + '.html')
-        page.parent.mkdir(parents=True, exist_ok=True)
-        for node in nodes(ast['blocks']):
-            if node['t'] not in ('Link', 'Image'):
-                continue
-            pair = node['c'][-1]
-            url = urlsplit(pair[0])
-            if url.scheme in ('https', 'http') and node['t'] == 'Link':
-                continue
-            require(not url.scheme and not url.netloc and not url.path.startswith('/'), f'{src}: {pair[0]}')
-            target = posixpath.normpath(posixpath.join(posixpath.dirname(src), url.path)) if url.path else src
-            if target in docs:
-                require(not url.fragment or url.fragment in headings[target], f'{src}: missing {pair[0]}')
-                if url.path:
-                    pair[0] = urlunsplit(('', '', url.path[:-3] + '.html', url.query, url.fragment))
-            else:
-                asset = ROOT / target
-                require(target.startswith('examples/') and asset.suffix == '.svg' and asset.is_file(),
-                        f'{src}: missing or unsupported target {pair[0]}')
-                (out / target).parent.mkdir(parents=True, exist_ok=True)
-                shutil.copyfile(asset, out / target)
         reader_citations(src, ast['blocks'])
-        html = pandoc(json.dumps(ast).encode(), 'json', 'html5').decode()
-        # Contain wide tables while retaining native table semantics.
-        html = re.sub(r'<table(?=[ >])', '<div class="table-scroll"><table', html).replace('</table>', '</table></div>')
+
+    # Historical headings carry their readable alias in a child span.
+    targets = {src: ids | {n['c'][0][0] for n in nodes(docs[src]['blocks']) if n['t'] == 'Span'}
+               for src, ids in headings.items()}
+    render_selection = partial(render_blocks, docs=docs, targets=targets, out=out)
+    lessons = json.loads((ROOT / 'lessons/manifest.json').read_text(encoding='utf-8'), object_pairs_hook=unique_object)
+    entries = render_lessons(out, lessons, sections, evidence, links, render_selection, reader_navigation)
+    for src, ast in docs.items():
+        dest = src[:-3] + '.html'
+        page = out / dest
+        page.parent.mkdir(parents=True, exist_ok=True)
+        blocks = []
+        for block in ast['blocks']:
+            blocks.append(block)
+            if block['t'] == 'Header':
+                for entry in entries.get((src, block['c'][1][0]), []):
+                    blocks.append({'t': 'RawBlock', 'c': ['html', entry]})
+        html = render_selection(src, blocks, dest, {})
         title = next(line[2:] for line in (ROOT / src).read_text(encoding='utf-8').splitlines() if line.startswith('# '))
         up = os.path.relpath(out, page.parent)
         page.write_text(f'''<!doctype html>
@@ -356,6 +376,7 @@ def render(out):
 <main class="reader">{html}</main></body></html>
 ''', encoding='utf-8')
         require(Page(page).headings == headings[src], f'{src}: HTML heading identifiers changed')
+    shutil.copyfile(ROOT / 'lessons/reading-position.js', out / 'lessons/reading-position.js')
     for asset in ('index.html', 'style.css', 'search.js'):
         shutil.copyfile(SEARCH / asset, out / asset)
     (out / 'index.json').write_text(json.dumps(catalog, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')

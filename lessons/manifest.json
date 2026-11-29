@@ -1,0 +1,38 @@
+[
+  {
+    "id": "sharing-or-packing",
+    "title": "24 ÷ 6 · Sharing or packing?",
+    "chapter": "Chapter 09 · Equal groups",
+    "home": "chapter",
+    "goal": "G27",
+    "sources": {
+      "question": "teaching/09-equal-groups.md#equal-groups-arrays-and-missing-factors",
+      "chapter": "teaching/09-equal-groups.md#what-does-the-missing-number-count",
+      "buttons": "examples/grade-3/bags-rows-and-lengths.md#sharing-or-packing-the-same-buttons",
+      "ribbon": "examples/grade-3/bags-rows-and-lengths.md#rows-on-a-pegboard-and-pieces-of-ribbon"
+    },
+    "blocks": [
+      {"id": "opening", "source": "question"},
+      {"id": "two-stories", "source": "buttons", "part": "two-stories"},
+      {
+        "id": "deal-to-six", "title": "Deal to six people", "source": "buttons", "part": "deal-rounds",
+        "panel": {"view": "top", "image": "share-or-pack-buttons.svg", "alt": "Six people each have four buttons. One ring at each place marks the first round."}
+      },
+      {
+        "id": "fill-bags", "title": "Fill bags six at a time", "source": "buttons", "part": "pack-bags",
+        "panel": {"view": "bottom", "fullSize": true, "image": "share-or-pack-buttons.svg", "alt": "Each of four bags encloses two rows of three buttons. The running button counts are 6, 12, 18 and 24."}
+      },
+      {"id": "compare", "title": "Four of what?", "source": "chapter", "part": "four-of-what"},
+      {
+        "id": "practice", "title": "Try it with ribbon", "source": "ribbon", "part": "ribbon-question",
+        "feedback": {"id": "ribbon-explanation", "summary": "Show the ribbon explanation", "part": "ribbon-check"}
+      },
+      {"id": "parent", "summary": "For parents · Connect division to a missing factor", "source": "buttons", "part": "missing-factor"}
+    ],
+    "reading": [
+      {"label": "Start with equal rows", "target": "examples/grade-2/pairs-and-arrays.md#rows-that-turn-into-columns"},
+      {"label": "Check a total with multiplication", "target": "examples/grade-3/bags-rows-and-lengths.md#four-bags-of-buttons"},
+      {"label": "Next, use equal groups and addition to find the missing factor for six trays", "target": "examples/grade-3/bags-rows-and-lengths.md#six-equal-trays-holding-forty-two"}
+    ]
+  }
+]
