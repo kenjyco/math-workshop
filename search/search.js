@@ -179,6 +179,12 @@ function standardCourses(matches) {
   return groups;
 }
 
+function standardLink(code) {
+  const link = element("a", code);
+  link.href = standards[code].url;
+  return link;
+}
+
 function standardCourseCard({dest, grade, codes, reasons}) {
   const li = element("li", "", "card");
   const heading = element("h3");
@@ -188,7 +194,11 @@ function standardCourseCard({dest, grade, codes, reasons}) {
   heading.append(link);
   const relation = dest.type === "chapter" ? "Teaching explanation" : "Worked example";
   const reason = element("p", "", "reason");
-  reason.append(element("strong", relation + " · "), codes.join(", "));
+  reason.append(element("strong", relation + " · "));
+  codes.forEach((code, index) => {
+    if (index) reason.append(", ");
+    reason.append(standardLink(code));
+  });
   if (reasons.length) reason.append(". " + reasons.join(" "));
   li.append(heading, element("p", typeNames[dest.type] + " · Grade " + grade, "meta"),
     element("p", dest.preview), reason);
@@ -210,7 +220,8 @@ function standardSection(matches, legacyHits) {
     const row = standards[code];
     const li = element("li");
     li.append(element("p", row.boundary ? "Later-grade reference · Grade 5 fluency" : "Grade " + row.grade, "meta"));
-    const ref = window.standardPreviewLink(code, row.url, row.summary, "reference-" + code);
+    const ref = standardLink(code);
+    ref.id = "reference-" + code;
     li.append(ref);
     if (provenance) li.append(element("p", phraseSources[provenance]));
     const citations = new Set(row.citations.map(c => c.record + " · " + c.heading));
@@ -408,7 +419,6 @@ function draw() {
     if (matches.length) {
       const section = standardSection(matches, legacyHits);
       results.append(section);
-      window.enableStandardPreviews(section);
       counts.push(matches.length + (matches.length === 1 ? " standard" : " standards"));
     }
     if (results.children.length) status = "";
@@ -486,12 +496,7 @@ async function start() {
   grade.addEventListener("change", () => { closeSuggestions(); edit(); });
   results.addEventListener("click", e => {
     const link = e.target.closest("a");
-    if (!link) return;
-    if (link.getAttribute("href") === "#standards-notice" && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
-      // The fragment holds the current query. Jump to this page's notice without replacing it.
-      e.preventDefault();
-      document.getElementById("standards-notice").focus();
-    } else if (link.id) savePosition(link.id);
+    if (link?.id) savePosition(link.id);
   });
   window.addEventListener("pageshow", e => { if (e.persisted) restore(); });
   window.addEventListener("popstate", restore);

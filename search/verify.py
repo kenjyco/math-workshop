@@ -12,10 +12,11 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 PINNED = {
-    'foundation': (110, '0c435fb4b030d57d78525b8ea3feb678fc3d6ea16da13f311eca387446d5a44e'),
+    'foundation': (110, 'bfb0804a6bb0b5c23079e89b6b95329571547ad7f832e8474bc9d2260689912e'),
     'teaching': (23, '6d5423e7386861167dc6047eafcd3d93662969f22822c009a2e1d7d5e7fc4a0c'),
 }
-ASSETS = {'index.html', 'index.json', 'search.js', 'style.css', 'standard-preview.js'}
+REVIEWED_SITE = '91042fa60ff3f2fec44a2b6e8755f3a85c47ae7941706ab950f780d325e22181'
+ASSETS = {'index.html', 'index.json', 'search.js', 'style.css'}
 
 
 def require(condition, message):
@@ -29,8 +30,8 @@ def fingerprint(path):
 
 def load_standards():
     path = ROOT / 'search/standards.json'
-    # Reviewed code-specific summaries and passage joins, including distinct siblings.
-    require(fingerprint(path) == '5e091aeda62b3f750aaa7565b6c1060d9a83014475bb360561bba0a2dae52779',
+    # Reviewed code-specific references and passage joins, including distinct siblings.
+    require(fingerprint(path) == 'e9c904678fe9ab65609ccfcddf00267cb12ca3a20d11a98d9f0034854c40f09b',
             'Unreviewed standards inventory')
     return json.loads(path.read_text(encoding='utf-8'))
 
@@ -81,8 +82,6 @@ class Page(HTMLParser):
         self.current_heading = self.record = ''
         self.heading_labels = {}
         self.citations = []
-        self.summaries = []
-        self.summary_start = None
         self.tags = Counter()
         self.feed(path.read_text(encoding='utf-8'))
         self.close()
@@ -106,8 +105,6 @@ class Page(HTMLParser):
         if 'id' in attrs:
             require(attrs['id'] not in self.ids, f'Duplicate HTML id {attrs["id"]}')
             self.ids.add(attrs['id'])
-            if attrs.get('class') == 'standard-summary':
-                self.summary_start = len(self.text)
             if re.fullmatch('h[1-6]', tag):
                 self.headings.add(attrs['id'])
                 self.current_heading = attrs['id']
@@ -127,9 +124,6 @@ class Page(HTMLParser):
             self.heading_labels[self.current_heading] = label
             if tag == 'h1':
                 self.record = label
-        if tag == 'span' and self.summary_start is not None:
-            self.summaries.append(self.text[self.summary_start:])
-            self.summary_start = None
         if tag == 'nav':
             self.in_nav = False
         if tag == 'a':
@@ -186,32 +180,10 @@ def check_standards(catalog, pages):
     original_readers = {}
     for name, page in sorted(pages.items()):
         found = page.citations
-        expected_summaries = [f'Standard summary: {rows[code]["summary"]}' for code, _ in found]
-        require(page.summaries == expected_summaries, f'{name}: wrong individual standard summary')
         for code, frag in found:
             physical[code].append(name.replace('.html', '.md') + '#' + frag)
-        enhanced = bool(found) or name == 'index.html'
-        rights = editorial['attribution']
-        require(('standards-notice' in page.ids) == enhanced and
-                page.targets.count(('a', rights['license'])) == int(enhanced) and
-                sum(tag == 'script' and url.endswith('standard-preview.js') for tag, url in page.targets) == int(enhanced)
-                and page.targets.count(('a', '#standards-notice')) == len(found), f'{name}: preview resources')
         if name != 'index.html':
-            extra_ids = set()
-            if found:
-                extra_ids.add('standards-notice')
-                for i in range(1, len(found) + 1):
-                    extra_ids.update((f'citation-{i}-panel', f'citation-{i}-panel-summary'))
-            require(extra_ids <= page.ids, f'{name}: missing preview target')
-            extra_targets = {('a', rights['license']), ('a', '#standards-notice')}
-            if found:
-                up = '../' * name.count('/')
-                extra_targets.add(('script', up + 'standard-preview.js'))
-            original_readers[name] = [sorted(page.ids - extra_ids), sorted(page.headings),
-                                      [ref for ref in page.targets if ref not in extra_targets]]
-        if enhanced:
-            require(rights['acknowledgment'] in page.text and rights['copyright'] in page.text,
-                    f'{name}: incomplete acknowledgment')
+            original_readers[name] = [sorted(page.ids), sorted(page.headings), page.targets]
     graph = sha256(json.dumps(original_readers, sort_keys=True).encode()).hexdigest()
     require(graph == '61e8bed25b35daea9ca9275abaf1d764b549319a6c391148b2fef6bbe8f7c9f6',
             'Historical reader IDs, headings or links changed')
@@ -226,7 +198,7 @@ def check_standards(catalog, pages):
         for target in worked:
             path, frag = target.split('#')
             require(frag in pages[path].headings, f'{code}: missing mathematical passage')
-        expected = {k: row[k] for k in ('grade', 'url', 'summary', 'boundary')}
+        expected = {k: row[k] for k in ('grade', 'url', 'boundary')}
         expected['citations'] = citations
         expected['worked'] = [] if row['boundary'] else [cards[url] for url in worked if url in cards]
         expected['teaching'] = [dict(id=cards[j['source'].replace('.md#', '.html#')], reason=j['reason'])
@@ -302,7 +274,9 @@ def check_site(site):
             'Lost table, preformatted block or image')
     require(len(routes) == 139 and sum(len(d['claims']) for d in catalog['destinations']) == 234,
             'Incomplete search index')
-    require((internal, external) == (981, 235), f'Course link inventory changed: {internal}, {external}')
+    require((internal, external) == (753, 181), f'Course link inventory changed: {internal}, {external}')
+    manifest = ''.join(f'{fingerprint(site / name)}  {name}\n' for name in sorted(files))
+    require(sha256(manifest.encode('utf-8')).hexdigest() == REVIEWED_SITE, 'Site differs from reviewed links-only build')
     return dict(readers=len(readers), headings=sum(len(pages[n].headings) for n in readers),
                 tables=counts['table'], pre=counts['pre'], images=len(images),
                 internal_links_and_assets=internal, external_links=external, results=len(routes))

@@ -256,8 +256,8 @@ def resolve_standards(inventory, docs, evidence, links, grades, catalog):
                 require(target in row['worked'] and tuple(target.split('#')) in links[key],
                         f'{code}: missing worked link at {join["source"]}')
             teaching.append(dict(id=card['id'], reason=join['reason']))
-        result[code] = dict(grade=grade, url=urls[code], summary=row['summary'],
-                            boundary=row['boundary'], citations=physical, worked=worked, teaching=teaching)
+        result[code] = dict(grade=grade, url=urls[code], boundary=row['boundary'],
+                            citations=physical, worked=worked, teaching=teaching)
 
     for phrase, matches in inventory['phrases'].items():
         require(phrase.strip().lower() == phrase and len({m['code'] for m in matches}) == len(matches)
@@ -266,31 +266,42 @@ def resolve_standards(inventory, docs, evidence, links, grades, catalog):
     return result
 
 
-def standards_notice(rights):
-    return (f'<footer class="standards-notice" id="standards-notice" tabindex="-1">'
-            f'<p>Standard summaries are Math Workshop paraphrases. {escape(rights["acknowledgment"])}</p>'
-            f'<p>{escape(rights["copyright"])} <a href="{escape(rights["license"])}">Public license</a></p></footer>')
-
-
-def decorate_standards(html, rows):
-    # Pandoc has rendered each validated source link. Keep the anchor verbatim.
-    occurrence = 0
-
-    def decorate(match):
-        nonlocal occurrence
-        code = match[2]
-        require(rows[code]['url'] == match[1], f'{code}: unexpected rendered URL')
-        occurrence += 1
-        panel = f'citation-{occurrence}-panel'
-        return (f'<span class="standard-ref">{match[0]} '
-                f'<span class="standard-panel" id="{panel}" hidden>'
-                f'<span class="standard-summary" id="{panel}-summary">Standard summary: '
-                f'{escape(rows[code]["summary"])}</span> '
-                f'<a href="#standards-notice">Standards attribution</a></span></span>')
-
-    html = re.sub(r'<a href="(https://www\.thecorestandards\.org/Math/Content/[^"]+)">([^<]+)</a>',
-                  decorate, html)
-    return html, occurrence
+def reader_citations(src, blocks):
+    # The three early records mix reference prose with publisher citations.
+    # Project only these five bibliographic paragraphs into the published reader.
+    pages = {
+        'examples/four-region-multiplication.md': {29, 35},
+        'examples/quotient-zero-and-capacity.md': {29, 30},
+        'examples/rectangle-reflection.md': {32},
+    }.get(src)
+    if not pages:
+        return
+    seen = set()
+    for block in blocks:
+        if block['t'] != 'Para':
+            continue
+        links = [node for node in nodes(block) if node['t'] == 'Link']
+        if not links:
+            continue
+        label = inline_text(links[-1]['c'][1])
+        citation = re.fullmatch(r'Common Core State Standards for Mathematics, p\. (\d+)', label)
+        if not citation:
+            continue
+        page = int(citation[1])
+        require(page in pages and page not in seen, f'{src}: unexpected publisher citation')
+        seen.add(page)
+        # Keep the original sentence describing this record's own product.
+        content = []
+        if src == 'examples/four-region-multiplication.md' and page == 29:
+            start = next(i for i, node in enumerate(block['c']) if node == {'t': 'Str', 'c': 'This'})
+            content.extend(block['c'][start:-1])
+        if page == 35:
+            content.extend([{'t': 'Str', 'c': 'Grade'}, {'t': 'Space'}, {'t': 'Str', 'c': '5'},
+                            {'t': 'Space'}])
+        for link in links:
+            content.extend([link, {'t': 'Space'}])
+        block['c'] = content[:-1]
+    require(seen == pages, f'{src}: missing publisher citation')
 
 
 def reader_navigation(src, up):
@@ -310,7 +321,6 @@ def render(out):
     inventory = load_standards()
     catalog['standards'] = resolve_standards(inventory, docs, evidence, links, grades, catalog)
     catalog['phrases'] = inventory['phrases']
-    notice = standards_notice(inventory['attribution'])
     for src, ast in docs.items():
         page = out / (src[:-3] + '.html')
         page.parent.mkdir(parents=True, exist_ok=True)
@@ -333,24 +343,20 @@ def render(out):
                         f'{src}: missing or unsupported target {pair[0]}')
                 (out / target).parent.mkdir(parents=True, exist_ok=True)
                 shutil.copyfile(asset, out / target)
+        reader_citations(src, ast['blocks'])
         html = pandoc(json.dumps(ast).encode(), 'json', 'html5').decode()
         # Contain wide tables while retaining native table semantics.
         html = re.sub(r'<table(?=[ >])', '<div class="table-scroll"><table', html).replace('</table>', '</table></div>')
         title = next(line[2:] for line in (ROOT / src).read_text(encoding='utf-8').splitlines() if line.startswith('# '))
         up = os.path.relpath(out, page.parent)
-        html, occurrences = decorate_standards(html, catalog['standards'])
-        tail = notice + f'<script defer src="{up}/standard-preview.js"></script>' if occurrences else ''
         page.write_text(f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{escape(title)} · Math Workshop</title><link rel="stylesheet" href="{up}/style.css"></head>
 <body><header class="reader-nav">{reader_navigation(page.relative_to(out).as_posix(), up)}</header>
-<main class="reader">{html}{tail}</main></body></html>
+<main class="reader">{html}</main></body></html>
 ''', encoding='utf-8')
         require(Page(page).headings == headings[src], f'{src}: HTML heading identifiers changed')
-    template = (SEARCH / 'index.html').read_text(encoding='utf-8')
-    require(template.count('<!-- standards-notice -->') == 1, 'Missing search attribution slot')
-    (out / 'index.html').write_text(template.replace('<!-- standards-notice -->', notice), encoding='utf-8')
-    for asset in ('style.css', 'search.js', 'standard-preview.js'):
+    for asset in ('index.html', 'style.css', 'search.js'):
         shutil.copyfile(SEARCH / asset, out / asset)
     (out / 'index.json').write_text(json.dumps(catalog, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     return check_site(out)

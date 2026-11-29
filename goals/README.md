@@ -32,3 +32,5 @@ Numbers order the authoring work. Each goal identifies the mathematical foundati
 ## Sources
 
 The content IDs omit the common CCSS.Math.Content prefix. The grade expectations paraphrase the 2010 *Common Core State Standards for Mathematics* (NGA Center and CCSSO). The eight Mathematical Practices describe reasoning demonstrated inside the examples. Situation tables distinguish the roles of unknown quantities. [Publisher’s accessible edition](https://corestandards.org/wp-content/uploads/2023/09/ADA-Compliant-Math-Standards.pdf) · [Practices, pp. 6–8](https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf#page=6) · [Glossary and situation tables, pp. 85–89](https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf#page=85)
+
+Common Core State Standards were developed and are owned solely by the NGA Center for Best Practices and the Council of Chief State School Officers (CCSSO). © Copyright 2010. National Governors Association Center for Best Practices and Council of Chief State School Officers. All rights reserved. [Public license](https://www.thecorestandards.org/public-license/)
