@@ -16,7 +16,11 @@ Grade 3 calls the numbers multiplied *factors* and their result the *product*. I
 
 *Count one person’s buttons, then count the filled bags.*
 
+<!-- lesson-part: four-of-what -->
+
 When six people are waiting, one round uses six buttons. Four rounds give **four buttons per person**. When each bag needs six buttons, each finished bag uses six, so you can fill **four bags**. The arithmetic looks identical on paper. The question tells you what four means.
+
+<!-- /lesson-part -->
 
 Try the [pegboard and ribbon](../examples/grade-3/bags-rows-and-lengths.md#rows-on-a-pegboard-and-pieces-of-ribbon). On the ribbon, 30 cm divided into five equal pieces gives 6 cm per piece. Packing 30 cm into pieces 6 cm long gives five pieces. Multiply back with the units to find the original length. In the [six equal trays](../examples/grade-3/bags-rows-and-lengths.md#six-equal-trays-holding-forty-two), 42 is the *dividend*, the total, and six the *divisor*, here the number of trays. Write 6 × □ = 42. Five shells on each tray use thirty, and two more on each use the last twelve. Substitute seven in the box. The *quotient* is seven shells per tray because six sevens use 42 shells. Exchanging 42 and 6 would start with only six shells to share among 42 trays. Switching the operands changes the question.
 

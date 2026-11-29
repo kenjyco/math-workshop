@@ -136,3 +136,33 @@ form.suggestion-only { align-items: start; }
 @media (max-width: 34rem) {
   #suggestions { position: relative; top: auto; }
 }
+
+.lesson .reader { padding-bottom: 4rem; }
+.lesson h1, .lesson h2 { font-family: Georgia, serif; letter-spacing: normal; }
+.lesson h1 { margin: .6em 0 .4em; }
+.lesson p { max-width: 65ch; }
+.lesson section, .lesson details { scroll-margin-block-start: 1rem; }
+.lesson .worked-story { margin-top: 1.5rem; border-top: 1px solid var(--rule); }
+.lesson .worked-story p { margin-top: 0; }
+.button-panel { position: relative; width: min(100%, 320px); overflow: hidden; margin-bottom: 1rem; }
+.button-panel.top { aspect-ratio: 1; }
+.button-panel.bottom { aspect-ratio: 320 / 390; }
+.lesson .button-panel img { position: absolute; left: 0; width: 100%; max-width: 100%; }
+.button-panel.top img { top: 0; }
+.button-panel.bottom img { bottom: 0; }
+.lesson .practice { margin: 2rem 0 1rem; padding: 1.2rem; background: #f4f8f7; border: 1px solid var(--boundary); }
+.lesson .practice h2 { margin-top: 0; }
+.lesson summary { color: var(--action-ink); cursor: pointer; padding-block: .7rem; font-weight: 650; }
+.lesson li { margin-block: .65rem; }
+.work-space { display: none; }
+@media (min-width: 46rem) {
+  .worked-story { display: grid; grid-template-columns: 320px minmax(0, 1fr); column-gap: 2rem; align-items: start; }
+  .worked-story h2 { grid-column: 1 / -1; }
+}
+@media print {
+  .lesson .reader-nav, .lesson .reader > :not(.practice), .lesson .practice details { display: none; }
+  .lesson, .lesson .reader, .lesson .practice { background: white; color: black; }
+  .lesson .reader, .lesson .practice { width: 100%; border: 0; margin: 0; padding: 0; }
+  .lesson .work-space { display: block; }
+  .lesson .work-space p { min-height: 35mm; margin-top: 8mm; border-bottom: 1px solid #555; }
+}

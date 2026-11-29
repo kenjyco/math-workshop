@@ -35,3 +35,11 @@ Try **properties of operations** with Grade 2. Follow **Four bundles of tickets*
 Select a standard code in search or a worked example to open its individual external reference.
 
 The portable editorial inventory is in `standards.json`. It records the publisher PDF page, reference URL, physical citations, mathematical passages, and reviewed chapter links for each exact identifier. The builder resolves those links against the course and emits the display data in `index.json`. The verifier checks the individual code links and source locations as well as the historical search catalog.
+
+## Composing a concept lesson
+
+[The lesson manifest](../lessons/manifest.json) owns the stable route, block order, display headings and reading links. Each source name refers to a Markdown file and a heading ID. The home chapter cites the worked sections, whose goal is checked against the worked evidence map. Search the manifest for a source path to find its lesson consumers.
+
+An ordinary block selects the body of its heading up to the next heading. To select a smaller passage, surround complete Markdown blocks with `<!-- lesson-part: name -->` and `<!-- /lesson-part -->` on separate lines with blank lines around them. Use a unique part name in the document. A practice block and its feedback select separate passages. Keep the question, calculations and checks at their canonical sources. Keep the lesson and block IDs when changing display text.
+
+The builder applies the reader's citation rules to the full document and renders selections with their original link bases. The two button views crop the reviewed 320 × 710 illustration at y = 320. Each view supplies its own text equivalent. Native disclosures work with scripting disabled. A lesson-only script remembers open disclosures in the current history entry so Back can restore the reading position when the browser rebuilds the document. For a direct preview after building, open `lessons/sharing-or-packing.html#practice` under the site root.
