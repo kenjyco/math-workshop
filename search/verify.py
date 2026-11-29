@@ -12,10 +12,11 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 PINNED = {
-    'foundation': (112, '0b5ca3518315d87ac5cbf10f1d75268dc80c9bcff84537787000b642dd47c0b6'),
-    'teaching': (23, '967a0115ce3b63204bbbe4052965786475a94dd9f86d5430b4f90b063b59210b'),
+    'foundation': (114, '605c017c558944e87259d75aeb85e43ac564e6761bb71b61ff9dc81569c0bfe1'),
+    'teaching': (23, '99fb016189bf9aed0cda121fabc1ca520df3f02dfc70bf966e882fe40095c647'),
 }
-REVIEWED_SITE = 'b4546ae70a1176fb0f473f62eb0af549dc3fc00b2f25865d76ca75d4ddb43209'
+REVIEWED_SITE = '5754bb6d7ebdf570336fcdabb28392ace06edade3e84f9562f6b67ed04ff1122'
+BUTTON_LESSON = 'lessons/sharing-or-packing.html'
 ASSETS = {'index.html', 'index.json', 'search.js', 'style.css'}
 
 
@@ -76,6 +77,8 @@ class Page(HTMLParser):
         self.literal = 0
         self.ids = set()
         self.headings = set()
+        self.disclosures = []
+        self.concealed_ids = set()
         self.targets = []
         self.in_nav = False
         self.navigation = []
@@ -102,6 +105,12 @@ class Page(HTMLParser):
         if tag == 'a':
             require(self.anchor is None, f'{self.name}: nested link')
             self.anchor = len(self.text), attrs.get('href')
+        if tag == 'summary' and self.disclosures and self.disclosures[-1] == 'closed':
+            self.disclosures[-1] = 'summary'
+        if 'id' in attrs and 'closed' in self.disclosures:
+            self.concealed_ids.add(attrs['id'])
+        if tag == 'details':
+            self.disclosures.append('open' if 'open' in attrs else 'closed')
         if 'id' in attrs:
             require(attrs['id'] not in self.ids, f'Duplicate HTML id {attrs["id"]}')
             self.ids.add(attrs['id'])
@@ -119,6 +128,10 @@ class Page(HTMLParser):
         self.text += ' ' * len(data) if self.literal else data
 
     def handle_endtag(self, tag):
+        if tag == 'summary' and self.disclosures and self.disclosures[-1] == 'summary':
+            self.disclosures[-1] = 'closed'
+        if tag == 'details':
+            self.disclosures.pop()
         if re.fullmatch('h[1-6]', tag) and self.current_heading:
             label = self.text[self.heading_start:].strip()
             self.heading_labels[self.current_heading] = label
@@ -183,7 +196,12 @@ def check_standards(catalog, pages):
         for code, frag in found:
             physical[code].append(name.replace('.html', '.md') + '#' + frag)
         if name != 'index.html':
-            original_readers[name] = [sorted(page.ids), sorted(page.headings), page.targets]
+            targets = page.targets.copy()
+            if name == 'teaching/09-equal-groups.html':
+                entry = ('a', '../' + BUTTON_LESSON)
+                require(targets.count(entry) == 1, 'Missing or repeated Chapter 09 lesson entry')
+                targets.remove(entry)
+            original_readers[name] = [sorted(page.ids), sorted(page.headings), targets]
     graph = sha256(json.dumps(original_readers, sort_keys=True).encode()).hexdigest()
     require(graph == 'dfa32b777bbe9269e51f895170b764ccba49f3af1db256e4466e39bc57142d21',
             'Historical reader IDs, headings or links changed')
@@ -218,7 +236,7 @@ def check_site(site):
     readers = {p.relative_to(ROOT).with_suffix('.html').as_posix() for p in docs}
     images = {p.relative_to(ROOT).as_posix() for p in (ROOT / 'examples').rglob('*.svg')}
     require(len(readers) == 77 and len(images) == 41, 'Incomplete course')
-    expected = ASSETS | readers | images
+    expected = ASSETS | readers | images | {BUTTON_LESSON, 'lessons/reading-position.js'}
     require(files == expected, f'Incorrect bundle membership: {sorted(files ^ expected)}')
     for name in images:
         require((site / name).read_bytes() == (ROOT / name).read_bytes(), f'Changed image: {name}')
@@ -233,6 +251,11 @@ def check_site(site):
     catalog = json.loads((site / 'index.json').read_text(encoding='utf-8'))
     check_public_claims(catalog)
     check_standards(catalog, pages)
+    lesson = Page(site / BUTTON_LESSON)
+    lesson.check_copy(urls)
+    require(lesson.tags['h1'] == 1 and {'deal-to-six', 'fill-bags', 'practice'} <= lesson.ids - lesson.concealed_ids,
+            'Missing visible division lesson entries')
+    pages[BUTTON_LESSON] = lesson
     ids, routes = set(), set()
     for dest in catalog['destinations']:
         require(set(dest) == {'id', 'url', 'title', 'preview', 'type', 'claims'}, 'Unexpected result fields')
@@ -267,14 +290,14 @@ def check_site(site):
             path, fragment = unquote(url.path), unquote(url.fragment)
             require(path in files, f'{name}: missing {ref}')
             if fragment:
-                require(path in pages and fragment in pages[path].ids, f'{name}: missing fragment {ref}')
+                require(path in pages and fragment in pages[path].ids - pages[path].concealed_ids, f'{name}: missing or hidden fragment {ref}')
             internal += 1
     counts = sum((pages[n].tags for n in readers), Counter())
     require(counts['table'] == 87 and counts['pre'] == 38 and counts['img'] == 44,
             'Lost table, preformatted block or image')
     require(len(routes) == 139 and sum(len(d['claims']) for d in catalog['destinations']) == 234,
             'Incomplete search index')
-    require((internal, external) == (762, 181), f'Course link inventory changed: {internal}, {external}')
+    require((internal, external) == (775, 181), f'Course link inventory changed: {internal}, {external}')
     manifest = ''.join(f'{fingerprint(site / name)}  {name}\n' for name in sorted(files))
     require(sha256(manifest.encode('utf-8')).hexdigest() == REVIEWED_SITE, 'Site differs from reviewed course build')
     return dict(readers=len(readers), headings=sum(len(pages[n].headings) for n in readers),
