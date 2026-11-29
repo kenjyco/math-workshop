@@ -12,10 +12,10 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 PINNED = {
-    'foundation': (110, 'bfb0804a6bb0b5c23079e89b6b95329571547ad7f832e8474bc9d2260689912e'),
+    'foundation': (110, '87768380796add4c0f6bf11627e643205e5391e4ac0adbad6e091b76dfec7cca'),
     'teaching': (23, '6d5423e7386861167dc6047eafcd3d93662969f22822c009a2e1d7d5e7fc4a0c'),
 }
-REVIEWED_SITE = '91042fa60ff3f2fec44a2b6e8755f3a85c47ae7941706ab950f780d325e22181'
+REVIEWED_SITE = '0aa2811ec3055d7284ed8e44f4e350df2331a7cad0eed177c16fef93558c7cf5'
 ASSETS = {'index.html', 'index.json', 'search.js', 'style.css'}
 
 

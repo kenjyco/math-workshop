@@ -128,6 +128,9 @@ const spellings = new Map();
 const suggestionRanks = new Map();
 let standards, phrases, optionLabels = [], activeOption = -1;
 let feedback = {};
+let composing = false, renderedQuery;
+let urlTimer, nextUrlWrite = 0;
+const urlWriteInterval = 200, urlBurstAllowance = 8 * urlWriteInterval;
 
 function loadDiscovery(data) {
   standards = data.standards;
@@ -310,8 +313,12 @@ function closeSuggestions() {
 }
 
 function openSuggestions() {
+  const labels = suggestions(query.value, grade.value);
+  // Keep a pending tap on its option if an IME commit yields the same choices.
+  if (activeOption === -1 && labels.length === optionLabels.length &&
+      labels.every((label, i) => label === optionLabels[i])) return;
   closeSuggestions();
-  optionLabels = suggestions(query.value, grade.value);
+  optionLabels = labels;
   for (const label of optionLabels) {
     const option = element("li", label);
     option.id = "suggest-" + encodeURIComponent(label);
@@ -338,15 +345,18 @@ function highlight(index) {
 }
 
 function acceptSuggestion(index) {
+  // Replacing the composing text can end the browser's IME session without compositionend.
+  composing = false;
   const changed = query.value !== optionLabels[index];
   query.value = optionLabels[index];
   query.focus({preventScroll: true});
   closeSuggestions();
   if (changed) edit();
+  else flushPendingUrl();
 }
 
 function handleSuggestionKey(e) {
-  if (e.isComposing || e.keyCode === 229 || e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
+  if (composing || e.isComposing || e.keyCode === 229 || e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
   if (e.key === "Escape" || e.key === "Tab") {
     if (e.key === "Escape" && !listbox.hidden) e.preventDefault();
     closeSuggestions();
@@ -364,6 +374,7 @@ function handleSuggestionKey(e) {
 }
 
 function savePosition(focus) {
+  flushPendingUrl();
   history.replaceState({...history.state, expanded: [...expanded], focus, y: window.scrollY}, "");
 }
 function showFeedback() {
@@ -384,6 +395,7 @@ function showFeedback() {
 }
 
 function draw() {
+  renderedQuery = query.value;
   results.replaceChildren();
   let status = "Enter a skill or strategy to find a chapter section or worked example.";
   const counts = [];
@@ -442,17 +454,40 @@ function draw() {
   showFeedback();
 }
 
-function edit() {
-  expanded = new Set();
+function writeUrl() {
+  clearTimeout(urlTimer);
+  urlTimer = undefined;
   const params = new URLSearchParams();
   if (query.value) params.set("q", query.value);
   if (grade.value) params.set("grade", grade.value);
   const url = new URL(location.href);
   url.hash = params.toString();
-  history.replaceState({}, "", url);
+  if (url.href !== location.href || history.state) {
+    history.replaceState(null, "", url);
+    nextUrlWrite = Math.max(performance.now(), nextUrlWrite) + urlWriteInterval;
+  }
+}
+function flushPendingUrl() {
+  if (urlTimer !== undefined) writeUrl();
+}
+function edit(typing = false) {
+  expanded = new Set();
   draw();
+  // Keep short queries immediately shareable. Pace sustained bursts below WebKit's history limit.
+  const delay = nextUrlWrite - urlBurstAllowance - performance.now();
+  if (!typing || delay <= 0) writeUrl();
+  else if (urlTimer === undefined) urlTimer = setTimeout(writeUrl, delay);
+}
+function updateInput() {
+  // A commit may change the text at compositionend, or repeat the last input value.
+  if (query.value === renderedQuery) return;
+  if (document.activeElement === query) openSuggestions();
+  edit(true);
 }
 function restore() {
+  clearTimeout(urlTimer);
+  urlTimer = undefined;
+  composing = false;
   closeSuggestions();
   const params = new URLSearchParams(location.hash.slice(1));
   query.value = params.get("q") || "";
@@ -475,13 +510,18 @@ async function start() {
   loadVocabulary(data);
   history.scrollRestoration = "manual";
   restore();
-  query.addEventListener("input", e => {
-    if (e.isComposing) closeSuggestions();
-    else openSuggestions();
-    edit();
+  query.addEventListener("input", updateInput);
+  query.addEventListener("compositionstart", () => { composing = true; });
+  query.addEventListener("compositionend", () => {
+    composing = false;
+    updateInput();
   });
   query.addEventListener("focus", openSuggestions);
-  query.addEventListener("blur", closeSuggestions);
+  query.addEventListener("blur", () => {
+    composing = false;
+    closeSuggestions();
+    flushPendingUrl();
+  });
   query.addEventListener("keydown", handleSuggestionKey);
   // Preserve focus until the browser dispatches the completed click or tap.
   // Let touch scrolling and pointer cancellation follow native behavior.

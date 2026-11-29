@@ -61,7 +61,7 @@ jobs:
               rows.append(f'{sha256(path.read_bytes()).hexdigest()}  {name}\n')
           digest = sha256(''.join(rows).encode('utf-8')).hexdigest()
           print(f'{len(rows)} files, manifest SHA-256 {digest}')
-          if len(rows) != 120 or digest != '91042fa60ff3f2fec44a2b6e8755f3a85c47ae7941706ab950f780d325e22181':
+          if len(rows) != 120 or digest != '0aa2811ec3055d7284ed8e44f4e350df2331a7cad0eed177c16fef93558c7cf5':
               raise SystemExit('Site differs from reviewed links-only build')
 
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
