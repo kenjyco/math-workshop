@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320" height="710" viewBox="0 0 320 710" role="img" aria-labelledby="title desc" font-family="system-ui, sans-serif" fill="#193644">
+  <title id="title">Two ways to divide 24 buttons by six</title>
+  <desc id="desc">Six named people each have four buttons. One button at each place is ringed to show the first round. Start again with 24 buttons and pack six in each bag. The four finished bags bring the running count to 6, 12, 18 and 24 buttons.</desc>
+  <rect x="0" y="0" width="320" height="710" fill="white" />
+  <defs>
+    <g id="button">
+      <circle cx="0" cy="0" r="7.2" fill="#d7e9e5" stroke="#193644" stroke-width="1.6" />
+      <circle cx="-2.4" cy="0" r="1.1" fill="#193644" />
+      <circle cx="2.4" cy="0" r="1.1" fill="#193644" />
+    </g>
+  </defs>
+  <g id="sharing">
+    <rect x="2" y="2" width="316" height="308" rx="9" fill="#f4f8f7" stroke="#90a5a8" />
+    <text x="14" y="29" font-size="21" font-weight="bold">Share 24 among 6 people</text>
+    <text x="14" y="54" font-size="16">How many buttons does each get?</text>
+    <text x="14" y="80" font-size="15">Rings show the first round of dealing.</text>
+    <g id="place-ari" transform="translate(14 96)">
+      <rect x="0" y="0" width="91" height="78" rx="5" fill="white" stroke="#193644" stroke-width="1.5" />
+      <text x="45" y="20" font-size="16" font-weight="bold" text-anchor="middle">Ari</text>
+      <use xlink:href="#button" x="32" y="39" />
+      <use xlink:href="#button" x="59" y="39" />
+      <use xlink:href="#button" x="32" y="63" />
+      <use xlink:href="#button" x="59" y="63" />
+      <circle cx="32" cy="39" r="11" fill="none" stroke="#193644" stroke-width="1.5" />
+    </g>
+    <g id="place-bea" transform="translate(114 96)">
+      <rect x="0" y="0" width="91" height="78" rx="5" fill="white" stroke="#193644" stroke-width="1.5" />
+      <text x="45" y="20" font-size="16" font-weight="bold" text-anchor="middle">Bea</text>
+      <use xlink:href="#button" x="32" y="39" />
+      <use xlink:href="#button" x="59" y="39" />
+      <use xlink:href="#button" x="32" y="63" />
+      <use xlink:href="#button" x="59" y="63" />
+      <circle cx="32" cy="39" r="11" fill="none" stroke="#193644" stroke-width="1.5" />
+    </g>
+    <g id="place-cal" transform="translate(214 96)">
+      <rect x="0" y="0" width="91" height="78" rx="5" fill="white" stroke="#193644" stroke-width="1.5" />
+      <text x="45" y="20" font-size="16" font-weight="bold" text-anchor="middle">Cal</text>
+      <use xlink:href="#button" x="32" y="39" />
+      <use xlink:href="#button" x="59" y="39" />
+      <use xlink:href="#button" x="32" y="63" />
+      <use xlink:href="#button" x="59" y="63" />
+      <circle cx="32" cy="39" r="11" fill="none" stroke="#193644" stroke-width="1.5" />
+    </g>
+    <g id="place-dee" transform="translate(14 184)">
+      <rect x="0" y="0" width="91" height="78" rx="5" fill="white" stroke="#193644" stroke-width="1.5" />
+      <text x="45" y="20" font-size="16" font-weight="bold" text-anchor="middle">Dee</text>
+      <use xlink:href="#button" x="32" y="39" />
+      <use xlink:href="#button" x="59" y="39" />
+      <use xlink:href="#button" x="32" y="63" />
+      <use xlink:href="#button" x="59" y="63" />
+      <circle cx="32" cy="39" r="11" fill="none" stroke="#193644" stroke-width="1.5" />
+    </g>
+    <g id="place-eli" transform="translate(114 184)">
+      <rect x="0" y="0" width="91" height="78" rx="5" fill="white" stroke="#193644" stroke-width="1.5" />
+      <text x="45" y="20" font-size="16" font-weight="bold" text-anchor="middle">Eli</text>
+      <use xlink:href="#button" x="32" y="39" />
+      <use xlink:href="#button" x="59" y="39" />
+      <use xlink:href="#button" x="32" y="63" />
+      <use xlink:href="#button" x="59" y="63" />
+      <circle cx="32" cy="39" r="11" fill="none" stroke="#193644" stroke-width="1.5" />
+    </g>
+    <g id="place-flo" transform="translate(214 184)">
+      <rect x="0" y="0" width="91" height="78" rx="5" fill="white" stroke="#193644" stroke-width="1.5" />
+      <text x="45" y="20" font-size="16" font-weight="bold" text-anchor="middle">Flo</text>
+      <use xlink:href="#button" x="32" y="39" />
+      <use xlink:href="#button" x="59" y="39" />
+      <use xlink:href="#button" x="32" y="63" />
+      <use xlink:href="#button" x="59" y="63" />
+      <circle cx="32" cy="39" r="11" fill="none" stroke="#193644" stroke-width="1.5" />
+    </g>
+    <text x="14" y="292" font-size="20" font-weight="bold">4 buttons per person</text>
+  </g>
+  <g id="packing" transform="translate(0 320)">
+    <rect x="2" y="2" width="316" height="386" rx="9" fill="#fcf6ec" stroke="#a59a82" />
+    <text x="14" y="30" font-size="21" font-weight="bold">Pack the same 24 buttons</text>
+    <text x="14" y="56" font-size="16">With 6 buttons in each bag,</text>
+    <text x="14" y="77" font-size="16">how many bags can you fill?</text>
+    <g id="bag-1" transform="translate(27 92)">
+      <path d="M 42,17 L 35,3 Q 54,7 73,3 L 66,17 Q 91,35 99,65 Q 104,87 82,89 H 26 Q 4,87 9,65 Q 17,35 42,17 Z" fill="white" stroke="#193644" stroke-width="2" />
+      <path d="M 40,17 H 68 M 40,21 H 68" fill="none" stroke="#193644" stroke-width="2" />
+      <use xlink:href="#button" x="32" y="49" />
+      <use xlink:href="#button" x="54" y="49" />
+      <use xlink:href="#button" x="76" y="49" />
+      <use xlink:href="#button" x="32" y="71" />
+      <use xlink:href="#button" x="54" y="71" />
+      <use xlink:href="#button" x="76" y="71" />
+      <text x="54" y="110" font-size="16" text-anchor="middle">6 buttons so far</text>
+    </g>
+    <g id="bag-2" transform="translate(178 92)">
+      <path d="M 42,17 L 35,3 Q 54,7 73,3 L 66,17 Q 91,35 99,65 Q 104,87 82,89 H 26 Q 4,87 9,65 Q 17,35 42,17 Z" fill="white" stroke="#193644" stroke-width="2" />
+      <path d="M 40,17 H 68 M 40,21 H 68" fill="none" stroke="#193644" stroke-width="2" />
+      <use xlink:href="#button" x="32" y="49" />
+      <use xlink:href="#button" x="54" y="49" />
+      <use xlink:href="#button" x="76" y="49" />
+      <use xlink:href="#button" x="32" y="71" />
+      <use xlink:href="#button" x="54" y="71" />
+      <use xlink:href="#button" x="76" y="71" />
+      <text x="54" y="110" font-size="16" text-anchor="middle">12 buttons so far</text>
+    </g>
+    <g id="bag-3" transform="translate(27 219)">
+      <path d="M 42,17 L 35,3 Q 54,7 73,3 L 66,17 Q 91,35 99,65 Q 104,87 82,89 H 26 Q 4,87 9,65 Q 17,35 42,17 Z" fill="white" stroke="#193644" stroke-width="2" />
+      <path d="M 40,17 H 68 M 40,21 H 68" fill="none" stroke="#193644" stroke-width="2" />
+      <use xlink:href="#button" x="32" y="49" />
+      <use xlink:href="#button" x="54" y="49" />
+      <use xlink:href="#button" x="76" y="49" />
+      <use xlink:href="#button" x="32" y="71" />
+      <use xlink:href="#button" x="54" y="71" />
+      <use xlink:href="#button" x="76" y="71" />
+      <text x="54" y="110" font-size="16" text-anchor="middle">18 buttons so far</text>
+    </g>
+    <g id="bag-4" transform="translate(178 219)">
+      <path d="M 42,17 L 35,3 Q 54,7 73,3 L 66,17 Q 91,35 99,65 Q 104,87 82,89 H 26 Q 4,87 9,65 Q 17,35 42,17 Z" fill="white" stroke="#193644" stroke-width="2" />
+      <path d="M 40,17 H 68 M 40,21 H 68" fill="none" stroke="#193644" stroke-width="2" />
+      <use xlink:href="#button" x="32" y="49" />
+      <use xlink:href="#button" x="54" y="49" />
+      <use xlink:href="#button" x="76" y="49" />
+      <use xlink:href="#button" x="32" y="71" />
+      <use xlink:href="#button" x="54" y="71" />
+      <use xlink:href="#button" x="76" y="71" />
+      <text x="54" y="110" font-size="16" text-anchor="middle">24 buttons so far</text>
+    </g>
+    <text x="14" y="369" font-size="20" font-weight="bold">4 full bags</text>
+  </g>
+</svg>

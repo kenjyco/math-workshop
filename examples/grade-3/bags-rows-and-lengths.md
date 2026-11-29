@@ -14,6 +14,12 @@ The **factors** tell us there are four bags and six buttons in each. The **produ
 
 ## Sharing or packing the same buttons
 
+Start with 24 buttons. What would you count to find one person’s share? What would you count to find how many bags you filled?
+
+[![Six people each have four buttons, with the first button dealt to each person ringed. Four bags each hold six buttons, using the same 24 buttons.](share-or-pack-buttons.svg)](share-or-pack-buttons.svg)
+
+*Count one person’s buttons, then count the filled bags.*
+
 Share all 24 buttons equally among six people. Deal one button to each person per round. Four rounds use 6 + 6 + 6 + 6 = 24. Each person gets **4 buttons**. Here 24 ÷ 6 = 4 gives the **size of one share**. Six shares of four reconstruct the 24 buttons.
 
 Now pack those same buttons six to a bag. Close a bag at 6, 12, 18 and 24 buttons, as in the drawing. Here 24 ÷ 6 = 4 gives the **number of bags**. Four full bags of six reconstruct the 24 buttons. If the packed tray has four bags and we have forgotten how many went into each, 24 ÷ □ = 4. Substituting 6 buttons per bag gives 24 ÷ 6 = 4 bags.

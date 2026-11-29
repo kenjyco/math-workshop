@@ -10,7 +10,13 @@ An *array* arranges objects in equal rows and columns. [Turn three rows of four]
 
 ## What does the missing number count?
 
-Grade 3 calls the numbers multiplied *factors* and their result the *product*. In the [four bags](../examples/grade-3/bags-rows-and-lengths.md#four-bags-of-buttons), say both units: four bags, six buttons per bag. Their product counts all 24 buttons. Now [deal or pack the same 24](../examples/grade-3/bags-rows-and-lengths.md#sharing-or-packing-the-same-buttons). When six people are waiting, one round uses six buttons. Four rounds give **four buttons per person**. When each bag needs six buttons, each finished bag uses six, so you can fill **four bags**. The arithmetic looks identical on paper. The question tells you what four means.
+Grade 3 calls the numbers multiplied *factors* and their result the *product*. In the [four bags](../examples/grade-3/bags-rows-and-lengths.md#four-bags-of-buttons), say both units: four bags, six buttons per bag. Their product counts all 24 buttons. Now [deal or pack the same 24](../examples/grade-3/bags-rows-and-lengths.md#sharing-or-packing-the-same-buttons). What does the six count when you deal? What does it count when you pack?
+
+[![Six people each have four buttons, with the first button dealt to each person ringed. Four bags each hold six buttons, using the same 24 buttons.](../examples/grade-3/share-or-pack-buttons.svg)](../examples/grade-3/share-or-pack-buttons.svg)
+
+*Count one person’s buttons, then count the filled bags.*
+
+When six people are waiting, one round uses six buttons. Four rounds give **four buttons per person**. When each bag needs six buttons, each finished bag uses six, so you can fill **four bags**. The arithmetic looks identical on paper. The question tells you what four means.
 
 Try the [pegboard and ribbon](../examples/grade-3/bags-rows-and-lengths.md#rows-on-a-pegboard-and-pieces-of-ribbon). On the ribbon, 30 cm divided into five equal pieces gives 6 cm per piece. Packing 30 cm into pieces 6 cm long gives five pieces. Multiply back with the units to find the original length. In the [six equal trays](../examples/grade-3/bags-rows-and-lengths.md#six-equal-trays-holding-forty-two), 42 is the *dividend*, the total, and six the *divisor*, here the number of trays. Write 6 × □ = 42. Five shells on each tray use thirty, and two more on each use the last twelve. Substitute seven in the box. The *quotient* is seven shells per tray because six sevens use 42 shells. Exchanging 42 and 6 would start with only six shells to share among 42 trays. Switching the operands changes the question.
 
