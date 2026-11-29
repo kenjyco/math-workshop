@@ -12,10 +12,10 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 PINNED = {
-    'foundation': (110, '87768380796add4c0f6bf11627e643205e5391e4ac0adbad6e091b76dfec7cca'),
-    'teaching': (23, '6d5423e7386861167dc6047eafcd3d93662969f22822c009a2e1d7d5e7fc4a0c'),
+    'foundation': (112, '0b5ca3518315d87ac5cbf10f1d75268dc80c9bcff84537787000b642dd47c0b6'),
+    'teaching': (23, '967a0115ce3b63204bbbe4052965786475a94dd9f86d5430b4f90b063b59210b'),
 }
-REVIEWED_SITE = '0aa2811ec3055d7284ed8e44f4e350df2331a7cad0eed177c16fef93558c7cf5'
+REVIEWED_SITE = 'b4546ae70a1176fb0f473f62eb0af549dc3fc00b2f25865d76ca75d4ddb43209'
 ASSETS = {'index.html', 'index.json', 'search.js', 'style.css'}
 
 
@@ -185,7 +185,7 @@ def check_standards(catalog, pages):
         if name != 'index.html':
             original_readers[name] = [sorted(page.ids), sorted(page.headings), page.targets]
     graph = sha256(json.dumps(original_readers, sort_keys=True).encode()).hexdigest()
-    require(graph == '61e8bed25b35daea9ca9275abaf1d764b549319a6c391148b2fef6bbe8f7c9f6',
+    require(graph == 'dfa32b777bbe9269e51f895170b764ccba49f3af1db256e4466e39bc57142d21',
             'Historical reader IDs, headings or links changed')
     for code, row in rows.items():
         require(Counter(physical[code]) == Counter(row['citations']), f'{code}: cited headings changed')
@@ -217,7 +217,7 @@ def check_site(site):
     docs = [p for group in ('teaching', 'examples') for p in (ROOT / group).rglob('*.md')]
     readers = {p.relative_to(ROOT).with_suffix('.html').as_posix() for p in docs}
     images = {p.relative_to(ROOT).as_posix() for p in (ROOT / 'examples').rglob('*.svg')}
-    require(len(readers) == 77 and len(images) == 39, 'Incomplete course')
+    require(len(readers) == 77 and len(images) == 41, 'Incomplete course')
     expected = ASSETS | readers | images
     require(files == expected, f'Incorrect bundle membership: {sorted(files ^ expected)}')
     for name in images:
@@ -270,13 +270,13 @@ def check_site(site):
                 require(path in pages and fragment in pages[path].ids, f'{name}: missing fragment {ref}')
             internal += 1
     counts = sum((pages[n].tags for n in readers), Counter())
-    require(counts['table'] == 87 and counts['pre'] == 38 and counts['img'] == 39,
+    require(counts['table'] == 87 and counts['pre'] == 38 and counts['img'] == 44,
             'Lost table, preformatted block or image')
     require(len(routes) == 139 and sum(len(d['claims']) for d in catalog['destinations']) == 234,
             'Incomplete search index')
-    require((internal, external) == (753, 181), f'Course link inventory changed: {internal}, {external}')
+    require((internal, external) == (762, 181), f'Course link inventory changed: {internal}, {external}')
     manifest = ''.join(f'{fingerprint(site / name)}  {name}\n' for name in sorted(files))
-    require(sha256(manifest.encode('utf-8')).hexdigest() == REVIEWED_SITE, 'Site differs from reviewed links-only build')
+    require(sha256(manifest.encode('utf-8')).hexdigest() == REVIEWED_SITE, 'Site differs from reviewed course build')
     return dict(readers=len(readers), headings=sum(len(pages[n].headings) for n in readers),
                 tables=counts['table'], pre=counts['pre'], images=len(images),
                 internal_links_and_assets=internal, external_links=external, results=len(routes))
