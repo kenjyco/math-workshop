@@ -12,12 +12,13 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 PINNED = {
-    'foundation': (114, '2fedda08e181c4b8be91980c107ff73767c66ccffe0ab202b5ae0dc1e591aa8d'),
-    'teaching': (23, '24b1c569dc435d802dfd36c3c6a3ac4e371373dd06487d1bfc9e38062adb6b0f'),
+    'foundation': (114, '2c3d4518289ae2e8eda10521171b41d987e99cc3b0177e014bf8db0360260ca0'),
+    'teaching': (23, '280125807c3358a82cab8458bfeef55049e25e426a12f3fff08649d2fb95e6dc'),
 }
-REVIEWED_SITE = '160040d430dc066a452938d255aa12ceb3c5576eb5f1738007ba41552153cc27'
+REVIEWED_SITE = '15b5a5c234fbf68b66f04bd40ab41e3e6c20a09fd6d1451cee7044f43d55d802'
 BUTTON_LESSON = 'lessons/sharing-or-packing.html'
 CART_LESSON = 'lessons/trades-across-empty-tens.html'
+AREA_LESSON = 'lessons/area-model-to-written-rows.html'
 ASSETS = {'index.html', 'index.json', 'search.js', 'style.css'}
 
 
@@ -193,7 +194,8 @@ def check_standards(catalog, pages):
     physical = defaultdict(list)
     original_readers = {}
     chapter_lessons = {'teaching/09-equal-groups.html': BUTTON_LESSON,
-                       'teaching/06-bundles-and-trades.html': CART_LESSON}
+                       'teaching/06-bundles-and-trades.html': CART_LESSON,
+                       'teaching/18-partial-products.html': AREA_LESSON}
     for name, page in sorted(pages.items()):
         found = page.citations
         for code, frag in found:
@@ -239,7 +241,7 @@ def check_site(site):
     readers = {p.relative_to(ROOT).with_suffix('.html').as_posix() for p in docs}
     images = {p.relative_to(ROOT).as_posix() for p in (ROOT / 'examples').rglob('*.svg')}
     require(len(readers) == 77 and len(images) == 41, 'Incomplete course')
-    expected = ASSETS | readers | images | {BUTTON_LESSON, CART_LESSON, 'lessons/reading-position.js'}
+    expected = ASSETS | readers | images | {BUTTON_LESSON, CART_LESSON, AREA_LESSON, 'lessons/reading-position.js'}
     require(files == expected, f'Incorrect bundle membership: {sorted(files ^ expected)}')
     for name in images:
         require((site / name).read_bytes() == (ROOT / name).read_bytes(), f'Changed image: {name}')
@@ -257,6 +259,8 @@ def check_site(site):
     lesson_targets = {
         BUTTON_LESSON: {'deal-to-six', 'fill-bags', 'practice'},
         CART_LESSON: {'opening', 'exchanges', 'subtract', 'check', 'practice', 'practice-explanation', 'parent'},
+        AREA_LESSON: {'opening', 'rectangle', 'written-rows', 'add-the-rows', 'column-check', 'compensation',
+                      'check-a-record', 'practice', 'practice-explanation', 'parent'},
     }
     for name, targets in lesson_targets.items():
         lesson = Page(site / name)
@@ -305,7 +309,7 @@ def check_site(site):
             'Lost table, preformatted block or image')
     require(len(routes) == 139 and sum(len(d['claims']) for d in catalog['destinations']) == 234,
             'Incomplete search index')
-    require((internal, external) == (790, 181), f'Course link inventory changed: {internal}, {external}')
+    require((internal, external) == (807, 183), f'Course link inventory changed: {internal}, {external}')
     manifest = ''.join(f'{fingerprint(site / name)}  {name}\n' for name in sorted(files))
     require(sha256(manifest.encode('utf-8')).hexdigest() == REVIEWED_SITE, 'Site differs from reviewed course build')
     return dict(readers=len(readers), headings=sum(len(pages[n].headings) for n in readers),
