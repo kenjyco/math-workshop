@@ -34,5 +34,33 @@
       {"label": "Check a total with multiplication", "target": "examples/grade-3/bags-rows-and-lengths.md#four-bags-of-buttons"},
       {"label": "Next, use equal groups and addition to find the missing factor for six trays", "target": "examples/grade-3/bags-rows-and-lengths.md#six-equal-trays-holding-forty-two"}
     ]
+  },
+  {
+    "id": "trades-across-empty-tens",
+    "title": "302 − 148 · Which pack can you open?",
+    "chapter": "Chapter 06 · Bundles, empty places and fair trades",
+    "home": "chapter",
+    "goal": "G19",
+    "sources": {
+      "chapter": "teaching/06-bundles-and-trades.md#open-a-pack-before-taking-any-away",
+      "cart": "examples/grade-2/place-value-trades.md#two-trades-across-the-empty-tens-place",
+      "sticks": "examples/grade-2/place-value-trades.md#trading-a-ten-in-fifty-two"
+    },
+    "blocks": [
+      {"id": "opening", "source": "chapter", "part": "cart-question"},
+      {"id": "exchanges", "title": "Which units can you exchange?", "source": "cart", "part": "cart-picture"},
+      {"id": "subtract", "title": "What stays on the cart?", "source": "cart", "part": "cart-steps"},
+      {"id": "check", "title": "Add the sheets back", "source": "cart", "part": "cart-check"},
+      {
+        "id": "practice", "title": "Try it · 403 − 126", "source": "cart", "part": "second-cart-question",
+        "feedback": {"id": "practice-explanation", "summary": "Show the trades and check", "part": "second-cart-check"}
+      },
+      {"id": "parent", "summary": "For parents · What do the crossed-out digits mean?", "source": "sticks", "part": "column-marks"}
+    ],
+    "reading": [
+      {"label": "Build a hundred from ten rods", "target": "examples/grade-2/hundreds.md#ten-rods-fit-on-one-flat"},
+      {"label": "Read a tray with an empty tens place", "target": "examples/grade-2/hundreds.md#four-flats-and-six-loose-ones"},
+      {"label": "Next, put two deliveries together and trade in the other direction", "target": "examples/grade-2/place-value-trades.md#composing-a-ten-and-a-hundred"}
+    ]
   }
 ]

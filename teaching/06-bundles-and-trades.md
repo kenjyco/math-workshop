@@ -20,7 +20,15 @@ An [exact hundred](../examples/grade-2/hundreds.md#exact-hundreds) has two empty
 
 To *compose* is to put smaller units together. To *decompose* is to open a larger unit. In [52 minus 38](../examples/grade-2/place-value-trades.md#trading-a-ten-in-fifty-two), opening one ten gives four tens and twelve ones. You can now take eight ones away. To add 46 and 27 within a hundred, slide four from the second pile to complete fifty in the first. The other 23 give 73. Taking 27 back checks the sum. In the [four packets](../examples/grade-2/place-value-trades.md#four-bundles-of-tickets), collect tens from each packet and then ones from each. The partial sums 80 and 20 use every ticket once. Pair the whole packets as 24 + 16 and 37 + 23 to check the hundred.
 
-Pause the [302-sheet removal](../examples/grade-2/place-value-trades.md#two-trades-across-the-empty-tens-place) after each trade. The cart has three packs of 100 and two loose sheets. Which packs could you open to get at least eight loose sheets?
+<!-- lesson-part: cart-question -->
+
+A [supply cart](../examples/grade-2/place-value-trades.md#two-trades-across-the-empty-tens-place) holds 302 sheets. A class takes 148. How many sheets will remain?
+
+The cart starts with three hundreds, zero tens and two loose sheets.
+
+<!-- /lesson-part -->
+
+Which packs could you open to get at least eight loose sheets?
 
 [![A boxed hundred opens into ten tens. One boxed ten opens into ten dots below the two original loose sheets. Taking one hundred, four tens and eight ones leaves one hundred, five tens and four ones.](../examples/grade-2/sheet-cart-trades.svg)](../examples/grade-2/sheet-cart-trades.svg)
 
