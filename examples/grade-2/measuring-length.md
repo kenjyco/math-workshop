@@ -17,7 +17,7 @@ The ruler fits the page in one reading. The yardstick and meter stick cover long
 
 ## Two scales on the same strip
 
-**[2.MD.A.2](https://www.thecorestandards.org/Math/Content/2/MD/A/2/).** The two scales in the upper drawing run along the same strip. Both share the same zero and end guide. The drawing uses 60 coordinate units per centimeter and 6 per millimeter. Read its scales at any display size.
+**[2.MD.A.2](https://www.thecorestandards.org/Math/Content/2/MD/A/2/).** The two scales in the upper drawing run along the same strip. Both share the same zero and end guide. Count the spaces between marks to see how 6 centimeters and 60 millimeters cover the same strip. Read its scales at any display size.
 
 ![A fixed strip runs from zero to six centimeters or sixty millimeters. Below, strips share a start at 2 cm and end at 6 and 8 cm.](ruler-spans.svg)
 
@@ -25,8 +25,28 @@ Count the six centimeter intervals. Within each, ten smaller millimeter interval
 
 ## Starting at the two mark
 
+<!-- lesson-part: shifted-lengths -->
+
 **[2.MD.A.4](https://www.thecorestandards.org/Math/Content/2/MD/A/4/).** Compare the lower strips. Both start at 2 cm. The short strip ends at 6 cm, so it spans 6 cm − 2 cm = **4 cm**. The long strip ends at 8 cm. Count its six intervals, 2–3, 3–4, 4–5, 5–6, 6–7, 7–8. Its length is **6 cm**.
 
 How much longer is the long strip? The exposed portion from 6 to 8 spans **2 cm**. Subtracting the measured lengths agrees, 6 cm − 4 cm = 2 cm. Add it back to check, 4 cm + 2 cm = 6 cm.
 
+<!-- /lesson-part -->
+
+<!-- lesson-part: subtract-the-start -->
+
 **Parent bridge.** On the shifted ruler, 8 cm names the far mark. Subtract the starting mark, 8 cm − 2 cm, to count the six centimeter intervals between the ends.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: shifted-strips-prompt -->
+
+Two strips lie beside a centimeter ruler. Both start at the 3 cm mark. One ends at 7 cm and the other at 10 cm. How long is each strip? How much longer is the second? Check by finding both end marks again.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: shifted-strips-check -->
+
+Count the spaces from 3 to 7: 3–4, 4–5, 5–6, 6–7. That strip is **4 cm** long. The second strip covers those same spaces and three more, 7–8, 8–9, 9–10. It is **7 cm** long. The difference is 7 cm − 4 cm = **3 cm**. Start at 3 cm and add each length: 3 cm + 4 cm = 7 cm and 3 cm + 7 cm = 10 cm. Both ends land on their marks.
+
+<!-- /lesson-part -->

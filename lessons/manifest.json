@@ -149,5 +149,120 @@
         "target": "teaching/01-counting-a-collection.md#give-each-spoon-a-partner"
       }
     ]
+  },
+  {
+    "id": "tile-widths-end-to-end",
+    "title": "When do five tiles measure a strip exactly?",
+    "chapter": "Chapter 05 · Measuring length",
+    "home": "chapter",
+    "goal": "G12",
+    "sources": {
+      "chapter": "teaching/05-measuring-length.md#line-up-the-starting-ends",
+      "strip": "examples/grade-1/length-strips.md#carrying-lengths-to-one-strip",
+      "tiles": "examples/grade-1/length-strips.md#when-five-tiles-measure-the-strip"
+    },
+    "blocks": [
+      {
+        "id": "common-start",
+        "title": "Find the three ends from the same start",
+        "source": "strip",
+        "part": "common-start"
+      },
+      {
+        "id": "guides",
+        "source": "chapter",
+        "part": "find-the-guides"
+      },
+      {
+        "id": "five-widths",
+        "title": "Trace the strip from guide to guide",
+        "source": "tiles",
+        "part": "read-the-tile-runs"
+      },
+      {
+        "id": "practice",
+        "title": "Mark the edges of four tiles",
+        "source": "tiles",
+        "part": "four-widths-prompt",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show the marks and check the gap",
+          "part": "four-widths-check"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Lift the tiles and leave the marks",
+        "source": "tiles",
+        "part": "tiles-to-marks"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Line up the ends of two books",
+        "target": "examples/kindergarten/length-and-weight.md#two-comparisons-with-the-same-book"
+      },
+      {
+        "label": "Next, measure between ruler marks",
+        "target": "teaching/05-measuring-length.md#a-ruler-remembers-all-the-tile-ends"
+      }
+    ]
+  },
+  {
+    "id": "measure-between-marks",
+    "title": "How can the 8 cm mark be the end of a 6 cm strip?",
+    "chapter": "Chapter 05 · Measuring length",
+    "home": "chapter",
+    "goal": "G22",
+    "sources": {
+      "chapter": "teaching/05-measuring-length.md#a-ruler-remembers-all-the-tile-ends",
+      "scales": "examples/grade-2/measuring-length.md#two-scales-on-the-same-strip",
+      "shifted": "examples/grade-2/measuring-length.md#starting-at-the-two-mark"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "source": "chapter",
+        "part": "find-both-scales"
+      },
+      {
+        "id": "shared-ends",
+        "title": "Read the same strip on two scales",
+        "source": "scales"
+      },
+      {
+        "id": "shifted-start",
+        "title": "Count the spaces from the two mark",
+        "source": "shifted",
+        "part": "shifted-lengths"
+      },
+      {
+        "id": "practice",
+        "title": "Start both strips at three",
+        "source": "shifted",
+        "part": "shifted-strips-prompt",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show the lengths and recover the end marks",
+          "part": "shifted-strips-check"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Subtract the starting mark",
+        "source": "shifted",
+        "part": "subtract-the-start"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Build a ruler from touching tile-widths",
+        "target": "teaching/05-measuring-length.md#line-up-the-starting-ends"
+      },
+      {
+        "label": "Next, measure a jump from a seam",
+        "target": "teaching/05-measuring-length.md#the-seam-is-a-place-to-start-again"
+      }
+    ]
   }
 ]
