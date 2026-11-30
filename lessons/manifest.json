@@ -264,5 +264,127 @@
         "target": "teaching/05-measuring-length.md#the-seam-is-a-place-to-start-again"
       }
     ]
+  },
+  {
+    "id": "rows-cells-and-crossings",
+    "title": "What am I counting when I point to a dot, a square or a crossing?",
+    "chapter": "Chapter 09 · Equal groups",
+    "home": "chapter",
+    "goal": "G20",
+    "sources": {
+      "chapter": "teaching/09-equal-groups.md#touch-a-dot-then-touch-a-space",
+      "arrays": "examples/grade-2/pairs-and-arrays.md#rows-that-turn-into-columns",
+      "grid": "examples/grade-2/pairs-and-arrays.md#squares-inside-the-rectangle"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "source": "chapter",
+        "part": "where-to-touch"
+      },
+      {
+        "id": "turn-the-mat",
+        "title": "Touch each counter in a row",
+        "source": "arrays",
+        "part": "turned-arrays"
+      },
+      {
+        "id": "inside-or-corner",
+        "title": "Where does your fingertip land?",
+        "source": "grid",
+        "part": "interiors-and-crossings"
+      },
+      {
+        "id": "practice",
+        "title": "Draw a smaller grid",
+        "source": "grid",
+        "part": "small-grid-prompt",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show the row and column counts",
+          "part": "small-grid-check"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Point from a row to its addend",
+        "source": "arrays",
+        "part": "row-addends"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Give each counter one word",
+        "target": "teaching/01-counting-a-collection.md#give-each-button-one-word"
+      },
+      {
+        "label": "Make a pair for each counter",
+        "target": "examples/grade-2/pairs-and-arrays.md#a-partner-for-each-counter"
+      },
+      {
+        "label": "Next, use equal rows to cover a surface",
+        "target": "teaching/12-area-and-perimeter.md#what-does-one-tile-measure"
+      }
+    ]
+  },
+  {
+    "id": "cover-with-square-units",
+    "title": "Why does multiplying side lengths count a rectangle’s square units?",
+    "chapter": "Chapter 12 · Covering a floor and walking its boundary",
+    "home": "chapter",
+    "goal": "G32",
+    "sources": {
+      "chapter": "teaching/12-area-and-perimeter.md#what-does-one-tile-measure",
+      "surface": "examples/grade-3/tiles-and-floor.md#a-square-to-measure-a-surface",
+      "product": "examples/grade-3/tiles-and-floor.md#a-product-you-can-cover"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "source": "chapter",
+        "part": "edge-and-interior"
+      },
+      {
+        "id": "cover-the-paper",
+        "title": "Find the paper grid at the top",
+        "source": "surface"
+      },
+      {
+        "id": "split-after-one-column",
+        "title": "Count the squares on each side of the split",
+        "source": "product",
+        "part": "split-the-paper"
+      },
+      {
+        "id": "practice",
+        "title": "Sketch the patio",
+        "source": "product",
+        "part": "patio-prompt",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show two counts of the same surface",
+          "part": "patio-check"
+        }
+      },
+      {"id": "parent", "summary": "For parents · What does each one count?", "source": "product", "part": "side-to-square"}
+    ],
+    "reading": [
+      {
+        "label": "Start with a row of equal widths",
+        "target": "examples/grade-1/length-strips.md#when-five-tiles-measure-the-strip"
+      },
+      {
+        "label": "Trace rows of square interiors",
+        "target": "examples/grade-2/pairs-and-arrays.md#squares-inside-the-rectangle"
+      },
+      {
+        "label": "Compare coverings with different square units",
+        "target": "examples/grade-3/tiles-and-floor.md#what-changes-with-the-tile"
+      },
+      {
+        "label": "Next, walk the boundary of a garden",
+        "target": "teaching/12-area-and-perimeter.md#change-the-cut-or-walk-the-fence"
+      }
+    ]
   }
 ]

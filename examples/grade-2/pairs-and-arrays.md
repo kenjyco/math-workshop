@@ -15,6 +15,8 @@ Count nine pairs by twos to 18. The last top counter has no partner, so **19 is 
 
 ## Rows that turn into columns
 
+<!-- lesson-part: turned-arrays -->
+
 **[2.OA.C.4](https://www.thecorestandards.org/Math/Content/2/OA/C/4/).** An **array** lines up objects in rows across and columns down. How many counters are on each mat? Each filled dot in the drawing is one counter.
 
 ![One row of five dots, three rows of four, the same array turned into four rows of three, a rectangle partitioned into twelve square cells, and five rows of five counters.](arrays-and-cells.svg)
@@ -25,12 +27,34 @@ Count nine pairs by twos to 18. The last top counter has no partner, so **19 is 
 | Three rows of four | 4 + 4 + 4 = 12 | Number the objects across the rows, 1–4, 5–8, 9–12. |
 | Same mat after a quarter turn | 3 + 3 + 3 + 3 = 12 | Four old columns are now four rows. Each original counter appears once. |
 
+<!-- /lesson-part -->
+
 At the five-row, five-column limit, five rows of five counters give **5 + 5 + 5 + 5 + 5 = 25**. Counting by fives reaches 5, 10, 15, 20, 25.
+
+<!-- lesson-part: row-addends -->
 
 **Parent bridge.** Read a row, then point to its addend. Turning the mat changes how many addends we write and how large each is. All twelve counters turn together.
 
+<!-- /lesson-part -->
+
 ## Squares inside the rectangle
+
+<!-- lesson-part: interiors-and-crossings -->
 
 **[2.G.A.2](https://www.thecorestandards.org/Math/Content/2/G/A/2/).** On the right of the drawing, divide each long edge into four equal lengths and each short edge into three lengths of the same size. Join opposite marks straight across. The lines partition the whole rectangle into three rows of four **square interiors**, each one unit wide and one unit high. Count 4 + 4 + 4 = **12 squares**. Trace a column instead. Each of four columns contains three squares, accounting for every bit of the rectangle exactly once.
 
 The five vertical boundary lines meet the four horizontal boundary lines in 5 + 5 + 5 + 5 = **20 intersections**. A finger on a crossing touches a corner. To count a tile, place the finger inside a square. In the counter array a dot represents an object and the spaces between objects are empty.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: small-grid-prompt -->
+
+Draw a rectangle made of two rows of three equal squares. How many square interiors did you draw? How many places do horizontal and vertical lines meet, including the corners on the outside? Count down the columns to check both answers.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: small-grid-check -->
+
+Each row has three interiors, so 3 + 3 = **6 square interiors**. Count them by columns: 2 + 2 + 2 = 6. The top edge, the middle line and the bottom edge each meet four vertical lines. That gives 4 + 4 + 4 = **12 crossings**, including the four outside corners. Count down each vertical line to check: 3 + 3 + 3 + 3 = 12.
+
+<!-- /lesson-part -->

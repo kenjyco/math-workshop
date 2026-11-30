@@ -6,7 +6,15 @@
 
 In Grade 2, [make partners for nineteen counters](../examples/grade-2/pairs-and-arrays.md#a-partner-for-each-counter). Nine pairs leave one counter reaching for a partner. We call nineteen *odd*. Add one and all ten pairs match. Twenty is *even*: each of its two rows has ten, so 20 = 10 + 10. This test works through twenty, including zero, where nothing is left without a partner. [Counting and matching](01-counting-a-collection.md) can help.
 
-An *array* arranges objects in equal rows and columns. [Turn three rows of four](../examples/grade-2/pairs-and-arrays.md#rows-that-turn-into-columns). Each old column becomes a row, so you can count the same twelve by fours or threes. Grade 2 uses arrays up to five by five and writes the counts as equal addends, for instance 4 + 4 + 4 = 12. Find three different things in the [counter and tile drawing](../examples/grade-2/arrays-and-cells.svg): a dot, a tile interior and a crossing of lines. In the [tiled rectangle](../examples/grade-2/pairs-and-arrays.md#squares-inside-the-rectangle), draw three rows and four columns of equal squares so that the rows fill the rectangle. Three rows of four interiors give twelve squares. Five vertical lines each meet four horizontal lines, giving twenty crossings. Where you put your fingertip decides what you've counted.
+An *array* arranges objects in equal rows and columns. [Turn three rows of four](../examples/grade-2/pairs-and-arrays.md#rows-that-turn-into-columns). Each old column becomes a row, so you can count the same twelve by fours or threes. Grade 2 uses arrays up to five by five and writes the counts as equal addends, for instance 4 + 4 + 4 = 12.
+
+<!-- lesson-part: where-to-touch -->
+
+Find three different things in the [counter and tile drawing](../examples/grade-2/arrays-and-cells.svg): a dot, a tile interior and a crossing of lines.
+
+<!-- /lesson-part -->
+
+In the [tiled rectangle](../examples/grade-2/pairs-and-arrays.md#squares-inside-the-rectangle), draw three rows and four columns of equal squares so that the rows fill the rectangle. Three rows of four interiors give twelve squares. Five vertical lines each meet four horizontal lines, giving twenty crossings. Where you put your fingertip decides what you've counted.
 
 ## What does the missing number count?
 

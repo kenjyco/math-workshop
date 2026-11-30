@@ -26,9 +26,31 @@ An improvised unit works when every stamp is the same size and the copies exactl
 
 ## A product you can cover
 
-The paper's height of 3 cm gives three rows. Its width of 4 cm gives four squares in each row. Multiplying the side lengths gives 3 cm × 4 cm = **12 cm²**, matching the count. Reading down columns gives 3 + 3 + 3 + 3 = 12. For a patio 2 m deep and 3 m wide, the side lengths likewise give 2 × 3 = 6 square meters.
+<!-- lesson-part: split-the-paper -->
+
+The paper's height of 3 cm gives three rows. Its width of 4 cm gives four squares in each row. Multiplying the side lengths gives 3 cm × 4 cm = **12 cm²**, matching the count. Reading down columns gives 3 + 3 + 3 + 3 = 12.
 
 To start from the product, draw **3 × 4** as three rows of four unit squares. Split its width after the first column, as in the drawing. Each row then contains 1 + 3 squares. The two rectangles cover the original rectangle exactly, so 3 × (1 + 3) = (3 × 1) + (3 × 3) = 3 + 9 = **12 square units**.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: patio-prompt -->
+
+A rectangular patio is 2 m deep and 3 m wide. Sketch the patio. How much surface does it cover? Label your answer with its unit and check by counting your covering another way.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: patio-check -->
+
+Use squares that measure one meter along each edge. Across the width, three squares fit in a row. Two such rows cover the patio: 3 + 3 = 6. Count down the three columns instead: 2 + 2 + 2 = 6. Both counts give **6 square meters** (6 m²). Each number counts whole square-meter tiles covering the patio once.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: side-to-square -->
+
+On the paper, trace one centimeter along the top and one centimeter down the side. Ask your child, “What fits inside that corner? When we multiply the side lengths, what does each one in the count stand for?”
+
+<!-- /lesson-part -->
 
 ## Two cuts of a stepped floor
 

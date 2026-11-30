@@ -4,7 +4,13 @@
 
 ## What does one tile measure?
 
-Put a fingertip inside a tile on the [tiled paper and stepped floor](../examples/grade-3/tiles-and-floor.svg). Now walk it along one edge. The first touch picks out surface. The second traces length. In Grade 3, *area* measures the interior by how many copies of a *unit square* cover it. Each tile on the [paper rectangle](../examples/grade-3/tiles-and-floor.md#a-square-to-measure-a-surface) is one centimeter on a side and covers one **square centimeter**. Keep neighbors touching edge to edge. For the hearth use square feet. For the tray use identical square paper stamps. Each covers one unit of the chosen kind. A gap leaves paper unmeasured, and an overlap counts some paper twice. Look at the [different tile choices](../examples/grade-3/tiles-and-floor.md#what-changes-with-the-tile): six square meters of patio and six square inches of card share a count but use very different squares.
+<!-- lesson-part: edge-and-interior -->
+
+Put a fingertip inside a tile on the [tiled paper and stepped floor](../examples/grade-3/tiles-and-floor.svg). Now walk it along one edge. The first touch picks out surface. The second traces length.
+
+<!-- /lesson-part -->
+
+In Grade 3, *area* measures the interior by how many copies of a *unit square* cover it. Each tile on the [paper rectangle](../examples/grade-3/tiles-and-floor.md#a-square-to-measure-a-surface) is one centimeter on a side and covers one **square centimeter**. Keep neighbors touching edge to edge. For the hearth use square feet. For the tray use identical square paper stamps. Each covers one unit of the chosen kind. A gap leaves paper unmeasured, and an overlap counts some paper twice. Look at the [different tile choices](../examples/grade-3/tiles-and-floor.md#what-changes-with-the-tile): six square meters of patio and six square inches of card share a count but use very different squares.
 
 Use [equal rows](09-equal-groups.md) and [side lengths](05-measuring-length.md) to read the [product on the paper](../examples/grade-3/tiles-and-floor.md#a-product-you-can-cover). Four one-centimeter widths fit across, and three one-centimeter heights fit down. Every row can hold four squares, so three rows give twelve square centimeters. Split off one column. Each of the three rows still contributes one plus three squares. That explains why the two smaller products add to the original area.
 
