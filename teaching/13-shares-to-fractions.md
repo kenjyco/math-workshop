@@ -18,7 +18,13 @@ Lay two identical rectangles together before cutting. Now inspect the [middle cu
 
 Grade 3 gives these shares number names. The [6-by-2 sheet](../examples/grade-3/shares-and-jumps.md#one-whole-sheet) has three matching squares. One occupies four of the twelve square centimeters. Its share is 1/3. The denominator, 3, says how many equal shares fill one whole. A single such share is a *unit fraction*. The numerator, 2 in 2/3, counts the shares taken.
 
-On the [two number lines](../examples/grade-3/shares-and-jumps.svg), the new whole is a **length**, the unit interval from 0 to 1. Put a fingertip on 0. You haven't traveled any distance yet. Move to the next mark. Now you've traveled one sixth on the [line with seven marks](../examples/grade-3/shares-and-jumps.md#six-spaces-between-seven-marks). Six spaces need a start plus six landings. Three jumps take you halfway across. On the [line in quarters](../examples/grade-3/shares-and-jumps.md#a-fifth-quarter-jump), keep the jump size fixed even after you reach 1. Four jumps use the whole unit. The fifth goes one quarter farther, so 5/4 is beyond 1. If a label goes missing, start at zero and count the spaces you cross.
+<!-- lesson-part: start-at-zero -->
+
+On the [two number lines](../examples/grade-3/shares-and-jumps.svg), the new whole is a **length**, the unit interval from 0 to 1. Put a fingertip on 0. You haven't traveled any distance yet.
+
+<!-- /lesson-part -->
+
+Move to the next mark. Now you've traveled one sixth on the [line with seven marks](../examples/grade-3/shares-and-jumps.md#six-spaces-between-seven-marks). Six spaces need a start plus six landings. Three jumps take you halfway across. On the [line in quarters](../examples/grade-3/shares-and-jumps.md#a-fifth-quarter-jump), keep the jump size fixed even after you reach 1. Four jumps use the whole unit. The fifth goes one quarter farther, so 5/4 is beyond 1. If a label goes missing, start at zero and count the spaces you cross.
 
 ## Hold the endpoint still
 

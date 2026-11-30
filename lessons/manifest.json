@@ -386,5 +386,69 @@
         "target": "teaching/12-area-and-perimeter.md#change-the-cut-or-walk-the-fence"
       }
     ]
+  },
+  {
+    "id": "count-fraction-jumps",
+    "title": "Why is the fifth quarter jump beyond one whole?",
+    "chapter": "Chapter 13 · From equal shares to points on a line",
+    "home": "chapter",
+    "goal": "G35",
+    "sources": {
+      "chapter": "teaching/13-shares-to-fractions.md#count-spaces-from-zero",
+      "sheet": "examples/grade-3/shares-and-jumps.md#one-whole-sheet",
+      "sixths": "examples/grade-3/shares-and-jumps.md#six-spaces-between-seven-marks",
+      "quarters": "examples/grade-3/shares-and-jumps.md#a-fifth-quarter-jump"
+    },
+    "blocks": [
+      {
+        "id": "whole-sheet",
+        "title": "Rebuild the whole sheet",
+        "source": "sheet"
+      },
+      {
+        "id": "start-at-zero",
+        "title": "Trace a whole unit of length",
+        "source": "chapter",
+        "part": "start-at-zero"
+      },
+      {
+        "id": "six-spaces",
+        "title": "Count the spaces between marks",
+        "source": "sixths"
+      },
+      {
+        "id": "past-one",
+        "title": "Take one more quarter jump",
+        "source": "quarters",
+        "part": "fifth-landing"
+      },
+      {
+        "id": "practice",
+        "title": "Place seven quarters on your own line",
+        "source": "quarters",
+        "part": "seven-quarters-prompt",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show the landings and the return trip",
+          "part": "seven-quarters-check"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · From a share of paper to a jump of length",
+        "source": "quarters",
+        "part": "area-share-length-jump"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Choose the whole before naming a share",
+        "target": "teaching/13-shares-to-fractions.md#choose-the-whole-before-naming-a-share"
+      },
+      {
+        "label": "Next, find two fraction names for the same point",
+        "target": "teaching/13-shares-to-fractions.md#hold-the-endpoint-still"
+      }
+    ]
   }
 ]

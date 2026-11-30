@@ -16,8 +16,28 @@ On the middle line the distance from 0 to 1 is one whole unit. Divide that dista
 
 ## A fifth quarter jump
 
-Keep the same distance from 0 to 1 on the bottom line. Divide it into four equal intervals. Starting at zero, the successive landings are 1/4, 2/4, 3/4, 4/4 and **5/4**. The fourth jump reaches one whole. The fifth ends one quarter beyond it. Cover the last label. The distance from zero is still one full unit and one of its four equal parts, enough to recover 5/4.
+<!-- lesson-part: fifth-landing -->
+
+Keep the same distance from 0 to 1 on the bottom line. Divide it into four equal intervals. Starting at zero, the successive landings are 1/4, 2/4, 3/4, 4/4 and **5/4**. The fourth jump reaches one whole. The fifth ends one quarter beyond it. Cover the last label. The distance from zero is still one full unit and one of its four equal parts, enough to recover 5/4. Move back one quarter from there and your finger lands on 4/4, or one whole.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: area-share-length-jump -->
 
 **Parent bridge.** On the paper each third is one repeatable share of area. On a line each sixth or quarter is one repeatable jump of length. The fraction at a landing tells how far the jumps have carried us from zero.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: seven-quarters-prompt -->
+
+Draw a new number line with room to go past one. Choose where 0 and 1 go. Place 7/4 on your line. How far past one is it? Show how you can return to one using jumps of the same size.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: seven-quarters-check -->
+
+Divide the distance from 0 to 1 into four equal spaces. Keep each jump that size. Four quarter-jumps land on 4/4, or 1. Three more land on 5/4, 6/4 and **7/4**. Seven jumps take you **3/4 of a unit past one**: 4/4 + 3/4 = 7/4. Check by walking backward from 7/4. One jump lands on 6/4, the next on 5/4, and the third on 4/4, back at one.
+
+<!-- /lesson-part -->
 
 Standards · [3.NF.A.1](https://www.thecorestandards.org/Math/Content/3/NF/A/1/), [3.NF.A.2](https://www.thecorestandards.org/Math/Content/3/NF/A/2/), [3.NF.A.2.a](https://www.thecorestandards.org/Math/Content/3/NF/A/2/a/), [3.NF.A.2.b](https://www.thecorestandards.org/Math/Content/3/NF/A/2/b/), [3.G.A.2](https://www.thecorestandards.org/Math/Content/3/G/A/2/)
