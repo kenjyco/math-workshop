@@ -8,7 +8,29 @@ Grade 4 · Partial products, partial quotients and quotient digits
 
 [4.NBT.B.5](https://www.thecorestandards.org/Math/Content/4/NBT/B/5/)
 
-The two multiplication forms here are two digits by two digits and up to four digits by one digit. In the [four-region rectangle](../four-region-multiplication.md#area-model-for-23--14), each width meets each height exactly once. Across the columns 20 + 3 = 23, down the rows 10 + 4 = 14. Read across: 200 + 30 = 230 and 80 + 12 = 92. Read down instead: 200 + 80 = 280 and 30 + 12 = 42. Both partitions cover **322 square units**. Check by taking one 23 away from fifteen 23s: 345 − 23 = 322.
+The two multiplication forms here are two digits by two digits and up to four digits by one digit. In the [four-region rectangle](../four-region-multiplication.md#area-model-for-23--14), each width meets each height exactly once. Across the columns 20 + 3 = 23, down the rows 10 + 4 = 14. Read across: 200 + 30 = 230 and 80 + 12 = 92.
+
+<!-- lesson-part: column-check -->
+
+Read down the left column. Its two regions cover 200 + 80 = 280 square units. The narrower right column covers 30 + 12 = 42 square units. The cut changes which pieces you add first. Both columns together cover the whole rectangle, so **(200 + 80) + (30 + 12) = 280 + 42 = 322**.
+
+<!-- /lesson-part -->
+
+Check by taking one 23 away from fifteen 23s: 345 − 23 = 322.
+
+<!-- lesson-part: transfer-prompt -->
+
+Sketch a rectangle 32 units wide and 16 units tall. Split each side into tens and ones and label all four areas. Which two pieces make the first written row? Which two make the row for the 1 in 16? Stack the rows, add them, then check the product by reading your sketch a different way.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: transfer-check -->
+
+Split 32 into 30 + 2 and 16 into 10 + 6. With the ten at the top of the sketch, the six is at the bottom. In the lower band, 6 rows of 30 cover 180 square units and 6 rows of 2 cover 12. The first row is **32 × 6 = 180 + 12 = 192**. In the upper band, the height is one ten. The second row is **32 × 10 = 300 + 20 = 320**.
+
+Adding the rows gives **192 + 320 = 512**. Read down to check. The left column covers 300 + 180 = 480 square units and the right covers 20 + 12 = 32. Their areas add to 480 + 32 = 512 square units, so **32 × 16 = 512**.
+
+<!-- /lesson-part -->
 
 ### Four copies of 2,036
 
