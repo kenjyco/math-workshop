@@ -98,5 +98,56 @@
       {"label": "Add digits in matching place columns", "target": "teaching/11-rounding-and-columns.md#follow-the-unit-through-the-zeros"},
       {"label": "Next, check division by multiplying the groups and adding what remains", "target": "teaching/19-quotient-places.md#credit-the-groups-you-have-actually-made"}
     ]
+  },
+  {
+    "id": "count-once-around",
+    "title": "Where should my finger stop in a circle?",
+    "chapter": "Chapter 01 · Counting a collection",
+    "home": "chapter",
+    "goal": "G01",
+    "sources": {
+      "chapter": "teaching/01-counting-a-collection.md#where-should-my-finger-stop",
+      "layouts": "examples/kindergarten/counting.md#count-a-layout-or-make-a-collection"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "source": "chapter",
+        "part": "find-the-ring"
+      },
+      {
+        "id": "marked-start",
+        "title": "Find the ring around the top counter",
+        "source": "layouts",
+        "part": "layout-picture"
+      },
+      {
+        "id": "return-to-the-mark",
+        "title": "Where does the last word go?",
+        "source": "chapter",
+        "part": "around-and-back"
+      },
+      {
+        "id": "practice",
+        "title": "Make a collection",
+        "source": "layouts",
+        "part": "requested-collection-prompt",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show one way to check the buttons",
+          "part": "requested-collection-check"
+        }
+      }
+    ],
+    "reading": [
+      {
+        "label": "Give each button one word",
+        "target": "teaching/01-counting-a-collection.md#give-each-button-one-word"
+      },
+      {
+        "label": "Next, give each spoon a partner",
+        "target": "teaching/01-counting-a-collection.md#give-each-spoon-a-partner"
+      }
+    ]
   }
 ]

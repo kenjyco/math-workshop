@@ -10,7 +10,21 @@ Now open your hand and count some buttons. Each touch gets one word. Once every 
 
 ## Where should my finger stop?
 
-Open the [four layouts in the counting record](../examples/kindergarten/counting.md#count-a-layout-or-make-a-collection) and [follow the marked starting counter](../examples/kindergarten/counting-layouts.svg). The ring around the top counter is a reminder. Say “one” there. Walk your finger around the circle one counter at a time. When the next touch would be the marked one, lift your finger. That counter already had its word! Go the other way from the mark. The first and last neighbors trade jobs and you still get twenty touches. In a line the end tells you to stop. In four rows of five, finish each row before starting another. For the ten scattered counters, move each one to a dish as you say its word. An empty mat tells you you're done.
+The [counting record](../examples/kindergarten/counting.md#count-a-layout-or-make-a-collection) shows four layouts.
+
+<!-- lesson-part: find-the-ring -->
+
+[Follow the marked starting counter](../examples/kindergarten/counting-layouts.svg). Which counter will get your first word?
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: around-and-back -->
+
+Say “one” on the ringed counter at the top. Touch each neighbor clockwise, giving it the next number word. Your last touch is the counter just left of the ring. Lift your finger before you touch the start twice. Now give the ringed counter “one” again and go the other way. Your last touch is just right of the ring. Each trip gives all twenty counters one turn.
+
+<!-- /lesson-part -->
+
+In a line the end tells you to stop. In four rows of five, finish each row before starting another. For the ten scattered counters, move each one to a dish as you say its word. An empty mat tells you you're done.
 
 What if the mat was empty to begin with? There is nothing to touch. Write **0**. A *numeral* is a written name for a number. Cover a label on the [mats from zero to twenty](../examples/kindergarten/counting.md#write-how-many) and write the total yourself. Making a collection has a different stopping signal. If someone wants twelve buttons, stop moving them on “twelve,” even with more in the dish. Check the twelve in two rows of six.
 

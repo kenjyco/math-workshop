@@ -80,7 +80,11 @@ Now put a new button H beside the seven. Keep the seven already counted and say 
 
 **[K.CC.B.5](https://www.thecorestandards.org/Math/Content/K/CC/B/5/).** How many counters are already here? Count up to 20 in a line, rectangle or circle and up to 10 scattered. Each panel uses the upper limit for its arrangement.
 
+<!-- lesson-part: layout-picture -->
+
 ![Four counter layouts: a line of twenty, a four-by-five rectangle, a ring of twenty with the top counter marked, and ten scattered counters.](counting-layouts.svg)
+
+<!-- /lesson-part -->
 
 | Layout | A route that counts each counter once | Check |
 |---|---|---|
@@ -89,4 +93,16 @@ Now put a new button H beside the seven. Keep the seven already counted and say 
 | Circle | Say “one” at the marked top counter. Go clockwise. The rightmost, bottom and leftmost counters get 6, 11 and 16. Say “twenty” at the neighbor just left of the top and stop before repeating the start. | Start at the mark again and go the other way. Leftmost gets 6, bottom 11, rightmost 16. Finish on the neighbor just right of the top at 20. Lift the marked counter out and recount the other 19. Putting it back adds one and restores 20. |
 | Scattered | Slide each counted counter into an empty dish, taking the highest remaining one first. The tenth move empties the mat. | Arrange the contents of the dish in two rows of five. Five and five make ten. |
 
-For a **requested collection of 1–20**, the question changes. A table needs 12 buttons and the dish holds 20. Move one button at a time onto the table, saying 1 through 12. Stop on “twelve,” even though buttons remain. Check the table by arranging two rows of six. The remaining eight in the dish and the twelve on the table account for all twenty.
+For a **requested collection of 1–20**, the question changes.
+
+<!-- lesson-part: requested-collection-prompt -->
+
+A table needs 12 buttons. There are 20 in the dish. Move buttons onto the table one at a time. When should you stop? How can you check what you put on the table and what stayed in the dish?
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: requested-collection-check -->
+
+Say one word for each button you move. Stop on “twelve,” even though buttons remain. Arrange the buttons on the table in two rows of six. Six and six make twelve. Count the eight still in the dish. Those eight and the twelve on the table account for all twenty.
+
+<!-- /lesson-part -->
