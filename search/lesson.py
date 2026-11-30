@@ -94,7 +94,8 @@ def lesson_block(block, sources, sections, render):
     prose = render(src, sections[src][heading, block.get('part')])
     if 'summary' in block:
         return f'<details id="{ident}"><summary>{escape(block["summary"])}</summary>{prose}</details>'
-    title = f'<h2>{escape(block["title"])}</h2>' if 'title' in block else ''
+    level = 'h3' if 'feedback' in block else 'h2'
+    title = f'<{level}>{escape(block["title"])}</{level}>' if 'title' in block else ''
     style = 'passage'
     if 'panel' in block:
         panel = block['panel']
@@ -114,6 +115,8 @@ def lesson_block(block, sources, sections, render):
         style = 'worked-story'
     if 'feedback' in block:
         feedback = block['feedback']
+        title = '<h2>Practice · Try it yourself</h2>' + title
+        prose = '<p>Try the problem on your own, on paper or in your head. Then open the explanation to check your work.</p>' + prose
         prose += '<div class="work-space"><p>My drawing or calculation</p><p>My answer and check</p></div>'
         prose += (f'<details id="{feedback["id"]}"><summary>{escape(feedback["summary"])}</summary>'
                   + render(src, sections[src][heading, feedback['part']]) + '</details>')
@@ -150,6 +153,8 @@ def render_lessons(out, lessons, sections, evidence, links, render_blocks, navig
             return render_blocks(src, blocks, page, local)
 
         body = [lesson_block(block, sources, sections, render) for block in lesson['blocks']]
+        practice = next((b['id'] for b in lesson['blocks'] if 'feedback' in b), None)
+        jump = f'<p><a href="#{practice}">Jump to practice</a></p>' if practice else ''
 
         readings = ''.join(f'<li><a href="{escape(lesson_link(r["target"], sections))}">{escape(r["label"])}</a></li>'
                            for r in lesson['reading'])
@@ -162,7 +167,7 @@ def render_lessons(out, lessons, sections, evidence, links, render_blocks, navig
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} · Math Workshop</title><link rel="stylesheet" href="../style.css"></head>
 <body class="lesson"><header class="reader-nav">{navigation(page, '..')}</header>
-<main class="reader"><header><a href="{escape(chapter_link)}">{escape(lesson["chapter"])}</a><h1>{title}</h1></header>
+<main class="reader"><header><a href="{escape(chapter_link)}">{escape(lesson["chapter"])}</a><h1>{title}</h1>{jump}</header>
 {content}</main><script src="reading-position.js"></script></body></html>
 ''', encoding='utf-8')
         href = posixpath.relpath(page, posixpath.dirname(home_key[0]))
