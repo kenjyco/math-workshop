@@ -10,7 +10,15 @@ In the Grade 4 [23-by-14 rectangle](../examples/four-region-multiplication.svg),
 
 *Each band stretches across the full width of 23 units.*
 
-Read the [stacked calculation](../examples/four-region-multiplication.md#parent-bridge) from the bottom band first. The 4 in 14 counts four ones, so the *ones row* records four twenty-threes, 92. Point to the 1 before writing the *tens row*. Ask someone which unit that 1 counts. One ten copies the full width **ten times**, giving 23 tens, written 230. Read the bands as 4 × 23 = 80 + 12 = 92 and 10 × 23 = 200 + 30 = 230. Align the rows by place and add: 92 + 230 = 322. To [reassemble in a different direction](../examples/grade-4/products-and-quotients.md#g46--reassemble-the-product), add down the columns: 200 + 80 and 30 + 12 give 280 and 42, again 322. For a separate [check by compensation](../examples/four-region-multiplication.md#check-by-compensation), begin with fifteen groups worth 345. Remove the one extra group of 23 to recover 322.
+<!-- lesson-part: band-rows -->
+
+Read the [stacked calculation](../examples/four-region-multiplication.md#parent-bridge) from the bottom band first. The 4 in 14 counts four ones. On the left, four rows of 20 squares make 80. On the right, four rows of 3 make 12. Put those pieces together for the first written row, **4 × 23 = 80 + 12 = 92**.
+
+Now point to the 1 in 14. It stands in the tens place, so it means one ten. Ten rows of 20 squares give 200 on the left. Ten rows of 3 give 30 on the right. The second written row counts that whole band, **10 × 23 = 200 + 30 = 230**.
+
+<!-- /lesson-part -->
+
+Align the hundreds, tens and ones to add the bands: 92 + 230 = 322. To [reassemble in a different direction](../examples/grade-4/products-and-quotients.md#g46--reassemble-the-product), add down the columns: 200 + 80 and 30 + 12 give 280 and 42, again 322. For a separate [check by compensation](../examples/four-region-multiplication.md#check-by-compensation), begin with fifteen groups worth 345. Remove the one extra group of 23 to recover 322.
 
 ## Keep an empty place in view
 
@@ -18,7 +26,11 @@ For [four copies of 2,036](../examples/grade-4/products-and-quotients.md#four-co
 
 ## Where can you safely continue?
 
+<!-- lesson-part: check-a-record -->
+
 Read the [two inconsistent records](../examples/four-region-multiplication.md#two-incorrect-records-for-23--14) and the [other visible scratch work](../examples/grade-4/products-and-quotients.md#read-the-recorded-work-for-23--14) one line at a time. A lower-left cell of 60 would cover only three rows of twenty. The first visible discrepancy is there, even when the final answer says 322. If the four cells are correct and the sum says 312, keep the cells and redo the addition. For a missing or repeated corner, point to one region per term. The missing 12 in 310 or the extra 12 in 334 explains exactly what to restore or remove.
+
+<!-- /lesson-part -->
 
 Rows of 92 and 230 with no total are unfinished. Resume by adding aligned columns, then compare the written 322 with the answer field. A copy of 232 changes the value after correct scratch work. If only 312 survives, you can check its value but can't tell whether any particular row or copy went wrong.
 
