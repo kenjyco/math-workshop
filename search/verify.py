@@ -12,13 +12,25 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 PINNED = {
-    'foundation': (114, '2c3d4518289ae2e8eda10521171b41d987e99cc3b0177e014bf8db0360260ca0'),
-    'teaching': (23, '280125807c3358a82cab8458bfeef55049e25e426a12f3fff08649d2fb95e6dc'),
+    'foundation': (114, '95e5eb332e37125b1d29e464407b57b7848349f13be597a5765ddc9c3ab8a5c4'),
+    'teaching': (23, '29933c355f94f7e61a62d0a4e4516961ff9cbc0fcf31f229b59bd2d731e61d31'),
 }
-REVIEWED_SITE = '15b5a5c234fbf68b66f04bd40ab41e3e6c20a09fd6d1451cee7044f43d55d802'
+REVIEWED_SITE = '48fb7e36482af89f2b309694f6575e8f552151ae9283c015384a80651254576a'
 BUTTON_LESSON = 'lessons/sharing-or-packing.html'
 CART_LESSON = 'lessons/trades-across-empty-tens.html'
 AREA_LESSON = 'lessons/area-model-to-written-rows.html'
+# Reviewed entry headings and stable visible blocks, independent of the composition manifest.
+LESSON_HOMES = {
+    BUTTON_LESSON: 'teaching/09-equal-groups.html#what-does-the-missing-number-count',
+    CART_LESSON: 'teaching/06-bundles-and-trades.html#open-a-pack-before-taking-any-away',
+    AREA_LESSON: 'teaching/18-partial-products.html#trace-each-row-to-its-part-of-the-rectangle',
+    'lessons/count-once-around.html': 'teaching/01-counting-a-collection.html#where-should-my-finger-stop',
+    'lessons/tile-widths-end-to-end.html': 'teaching/05-measuring-length.html#line-up-the-starting-ends',
+    'lessons/measure-between-marks.html': 'teaching/05-measuring-length.html#a-ruler-remembers-all-the-tile-ends',
+    'lessons/rows-cells-and-crossings.html': 'teaching/09-equal-groups.html#touch-a-dot-then-touch-a-space',
+    'lessons/cover-with-square-units.html': 'teaching/12-area-and-perimeter.html#what-does-one-tile-measure',
+    'lessons/count-fraction-jumps.html': 'teaching/13-shares-to-fractions.html#count-spaces-from-zero',
+}
 ASSETS = {'index.html', 'index.json', 'search.js', 'style.css'}
 
 
@@ -82,6 +94,7 @@ class Page(HTMLParser):
         self.disclosures = []
         self.concealed_ids = set()
         self.targets = []
+        self.link_headings = defaultdict(list)
         self.in_nav = False
         self.navigation = []
         self.current_heading = self.record = ''
@@ -107,6 +120,7 @@ class Page(HTMLParser):
         if tag == 'a':
             require(self.anchor is None, f'{self.name}: nested link')
             self.anchor = len(self.text), attrs.get('href')
+            self.link_headings[attrs.get('href')].append(self.current_heading)
         if tag == 'summary' and self.disclosures and self.disclosures[-1] == 'closed':
             self.disclosures[-1] = 'summary'
         if 'id' in attrs and 'closed' in self.disclosures:
@@ -193,19 +207,20 @@ def check_standards(catalog, pages):
     cards = {d['url']: d['id'] for d in catalog['destinations']}
     physical = defaultdict(list)
     original_readers = {}
-    chapter_lessons = {'teaching/09-equal-groups.html': BUTTON_LESSON,
-                       'teaching/06-bundles-and-trades.html': CART_LESSON,
-                       'teaching/18-partial-products.html': AREA_LESSON}
+    chapter_lessons = defaultdict(list)
+    for lesson, home in LESSON_HOMES.items():
+        chapter, heading = home.split('#')
+        chapter_lessons[chapter].append((lesson, heading))
     for name, page in sorted(pages.items()):
         found = page.citations
         for code, frag in found:
             physical[code].append(name.replace('.html', '.md') + '#' + frag)
         if name != 'index.html':
             targets = page.targets.copy()
-            if name in chapter_lessons:
-                entry = ('a', '../' + chapter_lessons[name])
-                require(targets.count(entry) == 1, f'{name}: missing or repeated lesson entry')
-                targets.remove(entry)
+            for lesson, heading in chapter_lessons[name]:
+                href = '../' + lesson
+                require(page.link_headings[href] == [heading], f'{name}: incorrect chapter entry for {lesson}')
+                targets.remove(('a', href))
             original_readers[name] = [sorted(page.ids), sorted(page.headings), targets]
     graph = sha256(json.dumps(original_readers, sort_keys=True).encode()).hexdigest()
     require(graph == 'dfa32b777bbe9269e51f895170b764ccba49f3af1db256e4466e39bc57142d21',
@@ -241,7 +256,7 @@ def check_site(site):
     readers = {p.relative_to(ROOT).with_suffix('.html').as_posix() for p in docs}
     images = {p.relative_to(ROOT).as_posix() for p in (ROOT / 'examples').rglob('*.svg')}
     require(len(readers) == 77 and len(images) == 41, 'Incomplete course')
-    expected = ASSETS | readers | images | {BUTTON_LESSON, CART_LESSON, AREA_LESSON, 'lessons/reading-position.js'}
+    expected = ASSETS | readers | images | set(LESSON_HOMES) | {'lessons/reading-position.js'}
     require(files == expected, f'Incorrect bundle membership: {sorted(files ^ expected)}')
     for name in images:
         require((site / name).read_bytes() == (ROOT / name).read_bytes(), f'Changed image: {name}')
@@ -261,10 +276,20 @@ def check_site(site):
         CART_LESSON: {'opening', 'exchanges', 'subtract', 'check', 'practice', 'practice-explanation', 'parent'},
         AREA_LESSON: {'opening', 'rectangle', 'written-rows', 'add-the-rows', 'column-check', 'compensation',
                       'check-a-record', 'practice', 'practice-explanation', 'parent'},
+        'lessons/count-once-around.html': {'opening', 'marked-start', 'return-to-the-mark'},
+        'lessons/tile-widths-end-to-end.html': {'common-start', 'guides', 'five-widths', 'parent'},
+        'lessons/measure-between-marks.html': {'opening', 'shared-ends', 'shifted-start', 'parent'},
+        'lessons/rows-cells-and-crossings.html': {'opening', 'turn-the-mat', 'inside-or-corner', 'parent'},
+        'lessons/cover-with-square-units.html': {'opening', 'cover-the-paper', 'split-after-one-column', 'parent'},
+        'lessons/count-fraction-jumps.html': {'whole-sheet', 'start-at-zero', 'six-spaces', 'past-one', 'parent'},
     }
+    require(lesson_targets.keys() == LESSON_HOMES.keys(), 'Incomplete lesson expectations')
     for name, targets in lesson_targets.items():
         lesson = Page(site / name)
         lesson.check_copy(urls)
+        require(('a', '../' + LESSON_HOMES[name]) in lesson.targets and
+                lesson.targets.count(('a', '#practice')) == 1, f'{name}: missing chapter return or practice link')
+        targets = targets | {'practice', 'ribbon-explanation' if name == BUTTON_LESSON else 'practice-explanation'}
         require(lesson.tags['h1'] == 1 and targets <= lesson.ids - lesson.concealed_ids,
                 f'{name}: missing visible lesson entries')
         pages[name] = lesson
@@ -309,7 +334,7 @@ def check_site(site):
             'Lost table, preformatted block or image')
     require(len(routes) == 139 and sum(len(d['claims']) for d in catalog['destinations']) == 234,
             'Incomplete search index')
-    require((internal, external) == (807, 183), f'Course link inventory changed: {internal}, {external}')
+    require((internal, external) == (882, 188), f'Course link inventory changed: {internal}, {external}')
     manifest = ''.join(f'{fingerprint(site / name)}  {name}\n' for name in sorted(files))
     require(sha256(manifest.encode('utf-8')).hexdigest() == REVIEWED_SITE, 'Site differs from reviewed course build')
     return dict(readers=len(readers), headings=sum(len(pages[n].headings) for n in readers),
