@@ -12,10 +12,10 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 PINNED = {
-    'foundation': (114, '95e5eb332e37125b1d29e464407b57b7848349f13be597a5765ddc9c3ab8a5c4'),
-    'teaching': (23, '29933c355f94f7e61a62d0a4e4516961ff9cbc0fcf31f229b59bd2d731e61d31'),
+    'foundation': (114, '953aec5835daa1b4e8d3dcbfdb14b22cb2e17555d50e413362d0bba08d85dc7f'),
+    'teaching': (23, 'a6b8239511e60eb036a915aeb90de39273b87355f03a63e4a3ab21e2c8b0cbab'),
 }
-REVIEWED_SITE = '48fb7e36482af89f2b309694f6575e8f552151ae9283c015384a80651254576a'
+REVIEWED_SITE = '598daefec886d6cc3c90579d52933cc875b250ab1ab66d1e8734c81053e68e3f'
 BUTTON_LESSON = 'lessons/sharing-or-packing.html'
 CART_LESSON = 'lessons/trades-across-empty-tens.html'
 AREA_LESSON = 'lessons/area-model-to-written-rows.html'
@@ -31,7 +31,7 @@ LESSON_HOMES = {
     'lessons/cover-with-square-units.html': 'teaching/12-area-and-perimeter.html#what-does-one-tile-measure',
     'lessons/count-fraction-jumps.html': 'teaching/13-shares-to-fractions.html#count-spaces-from-zero',
 }
-ASSETS = {'index.html', 'index.json', 'search.js', 'style.css'}
+ASSETS = {'index.html', 'index.json', 'search.js', 'style.css', 'browse.html', 'browse.js'}
 
 
 def require(condition, message):
@@ -91,6 +91,7 @@ class Page(HTMLParser):
         self.literal = 0
         self.ids = set()
         self.headings = set()
+        self.section_headings = []
         self.disclosures = []
         self.concealed_ids = set()
         self.targets = []
@@ -114,7 +115,7 @@ class Page(HTMLParser):
         if tag in ('code', 'pre', 'script', 'style'):
             self.literal += 1
         if tag == 'nav':
-            self.in_nav = True
+            self.in_nav = attrs.get('aria-label') == 'Course'
         if tag == 'a' and self.in_nav:
             self.navigation.append((attrs.get('href'), attrs.get('aria-current')))
         if tag == 'a':
@@ -132,6 +133,8 @@ class Page(HTMLParser):
             self.ids.add(attrs['id'])
             if re.fullmatch('h[1-6]', tag):
                 self.headings.add(attrs['id'])
+                if tag == 'h2':
+                    self.section_headings.append(attrs['id'])
                 self.current_heading = attrs['id']
                 self.heading_start = len(self.text)
         for attr in ('href', 'src'):
@@ -223,7 +226,7 @@ def check_standards(catalog, pages):
                 targets.remove(('a', href))
             original_readers[name] = [sorted(page.ids), sorted(page.headings), targets]
     graph = sha256(json.dumps(original_readers, sort_keys=True).encode()).hexdigest()
-    require(graph == 'dfa32b777bbe9269e51f895170b764ccba49f3af1db256e4466e39bc57142d21',
+    require(graph == '5523b746fe5089621c88f204fbb812ab32ce28562e05295203db8e1d549b26a9',
             'Historical reader IDs, headings or links changed')
     for code, row in rows.items():
         require(Counter(physical[code]) == Counter(row['citations']), f'{code}: cited headings changed')
@@ -293,6 +296,29 @@ def check_site(site):
         require(lesson.tags['h1'] == 1 and targets <= lesson.ids - lesson.concealed_ids,
                 f'{name}: missing visible lesson entries')
         pages[name] = lesson
+    browse = Page(site / 'browse.html')
+    browse.check_copy(urls)
+    chapters = [href for tag, href in pages['teaching/README.html'].targets
+                if tag == 'a' and href.endswith('.html') and not href.startswith('..')]
+    require(browse.section_headings == pages['teaching/README.html'].section_headings, 'Browse topic order')
+    expected_readings = []
+    for chapter in chapters:
+        path = 'teaching/' + chapter
+        lessons, references = [], []
+        for heading in pages[path].section_headings:
+            home = path + '#' + heading
+            at_home = [route for route, anchor in LESSON_HOMES.items() if anchor == home]
+            if at_home:
+                lessons.extend(at_home)
+            else:
+                references.append(home)
+        expected_readings.extend(lessons + references + [path])
+    readings = [href for tag, href in browse.targets
+                if tag == 'a' and href.startswith(('teaching/', 'lessons/'))]
+    require(readings == expected_readings, 'Incorrect browse readings or chapter order')
+    for route, home in LESSON_HOMES.items():
+        require(browse.link_headings[route] == [Path(home.split('#')[0]).stem], f'{route}: wrong browse chapter')
+    pages['browse.html'] = browse
     ids, routes = set(), set()
     for dest in catalog['destinations']:
         require(set(dest) == {'id', 'url', 'title', 'preview', 'type', 'claims'}, 'Unexpected result fields')
@@ -309,7 +335,7 @@ def check_site(site):
     # Resolve as a browser would with a deliberately nested hosting prefix.
     prefix = 'https://preview.invalid/course/math/'
     for name, page in pages.items():
-        routes_in_nav = ['teaching/README.html', 'examples/README.html']
+        routes_in_nav = ['browse.html']
         if name != 'index.html':
             routes_in_nav.insert(0, 'index.html')
         expected_nav = [(prefix + target, 'page' if target == name else None) for target in routes_in_nav]
@@ -334,7 +360,7 @@ def check_site(site):
             'Lost table, preformatted block or image')
     require(len(routes) == 139 and sum(len(d['claims']) for d in catalog['destinations']) == 234,
             'Incomplete search index')
-    require((internal, external) == (882, 188), f'Course link inventory changed: {internal}, {external}')
+    require((internal, external) == (899, 188), f'Course link inventory changed: {internal}, {external}')
     manifest = ''.join(f'{fingerprint(site / name)}  {name}\n' for name in sorted(files))
     require(sha256(manifest.encode('utf-8')).hexdigest() == REVIEWED_SITE, 'Site differs from reviewed course build')
     return dict(readers=len(readers), headings=sum(len(pages[n].headings) for n in readers),

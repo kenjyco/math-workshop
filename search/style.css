@@ -166,3 +166,28 @@ form.suggestion-only { align-items: start; }
   .lesson .work-space { display: block; }
   .lesson .work-space p { min-height: 35mm; margin-top: 8mm; border-bottom: 1px solid #555; }
 }
+
+.course-browse { border-top: 1px solid var(--rule); margin-top: 1.5rem; }
+.course-browse p { max-width: 56ch; margin-top: 0; }
+.browse-page [hidden] { display: none; }
+.browse-page h1 { margin-bottom: .6rem; }
+.browse-page > p { max-width: 62ch; }
+.browse-page ul { padding: 0; margin: 0; list-style: none; }
+.grade-nav h2, .topic-nav h2 { font-size: 1.05rem; margin: 1.5rem 0 .35rem; }
+.grade-nav ul { display: flex; flex-wrap: wrap; gap: .25rem; }
+.grade-nav a { display: block; padding: .5rem .7rem; }
+.grade-nav [aria-current] { background: var(--ink); color: var(--surface); font-weight: 700; border-radius: .25rem; }
+.topic-nav ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); }
+.topic-nav a, .browse-references a { display: inline-block; padding-block: .35rem; }
+.browse-page section { margin-block: 2.5rem; }
+.browse-page section h2 { border-bottom: 2px solid var(--ink); padding-bottom: .55rem; }
+.browse-page article { background: var(--surface); padding: 1.25rem clamp(1rem, 3vw, 1.75rem); }
+.browse-page article + article { border-top: 1px solid var(--rule); }
+.browse-page h3 { font-size: 1.3rem; margin: .3rem 0; }
+.chapter-question { margin: .3rem 0 .9rem; }
+.chapter-focus, .browse-lessons li > span, .browse-references > span {
+  display: block; font-size: .86rem; font-weight: 650; color: var(--metadata); margin: 0;
+}
+.browse-lessons li { border-left: 3px solid var(--green); padding: .3rem .8rem; margin: .75rem 0; }
+.browse-lessons a { font-size: 1.12rem; font-weight: 700; }
+.browse-references ul { padding-left: 1.15rem; list-style: disc; }

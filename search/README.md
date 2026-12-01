@@ -43,3 +43,9 @@ The portable editorial inventory is in `standards.json`. It records the publishe
 An ordinary block selects the body of its heading up to the next heading. To select a smaller passage, surround complete Markdown blocks with `<!-- lesson-part: name -->` and `<!-- /lesson-part -->` on separate lines with blank lines around them. Use a unique part name in the document. A practice block and its feedback select separate passages. Keep the question, calculations and checks at their canonical sources. Keep the lesson and block IDs when changing display text.
 
 The builder applies the reader's citation rules to the full document and renders selections with their original link bases. The two button views crop the reviewed 320 × 710 illustration at y = 320. Each view supplies its own text equivalent. Native disclosures work with scripting disabled. A lesson-only script remembers open disclosures in the current history entry so Back can restore the reading position when the browser rebuilds the document. For a direct preview after building, open `lessons/sharing-or-packing.html#practice` under the site root.
+
+## Browse math
+
+Open `browse.html` on the generated site. The chapter index supplies the four topics, chapter order, questions and grade-focus labels. Each manifest lesson appears at its home chapter, using its goal’s grade. Other section headings link to their historical readings. The full chapter includes any additional material at a shared heading.
+
+Add an approved composition to the lesson manifest to include it in Browse math. Keep its stable ID and home when enriching the lesson. The grade links include chapters in the selected focus and lessons for that grade, including lessons outside their chapter's focus. All topics and readings are accessible with scripting disabled.

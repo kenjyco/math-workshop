@@ -397,7 +397,7 @@ function showFeedback() {
 function draw() {
   renderedQuery = query.value;
   results.replaceChildren();
-  let status = "Enter a skill or strategy to find a chapter section or worked example.";
+  let status = "Search for a math skill or strategy to find a helpful explanation.";
   const counts = [];
   let canComplete = false;
   if (query.value.trim()) {

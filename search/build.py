@@ -17,6 +17,7 @@ from urllib.parse import urlsplit, urlunsplit
 from xml.etree import ElementTree
 
 sys.dont_write_bytecode = True
+from browse import render_browse
 from lesson import nodes, marker, passages, render_lessons
 from verify import Page, check_site, load_standards, require, standard_urls
 
@@ -300,8 +301,7 @@ def reader_citations(src, blocks):
 
 
 def reader_navigation(src, up):
-    routes = (('index.html', 'Search'), ('teaching/README.html', 'Teaching chapters'),
-              ('examples/README.html', 'Worked examples'))
+    routes = (('index.html', 'Search'), ('browse.html', 'Browse math'))
     links = []
     for target, label in routes:
         current = ' aria-current="page"' if src == target else ''
@@ -356,6 +356,7 @@ def render(out):
     render_selection = partial(render_blocks, docs=docs, targets=targets, out=out)
     lessons = json.loads((ROOT / 'lessons/manifest.json').read_text(encoding='utf-8'), object_pairs_hook=unique_object)
     entries = render_lessons(out, lessons, sections, evidence, links, render_selection, reader_navigation)
+    render_browse(out, docs, lessons, grades, inline_text, reader_navigation)
     for src, ast in docs.items():
         dest = src[:-3] + '.html'
         page = out / dest
@@ -377,7 +378,7 @@ def render(out):
 ''', encoding='utf-8')
         require(Page(page).headings == headings[src], f'{src}: HTML heading identifiers changed')
     shutil.copyfile(ROOT / 'lessons/reading-position.js', out / 'lessons/reading-position.js')
-    for asset in ('index.html', 'style.css', 'search.js'):
+    for asset in ('index.html', 'style.css', 'search.js', 'browse.js'):
         shutil.copyfile(SEARCH / asset, out / asset)
     (out / 'index.json').write_text(json.dumps(catalog, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     return check_site(out)
