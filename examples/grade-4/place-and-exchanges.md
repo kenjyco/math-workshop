@@ -6,9 +6,43 @@ Grade 4 · Place value, rounding and column arithmetic
 
 ## Reading the places
 
-[4.NBT.A.1](https://www.thecorestandards.org/Math/Content/4/NBT/A/1/), [4.NBT.A.2](https://www.thecorestandards.org/Math/Content/4/NBT/A/2/), [4.NBT.A.3](https://www.thecorestandards.org/Math/Content/4/NBT/A/3/)
+<!-- lesson-part: compare-the-sevens -->
 
-The place table here runs from ones to one million, the upper limit for these whole-number examples. In **770**, the left 7 counts hundreds and the next 7 counts tens. Seven bundles of ten tens make 70 tens, or 700. Thus 700 = 10 × 70. Each step left changes the size of the unit by this same factor.
+Grade 4 uses whole-number places through one million. In **770**, what does each 7 count?
+
+| Place | Contribution |
+|---|---:|
+| Hundreds | 7 hundreds = 700 |
+| Tens | 7 tens = 70 |
+| Ones | 0 ones = 0 |
+
+Read 770 as *seven hundred seventy*. In expanded form it is 700 + 70. Each hundred contains ten tens, so seven hundreds contain seventy tens. The 7 on the left contributes ten times as much as the 7 beside it. Check that 700 = 10 × 70.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: shift-the-nine -->
+
+Start with **704,009**, read as *seven hundred four thousand nine*. Keep the other digits fixed and move the written 9 one place left, from ones into the empty tens place. The ones place now needs a zero. The new numeral is **704,090**, read as *seven hundred four thousand ninety*.
+
+The higher places still contribute 700,000 and 4,000. The last contribution went from 9 ones to 9 tens, or 90 ones. The total grew by **90 − 9 = 81**. Move the digit back to ones and its contribution drops by 81. Check that 704,090 − 81 = 704,009.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: open-one-ten -->
+
+An exchange of units keeps the amount the same. Open one ten into ten ones and count the same ten objects again. Moving the written 9 into a different column changes which unit it counts.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: scale-parent -->
+
+Ask your child to open one bundle of ten and count the ten singles. Then have them picture seven hundreds as 70 tens. Compare the two amounts in tens. Seventy tens is ten times as many as seven tens.
+
+<!-- /lesson-part -->
+
+Matching every place gives **704,009 = 700,000 + 4,000 + 9**.
+
+Read each numeral, then check its spoken name against its expanded form.
 
 | Numeral | Read aloud | Expanded by place |
 |---|---|---|
@@ -17,13 +51,17 @@ The place table here runs from ones to one million, the upper limit for these wh
 | 704,090 | seven hundred four thousand ninety | 700,000 + 4,000 + 90 |
 | 1,000,000 | one million | 1 × 1,000,000 |
 
-Rebuild from the right. Nine ones, zero tens, zero hundreds, four thousands, zero ten-thousands and seven hundred-thousands gives 704,009. Keep the other digits fixed, but move the **digit 9** from the ones place to the tens place. It now represents 90 rather than 9, so the numeral becomes **704,090**. This changes the value; it is not a regrouping of the same objects. For 770 the ones column is empty. For one million all six places below millions are empty.
+In one million, the six places below the millions place are empty.
 
-Compare from the left. The first four digits agree in 704,009 and 704,090. At tens, 0 < 9, so **704,009 < 704,090** and **704,090 > 704,009**. Matching every place gives **704,009 = 700,000 + 4,000 + 9**.
+<!-- lesson-part: scale-standards -->
+
+[4.NBT.A.1](https://www.thecorestandards.org/Math/Content/4/NBT/A/1/), [4.NBT.A.2](https://www.thecorestandards.org/Math/Content/4/NBT/A/2/), [4.NBT.A.3](https://www.thecorestandards.org/Math/Content/4/NBT/A/3/)
+
+<!-- /lesson-part -->
 
 ### Nearest multiple
 
-Rounding chooses the nearest multiple of the requested unit. At an exact halfway point choose the larger multiple.
+Rounding chooses the nearest multiple of the requested unit. At an exact halfway point choose the larger multiple. Check that the two distances in a between-multiples row span one rounding unit. An exact multiple has zero distance to itself.
 
 | Number | Unit | Bounding multiples | Distances in order | Rounded result |
 |---:|---:|---|---|---:|
@@ -32,14 +70,32 @@ Rounding chooses the nearest multiple of the requested unit. At an exact halfway
 | 749 | 100 | 700 and 800 | 49 and 51 | 700 |
 | 750 | 100 | 700 and 800 | 50 and 50 | 800 |
 | 751 | 100 | 700 and 800 | 51 and 49 | 800 |
-| 999,600 | 1,000 | 999,000 and 1,000,000 | 600 and 400 | 1,000,000 |
 | 704,009 | 10,000 | 700,000 and 710,000 | 4,009 and 5,991 | 700,000 |
 | 704,090 | 100,000 | 700,000 and 800,000 | 4,090 and 95,910 | 700,000 |
 | 770 | 1,000,000 | 0 and 1,000,000 | 770 and 999,230 | 0 |
 
-Check the two distances in each between-multiples row. Together they span exactly one rounding unit. At 999,600 the nearer endpoint carries through the thousands into the millions place.
+<!-- lesson-part: rebuild-and-round-prompt -->
 
-**Parent bridge.** Read 770 as 7 hundreds and 7 tens. Unbundle one hundred into ten tens and the two 7s acquire a common counting unit.
+Cover the worked example. On paper, rebuild both numerals from the expanded forms below.
+
+1. 700,000 + 4,000 + 9
+2. 700,000 + 4,000 + 90
+
+Read each number aloud. Explain what the zeros record. Compare the two numerals with <, = or > and point to the first place from the left that decides the comparison. Find how much you must subtract from the second number to get back to the first.
+
+**Rounding transfer.** Round 999,600 to the nearest thousand. Find the neighboring thousands, find the distance to each, and check that the two distances together make one thousand.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: rebuild-and-round-check -->
+
+Both numbers have 7 hundred-thousands, 0 ten-thousands, 4 thousands and 0 hundreds. For the first number, 0 tens and 9 ones finish **704,009** (*seven hundred four thousand nine*). For the second, 9 tens and 0 ones finish **704,090** (*seven hundred four thousand ninety*). The zeros hold the positions where there are no units of that size.
+
+Read from the left. The first four digits match and the tens are the first to differ. Zero tens are less than nine tens, so **704,009 < 704,090**. Reversing the comparison gives **704,090 > 704,009**. The larger number has 90 in its last two places and the smaller has 9. Subtract the difference of 81 from 704,090 to recover 704,009.
+
+**Rounding transfer.** The thousands on either side of 999,600 are 999,000 and 1,000,000. From the lower end, 999,000 + 600 = 999,600. From the upper end, 1,000,000 − 400 = 999,600. The distances are 600 and 400, and 600 + 400 = 1,000. The shorter distance is 400, so the nearest thousand is **1,000,000**. Adding one thousand to 999,000 brings the count to one million.
+
+<!-- /lesson-part -->
 
 <a name="g42--following-each-exchange"></a>
 
