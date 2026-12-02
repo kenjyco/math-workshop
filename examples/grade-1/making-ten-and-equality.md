@@ -4,22 +4,47 @@ Grade 1 · Properties, missing addends and equality
 
 ## From eight and six to ten and four
 
+<!-- lesson-part: move-the-bs -->
+
 **[1.OA.B.3](https://www.thecorestandards.org/Math/Content/1/OA/B/3/) · [1.OA.C.6](https://www.thecorestandards.org/Math/Content/1/OA/C/6/).** There are eight counters in a ten-frame and six beside it. How many altogether? Each letter stands for one counter. The two marked *b* belong to the group of six. A dot is an empty space.
 
 ```text
-          frame        beside it
-Before    a a a a a    b b c c c c
-          a a a · ·
+Before
+frame      beside it
+a a a a a  b b c c c c
+a a a · ·
 
-After     a a a a a    c c c c
-          a a a b b
+After
+frame      beside it
+a a a a a  c c c c
+a a a b b
 ```
 
 Move the two *b* counters into the empty spaces. Six splits into two and four. The **addends** are the amounts joined. Regrouping them gives **8 + 6 = 8 + (2 + 4) = (8 + 2) + 4 = 10 + 4 = 14**. Counting on from eight through 9, 10, 11, 12, 13, 14 checks the six added counters.
 
+Reverse the move. Lift the two *b* counters out of the frame and put them back beside the four *c* counters. You can see the original eight in the frame and all six beside it again.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: regroup-parent -->
+
 **Parent bridge.** The two counters that fill the frame came from the six beside it. All fourteen are still on the mat, so 10 + 4 describes the same collection as 8 + 6.
 
+<!-- /lesson-part -->
+
 Read the original mat from the other end. Six beside the frame and eight inside give **6 + 8 = 14** too. Addition permits exchanging the addends (*commutativity*) and changing their grouping (*associativity*). Subtraction keeps its order. With eight counters, taking away six leaves two. Starting with six, there are too few to take away eight. Reversing a subtraction changes the question.
+
+<!-- lesson-part: nine-five-prompt -->
+
+Draw a ten-frame with nine counters inside and five beside it. Which counters will you move to fill it? Find the sum, then undo your move to show both starting groups.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: nine-five-check -->
+
+One space is empty. Take one of the five outside counters and put it there. Four stay outside: 5 = 1 + 4. Now 9 + 5 = (9 + 1) + 4 = 14 counters. Return that one counter from the frame to the four. The frame holds nine again and 4 + 1 = 5 are beside it. Count on five steps from nine to check: ten, eleven, twelve, thirteen, fourteen.
+
+<!-- /lesson-part -->
 
 ## Counting moves and finding a missing part
 
@@ -48,7 +73,9 @@ At the top of the within-20 range, 9 + 10 can be seen as 10 + 9 = 19. Adding one
 
 ## What the equals sign says
 
-**[1.OA.D.7](https://www.thecorestandards.org/Math/Content/1/OA/D/7/).** Each side of an equation names a quantity. Compare their values to decide whether the equation is true.
+<!-- lesson-part: compare-values -->
+
+**[1.OA.D.7](https://www.thecorestandards.org/Math/Content/1/OA/D/7/).** Read the equals sign as “has the same value as.” Each side of an equation names a quantity. Compare their values to decide whether the equation is true.
 
 | Proposed equation | Left side | Right side | Decision |
 |---|---:|---:|---|
@@ -56,9 +83,27 @@ At the top of the within-20 range, 9 + 10 can be seen as 10 + 9 = 19. Adding one
 | 13 − 8 = 2 + 4 | 5 | 6 | False. The right side is one larger. |
 | 7 = 10 − 3 | 7 | 7 | True. The single number can be on the left. |
 
+<!-- /lesson-part -->
+
+<!-- lesson-part: equality-parent -->
+
+Have your child say “has the same value as” at the equals sign. Cover each side in turn and ask what the other side is worth. Read 7 = 10 − 3 in reverse as 10 − 3 = 7. Moving the expression to the left leaves both values at seven.
+
+<!-- /lesson-part -->
+
 ## Which number belongs in the box?
 
-**[1.OA.D.8](https://www.thecorestandards.org/Math/Content/1/OA/D/8/).** Read the role of the box before choosing a calculation.
+<!-- lesson-part: box-prompt -->
+
+**[1.OA.D.8](https://www.thecorestandards.org/Math/Content/1/OA/D/8/).** Read the role of the box before choosing a calculation. Try both equations on paper: □ − 4 = 7 and 11 − □ = 7. In each one, say what the box names. Replace each box with your number and check the two sides.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: box-check -->
+
+In □ − 4 = 7 the box names the starting amount. Put the four back: 7 + 4 = 11. Substitution gives 11 − 4 = 7. In 11 − □ = 7 the box names the amount removed. Count back from eleven to seven in four steps. Substitute four and check: 11 − 4 = 7. Both completed equations say seven has the same value as seven.
+
+<!-- /lesson-part -->
 
 | Equation | Find the missing quantity | Replace the box in the original |
 |---|---|---|
