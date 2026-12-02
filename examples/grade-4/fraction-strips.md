@@ -6,54 +6,154 @@ Grade 4 · Equivalent fractions and fraction arithmetic
 
 ## Subdivide and compare
 
+<!-- lesson-part: rename-fraction-standards -->
+
 [4.NF.A.1](https://www.thecorestandards.org/Math/Content/4/NF/A/1/), [4.NF.A.2](https://www.thecorestandards.org/Math/Content/4/NF/A/2/)
 
+<!-- /lesson-part -->
+
+<!-- lesson-part: subdivide-the-same-meter -->
+
 The fractional units used in this grade have denominators 2, 3, 4, 5, 6, 8, 10, 12 or 100. Each strip below is **one meter**, drawn from the same left edge to the same right edge. Read a fraction by counting shaded parts and then all equal parts in its strip.
+
+[Open the full-size meter strips](same-meter.svg).
 
 ![Five one-meter strips align at both ends. Two thirds, four sixths and eight twelfths end together. Three eighths ends before the half-meter guide and two thirds ends beyond it.](same-meter.svg)
 
 The first pair already has the same shaded length. Split **each** third in two, including the unshaded third. Two shaded parts become four, and three total parts become six. Thus **2/3 = 4/6**. Generate another name by splitting every sixth in two: **4/6 = 8/12**. Removing the added cuts recovers the original shaded interval. In general, if each old part becomes the same positive whole-number count of smaller parts, both counts multiply by that count and the endpoints stay fixed.
 
+<!-- /lesson-part -->
+
 ### Two ways to compare
+
+<!-- lesson-part: use-half-as-a-benchmark -->
 
 For **3/8 < 2/3**, use half a meter as a benchmark. Three eighths falls short of 4/8 = 1/2. Two thirds reaches 4/6, past 3/6 = 1/2. Check directly on the drawing without renaming either fraction: from the common left edge the 3/8 length stops well before the 2/3 length.
 
-For another comparison, **3/4 > 2/3**. In twelfths, three quarters cover 9/12 and two thirds cover 8/12. The last strip ends one twelfth of a meter farther. Each comparison uses the same one-meter whole. [Earlier equivalent locations](../grade-3/names-for-one-point.md)
+<!-- /lesson-part -->
+
+<!-- lesson-part: compare-in-twelfths -->
+
+Compare **3/4 meter** and **2/3 meter**. Use the same one-meter whole. On paper, draw two strips of equal length. Divide one into fourths and the other into thirds. Rename both lengths in twelfths. Which endpoint is farther from zero, and by how much? Align the left ends of your two strips and compare where the shaded lengths end.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: check-the-twelfths -->
+
+For another comparison, **3/4 > 2/3**. Cut each quarter into three twelfths. Cut each third into four twelfths. Three quarters cover 9/12 and two thirds cover 8/12. The shaded part for 3/4 meter ends one twelfth of a meter beyond the shaded part for 2/3 meter. Each comparison uses the same one-meter whole. [Earlier equivalent locations](../grade-3/names-for-one-point.md)
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: explain-each-new-cut -->
 
 **Parent bridge.** Point to one original third and the two sixths inside it. Every shaded third gains the same extra boundary as every unshaded third.
+
+<!-- /lesson-part -->
 
 <a name="g51--join-separate-and-exchange"></a>
 
 ## Join, separate and exchange
 
+<!-- lesson-part: add-fractions-standards -->
+
 [4.NF.B.3](https://www.thecorestandards.org/Math/Content/4/NF/B/3/), [4.NF.B.3.a](https://www.thecorestandards.org/Math/Content/4/NF/B/3/a/), [4.NF.B.3.b](https://www.thecorestandards.org/Math/Content/4/NF/B/3/b/), [4.NF.B.3.c](https://www.thecorestandards.org/Math/Content/4/NF/B/3/c/), [4.NF.B.3.d](https://www.thecorestandards.org/Math/Content/4/NF/B/3/d/)
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: five-equal-fourths -->
 
 Keep one meter as the whole. Each fourth-meter piece has the same length, even as the pieces extend beyond one meter. Lay five end to end: 1/4 + 1/4 + 1/4 + 1/4 + 1/4 = **5/4 meter**, or 1 1/4 meters. Four pieces fill a meter and one remains.
 
+<!-- /lesson-part -->
+
 ### Two cuts in five eighths
+
+<!-- lesson-part: move-the-cut -->
 
 Take five eighth-meter pieces in a row. Split after the first: **5/8 = 1/8 + 4/8**. Slide the split one piece to the right: **5/8 = 2/8 + 3/8**. Reading in eighths, both 1 + 4 and 2 + 3 count five pieces.
 
+<!-- /lesson-part -->
+
 ### Lengths joined and cut
 
-**Joining lengths.** Place a 3/8-meter marker strip end to end with a 2/8-meter strip, with no overlap. How far do they reach? 3/8 + 2/8 = **5/8 meter**. Check by removing the last two eighths to recover three eighths. If the lengths are 1 3/4 meters and 1 2/4 meters, the wholes give 2 meters and the fourths give 5/4 meter. Together that is **3 1/4 meters**. Count fourths instead: 7 + 6 = 13 fourths.
+<!-- lesson-part: join-and-separate-eighths -->
 
-**Cutting a length.** Cut 1 3/4 meters from a 2 1/4-meter tape. What remains? Exchange one whole meter for four fourths. The starting length becomes 1 whole and 5 fourths. The trade preserves all nine fourths: 2 × 4 + 1 = 1 × 4 + 5. Subtract by place: **2 1/4 − 1 3/4 = (1 + 5/4) − (1 + 3/4) = 2/4 meter**, or 1/2 meter. Removing one whole and three fourths leaves two fourth-meter pieces. Check by putting it back: 1 3/4 + 2/4 = 1 whole + 5/4 = 2 1/4 meters.
+**Joining lengths.** Place a 3/8-meter marker strip end to end with a 2/8-meter strip, with no overlap. How far do they reach? 3/8 + 2/8 = **5/8 meter**. Check by removing the last two eighths to recover three eighths.
 
-**Parent bridge.** A whole meter opens into four fourth-meters just as a ten opens into ten ones. The number of pieces changes because the counting unit changes.
+<!-- /lesson-part -->
+
+<!-- lesson-part: exchange-cut-and-restore -->
+
+**Cutting a length.** Cut 1 3/4 meters from a 2 1/4-meter tape. What remains? Exchange one whole meter for four fourths. The starting length becomes 1 whole and 5 fourths. The trade preserves all nine fourths: 2 × 4 + 1 = 1 × 4 + 5. Subtract by place: **2 1/4 − 1 3/4 = (1 + 5/4) − (1 + 3/4) = 2/4 meter**, or 1/2 meter. Removing one whole and three fourths leaves two fourth-meter pieces. Check by putting it back: 1 3/4 + 2/4 = 1 whole + 5/4 = 2 1/4 meters. The piece removed has seven fourths. Adding those seven to the two left over restores all nine fourths.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: join-mixed-meter-lengths -->
+
+Join **1 3/4 meters** of ribbon to **1 1/2 meters** of ribbon end to end. How far do they reach? Keep one meter as the whole, express the half meter in fourths and count all the fourth-meter pieces to check your total.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: count-the-joined-fourths -->
+
+The half meter is two fourths, so the lengths are 1 3/4 meters and 1 2/4 meters. The wholes give 2 meters and the loose fourths give 3/4 + 2/4 = 5/4 meter. Four of those five fourths make another whole meter. Altogether the ribbons reach **3 1/4 meters**.
+
+Check by counting in fourths from the start: 7 + 6 = 13 fourths. Three whole meters account for 12 fourths and one more reaches 3 1/4 meters.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: compare-the-exchanges -->
+
+**Parent bridge.** A whole meter opens into four fourth-meters just as a ten opens into ten ones. The number of pieces changes because the counting unit changes. Here a meter gives four fourth-meter pieces. In a base-ten exchange, a ten gives ten ones. Both exchanges preserve the amount.
+
+<!-- /lesson-part -->
 
 <a name="g52--count-copies-of-a-measured-length"></a>
 
 ## Count copies of a measured length
 
+<!-- lesson-part: repeated-length-standards -->
+
 [4.NF.B.4](https://www.thecorestandards.org/Math/Content/4/NF/B/4/), [4.NF.B.4.a](https://www.thecorestandards.org/Math/Content/4/NF/B/4/a/), [4.NF.B.4.b](https://www.thecorestandards.org/Math/Content/4/NF/B/4/b/), [4.NF.B.4.c](https://www.thecorestandards.org/Math/Content/4/NF/B/4/c/)
 
-Five copies of one quarter-meter give **5 × (1/4) = 5/4** meters. In the upper strip each small interval is one fourth of a meter. Four intervals reach the first whole-meter boundary, and the fifth lies beyond it.
+<!-- /lesson-part -->
+
+<!-- lesson-part: read-five-fourths -->
+
+Five copies of one quarter-meter give **5 × (1/4) = 5/4** meters, or **1 1/4 meters**. In the upper strip each small interval is one fourth of a meter. Four intervals reach the first whole-meter boundary, and the fifth lies beyond it.
+
+[Open the full-size drawing of the fourths and fifths](copies-of-a-length.svg).
 
 ![Two two-meter scales. Five quarter-meter intervals pass one meter above. Below, three labeled pairs of fifth-meter intervals together pass one meter by one fifth.](copies-of-a-length.svg)
 
+<!-- /lesson-part -->
+
 ### Cord for three people
 
-Three people each need 2/5 meter of cord. How much cord is needed altogether? Each person's pair of fifths is one group. Across three people the repeated sum is 2/5 + 2/5 + 2/5 = **3 × (2/5) = 6/5 meters**. Count the pieces in a different order: the first whole contains five fifths and one more piece follows. The total is 1 1/5 meters, more than 1 meter and less than 2 meters. The five-fourths example also lies strictly between 1 and 2 meters.
+<!-- lesson-part: read-three-pairs -->
+
+Three people each need 2/5 meter of cord. How much cord is needed altogether? Each person's pair of fifths is one group. Across three people the repeated sum is 2/5 + 2/5 + 2/5 = **3 × (2/5) = 6/5 meters**. Count the pieces in a different order: the first whole contains five fifths and one more piece follows. The total is 1 1/5 meters, more than 1 meter and less than 2 meters. The five-fourths example also lies strictly between 1 and 2 meters. Check the fifths by putting the six pieces back into three pairs, one pair for each person.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: draw-four-pairs -->
+
+Four people each need **2/5 meter** of cord. On paper, draw a line from 0 through 1 meter to 2 meters. Make both meter lengths equal and divide each into five equal spaces. From zero, mark each person's length on the line so that it reaches from the end of the previous person's length.
+
+How many fifth-meter pieces are needed? What is the total length in meters? Check by grouping the pieces back into one pair per person.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: check-four-pairs -->
+
+Each person needs two fifth-meter pieces. Four pairs give 2 + 2 + 2 + 2 = 8 pieces, so **4 × (2/5) = 8/5** meters. Five fifths make 1 meter and three more fifths make **1 3/5 meters**.
+
+On the line, the pairs end at 2/5, 4/5, 6/5 and 8/5 meters. The third pair crosses the one-meter mark. Group the eight pieces back into four pairs to check there is one pair for each person.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: name-people-and-pieces -->
 
 **Parent bridge.** Bracket one person's two fifths first. Three counts the people, and 2/5 meter measures the cord for one person.
+
+<!-- /lesson-part -->
