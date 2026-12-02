@@ -12,10 +12,10 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 PINNED = {
-    'foundation': (114, '74be4faff93725bbb9397aa9233d0b60904b0fb5190fb76ba2a110d28f40ce12'),
+    'foundation': (114, 'fcd894babbd02134cd60acba2ca6cb473cb4871f883838dbc19722cad7b6c345'),
     'teaching': (23, 'a6b8239511e60eb036a915aeb90de39273b87355f03a63e4a3ab21e2c8b0cbab'),
 }
-REVIEWED_SITE = 'c571c7eb2951f20d20dd807062377de9fda2aa99213d8ff615b37d7773baacc0'
+REVIEWED_SITE = '756691a420d632d1a32f11a0354ff42ddb3b68ad0364411aa433fa44d4a28c77'
 BUTTON_LESSON = 'lessons/sharing-or-packing.html'
 CART_LESSON = 'lessons/trades-across-empty-tens.html'
 AREA_LESSON = 'lessons/area-model-to-written-rows.html'
@@ -52,6 +52,12 @@ LESSON_HOMES = {
     'lessons/half-with-a-different-outline.html': 'teaching/13-shares-to-fractions.html#different-outlines-can-share-equally',
     'lessons/draw-from-attributes.html': 'teaching/13-shares-to-fractions.html#different-outlines-can-share-equally',
     'lessons/keep-every-shape-name.html': 'teaching/22-classifying-and-folding.html#let-a-figure-keep-every-name-it-earns',
+    'lessons/pairs-and-leftovers.html': 'teaching/09-equal-groups.html#touch-a-dot-then-touch-a-space',
+    'lessons/split-and-turn-an-array.html': 'teaching/09-equal-groups.html#keep-track-of-every-row',
+    'lessons/one-more-column.html': 'teaching/10-factors-and-patterns.html#what-changed-when-your-finger-moved-one-cell',
+    'lessons/choose-the-reference.html': 'teaching/10-factors-and-patterns.html#choose-the-reference-amount',
+    'lessons/finish-the-factor-pairs.html': 'teaching/10-factors-and-patterns.html#know-when-the-rectangles-run-out',
+    'lessons/predict-the-leftover.html': 'teaching/10-factors-and-patterns.html#predict-the-next-leftover',
 }
 ASSETS = {'index.html', 'index.json', 'search.js', 'style.css', 'browse.html', 'browse.js'}
 
@@ -329,6 +335,12 @@ def check_site(site):
         'lessons/half-with-a-different-outline.html': {'opening', 'fit-the-pieces', 'test-a-share', 'parent'},
         'lessons/draw-from-attributes.html': {'opening', 'cube-net', 'parent', 'standard'},
         'lessons/keep-every-shape-name.html': {'opening', 'turn-square-b', 'check-outline-c', 'parent', 'standard'},
+        'lessons/pairs-and-leftovers.html': {'pair-nineteen', 'add-a-partner', 'parent'},
+        'lessons/split-and-turn-an-array.html': {'turn-the-tray', 'split-the-tray', 'find-an-array-side', 'parent', 'standards'},
+        'lessons/one-more-column.html': {'opening', 'addition-step', 'multiplication-step', 'pair-each-four', 'groups-of-tens', 'parent', 'standards'},
+        'lessons/choose-the-reference.html': {'opening', 'recover-the-reference', 'parent', 'standards'},
+        'lessons/finish-the-factor-pairs.html': {'opening', 'stopping-point', 'factors-and-multiples', 'parent', 'standard'},
+        'lessons/predict-the-leftover.html': {'opening', 'pair-and-single', 'parent', 'standard'},
     }
     require(lesson_targets.keys() == LESSON_HOMES.keys(), 'Incomplete lesson expectations')
     for name, targets in lesson_targets.items():
@@ -400,11 +412,11 @@ def check_site(site):
                 require(path in pages and fragment in pages[path].ids - pages[path].concealed_ids, f'{name}: missing or hidden fragment {ref}')
             internal += 1
     counts = sum((pages[n].tags for n in readers), Counter())
-    require(counts['table'] == 91 and counts['pre'] == 38 and counts['img'] == 44,
+    require(counts['table'] == 92 and counts['pre'] == 38 and counts['img'] == 44,
             'Lost table, preformatted block or image')
     require(len(routes) == 139 and sum(len(d['claims']) for d in catalog['destinations']) == 234,
             'Incomplete search index')
-    require((internal, external) == (1133, 241), f'Course link inventory changed: {internal}, {external}')
+    require((internal, external) == (1194, 250), f'Course link inventory changed: {internal}, {external}')
     manifest = ''.join(f'{fingerprint(site / name)}  {name}\n' for name in sorted(files))
     require(sha256(manifest.encode('utf-8')).hexdigest() == REVIEWED_SITE, 'Site differs from reviewed course build')
     return dict(readers=len(readers), headings=sum(len(pages[n].headings) for n in readers),

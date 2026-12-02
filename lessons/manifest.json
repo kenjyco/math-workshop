@@ -1793,5 +1793,394 @@
         "target": "examples/kindergarten/shapes.md#turn-it-or-make-it-smaller"
       }
     ]
+  },
+  {
+    "id": "pairs-and-leftovers",
+    "title": "When can every counter have a partner?",
+    "chapter": "Chapter 09 · Equal groups, arrays and missing factors · Grade 2 lesson",
+    "home": "chapter",
+    "goal": "G20",
+    "sources": {
+      "chapter": "teaching/09-equal-groups.md#touch-a-dot-then-touch-a-space",
+      "pairing": "examples/grade-2/pairs-and-arrays.md#a-partner-for-each-counter"
+    },
+    "blocks": [
+      {
+        "id": "pair-nineteen",
+        "source": "pairing",
+        "part": "pair-nineteen",
+        "title": "Find a partner for each counter"
+      },
+      {
+        "id": "add-a-partner",
+        "source": "pairing",
+        "part": "add-the-missing-partner",
+        "title": "Give the last counter a partner"
+      },
+      {
+        "id": "practice",
+        "source": "pairing",
+        "part": "seventeen-prompt",
+        "title": "Try it with seventeen counters",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Check the pairs and the row counts",
+          "part": "seventeen-check"
+        }
+      },
+      {
+        "id": "parent",
+        "source": "pairing",
+        "part": "look-for-the-unmatched-counter",
+        "summary": "For parents · Look for the unmatched counter"
+      }
+    ],
+    "reading": [
+      {
+        "label": "See how the last count names the whole collection",
+        "target": "examples/kindergarten/counting.md#seven-buttons-then-one-more"
+      },
+      {
+        "label": "Count a different arrangement by equal rows",
+        "target": "examples/grade-2/pairs-and-arrays.md#rows-that-turn-into-columns"
+      }
+    ]
+  },
+  {
+    "id": "split-and-turn-an-array",
+    "title": "Why can I turn or split an array without changing its product?",
+    "chapter": "Chapter 09 · Equal groups, arrays and missing factors · Grade 3 lesson",
+    "home": "chapter",
+    "goal": "G28",
+    "sources": {
+      "chapter": "teaching/09-equal-groups.md#keep-track-of-every-row",
+      "arrays": "examples/grade-3/turning-and-splitting-arrays.md#turn-bundle-and-split",
+      "inverse": "examples/grade-3/turning-and-splitting-arrays.md#reading-back-from-a-product",
+      "table": "examples/grade-3/turning-and-splitting-arrays.md#the-one-digit-product-table"
+    },
+    "blocks": [
+      {
+        "id": "turn-the-tray",
+        "source": "arrays",
+        "part": "follow-the-turn",
+        "title": "Follow the dots through a quarter turn"
+      },
+      {
+        "id": "split-the-tray",
+        "source": "arrays",
+        "part": "split-at-a-column",
+        "title": "Count both parts of every row"
+      },
+      {
+        "id": "find-an-array-side",
+        "source": "inverse",
+        "part": "recover-an-array-side",
+        "title": "Use the total to find a missing factor"
+      },
+      {
+        "id": "practice",
+        "source": "inverse",
+        "part": "one-button-per-bag",
+        "title": "Pack one button in each bag",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Check what the missing factor counts",
+          "part": "check-one-button-per-bag"
+        }
+      },
+      {
+        "id": "parent",
+        "source": "arrays",
+        "part": "cover-and-uncover",
+        "summary": "For parents · Cover one part of every row"
+      },
+      {
+        "id": "standards",
+        "source": "table",
+        "part": "product-standards"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Check what happens when you put two parts back together",
+        "target": "teaching/03-parts-and-equality.md#put-the-buttons-back"
+      },
+      {
+        "label": "Name the groups and the total in a product",
+        "target": "examples/grade-3/bags-rows-and-lengths.md#four-bags-of-buttons"
+      },
+      {
+        "label": "Read a product table in reverse",
+        "target": "examples/grade-3/turning-and-splitting-arrays.md#the-one-digit-product-table"
+      }
+    ]
+  },
+  {
+    "id": "one-more-column",
+    "title": "Why does a step in one table add one and in another add a whole group?",
+    "chapter": "Chapter 10 · Copies, factor pairs and growing patterns · Grade 3 lesson",
+    "home": "chapter",
+    "goal": "G29",
+    "sources": {
+      "chapter": "teaching/10-factors-and-patterns.md#what-changed-when-your-finger-moved-one-cell",
+      "tables": "examples/grade-3/tables-and-tens.md#two-tables-with-different-steps",
+      "tens": "examples/grade-3/tables-and-tens.md#six-bundles-of-forty"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "source": "tables",
+        "part": "read-the-headings"
+      },
+      {
+        "id": "addition-step",
+        "title": "Move one column in the addition table",
+        "source": "tables",
+        "part": "one-more-in-the-sum"
+      },
+      {
+        "id": "multiplication-step",
+        "title": "Move one column in the multiplication table",
+        "source": "tables",
+        "part": "one-more-group-in-the-product"
+      },
+      {
+        "id": "pair-each-four",
+        "title": "Find a partner for every counter",
+        "source": "tables",
+        "part": "pair-each-four"
+      },
+      {
+        "id": "groups-of-tens",
+        "title": "Use the same grouping with tens",
+        "source": "tens",
+        "part": "count-the-tens-and-unbundle"
+      },
+      {
+        "id": "practice",
+        "title": "Predict the next product",
+        "source": "tables",
+        "part": "extend-the-product-row",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show what the next column adds",
+          "part": "check-the-next-product"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Name what one move adds",
+        "source": "tens",
+        "part": "name-the-change-and-unit"
+      },
+      {
+        "id": "standards",
+        "source": "tens",
+        "part": "table-and-tens-standards"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Read equal groups of buttons",
+        "target": "examples/grade-3/bags-rows-and-lengths.md#four-bags-of-buttons"
+      },
+      {
+        "label": "Use a bundle of ten as one unit",
+        "target": "teaching/06-bundles-and-trades.md#what-can-you-pick-up-by-one-tie"
+      },
+      {
+        "label": "Turn and split an array",
+        "target": "teaching/09-equal-groups.md#keep-track-of-every-row"
+      },
+      {
+        "label": "Next, compare copies of an amount with extra ones",
+        "target": "teaching/10-factors-and-patterns.md#choose-the-reference-amount"
+      }
+    ]
+  },
+  {
+    "id": "choose-the-reference",
+    "title": "How does three times as many differ from three more?",
+    "chapter": "Chapter 10 · Copies, factor pairs and growing patterns · Grade 4 lesson",
+    "home": "chapter",
+    "goal": "G43",
+    "sources": {
+      "chapter": "teaching/10-factors-and-patterns.md#choose-the-reference-amount",
+      "comparison": "examples/grade-4/bars-factors-and-patterns.md#g43--which-amount-is-the-reference"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "source": "comparison",
+        "part": "compare-copies-and-singles",
+        "title": "Read copies and single beads"
+      },
+      {
+        "id": "recover-the-reference",
+        "source": "comparison",
+        "part": "recover-beads-per-copy",
+        "title": "Find the beads in one copy"
+      },
+      {
+        "id": "practice",
+        "source": "comparison",
+        "part": "compare-a-new-pair",
+        "title": "Find the missing multiplier",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show the multiplier and multiplication check",
+          "part": "check-the-missing-multiplier"
+        }
+      },
+      {
+        "id": "parent",
+        "source": "comparison",
+        "part": "cover-the-first-copy",
+        "summary": "For parents · Cover the first four beads"
+      },
+      {
+        "id": "standards",
+        "source": "comparison",
+        "part": "comparison-standards"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Review how equal groups make a total",
+        "target": "examples/grade-3/bags-rows-and-lengths.md#four-bags-of-buttons"
+      },
+      {
+        "label": "Compare two amounts using addition or subtraction",
+        "target": "teaching/04-additive-stories.md#cover-the-quantity-the-story-asks-for"
+      },
+      {
+        "label": "Next, decide what each unknown counts in a multistep story",
+        "target": "teaching/20-multistep-models.md#what-does-the-letter-count"
+      }
+    ]
+  },
+  {
+    "id": "finish-the-factor-pairs",
+    "title": "How do I know I have every factor pair of 36?",
+    "chapter": "Chapter 10 · Copies, factor pairs and growing patterns · Grade 4 lesson",
+    "home": "chapter",
+    "goal": "G44",
+    "sources": {
+      "chapter": "teaching/10-factors-and-patterns.md#know-when-the-rectangles-run-out",
+      "factors": "examples/grade-4/bars-factors-and-patterns.md#g44--when-is-the-pair-list-finished"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "source": "factors",
+        "part": "search-smaller-sides",
+        "title": "Test the smaller side in order"
+      },
+      {
+        "id": "stopping-point",
+        "source": "factors",
+        "part": "prove-the-search-is-finished",
+        "title": "Show why the list stops at six"
+      },
+      {
+        "id": "factors-and-multiples",
+        "source": "factors",
+        "part": "factors-make-multiples",
+        "title": "Read factors, multiples and classifications"
+      },
+      {
+        "id": "practice",
+        "source": "factors",
+        "part": "search-seventeen-and-classify-one",
+        "title": "Check 17 and 1",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show the complete search and both classifications",
+          "part": "check-seventeen-and-one"
+        }
+      },
+      {
+        "id": "parent",
+        "source": "factors",
+        "part": "turn-a-factor-rectangle",
+        "summary": "For parents · Turn a factor rectangle"
+      },
+      {
+        "id": "standard",
+        "source": "factors",
+        "part": "factor-standard"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Review how rows and columns make a product",
+        "target": "examples/grade-2/pairs-and-arrays.md#rows-that-turn-into-columns"
+      },
+      {
+        "label": "Use division to recover a missing factor",
+        "target": "examples/grade-3/turning-and-splitting-arrays.md#reading-back-from-a-product"
+      },
+      {
+        "label": "Use square units to check a rectangle's area",
+        "target": "teaching/12-area-and-perimeter.md#what-does-one-tile-measure"
+      }
+    ]
+  },
+  {
+    "id": "predict-the-leftover",
+    "title": "Why does adding three always change parity?",
+    "chapter": "Chapter 10 · Copies, factor pairs and growing patterns · Grade 4 lesson",
+    "home": "chapter",
+    "goal": "G45",
+    "sources": {
+      "chapter": "teaching/10-factors-and-patterns.md#predict-the-next-leftover",
+      "pattern": "examples/grade-4/bars-factors-and-patterns.md#g45--what-keeps-alternating"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "source": "pattern",
+        "part": "find-a-feature-of-the-terms",
+        "title": "Follow the rule in both directions"
+      },
+      {
+        "id": "pair-and-single",
+        "source": "pattern",
+        "part": "add-a-pair-and-a-single",
+        "title": "Follow the single counter"
+      },
+      {
+        "id": "practice",
+        "source": "pattern",
+        "part": "predict-two-terms-after-sixteen",
+        "title": "Predict the next two terms",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show both terms and what happens to the leftover",
+          "part": "check-both-new-terms"
+        }
+      },
+      {
+        "id": "parent",
+        "source": "pattern",
+        "part": "find-the-extra-counters-partner",
+        "summary": "For parents · Find a partner for the extra counter"
+      },
+      {
+        "id": "standard",
+        "source": "pattern",
+        "part": "pattern-standard"
+      }
+    ],
+    "reading": [
+      {
+        "label": "See how turning and splitting changes an array",
+        "target": "examples/grade-3/turning-and-splitting-arrays.md#turn-bundle-and-split"
+      },
+      {
+        "label": "Compare pattern steps in addition and product tables",
+        "target": "examples/grade-3/tables-and-tens.md#two-tables-with-different-steps"
+      }
+    ]
   }
 ]
