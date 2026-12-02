@@ -24,6 +24,8 @@ Align the hundreds, tens and ones to add the bands: 92 + 230 = 322. To [reassemb
 
 For [four copies of 2,036](../examples/grade-4/products-and-quotients.md#four-copies-of-2036), tell what the zero counts before calculating. There are no hundreds in each original copy. The other places contribute 8,000, 120 and 24, which together make 8,144. A hundred appears in the result because the tens combined to make one. Double 2,036 to get 4,072. Double again to check 8,144. The Grade 4 models here cover two digits by two digits or up to four digits by one.
 
+See the [Grade 4 multiplication standard in the worked record](../examples/grade-4/products-and-quotients.md#g46--reassemble-the-product).
+
 ## Where can you safely continue?
 
 <!-- lesson-part: check-a-record -->

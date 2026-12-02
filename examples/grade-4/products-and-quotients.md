@@ -6,7 +6,11 @@ Grade 4 · Partial products, partial quotients and quotient digits
 
 ## Reassemble the product
 
-[4.NBT.B.5](https://www.thecorestandards.org/Math/Content/4/NBT/B/5/)
+<!-- lesson-part: keep-the-empty-product-place-standard -->
+
+Standards · [4.NBT.B.5](https://www.thecorestandards.org/Math/Content/4/NBT/B/5/)
+
+<!-- /lesson-part -->
 
 The two multiplication forms here are two digits by two digits and up to four digits by one digit. In the [four-region rectangle](../four-region-multiplication.md#area-model-for-23--14), each width meets each height exactly once. Across the columns 20 + 3 = 23, down the rows 10 + 4 = 14. Read across: 200 + 30 = 230 and 80 + 12 = 92.
 
@@ -34,7 +38,9 @@ Adding the rows gives **192 + 320 = 512**. Read down to check. The left column c
 
 ### Four copies of 2,036
 
-A second rectangle has length 2,036 units and width 4 units. Split the length as 2,000 + 0 + 30 + 6. The empty hundreds place contributes zero width. Its place stays visible in the equation. Each of the other three strips spans all four rows.
+<!-- lesson-part: split-four-copies -->
+
+A rectangle has length 2,036 units and width 4 units. Split the length as 2,000 + 0 + 30 + 6. The empty hundreds place contributes zero width. Its place stays visible in the equation. Each of the other three strips spans all four rows.
 
 ```text
   8000    4 × 2,000
@@ -45,7 +51,37 @@ A second rectangle has length 2,036 units and width 4 units. Split the length as
   8144
 ```
 
-Read the model as 4 × (2,000 + 0 + 30 + 6) = 8,000 + 0 + 120 + 24 = **8,144**. Check the sum by place: 8 thousands, 1 hundred, 4 tens and 4 ones. For a different partition, 2,036 = 2,040 − 4, so four copies total 8,160 − 16 = 8,144. Doubling 2,036 twice also gives 4,072 then 8,144.
+Read the model as 4 × (2,000 + 0 + 30 + 6) = 8,000 + 0 + 120 + 24 = **8,144**.
+
+The starting number has zero hundreds. The 120 from the tens contributes a hundred when the partial products are combined.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: check-four-copies -->
+
+Check the sum by place: 8 thousands, 1 hundred, 4 tens and 4 ones. For a different partition, 2,036 = 2,040 − 4, so four copies total 8,160 − 16 = 8,144. Doubling 2,036 twice also gives 4,072 then 8,144.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: four-copies-of-2016 -->
+
+Find the total in **four copies of 2,016**. Write the contribution of each place, including the empty place, then add the contributions. Halve your result twice to check that you get back to 2,016.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: check-four-copies-of-2016 -->
+
+Start with 2,016 = 2,000 + 0 + 10 + 6. Multiplying each place by four gives 8,000 + 0 + 40 + 24 = **8,064**.
+
+Half of 8,064 is 4,032. Half of 4,032 is 2,016. Two halvings undo the two doublings that make four copies.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: keep-the-hundreds-column -->
+
+**Parent bridge.** Ask where the hundreds in 8,144 came from. In 2,036 the zero holds the hundreds place, while four copies of the 30 supply 120. Line up the ones places in the written contributions to see the hundred from 120 settle in the hundreds column.
+
+<!-- /lesson-part -->
 
 ### Read the recorded work for 23 × 14
 
