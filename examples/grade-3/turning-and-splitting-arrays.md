@@ -4,7 +4,9 @@ Grade 3 · Multiplication properties and division facts
 
 ## Turn, bundle and split
 
-Turn a tray a quarter turn. Its three rows of four become four rows of three. Each dot travels with the tray.
+<!-- lesson-part: follow-the-turn -->
+
+Turn a tray a quarter turn clockwise. Its three rows of four become four rows of three. Each dot travels with the tray.
 
 ```text
 ● ● ● ●       ● ● ●
@@ -13,7 +15,15 @@ Turn a tray a quarter turn. Its three rows of four become four rows of three. Ea
               ● ● ●
 ```
 
-4 + 4 + 4 and 3 + 3 + 3 + 3 both count **12 dots**. The factors can switch places. Now pack two boxes with three sleeves in each and four counters in each sleeve. Counting sleeves first gives (2 × 3) × 4 = 6 × 4 = 24. Counting counters in one box first gives 2 × (3 × 4) = 2 × 12 = 24. Each count includes all the sleeves once.
+Label the dots across the original rows A B C D, E F G H and I J K L. After the turn, read across the new rows. The original columns become I E A, J F B, K G C and L H D. Each letter occurs once in both arrangements, so every original dot is still there.
+
+4 + 4 + 4 and 3 + 3 + 3 + 3 both count **12 dots**. Before the turn, there are three rows with four dots in each. After the turn, there are four rows with three dots in each. The row count and the count in each row switch roles, so **3 × 4 = 4 × 3**. This is the commutative property of multiplication.
+
+<!-- /lesson-part -->
+
+Now pack two boxes with three sleeves in each and four counters in each sleeve. Counting sleeves first gives (2 × 3) × 4 = 6 × 4 = 24. Counting counters in one box first gives 2 × (3 × 4) = 2 × 12 = 24. Each count includes all the sleeves once.
+
+<!-- lesson-part: split-at-a-column -->
 
 A wider tray has seven rows of eight. Slide a divider after the fifth column.
 
@@ -27,15 +37,41 @@ A wider tray has seven rows of eight. Slide a divider after the fifth column.
 ● ● ● ● ● | ● ● ●
 ```
 
-Each row has 5 + 3 dots. Seven fives give 35 and seven threes give 21. Together 7 × (5 + 3) = 35 + 21 = **56 dots**. Counting by eights through the seven rows gives 8, 16, 24, 32, 40, 48, 56.
+Each of the seven rows has five dots to the left of the divider and three to the right. Every dot lies on exactly one side. The left region holds **7 × 5 = 35** dots and the right region holds **7 × 3 = 21** dots. Joining the regions restores the whole tray.
+
+**7 × (5 + 3) = (7 × 5) + (7 × 3) = 35 + 21 = 56 dots.** Counting by eights through the seven original rows gives 8, 16, 24, 32, 40, 48, 56. Multiplying both parts of the split and adding their products is the distributive property.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: cover-and-uncover -->
 
 **Parent bridge.** Cover the three right columns. The visible part is the known fact 7 × 5. Uncovering those columns adds 7 × 3 to it. Both smaller products keep all seven rows.
 
+<!-- /lesson-part -->
+
 ## Reading back from a product
 
-The 56-dot tray gives 56 ÷ 7 = 8 dots per row and 56 ÷ 8 = 7 rows. Each division starts with the total. Return to it with 7 × 8 = 56 or 8 × 7 = 56.
+<!-- lesson-part: recover-an-array-side -->
 
-Five empty bags hold 5 × 0 = 0 buttons. Sharing zero buttons among five bags gives 0 ÷ 5 = 0 per bag. Zero bags of five also give 0 × 5 = 0. One bag of nine holds 1 × 9 = 9 buttons. All nine in one bag give 9 ÷ 1 = 9, and packing one per bag uses 9 ÷ 1 = 9 bags. Check 9 × 1 = 9. Every division here has a positive divisor.
+The 56-dot tray gives **56 ÷ 7 = 8 dots per row** if you know there are seven rows. If you know there are eight dots per row, **56 ÷ 8 = 7 rows**. The numbers you multiply are the factors. Each division starts with the total and uses the known factor to find the missing one. Put the two factors back together to check. Seven rows of eight give 7 × 8 = 56, and eight rows of seven give 8 × 7 = 56.
+
+<!-- /lesson-part -->
+
+Five empty bags hold 5 × 0 = 0 buttons. Sharing zero buttons among five bags gives 0 ÷ 5 = 0 per bag. Zero bags of five also give 0 × 5 = 0.
+
+<!-- lesson-part: one-button-per-bag -->
+
+You have nine buttons and put one button in each bag. How many bags do you fill? Draw or make the groups, then write a division equation and a multiplication equation to check the number of bags.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: check-one-button-per-bag -->
+
+Each group uses one button. Make a new group for each button and count the nine groups. **9 ÷ 1 = 9.** You used nine buttons at one button per bag, so the answer counts bags. In the missing-factor equation □ × 1 = 9, the box counts bags. Substitute nine and check that **9 × 1 = 9**, so the nine bags use all nine buttons.
+
+<!-- /lesson-part -->
+
+The same division can ask a different question. Put all nine buttons into one bag. Then 9 ÷ 1 gives nine buttons per bag, and 1 × 9 gives nine buttons in all. Each division here uses a positive divisor.
 
 ## The one-digit product table
 
@@ -58,4 +94,8 @@ Read back from any product cell. Dividing its value by a positive row heading re
 
 The calculation range also includes products or dividends up to 100. For instance, ten groups of ten make 100, so 100 ÷ 10 = 10. The table records what is to be recalled. Evidence that a learner recalls these facts and calculates fluently comes from their own work.
 
+<!-- lesson-part: product-standards -->
+
 Standards · [3.OA.B.5](https://www.thecorestandards.org/Math/Content/3/OA/B/5/), [3.OA.C.7](https://www.thecorestandards.org/Math/Content/3/OA/C/7/)
+
+<!-- /lesson-part -->
