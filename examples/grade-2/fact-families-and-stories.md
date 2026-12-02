@@ -62,7 +62,21 @@ Lower    [24 matched tickets]
 | Lower 24. Upper has 9 more than lower, or equivalently lower has 9 fewer than upper. How many on the upper tray? | □ − 9 = 24. Restore the extra part. 24 + 9 = 33 upper tickets. |
 | Upper 33. Lower has 9 fewer than upper, or equivalently upper has 9 more than lower. How many on the lower tray? | □ + 9 = 33. Remove the extra part. 33 − 9 = 24 lower tickets. |
 
+<!-- lesson-part: tray-start-prompt -->
+
+At a single window, a clerk takes nine tickets off a tray. Twenty-four tickets are still on the tray. How many tickets were on it just before the clerk took the nine? Write an equation with the starting count hidden. Check your answer by acting out the removal.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: tray-start-check -->
+
+The twenty-four tickets are the ones that stayed. The starting tray also held the nine taken away. Write □ − 9 = 24. Put the nine back: 24 + 6 + 3 = 33 tickets at first. Remove the nine again: 33 − 3 − 6 = 24 tickets left on the tray.
+
+<!-- /lesson-part -->
+
 ## Two steps at the ticket window
+
+<!-- lesson-part: window-story -->
 
 **[2.OA.A.1](https://www.thecorestandards.org/Math/Content/2/OA/A/1/).** A window sells 24 tickets before lunch and 9 afterward. Another window sells 40. **How many more tickets did the other window sell?**
 
@@ -71,11 +85,21 @@ First window     [24 before lunch][9 after]
 Other window     [same subtotal           ][extra]
 ```
 
+<!-- /lesson-part -->
+
+<!-- lesson-part: subtotal-and-gap -->
+
 1. **How many did the first window sell?** Its subtotal is 24 + 9 = 33 tickets.
 2. **How many more did the other window sell?** Write 33 + □ = 40. The known sum 3 + 7 = 10 takes 33 up to 40. The other window sold **7 more tickets**.
 
 Work backward. Remove seven from forty to recover thirty-three. Remove the afternoon nine from that subtotal to recover the morning twenty-four.
 
+<!-- /lesson-part -->
+
+<!-- lesson-part: ticket-parent -->
+
 **Parent bridge.** Write “first window, 33 tickets” beside the first calculation. The original question asks for the extra tickets at the other window. The second label, “7 more tickets,” answers it.
+
+<!-- /lesson-part -->
 
 A missing part can also feed the next step. Of 15 advance tickets, 8 are adult tickets and the rest are child tickets. Another 12 child tickets sell at the door. How many child tickets sell altogether? First, 8 + □ = 15 gives **7 advance child tickets** from the known sum. Then 7 + 12 = 7 + 10 + 2 = **19 child tickets altogether**. To check, 19 − 12 = 7 and 7 + 8 = 15.

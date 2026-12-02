@@ -19,6 +19,8 @@ Each amount and total is within 20. [Additive situations, Table 1, p. 88](https:
 
 ## Two parts on a tray
 
+<!-- lesson-part: parts-together -->
+
 **[1.OA.A.1](https://www.thecorestandards.org/Math/Content/1/OA/A/1/).** The tray holds only round and square buttons. These are **parts** of one collection. They need not arrive or leave.
 
 | Story | Requested quantity | Model, answer and check |
@@ -26,6 +28,8 @@ Each amount and total is within 20. [Additive situations, Table 1, p. 88](https:
 | Four are round and three are square. How many buttons are on the tray? | The whole tray. | `○○○○  ■■■` gives 4 + 3 = □. Count on 5, 6, 7. **7 buttons** in all. Removing either group leaves the other. |
 | Seven are on the tray. Three are square. How many are round? | The round part. | □ + 3 = 7. Set aside `■■■` from seven. Four are left. **4 round buttons**. 4 + 3 = 7. |
 | Seven are on the tray. Four are round. How many are square? | The square part. | 4 + □ = 7. From four, count 5, 6, 7. **3 square buttons**. 4 + 3 = 7. |
+
+<!-- /lesson-part -->
 
 **Both parts unknown.** A different tray holds four buttons. How many could be round and how many square? We need **two counts**, one for each shape. In **4 = □ + △**, the box counts round buttons and the triangle stands for the number of square buttons. Begin with all four square. Replace one square with one round each time.
 
@@ -41,7 +45,23 @@ Every row accounts for four buttons. The round count takes each possible value f
 
 ## Two collections side by side
 
-**[1.OA.A.1](https://www.thecorestandards.org/Math/Content/1/OA/A/1/).** Pair one of May's buttons with one of Teo's. The **difference** counts the buttons left without a partner. These stories use the same two collections with different information given.
+<!-- lesson-part: compare-rows -->
+
+**[1.OA.A.1](https://www.thecorestandards.org/Math/Content/1/OA/A/1/).** Pair one of May's buttons with one of Teo's. The **difference** counts the buttons left without a partner. These stories use the same two collections with different information given. Both children keep all their buttons. A whole row counts one child’s collection. The extra stretch of the longer row counts how many more that child has.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: row-prompt -->
+
+Draw one row for May’s eight buttons and another for Teo’s five. Match them. How many more does May have? Now cover Teo’s row. Use May’s eight and the difference you found to recover Teo’s count. What does each answer count?
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: row-check -->
+
+Five pairs use all of Teo’s buttons. Three of May’s have no partner: 8 − 5 = 3 more buttons for May. With Teo’s row covered, set aside the three extra from May’s eight: 8 − 3 = 5 buttons for Teo. Uncover the row and match again: 5 + 3 = 8.
+
+<!-- /lesson-part -->
 
 | Story | Name the unknown first | Equation, answer and check |
 |---|---|---|
@@ -58,6 +78,12 @@ Teo        ● ● ● ● ●
 ```
 
 **Parent bridge.** Run a finger down each matched column. The three marks extending beyond Teo's row measure the difference, 8 − 5 = 3. That calculation answers “how many more?” In the last story, writing “3 buttons” would repeat the given difference. Counting the five matched columns answers the question about Teo's collection.
+
+<!-- lesson-part: story-parent -->
+
+Ask your child to point to the whole row when the question asks how many a child has. For “how many more?” ask them to run a finger along just the part that sticks out beyond the pairs.
+
+<!-- /lesson-part -->
 
 ## Buttons from three pockets
 
