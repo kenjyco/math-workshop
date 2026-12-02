@@ -12,10 +12,10 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 PINNED = {
-    'foundation': (114, 'fcd894babbd02134cd60acba2ca6cb473cb4871f883838dbc19722cad7b6c345'),
+    'foundation': (114, '1f86d754c29b9566a74789f132592abc9adc6d9590e8210da0065788fa4d266f'),
     'teaching': (23, 'a6b8239511e60eb036a915aeb90de39273b87355f03a63e4a3ab21e2c8b0cbab'),
 }
-REVIEWED_SITE = '756691a420d632d1a32f11a0354ff42ddb3b68ad0364411aa433fa44d4a28c77'
+REVIEWED_SITE = '52ab9a92dabfdff036811d768753a25b21eb782695fb01cd9fcf07f04adb45cb'
 BUTTON_LESSON = 'lessons/sharing-or-packing.html'
 CART_LESSON = 'lessons/trades-across-empty-tens.html'
 AREA_LESSON = 'lessons/area-model-to-written-rows.html'
@@ -58,6 +58,9 @@ LESSON_HOMES = {
     'lessons/choose-the-reference.html': 'teaching/10-factors-and-patterns.html#choose-the-reference-amount',
     'lessons/finish-the-factor-pairs.html': 'teaching/10-factors-and-patterns.html#know-when-the-rectangles-run-out',
     'lessons/predict-the-leftover.html': 'teaching/10-factors-and-patterns.html#predict-the-next-leftover',
+    'lessons/one-mark-per-visit.html': 'teaching/08-observations-to-graphs.html#give-one-visit-one-mark',
+    'lessons/two-displays-of-seven-strips.html': 'teaching/08-observations-to-graphs.html#ask-two-questions-of-the-same-strips',
+    'lessons/read-the-graph-key.html': 'teaching/08-observations-to-graphs.html#check-the-key-before-counting',
 }
 ASSETS = {'index.html', 'index.json', 'search.js', 'style.css', 'browse.html', 'browse.js'}
 
@@ -341,6 +344,9 @@ def check_site(site):
         'lessons/choose-the-reference.html': {'opening', 'recover-the-reference', 'parent', 'standards'},
         'lessons/finish-the-factor-pairs.html': {'opening', 'stopping-point', 'factors-and-multiples', 'parent', 'standard'},
         'lessons/predict-the-leftover.html': {'opening', 'pair-and-single', 'parent', 'standard'},
+        'lessons/one-mark-per-visit.html': {'opening', 'match-across', 'parent'},
+        'lessons/two-displays-of-seven-strips.html': {'opening', 'plot-lengths', 'graph-materials', 'read-the-table', 'parent'},
+        'lessons/read-the-graph-key.html': {'opening', 'read-the-scales', 'compare-heights', 'parent', 'standards'},
     }
     require(lesson_targets.keys() == LESSON_HOMES.keys(), 'Incomplete lesson expectations')
     for name, targets in lesson_targets.items():
@@ -412,11 +418,11 @@ def check_site(site):
                 require(path in pages and fragment in pages[path].ids - pages[path].concealed_ids, f'{name}: missing or hidden fragment {ref}')
             internal += 1
     counts = sum((pages[n].tags for n in readers), Counter())
-    require(counts['table'] == 92 and counts['pre'] == 38 and counts['img'] == 44,
+    require(counts['table'] == 93 and counts['pre'] == 41 and counts['img'] == 44,
             'Lost table, preformatted block or image')
     require(len(routes) == 139 and sum(len(d['claims']) for d in catalog['destinations']) == 234,
             'Incomplete search index')
-    require((internal, external) == (1194, 250), f'Course link inventory changed: {internal}, {external}')
+    require((internal, external) == (1228, 255), f'Course link inventory changed: {internal}, {external}')
     manifest = ''.join(f'{fingerprint(site / name)}  {name}\n' for name in sorted(files))
     require(sha256(manifest.encode('utf-8')).hexdigest() == REVIEWED_SITE, 'Site differs from reviewed course build')
     return dict(readers=len(readers), headings=sum(len(pages[n].headings) for n in readers),

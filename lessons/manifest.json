@@ -2182,5 +2182,202 @@
         "target": "examples/grade-3/tables-and-tens.md#two-tables-with-different-steps"
       }
     ]
+  },
+  {
+    "id": "one-mark-per-visit",
+    "title": "How can the graph account for every feeder visit?",
+    "chapter": "Chapter 08 · From observations to graphs · Grade 1 lesson",
+    "home": "chapter",
+    "goal": "G14",
+    "sources": {
+      "chapter": "teaching/08-observations-to-graphs.md#give-one-visit-one-mark",
+      "visits": "examples/grade-1/bird-counts.md#from-feeder-visits-to-three-columns",
+      "match": "examples/grade-1/bird-counts.md#how-many-more-or-fewer"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "title": "Follow one visit into a column",
+        "source": "visits"
+      },
+      {
+        "id": "match-across",
+        "title": "Which marks have partners?",
+        "source": "match",
+        "part": "pair-across"
+      },
+      {
+        "id": "practice",
+        "title": "Match the wren and finch visits",
+        "source": "match",
+        "part": "match-wrens-and-finches",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show the matches",
+          "part": "check-the-unpaired-visits"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Could the same bird come back?",
+        "source": "match",
+        "part": "visits-or-birds"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Give each spoon a partner",
+        "target": "teaching/01-counting-a-collection.md#give-each-spoon-a-partner"
+      },
+      {
+        "label": "Sort the same strips two ways",
+        "target": "teaching/08-observations-to-graphs.md#ask-two-questions-of-the-same-strips"
+      }
+    ]
+  },
+  {
+    "id": "two-displays-of-seven-strips",
+    "title": "Why can the same seven strips make two different displays?",
+    "chapter": "Chapter 08 · From observations to graphs · Grade 2 lesson",
+    "home": "chapter",
+    "goal": "G26",
+    "sources": {
+      "chapter": "teaching/08-observations-to-graphs.md#ask-two-questions-of-the-same-strips",
+      "measure": "examples/grade-2/strip-graphs.md#measuring-the-sample-strips",
+      "lengths": "examples/grade-2/strip-graphs.md#one-cross-per-measured-strip",
+      "materials": "examples/grade-2/strip-graphs.md#two-graphs-of-the-materials"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "title": "Where does each strip end?",
+        "source": "measure"
+      },
+      {
+        "id": "plot-lengths",
+        "title": "What does one cross record?",
+        "source": "lengths",
+        "part": "stack-the-measurements"
+      },
+      {
+        "id": "graph-materials",
+        "title": "What does one bar unit record?",
+        "source": "materials",
+        "part": "sort-by-material"
+      },
+      {
+        "id": "read-the-table",
+        "title": "Which paper strip rounded to 7 cm?",
+        "source": "materials",
+        "part": "read-the-table-back"
+      },
+      {
+        "id": "practice",
+        "title": "Recover the lengths and compare two bars",
+        "source": "materials",
+        "part": "read-both-displays",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show the list and the matched bars",
+          "part": "check-both-readings"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Ask what one mark counts",
+        "source": "materials",
+        "part": "ask-what-survives"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Find zero and read ruler intervals",
+        "target": "teaching/05-measuring-length.md#a-ruler-remembers-all-the-tile-ends"
+      },
+      {
+        "label": "Trace a visit into its category",
+        "target": "teaching/08-observations-to-graphs.md#give-one-visit-one-mark"
+      },
+      {
+        "label": "Explore lengths between whole marks",
+        "target": "teaching/17-fractional-line-plots.md#look-sideways-for-the-length"
+      },
+      {
+        "label": "Read more questions about the material bars",
+        "target": "examples/grade-2/strip-graphs.md#two-graphs-of-the-materials"
+      }
+    ]
+  },
+  {
+    "id": "read-the-graph-key",
+    "title": "How many sightings does a dot or bar interval stand for?",
+    "chapter": "Chapter 08 · From observations to graphs · Grade 3 lesson",
+    "home": "chapter",
+    "goal": "G39",
+    "sources": {
+      "chapter": "teaching/08-observations-to-graphs.md#check-the-key-before-counting",
+      "record": "examples/grade-3/birds-in-scaled-graphs.md#the-observation-record",
+      "scales": "examples/grade-3/birds-in-scaled-graphs.md#reading-the-two-scales",
+      "compare": "examples/grade-3/birds-in-scaled-graphs.md#comparing-bar-heights"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "title": "Count each sighting once",
+        "source": "record"
+      },
+      {
+        "id": "read-the-scales",
+        "title": "How much is one dot or step worth?",
+        "source": "scales",
+        "part": "decode-the-two-scales"
+      },
+      {
+        "id": "compare-heights",
+        "title": "How far apart are the finch and jay bars?",
+        "source": "compare",
+        "part": "compare-finch-and-jay"
+      },
+      {
+        "id": "practice",
+        "title": "Join two counts and compare",
+        "source": "compare",
+        "part": "combine-and-compare",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show the check in sightings and intervals",
+          "part": "check-the-combined-bars"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Find the pair behind a dot",
+        "source": "scales",
+        "part": "touch-one-pair"
+      },
+      {
+        "id": "standards",
+        "source": "compare",
+        "part": "scaled-graph-standard"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Read single-unit material bars",
+        "target": "teaching/08-observations-to-graphs.md#ask-two-questions-of-the-same-strips"
+      },
+      {
+        "label": "Make equal groups",
+        "target": "teaching/09-equal-groups.md#touch-a-dot-then-touch-a-space"
+      },
+      {
+        "label": "Read equal intervals from zero",
+        "target": "teaching/05-measuring-length.md#a-ruler-remembers-all-the-tile-ends"
+      },
+      {
+        "label": "Trace the original visit order",
+        "target": "teaching/08-observations-to-graphs.md#give-one-visit-one-mark"
+      }
+    ]
   }
 ]
