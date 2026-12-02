@@ -23,6 +23,8 @@ Count the rows by tens to 100. Now count the ten columns of ten ones in the squa
 
 ## Four flats and six loose ones
 
+<!-- lesson-part: tray-of-406 -->
+
 **[2.NBT.A.1](https://www.thecorestandards.org/Math/Content/2/NBT/A/1/).** Read this tray from left to right. Each square stands for a whole hundred-flat.
 
 | Hundreds | Tens | Ones |
@@ -31,11 +33,29 @@ Count the rows by tens to 100. Now count the ten columns of ten ones in the squa
 
 The four flats give four hundreds, the empty space gives zero tens and the six singles give six ones. Write **406**. To rebuild it independently, lay out forty rods and six ones. Group the rods in tens to recover the four flats. Counting the forty rods gives 400 ones, then six more gives 406.
 
+<!-- /lesson-part -->
+
+<!-- lesson-part: empty-parent -->
+
 **Parent bridge.** In 400 + 6 the two terms give all the occupied places. In the numeral 406 the zero holds open the tens place. That keeps the 4 in the hundreds place.
+
+<!-- /lesson-part -->
 
 ## Exact hundreds
 
-**[2.NBT.A.1.b](https://www.thecorestandards.org/Math/Content/2/NBT/A/1/b/).** How would a tray look with only flats? Read each row both ways. Going from the numeral to the tray, take one flat per hundred in the first digit and leave both smaller places empty.
+<!-- lesson-part: hundred-prompt -->
+
+**[2.NBT.A.1.b](https://www.thecorestandards.org/Math/Content/2/NBT/A/1/b/).** Rebuild seven hundred using only hundred-flats. Draw the tray with places for hundreds, tens and ones. Write its numeral. What does each zero tell you? Exchange your flats for rods to check your total.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: hundred-check -->
+
+Write **700**. Seven flats fill the hundreds place. The first zero counts loose rods in the tens place. The last zero counts loose ones. Both places are empty. Exchange each flat for ten rods. Seven groups of ten rods make seventy rods, worth 700 ones. Group the rods by tens again to recover the seven flats.
+
+<!-- /lesson-part -->
+
+How would a tray look with only flats? Read each row both ways. Going from the numeral to the tray, take one flat per hundred in the first digit and leave both smaller places empty.
 
 | Flats on tray | Hundreds | Tens | Ones | Numeral |
 |---|---:|---:|---:|---:|
@@ -67,7 +87,13 @@ The step stays the same across a change of hundreds digit. For instance, ten mor
 
 ## Reading and rebuilding a number
 
-**[2.NBT.A.3](https://www.thecorestandards.org/Math/Content/2/NBT/A/3/).** The stockroom needs a written label, a spoken name and a count by place for the same box. Start in any column and reconstruct the others.
+<!-- lesson-part: two-labels -->
+
+**[2.NBT.A.3](https://www.thecorestandards.org/Math/Content/2/NBT/A/3/).** Say the names as you build each tray. **Four hundred six** has four flats and six loose ones: 400 + 0 + 6. **Four hundred sixty** has four flats and six rods: 400 + 60 + 0. The position of the 6 tells you what to pick up.
+
+<!-- /lesson-part -->
+
+The stockroom needs a written label, a spoken name and a count by place for the same box. Start in any column and reconstruct the others.
 
 | Numeral | Name | Expanded value by place |
 |---:|---|---|
@@ -80,7 +106,11 @@ Hearing “seven hundred thirty-five,” take seven flats, three rods and five o
 
 ## Which tray holds more?
 
-**[2.NBT.A.4](https://www.thecorestandards.org/Math/Content/2/NBT/A/4/).** Compare three-digit labels starting with the largest place. Only if two counts agree there do we need the next place.
+<!-- lesson-part: compare-the-sixes -->
+
+**[2.NBT.A.4](https://www.thecorestandards.org/Math/Content/2/NBT/A/4/).** Compare three-digit labels starting with the largest place. Only if two counts agree there do we need the next place. Match the four hundreds on each tray. At the tens place, 406 has zero rods and 460 has six rods. Six loose ones are fewer than the sixty ones in those rods, so **406 < 460**.
+
+<!-- /lesson-part -->
 
 | Labels | First place that differs | Check by rebuilding in ones |
 |---|---|---|

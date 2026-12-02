@@ -24,7 +24,17 @@ For the inverse calculation, 38 + 14 = (30 + 10) + (8 + 4) = 40 + 12 = 52. A sec
 
 ## Four bundles of tickets
 
-**[2.NBT.B.6](https://www.thecorestandards.org/Math/Content/2/NBT/B/6/) · [2.NBT.B.9](https://www.thecorestandards.org/Math/Content/2/NBT/B/9/).** Four ticket packets contain 24, 37, 16 and 23 tickets. How many tickets in all? Open every packet and separate tens from loose tickets.
+<!-- lesson-part: ticket-prompt -->
+
+**[2.NBT.B.6](https://www.thecorestandards.org/Math/Content/2/NBT/B/6/) · [2.NBT.B.9](https://www.thecorestandards.org/Math/Content/2/NBT/B/9/).** Four ticket packets contain 24, 37, 16 and 23 tickets. How many tickets in all? Open every packet and separate tens from loose tickets. Find the partial sum of the tens and the partial sum of the ones. Combine them. Then pair whole packets a different way. How can you tell that both methods count every ticket once?
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: ticket-check -->
+
+Each **partial sum** collects one place from every packet. Addition lets us change the order and grouping of parts. Every ticket still occurs once. The tens give 20 + 30 + 10 + 20 = 80 and the ones give 4 + 7 + 6 + 3 = 20. Combine the two partial sums to get **100 tickets**. Check by grouping whole packets instead. 24 + 16 = 40 and 37 + 23 = 60. The two packet pairs give 100. Remove the packets in reverse order to check the original count. From 100 take 23 to reach 77, then take 16 to reach 61, then 37 to reach 24. The last 24 empties the tray.
+
+<!-- /lesson-part -->
 
 | Packet | Tens contribution | Ones contribution |
 |---:|---:|---:|
@@ -33,8 +43,6 @@ For the inverse calculation, 38 + 14 = (30 + 10) + (8 + 4) = 40 + 12 = 52. A sec
 | 16 | 10 | 6 |
 | 23 | 20 | 3 |
 | Partial sum | 80 | 20 |
-
-Each **partial sum** collects one place from every packet. Addition lets us change the order and grouping of parts. Every ticket still occurs once. The tens give 20 + 30 + 10 + 20 = 80 and the ones give 4 + 7 + 6 + 3 = 20. Combine the two partial sums to get **100 tickets**. Check by grouping whole packets instead. 24 + 16 = 40 and 37 + 23 = 60. The two packet pairs give 100. Remove the packets in reverse order to check the original count. From 100 take 23 to reach 77, then take 16 to reach 61, then 37 to reach 24. The last 24 empties the tray.
 
 ## Two trades across the empty tens place
 
@@ -88,7 +96,13 @@ Take one hundred, two tens and six ones. You have two hundreds, seven tens and s
 
 ## Composing a ten and a hundred
 
-**[2.NBT.B.7](https://www.thecorestandards.org/Math/Content/2/NBT/B/7/).** How many sheets are in two deliveries of 278 and 146? Use the same tray symbols.
+<!-- lesson-part: incoming-sheets -->
+
+**[2.NBT.B.7](https://www.thecorestandards.org/Math/Content/2/NBT/B/7/).** One truck delivers 278 sheets and a second truck delivers 146. How many sheets do they bring altogether? Combine the two hundreds with one hundred, seven tens with four tens and eight ones with six ones. The tray holds three hundreds, eleven tens and fourteen ones. Count in sheets to check: 300 + 110 + 14 = 424.
+
+<!-- /lesson-part -->
+
+In the tray picture, a square is a hundred-pack, a bar is a ten-pack and a dot is one loose sheet.
 
 ```text
                        Hundreds    Tens              Ones
@@ -99,7 +113,31 @@ Pack ten ones          □□□         ||||| ||||| ||    ••••
 Pack ten tens          □□□□        ||                ••••
 ```
 
-Like places give 200 + 100 = 300, 70 + 40 = 110 and 8 + 6 = 14. Before any trade the value is 300 + 110 + 14 = 424. After packing ten ones it is 300 + 120 + 4 = 424. After packing ten tens it is 400 + 20 + 4 = **424 sheets**. Check by removing the second delivery in a different order. 424 − 100 = 324, 324 − 40 = 284 and 284 − 6 = 278.
+<!-- lesson-part: pack-in-order -->
+
+First pack ten of the fourteen loose sheets into one ten. Four loose sheets stay on the tray. The new ten joins the eleven tens already there. Now the tray holds 300 + 120 + 4.
+
+Pack ten of the twelve tens into one hundred. Two tens stay. The new hundred joins the three hundreds. Four hundreds, two tens and four ones give **424 sheets**. Read down each column to trace the two exchanges.
+
+| Packs on the tray | Hundreds | Tens | Ones |
+|---|---:|---:|---:|
+| Both loads | 3 | 11 | 14 |
+| Pack ten ones | 3 | 12 | 4 |
+| Pack ten tens | 4 | 2 | 4 |
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: open-again -->
+
+Open the new hundred first. You get three hundreds, twelve tens and four ones. Open the new ten next. You get three hundreds, eleven tens and fourteen ones, just what the trucks brought. Removing the second load checks the first: 424 − 100 = 324, then 324 − 40 = 284 and 284 − 6 = 278.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: partial-units -->
+
+**Parent bridge.** Ask what the 11 counts before the first exchange. Eleven ten-packs hold 110 sheets. Ask again after packing the loose sheets. Twelve ten-packs hold 120. Naming the unit makes the written partial sums easier to follow.
+
+<!-- /lesson-part -->
 
 ## Moving one ten or one hundred mentally
 
