@@ -2795,5 +2795,307 @@
         "target": "examples/grade-2/money-exchanges.md#a-purchase-with-a-dollar-bill"
       }
     ]
+  },
+  {
+    "id": "cut-the-same-floor",
+    "title": "How can different cuts measure the same stepped floor?",
+    "chapter": "Chapter 12 · Covering a floor and walking its boundary · Grade 3 lesson",
+    "home": "chapter",
+    "goal": "G32",
+    "sources": {
+      "chapter": "teaching/12-area-and-perimeter.md#change-the-cut-or-walk-the-fence",
+      "floor": "examples/grade-3/tiles-and-floor.md#two-cuts-of-a-stepped-floor"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "source": "floor",
+        "part": "read-the-stepped-floor"
+      },
+      {
+        "id": "two-cuts",
+        "title": "Count the same floor two ways",
+        "source": "floor",
+        "part": "compare-the-two-cuts"
+      },
+      {
+        "id": "practice",
+        "title": "Draw a second cut on a new floor",
+        "source": "floor",
+        "part": "draw-a-second-cut",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show both cuts and the tile count",
+          "part": "check-the-second-cut"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · What does each 4 count?",
+        "source": "floor",
+        "part": "find-the-two-fours"
+      },
+      {
+        "id": "standards",
+        "source": "floor",
+        "part": "cut-the-same-floor-standard"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Read how unit squares cover a surface",
+        "target": "teaching/12-area-and-perimeter.md#what-does-one-tile-measure"
+      },
+      {
+        "label": "Use equal rows to count square tiles",
+        "target": "examples/grade-3/tiles-and-floor.md#a-product-you-can-cover"
+      }
+    ]
+  },
+  {
+    "id": "walk-or-cover",
+    "title": "Can two gardens share a fence length but have different areas?",
+    "chapter": "Chapter 12 · Covering a floor and walking its boundary · Grade 3 lesson",
+    "home": "chapter",
+    "goal": "G33",
+    "sources": {
+      "chapter": "teaching/12-area-and-perimeter.md#change-the-cut-or-walk-the-fence",
+      "walk": "examples/grade-3/fences-and-coverings.md#one-trip-around-the-garden",
+      "beds": "examples/grade-3/fences-and-coverings.md#equal-fences-and-equal-coverings"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "title": "Walk once around a garden bed",
+        "source": "walk",
+        "part": "trace-the-fence"
+      },
+      {
+        "id": "missing-side",
+        "title": "Find the length that closes the walk",
+        "source": "walk",
+        "part": "close-the-boundary"
+      },
+      {
+        "id": "equal-fences",
+        "title": "Compare beds with equal fence lengths",
+        "source": "beds",
+        "part": "compare-the-fences"
+      },
+      {
+        "id": "practice",
+        "title": "Compare the covering and fence for A and C",
+        "source": "beds",
+        "part": "compare-the-coverings",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show the areas and the fence lengths",
+          "part": "check-the-coverings"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Point to a meter and a square meter",
+        "source": "beds",
+        "part": "point-to-each-unit"
+      },
+      {
+        "id": "standards",
+        "source": "beds",
+        "part": "walk-or-cover-standard"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Read how a ruler measures a length",
+        "target": "teaching/05-measuring-length.md#a-ruler-remembers-all-the-tile-ends"
+      },
+      {
+        "label": "Recover a rectangle's side from a known measure",
+        "target": "teaching/12-area-and-perimeter.md#work-backward-from-the-measure-you-have"
+      }
+    ]
+  },
+  {
+    "id": "recover-a-garden-side",
+    "title": "How can I recover a missing side from area or from perimeter?",
+    "chapter": "Chapter 12 · Covering a floor and walking its boundary · Grade 4 lesson",
+    "home": "chapter",
+    "goal": "G57",
+    "sources": {
+      "chapter": "teaching/12-area-and-perimeter.md#work-backward-from-the-measure-you-have",
+      "garden": "examples/grade-4/rectangle-measures.md#g57--recover-a-side-from-a-measure"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "title": "Count square units and outside lengths",
+        "source": "garden",
+        "part": "rows-and-outside-sides"
+      },
+      {
+        "id": "recover-from-area",
+        "title": "Find how many rows fit",
+        "source": "garden",
+        "part": "use-the-garden-area"
+      },
+      {
+        "id": "practice",
+        "title": "Find the width from the perimeter",
+        "source": "garden",
+        "part": "use-the-garden-perimeter",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show the width and the four-side check",
+          "part": "check-the-garden-perimeter"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Compare the two ways to find a width",
+        "source": "garden",
+        "part": "count-rows-or-paired-sides"
+      },
+      {
+        "id": "standards",
+        "source": "garden",
+        "part": "recover-a-garden-side-standard"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Show what each square covers",
+        "target": "teaching/12-area-and-perimeter.md#what-does-one-tile-measure"
+      },
+      {
+        "label": "Walk the whole boundary once",
+        "target": "examples/grade-3/fences-and-coverings.md#one-trip-around-the-garden"
+      },
+      {
+        "label": "Use a missing factor to divide",
+        "target": "teaching/09-equal-groups.md#what-does-the-missing-number-count"
+      }
+    ]
+  },
+  {
+    "id": "follow-each-column-exchange",
+    "title": "What stays in each column when a trade crosses zeros?",
+    "chapter": "Chapter 11 · Rounding and keeping track of every exchange · Grade 4 lesson",
+    "home": "chapter",
+    "goal": "G42",
+    "sources": {
+      "chapter": "teaching/11-rounding-and-columns.md#follow-the-unit-through-the-zeros",
+      "exchange": "examples/grade-4/place-and-exchanges.md#g42--following-each-exchange"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "title": "Start where there are enough units to trade",
+        "source": "exchange",
+        "part": "open-the-next-place"
+      },
+      {
+        "id": "exchange-ledger",
+        "title": "Track what each column receives and passes on",
+        "source": "exchange",
+        "part": "track-the-five-places"
+      },
+      {
+        "id": "subtract-and-restore",
+        "title": "Subtract by place and add back",
+        "source": "exchange",
+        "part": "subtract-and-restore"
+      },
+      {
+        "id": "practice",
+        "title": "Track the exchanges in addition",
+        "source": "exchange",
+        "part": "practice-the-incoming-unit",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show the column work and a second check",
+          "part": "check-the-incoming-unit"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Follow one bundle through the zeros",
+        "source": "exchange",
+        "part": "explain-the-retained-nine"
+      },
+      {
+        "id": "standards",
+        "source": "exchange",
+        "part": "follow-each-column-exchange-standard"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Read what each place contributes",
+        "target": "examples/grade-4/place-and-exchanges.md#g41--reading-the-places"
+      },
+      {
+        "label": "Revisit earlier trades across an empty place",
+        "target": "examples/grade-2/place-value-trades.md#two-trades-across-the-empty-tens-place"
+      }
+    ]
+  },
+  {
+    "id": "keep-the-empty-product-place",
+    "title": "Why must the empty place survive in four copies of 2,036?",
+    "chapter": "Chapter 18 · Why the product has two written rows · Grade 4 lesson",
+    "home": "chapter",
+    "goal": "G46",
+    "sources": {
+      "chapter": "teaching/18-partial-products.md#keep-an-empty-place-in-view",
+      "product": "examples/grade-4/products-and-quotients.md#four-copies-of-2036",
+      "standard": "examples/grade-4/products-and-quotients.md#g46--reassemble-the-product"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "title": "Multiply each place by four",
+        "source": "product",
+        "part": "split-four-copies"
+      },
+      {
+        "id": "check-the-product",
+        "title": "Check the product three ways",
+        "source": "product",
+        "part": "check-four-copies"
+      },
+      {
+        "id": "practice",
+        "title": "Find four copies of 2,016",
+        "source": "product",
+        "part": "four-copies-of-2016",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show the partial products and two halvings",
+          "part": "check-four-copies-of-2016"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Where does the new hundred come from?",
+        "source": "product",
+        "part": "keep-the-hundreds-column"
+      },
+      {
+        "id": "standards",
+        "source": "standard",
+        "part": "keep-the-empty-product-place-standard"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Read the places in a number with zeros",
+        "target": "examples/grade-4/place-and-exchanges.md#g41--reading-the-places"
+      },
+      {
+        "label": "See how parts of a rectangle add to the whole",
+        "target": "examples/four-region-multiplication.md#area-model-for-23--14"
+      }
+    ]
   }
 ]
