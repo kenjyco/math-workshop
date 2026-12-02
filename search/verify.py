@@ -12,10 +12,10 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 PINNED = {
-    'foundation': (114, '953aec5835daa1b4e8d3dcbfdb14b22cb2e17555d50e413362d0bba08d85dc7f'),
+    'foundation': (114, 'c584d5ad6819eac40452981dff26c14262d04621850a302ea125f8fe9f36e83f'),
     'teaching': (23, 'a6b8239511e60eb036a915aeb90de39273b87355f03a63e4a3ab21e2c8b0cbab'),
 }
-REVIEWED_SITE = '598daefec886d6cc3c90579d52933cc875b250ab1ab66d1e8734c81053e68e3f'
+REVIEWED_SITE = 'f52468ea900ba4a80f06a727cccb888d815aa361540643af2d83b9a11f32e4cf'
 BUTTON_LESSON = 'lessons/sharing-or-packing.html'
 CART_LESSON = 'lessons/trades-across-empty-tens.html'
 AREA_LESSON = 'lessons/area-model-to-written-rows.html'
@@ -30,6 +30,14 @@ LESSON_HOMES = {
     'lessons/rows-cells-and-crossings.html': 'teaching/09-equal-groups.html#touch-a-dot-then-touch-a-space',
     'lessons/cover-with-square-units.html': 'teaching/12-area-and-perimeter.html#what-does-one-tile-measure',
     'lessons/count-fraction-jumps.html': 'teaching/13-shares-to-fractions.html#count-spaces-from-zero',
+    'lessons/count-across-a-row.html': 'teaching/01-counting-a-collection.html#give-each-button-one-word',
+    'lessons/match-before-comparing.html': 'teaching/01-counting-a-collection.html#give-each-spoon-a-partner',
+    'lessons/move-the-divider.html': 'teaching/03-parts-and-equality.html#put-the-buttons-back',
+    'lessons/fill-ten-or-go-beyond.html': 'teaching/03-parts-and-equality.html#listen-for-what-ten-means',
+    'lessons/move-two-to-make-ten.html': 'teaching/03-parts-and-equality.html#listen-for-what-ten-means',
+    'lessons/balance-the-equation.html': 'teaching/03-parts-and-equality.html#read-both-sides',
+    'lessons/find-the-hidden-quantity.html': 'teaching/04-additive-stories.html#cover-the-quantity-the-story-asks-for',
+    'lessons/past-the-ticket-subtotal.html': 'teaching/04-additive-stories.html#carry-a-fact-into-a-larger-story',
 }
 ASSETS = {'index.html', 'index.json', 'search.js', 'style.css', 'browse.html', 'browse.js'}
 
@@ -285,6 +293,14 @@ def check_site(site):
         'lessons/rows-cells-and-crossings.html': {'opening', 'turn-the-mat', 'inside-or-corner', 'parent'},
         'lessons/cover-with-square-units.html': {'opening', 'cover-the-paper', 'split-after-one-column', 'parent'},
         'lessons/count-fraction-jumps.html': {'whole-sheet', 'start-at-zero', 'six-spaces', 'past-one', 'parent'},
+        'lessons/count-across-a-row.html': {'number-path', 'parent'},
+        'lessons/match-before-comparing.html': {'spoons-and-cups', 'match-again', 'numeral-cards', 'parent'},
+        'lessons/move-the-divider.html': {'seven-on-the-mat', 'parent'},
+        'lessons/fill-ten-or-go-beyond.html': {'empty-spaces', 'beyond-ten', 'parent'},
+        'lessons/move-two-to-make-ten.html': {'trace-the-two', 'parent'},
+        'lessons/balance-the-equation.html': {'two-values', 'missing-part', 'parent'},
+        'lessons/find-the-hidden-quantity.html': {'tin-actions', 'tray-parts', 'paired-rows', 'parent'},
+        'lessons/past-the-ticket-subtotal.html': {'window-totals', 'subtotal-and-difference', 'parent'},
     }
     require(lesson_targets.keys() == LESSON_HOMES.keys(), 'Incomplete lesson expectations')
     for name, targets in lesson_targets.items():
@@ -360,7 +376,7 @@ def check_site(site):
             'Lost table, preformatted block or image')
     require(len(routes) == 139 and sum(len(d['claims']) for d in catalog['destinations']) == 234,
             'Incomplete search index')
-    require((internal, external) == (899, 188), f'Course link inventory changed: {internal}, {external}')
+    require((internal, external) == (973, 209), f'Course link inventory changed: {internal}, {external}')
     manifest = ''.join(f'{fingerprint(site / name)}  {name}\n' for name in sorted(files))
     require(sha256(manifest.encode('utf-8')).hexdigest() == REVIEWED_SITE, 'Site differs from reviewed course build')
     return dict(readers=len(readers), headings=sum(len(pages[n].headings) for n in readers),

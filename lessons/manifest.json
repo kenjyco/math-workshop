@@ -450,5 +450,425 @@
         "target": "teaching/13-shares-to-fractions.md#hold-the-endpoint-still"
       }
     ]
+  },
+  {
+    "id": "count-across-a-row",
+    "title": "How do I keep counting when a row ends?",
+    "chapter": "Chapter 01 · Counting a collection · Kindergarten lesson",
+    "home": "chapter",
+    "goal": "G01",
+    "sources": {
+      "chapter": "teaching/01-counting-a-collection.md#give-each-button-one-word",
+      "path": "examples/kindergarten/counting.md#two-ways-to-reach-100",
+      "start": "examples/kindergarten/counting.md#start-at-37"
+    },
+    "blocks": [
+      {
+        "id": "number-path",
+        "source": "path",
+        "part": "rows-of-ten",
+        "title": "Follow one cell for each count"
+      },
+      {
+        "id": "practice",
+        "source": "start",
+        "part": "cross-the-row-prompt",
+        "title": "Continue from a friend’s stopping place",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Check the row crossing",
+          "part": "cross-the-row-check"
+        }
+      },
+      {
+        "id": "parent",
+        "source": "path",
+        "part": "row-end-parent",
+        "summary": "For parents · What does a row end count?"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Try counting objects in a circle",
+        "target": "teaching/01-counting-a-collection.md#where-should-my-finger-stop"
+      },
+      {
+        "label": "See how the last word names the whole collection",
+        "target": "examples/kindergarten/counting.md#seven-buttons-then-one-more"
+      }
+    ]
+  },
+  {
+    "id": "match-before-comparing",
+    "title": "How can I tell which group has more when the spacing changes?",
+    "chapter": "Chapter 01 · Counting a collection · Kindergarten lesson",
+    "home": "chapter",
+    "goal": "G02",
+    "sources": {
+      "chapter": "teaching/01-counting-a-collection.md#give-each-spoon-a-partner",
+      "pairs": "examples/kindergarten/comparing-and-sorting.md#match-across-two-groups",
+      "cards": "examples/kindergarten/comparing-and-sorting.md#read-the-numeral-cards",
+      "tiles": "examples/kindergarten/comparing-and-sorting.md#sort-a-handful-by-its-markings"
+    },
+    "blocks": [
+      {
+        "id": "spoons-and-cups",
+        "source": "pairs",
+        "part": "pair-the-objects",
+        "title": "Give each cup one spoon"
+      },
+      {
+        "id": "match-again",
+        "source": "pairs",
+        "part": "rematch"
+      },
+      {
+        "id": "numeral-cards",
+        "source": "cards",
+        "title": "Compare the numbers on two cards"
+      },
+      {
+        "id": "practice",
+        "source": "tiles",
+        "part": "tiles-prompt",
+        "title": "Sort the handful and compare the groups",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Check the matches and the tie",
+          "part": "tiles-check"
+        }
+      },
+      {
+        "id": "parent",
+        "source": "pairs",
+        "part": "spacing-parent",
+        "summary": "For parents · Keep the partners together"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Count each object once to find a group’s total",
+        "target": "teaching/01-counting-a-collection.md#give-each-button-one-word"
+      },
+      {
+        "label": "Use matched rows to find a difference in a story",
+        "target": "examples/grade-1/stories-with-unknowns.md#two-collections-side-by-side"
+      }
+    ]
+  },
+  {
+    "id": "move-the-divider",
+    "title": "What changes when one button moves between two parts?",
+    "chapter": "Chapter 03 · Parts, tens and two sides of an equation · Kindergarten lesson",
+    "home": "chapter",
+    "goal": "G05",
+    "sources": {
+      "chapter": "teaching/03-parts-and-equality.md#put-the-buttons-back",
+      "split": "examples/kindergarten/joining-and-splitting.md#one-whole-and-two-parts",
+      "dish": "examples/kindergarten/joining-and-splitting.md#buttons-into-and-out-of-a-dish"
+    },
+    "blocks": [
+      {
+        "id": "seven-on-the-mat",
+        "source": "split",
+        "part": "seven-splits",
+        "title": "Follow the same button across and back"
+      },
+      {
+        "id": "practice",
+        "source": "dish",
+        "part": "cloth-prompt",
+        "title": "Find the covered buttons",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Uncover the part and restore the dish",
+          "part": "cloth-check"
+        }
+      },
+      {
+        "id": "parent",
+        "source": "split",
+        "part": "whole-mat-parent",
+        "summary": "For parents · Point to the whole and its parts"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Give each button one count",
+        "target": "teaching/01-counting-a-collection.md#give-each-button-one-word"
+      },
+      {
+        "label": "Use a split to check a small subtraction",
+        "target": "examples/kindergarten/joining-and-splitting.md#related-facts-within-five"
+      }
+    ]
+  },
+  {
+    "id": "fill-ten-or-go-beyond",
+    "title": "Does the number count spaces to fill ten or ones beyond ten?",
+    "chapter": "Chapter 03 · Parts, tens and two sides of an equation · Kindergarten lesson",
+    "home": "chapter",
+    "goal": "G06",
+    "sources": {
+      "chapter": "teaching/03-parts-and-equality.md#listen-for-what-ten-means",
+      "fill": "examples/kindergarten/tens-and-teens.md#how-many-more-will-fill-the-frame",
+      "extra": "examples/kindergarten/tens-and-teens.md#how-many-beyond-a-full-frame"
+    },
+    "blocks": [
+      {
+        "id": "empty-spaces",
+        "source": "fill",
+        "part": "seven-in-frame",
+        "title": "Count the empty spaces"
+      },
+      {
+        "id": "beyond-ten",
+        "source": "extra",
+        "part": "full-frame",
+        "title": "Count the ones outside"
+      },
+      {
+        "id": "practice",
+        "source": "extra",
+        "part": "sixteen-prompt",
+        "title": "Build a tray of sixteen",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Check the frame and its extra ones",
+          "part": "sixteen-check"
+        }
+      },
+      {
+        "id": "parent",
+        "source": "extra",
+        "part": "frame-parent",
+        "summary": "For parents · Cover the full ten, then uncover its ones"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Count each button once to find the total",
+        "target": "teaching/01-counting-a-collection.md#give-each-button-one-word"
+      },
+      {
+        "label": "Explore other ways to split a whole into parts",
+        "target": "examples/kindergarten/joining-and-splitting.md#one-whole-and-two-parts"
+      }
+    ]
+  },
+  {
+    "id": "move-two-to-make-ten",
+    "title": "Where do the two counters that finish ten come from?",
+    "chapter": "Chapter 03 · Parts, tens and two sides of an equation · Grade 1 lesson",
+    "home": "chapter",
+    "goal": "G08",
+    "sources": {
+      "chapter": "teaching/03-parts-and-equality.md#listen-for-what-ten-means",
+      "mat": "examples/grade-1/making-ten-and-equality.md#from-eight-and-six-to-ten-and-four"
+    },
+    "blocks": [
+      {
+        "id": "trace-the-two",
+        "source": "mat",
+        "part": "move-the-bs",
+        "title": "Follow the two lettered counters"
+      },
+      {
+        "id": "practice",
+        "source": "mat",
+        "part": "nine-five-prompt",
+        "title": "Make ten with nine and five",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Check the move and its reverse",
+          "part": "nine-five-check"
+        }
+      },
+      {
+        "id": "parent",
+        "source": "mat",
+        "part": "regroup-parent",
+        "summary": "For parents · Where did the new group of ten come from?"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Revisit the empty places in a ten-frame",
+        "target": "examples/kindergarten/tens-and-teens.md#how-many-more-will-fill-the-frame"
+      },
+      {
+        "label": "Read the same value on two sides of an equation",
+        "target": "teaching/03-parts-and-equality.md#read-both-sides"
+      }
+    ]
+  },
+  {
+    "id": "balance-the-equation",
+    "title": "What value makes the two sides equal?",
+    "chapter": "Chapter 03 · Parts, tens and two sides of an equation · Grade 1 lesson",
+    "home": "chapter",
+    "goal": "G08",
+    "sources": {
+      "chapter": "teaching/03-parts-and-equality.md#read-both-sides",
+      "equal": "examples/grade-1/making-ten-and-equality.md#what-the-equals-sign-says",
+      "steps": "examples/grade-1/making-ten-and-equality.md#counting-moves-and-finding-a-missing-part",
+      "box": "examples/grade-1/making-ten-and-equality.md#which-number-belongs-in-the-box"
+    },
+    "blocks": [
+      {
+        "id": "two-values",
+        "source": "equal",
+        "part": "compare-values",
+        "title": "Cover one side at a time"
+      },
+      {
+        "id": "missing-part",
+        "source": "steps",
+        "title": "Use a missing addend to check subtraction"
+      },
+      {
+        "id": "practice",
+        "source": "box",
+        "part": "box-prompt",
+        "title": "Move the box to a different position",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Substitute both missing numbers",
+          "part": "box-check"
+        }
+      },
+      {
+        "id": "parent",
+        "source": "equal",
+        "part": "equality-parent",
+        "summary": "For parents · Read an equation in either direction"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Use number order to follow a count",
+        "target": "examples/kindergarten/counting.md#two-ways-to-reach-100"
+      },
+      {
+        "label": "Find which quantity a story hides",
+        "target": "teaching/04-additive-stories.md#cover-the-quantity-the-story-asks-for"
+      }
+    ]
+  },
+  {
+    "id": "find-the-hidden-quantity",
+    "title": "Which quantity did the story hide?",
+    "chapter": "Chapter 04 · Finding what a story asks for · Grade 1 lesson",
+    "home": "chapter",
+    "goal": "G09",
+    "sources": {
+      "chapter": "teaching/04-additive-stories.md#cover-the-quantity-the-story-asks-for",
+      "tin": "examples/grade-1/stories-with-unknowns.md#buttons-going-into-or-coming-out-of-a-tin",
+      "tray": "examples/grade-1/stories-with-unknowns.md#two-parts-on-a-tray",
+      "rows": "examples/grade-1/stories-with-unknowns.md#two-collections-side-by-side"
+    },
+    "blocks": [
+      {
+        "id": "tin-actions",
+        "source": "tin",
+        "title": "Tell the story before and after the change"
+      },
+      {
+        "id": "tray-parts",
+        "source": "tray",
+        "part": "parts-together",
+        "title": "Find the parts that are here together"
+      },
+      {
+        "id": "paired-rows",
+        "source": "rows",
+        "part": "compare-rows",
+        "title": "Compare two children’s collections"
+      },
+      {
+        "id": "practice",
+        "source": "rows",
+        "part": "row-prompt",
+        "title": "Hide the difference, then hide a row",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Check the extra buttons and the smaller row",
+          "part": "row-check"
+        }
+      },
+      {
+        "id": "parent",
+        "source": "rows",
+        "part": "story-parent",
+        "summary": "For parents · Point to the quantity the question names"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Read both sides of an equation",
+        "target": "teaching/03-parts-and-equality.md#read-both-sides"
+      },
+      {
+        "label": "Related question · How many buttons came from three pockets?",
+        "target": "examples/grade-1/stories-with-unknowns.md#buttons-from-three-pockets"
+      }
+    ]
+  },
+  {
+    "id": "past-the-ticket-subtotal",
+    "title": "Does 33 tickets answer the question at the second window?",
+    "chapter": "Chapter 04 · Finding what a story asks for · Grade 2 lesson",
+    "home": "chapter",
+    "goal": "G17",
+    "sources": {
+      "chapter": "teaching/04-additive-stories.md#carry-a-fact-into-a-larger-story",
+      "windows": "examples/grade-2/fact-families-and-stories.md#two-steps-at-the-ticket-window",
+      "tray": "examples/grade-2/fact-families-and-stories.md#a-tray-of-tickets"
+    },
+    "blocks": [
+      {
+        "id": "window-totals",
+        "source": "windows",
+        "part": "window-story",
+        "title": "Match sales at the two windows"
+      },
+      {
+        "id": "subtotal-and-difference",
+        "source": "windows",
+        "part": "subtotal-and-gap",
+        "title": "Carry the subtotal into the comparison"
+      },
+      {
+        "id": "practice",
+        "source": "tray",
+        "part": "tray-start-prompt",
+        "title": "Recover a starting tray",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Check the count before the removal",
+          "part": "tray-start-check"
+        }
+      },
+      {
+        "id": "parent",
+        "source": "windows",
+        "part": "ticket-parent",
+        "summary": "For parents · Give each answer its own label"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Trace a change and compare two collections",
+        "target": "teaching/04-additive-stories.md#cover-the-quantity-the-story-asks-for"
+      },
+      {
+        "label": "Use equality to check a missing amount",
+        "target": "teaching/03-parts-and-equality.md#read-both-sides"
+      },
+      {
+        "label": "Try another two-step ticket question",
+        "target": "examples/grade-2/fact-families-and-stories.md#two-steps-at-the-ticket-window"
+      }
+    ]
   }
 ]
