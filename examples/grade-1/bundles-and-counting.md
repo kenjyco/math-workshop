@@ -22,7 +22,11 @@ How many sticks can you lift by picking up the one bundle? **Ten.** Undo the ban
 
 ## Keeping one ten in every teen
 
-**[1.NBT.B.2.b](https://www.thecorestandards.org/Math/Content/1/NBT/B/2/b/).** The same tied bundle stays on the tray. How does the numeral change as loose sticks are added?
+<!-- lesson-part: one-ten-in-teens -->
+
+**[1.NBT.B.2.b](https://www.thecorestandards.org/Math/Content/1/NBT/B/2/b/).** The same tied bundle stays on the tray. How does the numeral change as loose sticks are added? One bundle and one loose stick make 11. Keep the bundle tied and add loose sticks one at a time. At 19 the 1 still counts one ten and the 9 counts nine ones.
+
+<!-- /lesson-part -->
 
 | Bundle | Loose sticks | Numeral |
 |:---:|:---|---:|
@@ -40,7 +44,13 @@ Compare **14** with **17**. Match their two bundles to each other and match four
 
 ## Exact tens and an empty ones place
 
-**[1.NBT.B.2.c](https://www.thecorestandards.org/Math/Content/1/NBT/B/2/c/).** Each row adds a bundle and leaves the loose-stick space empty. Read across to label the tray.
+<!-- lesson-part: only-bundles -->
+
+**[1.NBT.B.2.c](https://www.thecorestandards.org/Math/Content/1/NBT/B/2/c/).** Take the two loose sticks off the tray of 42. Four bundles are still there. Write **40** for four tens and zero ones.
+
+<!-- /lesson-part -->
+
+Each row adds a bundle and leaves the loose-stick space empty. Read across to label the tray.
 
 | Bundles on tray | Tens | Loose ones | Numeral |
 |---|---:|---:|---:|
@@ -56,17 +66,31 @@ Compare **14** with **17**. Match their two bundles to each other and match four
 
 To build **60**, take six bundles and leave the loose-stick space empty. Check the six by making two groups of three bundles. Each group counts to thirty, and 30 + 30 = 60.
 
+<!-- lesson-part: zero-parent -->
+
 **Parent bridge.** In 60 the 6 counts bundles worth ten each. The 0 records the empty ones place. Writing just 6 would describe six single sticks.
+
+<!-- /lesson-part -->
 
 ## Comparing two trays
 
+<!-- lesson-part: tray-prompt -->
+
 **[1.NBT.B.3](https://www.thecorestandards.org/Math/Content/1/NBT/B/3/).** Match tens first. With equal tens, match loose sticks. Read each comparison from left to right.
 
-| Trays | Comparison aloud | Rebuild and check |
-|---|---|---|
-| `TTTT ii` and `TTTT iiiii` | **42 < 45**, forty-two is less than forty-five. | Both have 40. Two loose sticks match two of the five, leaving three on the right. |
-| `TTTT` and `TTT iiiiiiiii` | **40 > 39**, forty is greater than thirty-nine. | Match three tens. Untie the fourth ten. Its ten sticks exceed the nine loose sticks by one. |
-| `TT iii` and `TT iii` | **23 = 23**, twenty-three equals twenty-three. | Each tray rebuilds as 10 + 10 + 3. Every bundle and loose stick has a partner. |
+Draw a tray for 40 and one for 39. Which holds more? Then compare 42 with 45. Write a comparison sign for each pair. Name the unit that decides each comparison and show how you checked.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: tray-check -->
+
+**40 > 39.** The tens decide. Four tens beat three tens even with nine loose sticks. Match three bundles on each tray and untie the fourth. Its ten sticks match the nine singles with one left over.
+
+**42 < 45.** The tens match, so the ones decide. Both trays have four bundles. Pair two loose sticks from each tray and three loose sticks remain on the 45 tray.
+
+<!-- /lesson-part -->
+
+Try two trays that each hold two tens and three ones. Every bundle and loose stick has a partner: **23 = 23**.
 
 ## Counting from 97 to 120
 
