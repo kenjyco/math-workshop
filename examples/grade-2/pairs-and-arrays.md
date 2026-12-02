@@ -4,14 +4,44 @@ Grade 2 · Pairs, arrays and tiled rectangles
 
 ## A partner for each counter
 
-**[2.OA.C.3](https://www.thecorestandards.org/Math/Content/2/OA/C/3/).** Lay out nineteen counters in two lines, matching top to bottom. Each column with two counters is a **pair**.
+<!-- lesson-part: pair-nineteen -->
+
+**[2.OA.C.3](https://www.thecorestandards.org/Math/Content/2/OA/C/3/).** Lay out nineteen counters in two rows, matching top to bottom. Each column with two counters is a **pair**. The last top counter has an empty space below it.
 
 ```text
-Top      ● ● ● ● ●   ● ● ● ● ●
-Bottom   ● ● ● ● ●   ● ● ● ●
+Top    ● ● ● ● ● ● ● ● ● ●
+Bottom ● ● ● ● ● ● ● ● ●
 ```
 
-Count nine pairs by twos to 18. The last top counter has no partner, so **19 is odd**. Add one counter directly under it. Now every top counter has a partner, so **20 is even**. Counting the two complete lines separately gives **20 = 10 + 10**. For any collection up to twenty, making pairs gives the same test. An empty collection leaves zero unpaired and 0 = 0 + 0.
+Count nine pairs by twos to 18. The last top counter has no partner, so **19 is odd**.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: add-the-missing-partner -->
+
+Add one counter directly under the unmatched one. Those two now form a pair. Every counter has a partner, so **20 is even**. Split the counters into their top and bottom rows. Each of the ten pairs contributes one counter to each row, so the two row counts give **20 = 10 + 10**.
+
+For any collection up to twenty, make as many pairs as you can. With no leftover, the number is even. With one leftover, the number is odd. Zero counters make two empty rows with equal counts and no unmatched counter, so zero is even and **0 = 0 + 0**.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: seventeen-prompt -->
+
+Set out or draw seventeen counters. Make as many pairs as you can. How many pairs do you make, and how many counters are left without a partner? Add one counter and make any new pair you can. How many pairs do you have now? Arrange the new total in two equal rows and write it as two equal addends.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: seventeen-check -->
+
+Eight pairs use sixteen counters, leaving one of the seventeen without a partner. Adding one gives that last counter a partner, for nine pairs and no leftover. Put one counter from each pair in the top row and the other in the bottom row. Each row now has nine counters, so **18 = 9 + 9**.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: look-for-the-unmatched-counter -->
+
+**Parent bridge.** Ask your child to put a finger on the unmatched counter and show the empty spot where a partner could go. If every counter has a partner, each pair can send one counter to each row. The two row counts give the equal addends.
+
+<!-- /lesson-part -->
 
 ## Rows that turn into columns
 
