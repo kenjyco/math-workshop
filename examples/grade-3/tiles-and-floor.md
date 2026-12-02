@@ -54,13 +54,52 @@ On the paper, trace one centimeter along the top and one centimeter down the sid
 
 ## Two cuts of a stepped floor
 
+<!-- lesson-part: read-the-stepped-floor -->
+
+Open the [two cuts of the stepped floor](tiles-and-floor.svg) and look at the bottom two drawings.
+
 Each tile in the floor plan is 1 foot on a side. Start with a room 4 feet wide and 3 feet deep. Join a 2-by-2-foot alcove on the right, aligned at the bottom. The two pieces meet along the lower two feet of the room's right edge. That seam is a line with no area.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: compare-the-two-cuts -->
 
 - **Cut straight down.** Three rows of four in the room plus two rows of two in the alcove give (3 × 4) + (2 × 2) = 12 + 4 = **16 square feet**.
 - **Cut straight across.** Separate the top row of four from the two full rows of six underneath. (1 × 4) + (2 × 6) = 4 + 12 = **16 square feet**.
 
 From the top left, the clockwise walk goes right 4, down 1, right 2, down 2, left 6, up 3 feet. The two tiles that would fill the upper-right notch lie outside the floor. Counting across the floor gives 4 + 6 + 6 = 16. The vertical seam runs two feet inside and the horizontal seam runs four feet inside in the other drawing. Neither adds a strip of tiles.
 
+<!-- /lesson-part -->
+
+<!-- lesson-part: draw-a-second-cut -->
+
+On squared paper, draw a new room **3 feet wide and 4 feet deep**. Each grid square stands for one square foot. Attach a **2-foot-wide, 3-foot-deep** alcove along the bottom three feet of the room's right side. The bottom edges line up. Trace the outside and draw the vertical cut where the alcove joins the room.
+
+Now draw the same outline again and use one horizontal cut to divide it into two rectangles. Find the total area using each cut and check by counting all the tiles by rows.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: check-the-second-cut -->
+
+Follow the outline from the top-left corner: right 3, down 1, right 2, down 3, left 5 and up 4 feet. The walk closes. The top row has three tiles. The bottom three rows have five tiles each.
+
+- The vertical cut separates four rows of three and three rows of two. The area is 12 + 6 = **18 square feet**.
+- The horizontal cut starts at the inner corner of the step and runs left to the outside edge. It separates one row of three and three rows of five. The area is 3 + 15 = **18 square feet**.
+
+Counting rows from top to bottom gives 3 + 5 + 5 + 5 = 18 tiles. Each cut includes all these tiles once.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: find-the-two-fours -->
+
 **Parent bridge.** Point to the complete rows for each term. In the first cut the 4 in 12 + 4 counts a two-row alcove. In the second cut the 4 in 4 + 12 counts the single top row. The pieces change while the floor stays covered.
 
-Standards · [3.MD.C.5](https://www.thecorestandards.org/Math/Content/3/MD/C/5/), [3.MD.C.5.a](https://www.thecorestandards.org/Math/Content/3/MD/C/5/a/), [3.MD.C.5.b](https://www.thecorestandards.org/Math/Content/3/MD/C/5/b/), [3.MD.C.6](https://www.thecorestandards.org/Math/Content/3/MD/C/6/), [3.MD.C.7](https://www.thecorestandards.org/Math/Content/3/MD/C/7/), [3.MD.C.7.a](https://www.thecorestandards.org/Math/Content/3/MD/C/7/a/), [3.MD.C.7.b](https://www.thecorestandards.org/Math/Content/3/MD/C/7/b/), [3.MD.C.7.c](https://www.thecorestandards.org/Math/Content/3/MD/C/7/c/), [3.MD.C.7.d](https://www.thecorestandards.org/Math/Content/3/MD/C/7/d/)
+<!-- /lesson-part -->
+
+Standards · [3.MD.C.5](https://www.thecorestandards.org/Math/Content/3/MD/C/5/), [3.MD.C.5.a](https://www.thecorestandards.org/Math/Content/3/MD/C/5/a/), [3.MD.C.5.b](https://www.thecorestandards.org/Math/Content/3/MD/C/5/b/), [3.MD.C.6](https://www.thecorestandards.org/Math/Content/3/MD/C/6/), [3.MD.C.7](https://www.thecorestandards.org/Math/Content/3/MD/C/7/), [3.MD.C.7.a](https://www.thecorestandards.org/Math/Content/3/MD/C/7/a/), [3.MD.C.7.b](https://www.thecorestandards.org/Math/Content/3/MD/C/7/b/), [3.MD.C.7.c](https://www.thecorestandards.org/Math/Content/3/MD/C/7/c/)
+
+<!-- lesson-part: cut-the-same-floor-standard -->
+
+Standards · [3.MD.C.7.d](https://www.thecorestandards.org/Math/Content/3/MD/C/7/d/)
+
+<!-- /lesson-part -->
