@@ -4,6 +4,8 @@ Kindergarten · Making ten and building teen numbers
 
 ## How many more will fill the frame?
 
+<!-- lesson-part: seven-in-frame -->
+
 **[K.OA.A.4](https://www.thecorestandards.org/Math/Content/K/OA/A/4/).** A ten-frame has two rows of five spaces. Each ● marks one occupied space and each ○ one empty space. With seven counters already in the frame, how many more will fit?
 
 ```text
@@ -12,6 +14,8 @@ Kindergarten · Making ten and building teen numbers
 ```
 
 The full top row holds five and the bottom row holds two. Put one counter in each of the three empty spaces. Now there are two full rows of five. **Seven needs three more to make ten.** The missing partner is called a *complement to ten*.
+
+<!-- /lesson-part -->
 
 | Start | Top row | Bottom row | Fill the empty spaces |
 |---:|:---:|:---:|---|
@@ -29,7 +33,19 @@ Read down the frames. Each new counter fills one space, so the number still need
 
 ## How many beyond a full frame?
 
-**[K.NBT.A.1](https://www.thecorestandards.org/Math/Content/K/NBT/A/1/).** There are sixteen loose counters. Fill the top row and then the bottom row with one counter per space. Put the counters left over beside the frame.
+<!-- lesson-part: full-frame -->
+
+**[K.NBT.A.1](https://www.thecorestandards.org/Math/Content/K/NBT/A/1/).** Once both rows of five are full, every new counter goes beside the frame. Put one beside it: ten ones inside and one outside make eleven. Take the outside counter away to see the full ten again. You can build each number from eleven through nineteen this way.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: sixteen-prompt -->
+
+There are sixteen loose counters. Draw two rows of five spaces for your frame. Fill the top row and then the bottom row with one counter per space. Put the counters left over beside the frame. How many extra ones are there? Cover the full frame, then uncover it and count on to rebuild sixteen.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: sixteen-check -->
 
 ```text
 ● ● ● ● ●      ● ● ●
@@ -38,6 +54,8 @@ Read down the frames. Each new counter fills one space, so the number still need
 ```
 
 The frame holds ten individual ones. The two short rows beside it hold six more. Taking sixteen apart gives **16 = 10 + 6**. To build sixteen again, keep the ten visible and count on through 11, 12, 13, 14, 15, 16, touching one extra at each word.
+
+<!-- /lesson-part -->
 
 Use the same full frame for each row below. Read from the two groups to the total to build the number. Start at the total and separate the ten counters in the frame from those beside it to take the number apart.
 
@@ -56,3 +74,9 @@ Use the same full frame for each row below. Read from the two groups to the tota
 Check the endpoints by moving the extras. For 11, move the single extra from the right of the frame to the left. Counting it first and then the ten in the frame still gives eleven. For 19, move the nine extras into three rows of three. Count those rows to 3, 6 and 9, then the two frame rows to 14 and 19. Every counter is still one.
 
 **Parent bridge.** At seven, “how many more to ten?” counts the three empty spaces. At sixteen, “how many beyond ten?” counts the six counters outside a full frame. The ten inside are still ten separate ones. Treating ten ones as a single bundled ten comes in Grade 1.
+
+<!-- lesson-part: frame-parent -->
+
+Ask your child to point to what they counted. Was it an empty space waiting for a counter, or a counter beside a full frame? Cover the full frame with your hand, then uncover it and touch its ten individual ones. Bundling ten ones into a new unit comes in Grade 1.
+
+<!-- /lesson-part -->

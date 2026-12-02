@@ -4,7 +4,19 @@ Kindergarten · Joining, separating and splitting
 
 ## Buttons into and out of a dish
 
-**[K.OA.A.1](https://www.thecorestandards.org/Math/Content/K/OA/A/1/) and [K.OA.A.2](https://www.thecorestandards.org/Math/Content/K/OA/A/2/).** Six buttons are in a dish. Slide four more in. How many buttons are in the dish now? Say “six,” then count the arrivals, “seven, eight, nine, ten.” Addition records the joining. **6 + 4 = 10 buttons in the dish.** In the drawing each dot is one button.
+<!-- lesson-part: cloth-prompt -->
+
+**[K.OA.A.1](https://www.thecorestandards.org/Math/Content/K/OA/A/1/) and [K.OA.A.2](https://www.thecorestandards.org/Math/Content/K/OA/A/2/).** Ten buttons were in the dish. Someone moved some onto a cloth and covered them. You see seven still in the dish. How many are under the cover? How could you put them back to check?
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: cloth-check -->
+
+Count from seven up to ten: eight, nine, ten. Those three counts stand for the three hidden buttons. Returning them gives 7 + 3 = 10 buttons in the dish. Move the same three out again and 10 − 3 = 7 stay in the dish.
+
+<!-- /lesson-part -->
+
+Six buttons are in a dish. Slide four more in. How many buttons are in the dish now? Say “six,” then count the arrivals, “seven, eight, nine, ten.” Addition records the joining. **6 + 4 = 10 buttons in the dish.** In the drawing each dot is one button.
 
 ```text
 Before       ●●●●●●
@@ -26,6 +38,8 @@ Finally, tip all seven remaining buttons onto the cloth. The last seven leave th
 
 ## One whole and two parts
 
+<!-- lesson-part: seven-splits -->
+
 **[K.OA.A.3](https://www.thecorestandards.org/Math/Content/K/OA/A/3/).** Put seven buttons on a mat. Slide a ribbon between buttons to show two parts. Which splits still give seven when the ribbon is lifted?
 
 | Left of the ribbon | Right of the ribbon | Record of the split |
@@ -36,7 +50,15 @@ Finally, tip all seven remaining buttons onto the cloth. The last seven leave th
 
 Move one button across the ribbon from the five to the two. One side gains the button and the other gives it up, producing the three-and-four split. Slide all three back to the right to get the empty part. Lift the ribbon each time and count the joined row. Each row holds **seven**.
 
+Try the one-button move backward. Begin with three on the left and four on the right. Slide one from left to right. The left goes back to two and the right goes back to five. Lift the ribbon and count all seven again.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: whole-mat-parent -->
+
 **Parent bridge.** In “7 = 2 + 5,” the 7 names the whole mat. The 2 and the 5 name its two sides. Reading across the equals sign tells us the two ways of counting give the same total.
+
+<!-- /lesson-part -->
 
 ## Related facts within five
 
