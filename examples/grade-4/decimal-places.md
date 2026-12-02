@@ -6,18 +6,82 @@ Grade 4 · Tenths, hundredths and decimal comparisons
 
 ## A grid and a unit interval
 
-[4.NF.C.5](https://www.thecorestandards.org/Math/Content/4/NF/C/5/), [4.NF.C.6](https://www.thecorestandards.org/Math/Content/4/NF/C/6/), [4.NF.C.7](https://www.thecorestandards.org/Math/Content/4/NF/C/7/)
+<!-- lesson-part: tenths-and-hundredths-standards -->
+
+[4.NF.C.5](https://www.thecorestandards.org/Math/Content/4/NF/C/5/), [4.NF.C.6](https://www.thecorestandards.org/Math/Content/4/NF/C/6/)
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: decimal-comparison-standard -->
+
+[4.NF.C.7](https://www.thecorestandards.org/Math/Content/4/NF/C/7/)
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: count-grid-cells -->
 
 One complete grid represents one whole. It has ten equal rows, each with ten equal cells. Cover three rows: 3/10 = 30/100 = 0.30. Seven more cells cover 7/100 = 0.07. Together **3/10 + 7/100 = 30/100 + 7/100 = 37/100 = 0.37**. The addition counts equal-sized hundredths after the renaming.
 
+[Open the full-size grid and number line](hundred-grid.svg).
+
 ![A ten-by-ten grid shows three dark rows and seven lighter cells in the fourth row. A unit line below marks 7, 37, 68 and 70 hundredths.](hundred-grid.svg)
+
+<!-- /lesson-part -->
 
 ### Read the point
 
-Count the unused cells to check: three remain in the fourth row and six whole rows are empty. That is 63 unfilled, leaving 100 − 63 = 37 filled. The number line uses the same whole from 0 to 1. Ten hundredth-steps reach the first tenth, and 37 such steps reach the marked point between 0.3 and 0.4.
+<!-- lesson-part: locate-thirty-seven-hundredths -->
+
+Count the unused cells to check: three remain in the fourth row and six whole rows are empty. That is 63 unfilled, leaving 100 − 63 = 37 filled. The number line uses the same whole from 0 to 1. Ten hundredth-steps reach the first tenth, and 37 such steps reach the marked point between 0.3 and 0.4. From 0.3, take seven more hundredth-steps. Three more would reach 0.4.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: draw-fifty-four-hundredths -->
+
+Draw a number line from 0 to 1. Split the whole length into ten equal intervals and label the tenths. Locate **54/100**. Which two consecutive tenths surround it? Divide the interval between them into ten equal parts, then mark the point and write its decimal name.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: check-fifty-four-hundredths -->
+
+The 54 hundredths include 50 hundredths and 4 more. The point is between **0.5 and 0.6**, which are 50/100 and 60/100. Take four hundredth-steps to the right of 0.5, or six back from 0.6. Both give the point **0.54**.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: name-the-grid-whole -->
+
+**Parent bridge.** Ask your child to point to one whole grid, one tenth of it and one hundredth. Have them find the same-sized shares of the distance from 0 to 1 on the line.
+
+<!-- /lesson-part -->
 
 ### Compare the places
 
-Seven complete rows would be **0.7 = 0.70**: 7 tenths and 70 hundredths end at the same point. **0.07 < 0.7** because the empty tenths place in 0.07 leaves just seven hundredths. **0.7 > 0.68** because 70 hundredths is two steps farther than 68 hundredths. Reading the digit strings “7” and “68” as whole numbers would reverse that comparison. Different-sized grids would need a common reference whole before comparing the physical amounts.
+<!-- lesson-part: compare-the-sevens -->
+
+Seven complete rows of a ten-by-ten grid count seven tenths, or seventy cells. **0.7 = 0.70**. In 0.70 the seven still counts tenths. The zero at the end records zero extra hundredths.
+
+In **0.07 = 7/100**, the zero after the decimal point holds the empty tenths place. The seven counts only individual hundredths.
+
+On the same line from 0 to 1, start at zero for both amounts. Seven hundredth-steps stop before the first tenth. Seventy hundredth-steps reach the seventh tenth. So **0.07 < 0.7**. These are shares of the same whole. For physical amounts, such as lengths measured against different-sized references, first express them in terms of a common whole.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: compare-seventy-and-sixty-eight -->
+
+On one line from 0 to 1, compare **0.70 and 0.68**. Read them both in hundredths of that whole. Write <, = or > and say how many hundredth-steps separate the two points.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: check-seventy-and-sixty-eight -->
+
+0.70 names 70 hundredths. 0.68 names 68 hundredths. The point at 0.70 is two hundredth-steps farther from zero, so **0.70 > 0.68**.
+
+Reading the digit strings “7” and “68” as whole numbers would reverse the comparison of 0.7 and 0.68. Count hundredths of the same whole to compare the two decimal amounts.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: read-each-decimal-place -->
 
 **Parent bridge.** A trailing zero in 0.70 keeps the seven in tenths. Moving the seven one place to the right in 0.07 changes seven rows to seven individual cells.
+
+<!-- /lesson-part -->
