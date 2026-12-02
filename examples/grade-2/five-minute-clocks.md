@@ -8,7 +8,9 @@ Grade 2 · Five-minute time readings
 
 ![A morning clock sequence from seven o’clock to seven fifty-five. The minute hand advances one numeral per face as the hour hand gradually approaches eight. A separate evening face repeats seven fifty-five.](station-clocks.svg)
 
-Read the morning faces from left to right, one row at a time. For the minutes, count five for each numeral spacing past 12. For the hour, start with the numeral the short hand has most recently reached.
+[Open the station clocks at full size](station-clocks.svg).
+
+Read the morning faces from left to right, one row at a time. For the minutes, count five for each numeral spacing past 12. For the hour, start with the numeral the short hand has most recently reached. When the hand is between two numbers, follow its path from the earlier number.
 
 | Long hand at | Digital reading | Long hand at | Digital reading |
 |---:|---|---:|---|
@@ -23,6 +25,30 @@ Read the other direction from **7:20 a.m.** Four five-minute steps take the long
 
 ## Two trains at five to eight
 
-**[2.MD.C.7](https://www.thecorestandards.org/Math/Content/2/MD/C/7/).** The morning train departs at the last morning face. Write **7:55 a.m.** The evening train departs at the separate evening face. Write **7:55 p.m.** On both faces the long hand points to 11 and the short hand is just before 8. Checking from the digital display, 55 minutes puts the minute hand five minutes short of a full turn and the hour hand five minutes short of the next hour mark.
+<!-- lesson-part: match-the-faces-to-the-schedule -->
+
+**[2.MD.C.7](https://www.thecorestandards.org/Math/Content/2/MD/C/7/).** The morning train departs at the last morning face. Write **7:55 a.m.** The evening train departs at the separate evening face. Write **7:55 p.m.** On both faces the long hand points to 11 and the short hand is just before 8. Checking from the digital display, 55 minutes puts the minute hand five minutes short of a full turn and the hour hand five minutes short of the next hour mark. The morning or evening schedule tells you which departure the clock is showing.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: cover-the-captions -->
 
 **Parent bridge.** Cover the captions on those two faces and the hands give the same time. “Morning train” supplies a.m. and “evening train” supplies p.m. The hands alone give no time of day.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: read-an-evening-departure -->
+
+An evening train is about to leave. At the station, the long hand points to **8** and the short hand is between **8** and **9**. Write the digital departure time with **a.m.** or **p.m.** Which clue helped you choose those letters?
+
+Check by drawing the hands from the time you wrote. Draw a circle and mark the center. Put 12 at the top, 3 at the right, 6 at the bottom and 9 at the left, then fill in the other numbers in order. Draw both hands from the center.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: check-the-departure-both-ways -->
+
+The minute hand is eight five-minute steps past 12, so the minutes are **40**. The short hand has passed 8 and is still on its way to 9. The train leaves in the evening, so write **8:40 p.m.**
+
+To draw 8:40, count eight steps of five minutes from 12 and put the long hand at 8. Forty minutes is two thirds of an hour, so put the short hand two thirds of the way from 8 to 9. Those same hand positions could show **8:40 a.m.** for a morning train.
+
+<!-- /lesson-part -->
