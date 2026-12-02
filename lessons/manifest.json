@@ -870,5 +870,481 @@
         "target": "examples/grade-2/fact-families-and-stories.md#two-steps-at-the-ticket-window"
       }
     ]
+  },
+  {
+    "id": "what-one-tie-holds",
+    "title": "What does each digit count on a tray of bundles?",
+    "chapter": "Chapter 06 · Bundles, empty places and fair trades · Grade 1 lesson · Reading range 1–2",
+    "home": "chapter",
+    "goal": "G10",
+    "sources": {
+      "chapter": "teaching/06-bundles-and-trades.md#what-can-you-pick-up-by-one-tie",
+      "tie": "examples/grade-1/bundles-and-counting.md#one-tie-around-ten-sticks",
+      "digits": "examples/grade-1/bundles-and-counting.md#reading-both-digits-of-42",
+      "teens": "examples/grade-1/bundles-and-counting.md#keeping-one-ten-in-every-teen",
+      "exact": "examples/grade-1/bundles-and-counting.md#exact-tens-and-an-empty-ones-place",
+      "compare": "examples/grade-1/bundles-and-counting.md#comparing-two-trays"
+    },
+    "blocks": [
+      {
+        "id": "one-bundle",
+        "source": "tie",
+        "title": "Pick up ten sticks with one tie"
+      },
+      {
+        "id": "both-digits",
+        "source": "digits",
+        "title": "Read a tray of forty-two"
+      },
+      {
+        "id": "empty-ones",
+        "source": "exact",
+        "title": "Take away the loose sticks",
+        "part": "only-bundles"
+      },
+      {
+        "id": "one-ten",
+        "source": "teens",
+        "title": "Keep one bundle tied",
+        "part": "one-ten-in-teens"
+      },
+      {
+        "id": "practice",
+        "source": "compare",
+        "title": "Compare two pairs of trays",
+        "part": "tray-prompt",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Check the deciding unit in each pair",
+          "part": "tray-check"
+        }
+      },
+      {
+        "id": "parent",
+        "source": "exact",
+        "part": "zero-parent",
+        "summary": "For parents · Read an empty ones place"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Count objects and name the whole collection",
+        "target": "examples/kindergarten/counting.md#seven-buttons-then-one-more"
+      },
+      {
+        "label": "Build a group of ten in a frame",
+        "target": "examples/kindergarten/tens-and-teens.md#how-many-beyond-a-full-frame"
+      },
+      {
+        "label": "Follow the sticks from 97 through 120",
+        "target": "examples/grade-1/bundles-and-counting.md#counting-from-97-to-120"
+      }
+    ]
+  },
+  {
+    "id": "tie-a-new-ten",
+    "title": "Where did the new ten in 26 + 17 come from?",
+    "chapter": "Chapter 06 · Bundles, empty places and fair trades · Grade 1 lesson",
+    "home": "chapter",
+    "goal": "G11",
+    "sources": {
+      "chapter": "teaching/06-bundles-and-trades.md#trade-and-return",
+      "trays": "examples/grade-1/bundle-arithmetic.md#three-ways-to-add-to-a-tray",
+      "mental": "examples/grade-1/bundle-arithmetic.md#ten-more-and-ten-less-in-your-head",
+      "whole": "examples/grade-1/bundle-arithmetic.md#taking-away-whole-bundles"
+    },
+    "blocks": [
+      {
+        "id": "tie-ten",
+        "source": "trays",
+        "title": "Find ten ones to tie",
+        "part": "new-bundle"
+      },
+      {
+        "id": "remove-bundles",
+        "source": "whole",
+        "title": "What if a bundle leaves the tray?",
+        "part": "taking-ten-away"
+      },
+      {
+        "id": "practice",
+        "source": "mental",
+        "title": "Change a tray of 56 in two ways",
+        "part": "whole-ten-prompt",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Check both changes and their inverses",
+          "part": "whole-ten-check"
+        }
+      },
+      {
+        "id": "parent",
+        "source": "trays",
+        "part": "written-ten",
+        "summary": "For parents · What does the small 1 count?"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Read both digits on a tray",
+        "target": "examples/grade-1/bundles-and-counting.md#reading-both-digits-of-42"
+      },
+      {
+        "label": "Move ones between two groups to make ten",
+        "target": "examples/grade-1/making-ten-and-equality.md#from-eight-and-six-to-ten-and-four"
+      },
+      {
+        "label": "Compare three ways to add sticks",
+        "target": "examples/grade-1/bundle-arithmetic.md#three-ways-to-add-to-a-tray"
+      }
+    ]
+  },
+  {
+    "id": "read-the-empty-place",
+    "title": "Why does 406 need a zero?",
+    "chapter": "Chapter 06 · Bundles, empty places and fair trades · Grade 2 lesson · Reading range 2–4",
+    "home": "chapter",
+    "goal": "G18",
+    "sources": {
+      "chapter": "teaching/06-bundles-and-trades.md#trade-and-return",
+      "flat": "examples/grade-2/hundreds.md#ten-rods-fit-on-one-flat",
+      "tray": "examples/grade-2/hundreds.md#four-flats-and-six-loose-ones",
+      "labels": "examples/grade-2/hundreds.md#reading-and-rebuilding-a-number",
+      "compare": "examples/grade-2/hundreds.md#which-tray-holds-more",
+      "exact": "examples/grade-2/hundreds.md#exact-hundreds"
+    },
+    "blocks": [
+      {
+        "id": "one-flat",
+        "source": "flat",
+        "title": "Cover a flat with ten rods"
+      },
+      {
+        "id": "read-406",
+        "source": "tray",
+        "title": "Read the empty middle place",
+        "part": "tray-of-406"
+      },
+      {
+        "id": "label-the-trays",
+        "source": "labels",
+        "title": "Build the two labels",
+        "part": "two-labels"
+      },
+      {
+        "id": "compare-trays",
+        "source": "compare",
+        "title": "Match the hundreds first",
+        "part": "compare-the-sixes"
+      },
+      {
+        "id": "practice",
+        "source": "exact",
+        "title": "Build a tray with only flats",
+        "part": "hundred-prompt",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Check both empty places",
+          "part": "hundred-check"
+        }
+      },
+      {
+        "id": "parent",
+        "source": "tray",
+        "part": "empty-parent",
+        "summary": "For parents · Connect the written 0 to the tray"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Count objects to name a whole collection",
+        "target": "examples/kindergarten/counting.md#seven-buttons-then-one-more"
+      },
+      {
+        "label": "Open a tied bundle to see the ten ones",
+        "target": "examples/grade-1/bundles-and-counting.md#one-tie-around-ten-sticks"
+      },
+      {
+        "label": "Count across a hundred with rods and flats",
+        "target": "examples/grade-2/hundreds.md#counting-across-a-hundred"
+      }
+    ]
+  },
+  {
+    "id": "compose-the-deliveries",
+    "title": "How can combining deliveries make both a ten and a hundred?",
+    "chapter": "Chapter 06 · Bundles, empty places and fair trades · Grade 2 lesson",
+    "home": "chapter",
+    "goal": "G19",
+    "sources": {
+      "chapter": "teaching/06-bundles-and-trades.md#open-a-pack-before-taking-any-away",
+      "sheets": "examples/grade-2/place-value-trades.md#composing-a-ten-and-a-hundred",
+      "tickets": "examples/grade-2/place-value-trades.md#four-bundles-of-tickets"
+    },
+    "blocks": [
+      {
+        "id": "combine-loads",
+        "source": "sheets",
+        "title": "Put the two loads on one tray",
+        "part": "incoming-sheets"
+      },
+      {
+        "id": "pack-sheets",
+        "source": "sheets",
+        "title": "Make a ten, then a hundred",
+        "part": "pack-in-order"
+      },
+      {
+        "id": "reverse-exchanges",
+        "source": "sheets",
+        "title": "Open the new packs in reverse order",
+        "part": "open-again"
+      },
+      {
+        "id": "practice",
+        "source": "tickets",
+        "title": "Count four ticket packets two ways",
+        "part": "ticket-prompt",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Check both groupings",
+          "part": "ticket-check"
+        }
+      },
+      {
+        "id": "parent",
+        "source": "sheets",
+        "part": "partial-units",
+        "summary": "For parents · Which unit does the partial sum count?"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Build a hundred from ten rods",
+        "target": "examples/grade-2/hundreds.md#ten-rods-fit-on-one-flat"
+      },
+      {
+        "label": "Combine bundles and loose ones",
+        "target": "examples/grade-1/bundle-arithmetic.md#three-ways-to-add-to-a-tray"
+      },
+      {
+        "label": "Regroup parts to make a ten",
+        "target": "examples/grade-1/making-ten-and-equality.md#from-eight-and-six-to-ten-and-four"
+      },
+      {
+        "label": "See the two deliveries on a tray",
+        "target": "examples/grade-2/place-value-trades.md#composing-a-ten-and-a-hundred"
+      }
+    ]
+  },
+  {
+    "id": "find-the-rounding-neighbors",
+    "title": "Which multiple is nearest, and what happens at halfway?",
+    "chapter": "Chapter 11 · Rounding and keeping track of every exchange · Grade 3 lesson",
+    "home": "chapter",
+    "goal": "G30",
+    "sources": {
+      "chapter": "teaching/11-rounding-and-columns.md#find-the-neighbors-first",
+      "midpoint": "examples/grade-3/rounding-and-exchanges.md#both-sides-of-a-midpoint",
+      "carton": "examples/grade-3/rounding-and-exchanges.md#taking-envelopes-from-a-full-carton"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "source": "midpoint",
+        "part": "rounding-opening"
+      },
+      {
+        "id": "compare-distances",
+        "source": "midpoint",
+        "part": "tens-distances",
+        "title": "Which walk is shorter?"
+      },
+      {
+        "id": "practice",
+        "source": "midpoint",
+        "part": "hundreds-line-prompt",
+        "title": "Round to the nearest hundred",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show both distances and the rounded numbers",
+          "part": "hundreds-line-check"
+        }
+      },
+      {
+        "id": "parent",
+        "source": "midpoint",
+        "part": "rounding-parent",
+        "summary": "For parents · Start at the midpoint"
+      },
+      {
+        "id": "standard",
+        "source": "carton",
+        "part": "rounding-standard"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Count on from a number you know",
+        "target": "examples/kindergarten/counting.md#start-at-37"
+      },
+      {
+        "label": "Build the tens at each end of a rounding interval",
+        "target": "examples/grade-1/bundles-and-counting.md#exact-tens-and-an-empty-ones-place"
+      },
+      {
+        "label": "Count intervals between ruler marks",
+        "target": "teaching/05-measuring-length.md#a-ruler-remembers-all-the-tile-ends"
+      },
+      {
+        "label": "See how rounding changes a delivery total",
+        "target": "examples/grade-3/rounding-and-exchanges.md#two-ways-to-count-a-delivery"
+      }
+    ]
+  },
+  {
+    "id": "estimate-or-preserve-the-sum",
+    "title": "Which changes give an estimate and which keep the exact sum?",
+    "chapter": "Chapter 11 · Rounding and keeping track of every exchange · Grade 3 lesson",
+    "home": "chapter",
+    "goal": "G30",
+    "sources": {
+      "chapter": "teaching/11-rounding-and-columns.md#find-the-neighbors-first",
+      "delivery": "examples/grade-3/rounding-and-exchanges.md#two-ways-to-count-a-delivery",
+      "carton": "examples/grade-3/rounding-and-exchanges.md#taking-envelopes-from-a-full-carton"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "source": "delivery",
+        "part": "delivery-question"
+      },
+      {
+        "id": "compare-piles",
+        "source": "delivery",
+        "part": "move-thirty-two",
+        "title": "Move envelopes between piles"
+      },
+      {
+        "id": "check-by-place",
+        "source": "delivery",
+        "part": "delivery-partial-sums",
+        "title": "Check by adding matching places"
+      },
+      {
+        "id": "compare-estimate",
+        "source": "delivery",
+        "part": "round-the-deliveries",
+        "title": "What changes when you round?"
+      },
+      {
+        "id": "practice",
+        "source": "carton",
+        "part": "carton-prompt",
+        "title": "How many envelopes stay in the carton?",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show the estimate, exact count and check",
+          "part": "carton-check"
+        }
+      },
+      {
+        "id": "parent",
+        "source": "carton",
+        "part": "estimate-parent",
+        "summary": "For parents · Name the estimate first"
+      },
+      {
+        "id": "standard",
+        "source": "carton",
+        "part": "calculation-standard"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Combine hundreds, tens and ones in two deliveries",
+        "target": "examples/grade-2/place-value-trades.md#composing-a-ten-and-a-hundred"
+      },
+      {
+        "label": "Try a smaller transfer between two addends",
+        "target": "examples/grade-1/making-ten-and-equality.md#from-eight-and-six-to-ten-and-four"
+      },
+      {
+        "label": "Find the nearest ten by comparing distances",
+        "target": "examples/grade-3/rounding-and-exchanges.md#both-sides-of-a-midpoint"
+      }
+    ]
+  },
+  {
+    "id": "move-a-digit-or-a-unit",
+    "title": "How does moving a digit change its contribution?",
+    "chapter": "Chapter 11 · Rounding and keeping track of every exchange · Grade 4 lesson",
+    "home": "chapter",
+    "goal": "G41",
+    "sources": {
+      "chapter": "teaching/11-rounding-and-columns.md#a-digit-takes-its-value-from-its-place",
+      "places": "examples/grade-4/place-and-exchanges.md#g41--reading-the-places",
+      "nearest": "examples/grade-4/place-and-exchanges.md#nearest-multiple"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "source": "places",
+        "part": "compare-the-sevens",
+        "title": "What is each 7 worth in 770?"
+      },
+      {
+        "id": "move-the-nine",
+        "source": "places",
+        "part": "shift-the-nine",
+        "title": "Move the 9 one place left"
+      },
+      {
+        "id": "exchange-equal-units",
+        "source": "places",
+        "part": "open-one-ten",
+        "title": "What if you open a bundle?"
+      },
+      {
+        "id": "practice",
+        "source": "nearest",
+        "part": "rebuild-and-round-prompt",
+        "title": "Rebuild two numerals",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show both numerals and the rounding check",
+          "part": "rebuild-and-round-check"
+        }
+      },
+      {
+        "id": "parent",
+        "source": "places",
+        "part": "scale-parent",
+        "summary": "For parents · Compare in the same unit"
+      },
+      {
+        "id": "standards",
+        "source": "places",
+        "part": "scale-standards"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Check a collection by counting its objects",
+        "target": "examples/kindergarten/counting.md#seven-buttons-then-one-more"
+      },
+      {
+        "label": "Open a ten and put it back together",
+        "target": "teaching/06-bundles-and-trades.md#trade-and-return"
+      },
+      {
+        "label": "Compare both distances when rounding",
+        "target": "examples/grade-3/rounding-and-exchanges.md#both-sides-of-a-midpoint"
+      },
+      {
+        "label": "Follow each exchange in written addition and subtraction",
+        "target": "teaching/11-rounding-and-columns.md#follow-the-unit-through-the-zeros"
+      }
+    ]
   }
 ]

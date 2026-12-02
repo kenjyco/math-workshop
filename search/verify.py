@@ -12,10 +12,10 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 PINNED = {
-    'foundation': (114, 'c584d5ad6819eac40452981dff26c14262d04621850a302ea125f8fe9f36e83f'),
+    'foundation': (114, '9b7292f581ae49f25e9c7975f272fb2e89266540044e55624e91842db0ec33e7'),
     'teaching': (23, 'a6b8239511e60eb036a915aeb90de39273b87355f03a63e4a3ab21e2c8b0cbab'),
 }
-REVIEWED_SITE = 'f52468ea900ba4a80f06a727cccb888d815aa361540643af2d83b9a11f32e4cf'
+REVIEWED_SITE = '28171f66c2d2fda9fb2c14a1a9e3d87b7a62797e3d652431448fb8f3b119fde2'
 BUTTON_LESSON = 'lessons/sharing-or-packing.html'
 CART_LESSON = 'lessons/trades-across-empty-tens.html'
 AREA_LESSON = 'lessons/area-model-to-written-rows.html'
@@ -38,6 +38,13 @@ LESSON_HOMES = {
     'lessons/balance-the-equation.html': 'teaching/03-parts-and-equality.html#read-both-sides',
     'lessons/find-the-hidden-quantity.html': 'teaching/04-additive-stories.html#cover-the-quantity-the-story-asks-for',
     'lessons/past-the-ticket-subtotal.html': 'teaching/04-additive-stories.html#carry-a-fact-into-a-larger-story',
+    'lessons/what-one-tie-holds.html': 'teaching/06-bundles-and-trades.html#what-can-you-pick-up-by-one-tie',
+    'lessons/tie-a-new-ten.html': 'teaching/06-bundles-and-trades.html#trade-and-return',
+    'lessons/read-the-empty-place.html': 'teaching/06-bundles-and-trades.html#trade-and-return',
+    'lessons/compose-the-deliveries.html': 'teaching/06-bundles-and-trades.html#open-a-pack-before-taking-any-away',
+    'lessons/find-the-rounding-neighbors.html': 'teaching/11-rounding-and-columns.html#find-the-neighbors-first',
+    'lessons/estimate-or-preserve-the-sum.html': 'teaching/11-rounding-and-columns.html#find-the-neighbors-first',
+    'lessons/move-a-digit-or-a-unit.html': 'teaching/11-rounding-and-columns.html#a-digit-takes-its-value-from-its-place',
 }
 ASSETS = {'index.html', 'index.json', 'search.js', 'style.css', 'browse.html', 'browse.js'}
 
@@ -301,6 +308,13 @@ def check_site(site):
         'lessons/balance-the-equation.html': {'two-values', 'missing-part', 'parent'},
         'lessons/find-the-hidden-quantity.html': {'tin-actions', 'tray-parts', 'paired-rows', 'parent'},
         'lessons/past-the-ticket-subtotal.html': {'window-totals', 'subtotal-and-difference', 'parent'},
+        'lessons/what-one-tie-holds.html': {'one-bundle', 'both-digits', 'empty-ones', 'one-ten', 'parent'},
+        'lessons/tie-a-new-ten.html': {'tie-ten', 'remove-bundles', 'parent'},
+        'lessons/read-the-empty-place.html': {'one-flat', 'read-406', 'label-the-trays', 'compare-trays', 'parent'},
+        'lessons/compose-the-deliveries.html': {'combine-loads', 'pack-sheets', 'reverse-exchanges', 'parent'},
+        'lessons/find-the-rounding-neighbors.html': {'opening', 'compare-distances', 'parent', 'standard'},
+        'lessons/estimate-or-preserve-the-sum.html': {'opening', 'compare-piles', 'check-by-place', 'compare-estimate', 'parent', 'standard'},
+        'lessons/move-a-digit-or-a-unit.html': {'opening', 'move-the-nine', 'exchange-equal-units', 'parent', 'standards'},
     }
     require(lesson_targets.keys() == LESSON_HOMES.keys(), 'Incomplete lesson expectations')
     for name, targets in lesson_targets.items():
@@ -372,11 +386,11 @@ def check_site(site):
                 require(path in pages and fragment in pages[path].ids - pages[path].concealed_ids, f'{name}: missing or hidden fragment {ref}')
             internal += 1
     counts = sum((pages[n].tags for n in readers), Counter())
-    require(counts['table'] == 87 and counts['pre'] == 38 and counts['img'] == 44,
+    require(counts['table'] == 91 and counts['pre'] == 38 and counts['img'] == 44,
             'Lost table, preformatted block or image')
     require(len(routes) == 139 and sum(len(d['claims']) for d in catalog['destinations']) == 234,
             'Incomplete search index')
-    require((internal, external) == (973, 209), f'Course link inventory changed: {internal}, {external}')
+    require((internal, external) == (1050, 230), f'Course link inventory changed: {internal}, {external}')
     manifest = ''.join(f'{fingerprint(site / name)}  {name}\n' for name in sorted(files))
     require(sha256(manifest.encode('utf-8')).hexdigest() == REVIEWED_SITE, 'Site differs from reviewed course build')
     return dict(readers=len(readers), headings=sum(len(pages[n].headings) for n in readers),
