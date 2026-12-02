@@ -4,7 +4,53 @@ Grade 2 · Tools, units and length estimates
 
 ## Choosing a tool and testing an estimate
 
+<!-- lesson-part: benchmarks-and-units -->
+
 **[2.MD.A.1](https://www.thecorestandards.org/Math/Content/2/MD/A/1/) · [2.MD.A.3](https://www.thecorestandards.org/Math/Content/2/MD/A/3/).** How close are the estimates to the measured lengths? A **benchmark** is a familiar length used for comparison. A **standard unit** has a fixed size, so different people can reproduce the measurement. These are worked sample measurements.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: ruler-at-the-page-edge -->
+
+Compare the short edge of a page with a 1-inch tile. It looks about eight tile widths long, so the estimate is **8 inches**. A ruler can measure this short, straight edge in one placement. Put its zero at one corner. The other corner meets the **9-inch** mark. The edge measures **1 inch longer** than the estimate.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: yardstick-along-the-shelf -->
+
+The shelf looks about as long as five 1-foot rulers. Estimate **5 feet**. Lay a yardstick along the straight edge with zero at the start and mark the far end at 3 feet. Move zero to that mark. The shelf ends at the 1-foot mark on the second placement. In all, 3 feet plus 1 foot makes **4 feet**. That is **1 foot shorter** than the estimate.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: meter-stick-across-the-room -->
+
+The room looks about as long as six 1-meter strides, so estimate **6 meters**. Start the meter stick at one wall and move its zero to the last endpoint each time. Five meter-stick lengths reach the other wall, so the measured length is **5 meters**, **1 meter shorter** than the estimate.
+
+Each new placement begins exactly where the last one ends. A gap skips part of the length. An overlap counts part of it twice.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: estimate-the-curved-trim -->
+
+The trim on a bag curves from one seam to another. It looks about as long as three 10-centimeter strips. Estimate the length of the trim in centimeters. Which measuring tool would follow the curve? Where would you put its zero?
+
+The measured length along the curve is **28 centimeters**. Is the trim longer or shorter than you estimated, and by how many centimeters? Use addition to check your answer.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: measure-the-curved-trim -->
+
+Three lengths of 10 centimeters give an estimate of **30 centimeters**. Put the zero of a flexible measuring tape at the first seam and lay the tape along the curve to the other seam. The tape reads **28 centimeters** there. A straight ruler would leave the curved path.
+
+30 cm − 28 cm = **2 cm**, so the measured length is **2 centimeters shorter** than the estimate. Add the difference back to the measured length to recover the estimate, 28 cm + 2 cm = 30 cm.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: compare-estimate-and-reading -->
+
+**Parent bridge.** Ask your child to trace the path being measured and explain why the tool fits it. Then ask how the estimate was made. The benchmark gives a first guess. Using a tool from end to end gives a reading in the same unit, so the two can be compared.
+
+<!-- /lesson-part -->
 
 | Span and benchmark | Estimate | Tool and endpoint reading | Comparison |
 |---|---|---|---|
