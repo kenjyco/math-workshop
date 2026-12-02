@@ -2379,5 +2379,421 @@
         "target": "teaching/08-observations-to-graphs.md#give-one-visit-one-mark"
       }
     ]
+  },
+  {
+    "id": "choose-the-attribute",
+    "title": "Can the longer book also be the lighter one?",
+    "chapter": "Chapter 05 · Measuring the space between two ends · Kindergarten lesson",
+    "home": "chapter",
+    "goal": "G04",
+    "sources": {
+      "chapter": "teaching/05-measuring-length.md#line-up-the-starting-ends",
+      "books": "examples/kindergarten/length-and-weight.md#two-comparisons-with-the-same-book",
+      "strips": "examples/kindergarten/length-and-weight.md#when-the-ends-meet"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "source": "books",
+        "part": "two-attributes"
+      },
+      {
+        "id": "align-spines",
+        "title": "Compare the spines from the same start",
+        "source": "books",
+        "part": "align-the-spines"
+      },
+      {
+        "id": "swap-pans",
+        "title": "Weigh the books and switch the pans",
+        "source": "books",
+        "part": "swap-the-books"
+      },
+      {
+        "id": "equal-weight",
+        "title": "What does a level balance show?",
+        "source": "strips",
+        "part": "equal-weight"
+      },
+      {
+        "id": "practice",
+        "title": "Compare a felt strip and a card strip",
+        "source": "strips",
+        "part": "compare-the-strips",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Check the length and weight comparisons",
+          "part": "check-the-strips"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · What does bigger mean?",
+        "source": "books",
+        "part": "what-bigger-means"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Compare two collections by matching",
+        "target": "examples/kindergarten/comparing-and-sorting.md#match-across-two-groups"
+      },
+      {
+        "label": "Next, compare lengths by marking their ends on one strip",
+        "target": "examples/grade-1/length-strips.md#carrying-lengths-to-one-strip"
+      }
+    ]
+  },
+  {
+    "id": "choose-a-length-tool",
+    "title": "Which tool will measure this length and how can I test my estimate?",
+    "chapter": "Chapter 05 · Measuring the space between two ends · Grade 2 lesson",
+    "home": "chapter",
+    "goal": "G22",
+    "sources": {
+      "chapter": "teaching/05-measuring-length.md#a-ruler-remembers-all-the-tile-ends",
+      "tools": "examples/grade-2/measuring-length.md#choosing-a-tool-and-testing-an-estimate"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "source": "tools",
+        "part": "benchmarks-and-units"
+      },
+      {
+        "id": "page-edge",
+        "title": "Measure a page edge with a ruler",
+        "source": "tools",
+        "part": "ruler-at-the-page-edge"
+      },
+      {
+        "id": "shelf-edge",
+        "title": "Move a yardstick along a shelf",
+        "source": "tools",
+        "part": "yardstick-along-the-shelf"
+      },
+      {
+        "id": "room-length",
+        "title": "Measure across a room with a meter stick",
+        "source": "tools",
+        "part": "meter-stick-across-the-room"
+      },
+      {
+        "id": "practice",
+        "title": "Estimate the length of curved trim",
+        "source": "tools",
+        "part": "estimate-the-curved-trim",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show the tool, estimate and check",
+          "part": "measure-the-curved-trim"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Why does the tool fit the path?",
+        "source": "tools",
+        "part": "compare-estimate-and-reading"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Count equal groups in rows",
+        "target": "examples/grade-2/pairs-and-arrays.md#rows-that-turn-into-columns"
+      },
+      {
+        "label": "See how five touching tiles cover a strip",
+        "target": "examples/grade-1/length-strips.md#when-five-tiles-measure-the-strip"
+      },
+      {
+        "label": "Next, measure the same strip in two units",
+        "target": "examples/grade-2/measuring-length.md#two-scales-on-the-same-strip"
+      }
+    ]
+  },
+  {
+    "id": "move-from-the-seam",
+    "title": "What length did I travel after crossing the seam?",
+    "chapter": "Chapter 05 · Measuring the space between two ends · Grade 2 lesson",
+    "home": "chapter",
+    "goal": "G23",
+    "sources": {
+      "chapter": "teaching/05-measuring-length.md#the-seam-is-a-place-to-start-again",
+      "binding": "examples/grade-2/length-jumps.md#two-pieces-of-binding",
+      "line": "examples/grade-2/length-jumps.md#from-the-seam-to-the-end-and-back"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "title": "Join the pieces at the seam",
+        "source": "binding"
+      },
+      {
+        "id": "follow-the-arrows",
+        "title": "Where are you, and how far did you move?",
+        "source": "line",
+        "part": "follow-both-arrows"
+      },
+      {
+        "id": "practice",
+        "title": "Find a hidden seam",
+        "source": "line",
+        "part": "find-the-hidden-seam",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show where you land and how to check",
+          "part": "check-the-hidden-seam"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Compare the distances from zero",
+        "source": "line",
+        "part": "compare-the-distances"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Put numbers in order",
+        "target": "teaching/01-counting-a-collection.md#give-each-spoon-a-partner"
+      },
+      {
+        "label": "Find the length between two ruler marks",
+        "target": "teaching/05-measuring-length.md#a-ruler-remembers-all-the-tile-ends"
+      },
+      {
+        "label": "Read intervals across a clock hour",
+        "target": "teaching/07-clock-readings.md#cross-the-hour-in-two-pieces"
+      }
+    ]
+  },
+  {
+    "id": "hour-hand-halfway",
+    "title": "Which hour do we say when the short hand is between numbers?",
+    "chapter": "Chapter 07 · Clock readings and elapsed minutes · Grade 1 lesson",
+    "home": "chapter",
+    "goal": "G13",
+    "sources": {
+      "chapter": "teaching/07-clock-readings.md#which-hour-has-the-short-hand-passed",
+      "faces": "examples/grade-1/clock-faces.md#reading-the-two-hands",
+      "drawing": "examples/grade-1/clock-faces.md#drawing-from-a-digital-time"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "source": "faces",
+        "part": "follow-the-two-hands",
+        "title": "Follow both hands from 3:00 to 3:30"
+      },
+      {
+        "id": "practice",
+        "source": "drawing",
+        "part": "draw-half-past-eight",
+        "title": "Draw a clock for 8:30",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Check both hands and read the time",
+          "part": "read-the-half-past-drawing"
+        }
+      },
+      {
+        "id": "parent",
+        "source": "faces",
+        "part": "move-both-hands-together",
+        "summary": "For parents · Move both hands together"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Draw the three worked times from their displays",
+        "target": "examples/grade-1/clock-faces.md#drawing-from-a-digital-time"
+      },
+      {
+        "label": "Follow the hands in five-minute steps",
+        "target": "teaching/07-clock-readings.md#what-the-station-clock-leaves-out"
+      }
+    ]
+  },
+  {
+    "id": "five-minute-readings",
+    "title": "Can a dial tell which 7:55 train to catch?",
+    "chapter": "Chapter 07 · Clock readings and elapsed minutes · Grade 2 lesson",
+    "home": "chapter",
+    "goal": "G24",
+    "sources": {
+      "chapter": "teaching/07-clock-readings.md#what-the-station-clock-leaves-out",
+      "faces": "examples/grade-2/five-minute-clocks.md#twelve-five-minute-readings",
+      "trains": "examples/grade-2/five-minute-clocks.md#two-trains-at-five-to-eight"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "source": "faces",
+        "title": "Count five minutes between clock numbers"
+      },
+      {
+        "id": "same-face",
+        "source": "trains",
+        "part": "match-the-faces-to-the-schedule",
+        "title": "Use the schedule to choose a.m. or p.m."
+      },
+      {
+        "id": "practice",
+        "source": "trains",
+        "part": "read-an-evening-departure",
+        "title": "Read a different evening departure",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Check the digital time and both hands",
+          "part": "check-the-departure-both-ways"
+        }
+      },
+      {
+        "id": "parent",
+        "source": "trains",
+        "part": "cover-the-captions",
+        "summary": "For parents · Cover the captions"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Revisit the two hands at half past",
+        "target": "teaching/07-clock-readings.md#which-hour-has-the-short-hand-passed"
+      },
+      {
+        "label": "Read the smaller minute marks",
+        "target": "teaching/07-clock-readings.md#cross-the-hour-in-two-pieces"
+      }
+    ]
+  },
+  {
+    "id": "minutes-across-the-hour",
+    "title": "How many minutes pass between 3:48 and 4:07?",
+    "chapter": "Chapter 07 · Clock readings and elapsed minutes · Grade 3 lesson · Reading range 3–4",
+    "home": "chapter",
+    "goal": "G37",
+    "sources": {
+      "chapter": "teaching/07-clock-readings.md#cross-the-hour-in-two-pieces",
+      "faces": "examples/grade-3/minutes-across-four.md#reading-both-hands",
+      "elapsed": "examples/grade-3/minutes-across-four.md#crossing-four-oclock"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "source": "faces",
+        "title": "Read the marks between clock numbers"
+      },
+      {
+        "id": "split-at-four",
+        "source": "elapsed",
+        "part": "split-at-four",
+        "title": "Count the minutes on each side of four"
+      },
+      {
+        "id": "reverse",
+        "source": "elapsed",
+        "part": "reverse-the-nineteen-minutes",
+        "title": "Go backward to check the start"
+      },
+      {
+        "id": "practice",
+        "source": "elapsed",
+        "part": "find-the-new-start",
+        "title": "Find when another rehearsal started",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show the two jumps and check forward",
+          "part": "check-the-start-by-going-forward"
+        }
+      },
+      {
+        "id": "parent",
+        "source": "elapsed",
+        "part": "follow-the-minute-reset",
+        "summary": "For parents · Follow the minute display across the hour"
+      },
+      {
+        "id": "standard",
+        "source": "elapsed",
+        "part": "elapsed-time-standard"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Review five-minute groups on a clock",
+        "target": "teaching/07-clock-readings.md#what-the-station-clock-leaves-out"
+      },
+      {
+        "label": "Read the missing-end example and the other split",
+        "target": "examples/grade-3/minutes-across-four.md#crossing-four-oclock"
+      },
+      {
+        "label": "Count equal spaces along a ruler",
+        "target": "teaching/05-measuring-length.md#a-ruler-remembers-all-the-tile-ends"
+      },
+      {
+        "label": "Convert hours into minutes",
+        "target": "teaching/16-measurement-units.md#build-a-row-from-one-larger-unit"
+      }
+    ]
+  },
+  {
+    "id": "buy-back-the-dollar",
+    "title": "How can different coins buy the same thing and still give the right change?",
+    "chapter": "Chapter 15 · Cents, tenths and hundredths · Grade 2 lesson",
+    "home": "chapter",
+    "goal": "G25",
+    "sources": {
+      "chapter": "teaching/15-cents-and-hundredths.md#what-can-you-buy-back-with-the-change",
+      "stamp": "examples/grade-2/money-exchanges.md#two-ways-to-pay-for-a-stamp",
+      "purchase": "examples/grade-2/money-exchanges.md#a-purchase-with-a-dollar-bill"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "title": "Pay the same 40¢ two ways",
+        "source": "stamp",
+        "part": "compare-stamp-payments"
+      },
+      {
+        "id": "count-up",
+        "title": "Count up from the price to a dollar",
+        "source": "purchase",
+        "part": "count-up-to-one-dollar"
+      },
+      {
+        "id": "restore-the-dollar",
+        "title": "Put the price and change together",
+        "source": "purchase",
+        "part": "restore-the-dollar"
+      },
+      {
+        "id": "practice",
+        "title": "Use the change to find the price",
+        "source": "purchase",
+        "part": "recover-the-missing-price",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show the two prices and how to check",
+          "part": "check-the-missing-price"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Read the value of each coin",
+        "source": "stamp",
+        "part": "count-the-value-after-a-trade"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Put the parts back to check a total",
+        "target": "teaching/03-parts-and-equality.md#put-the-buttons-back"
+      },
+      {
+        "label": "Read the original purchase with a dollar",
+        "target": "examples/grade-2/money-exchanges.md#a-purchase-with-a-dollar-bill"
+      }
+    ]
   }
 ]

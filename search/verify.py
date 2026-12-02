@@ -12,10 +12,10 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 PINNED = {
-    'foundation': (114, '1f86d754c29b9566a74789f132592abc9adc6d9590e8210da0065788fa4d266f'),
+    'foundation': (114, '4687d750a69cdf5abe474dd1c6acc235d48c87f005ab3aa2d54ec0b7032cfec1'),
     'teaching': (23, 'a6b8239511e60eb036a915aeb90de39273b87355f03a63e4a3ab21e2c8b0cbab'),
 }
-REVIEWED_SITE = '52ab9a92dabfdff036811d768753a25b21eb782695fb01cd9fcf07f04adb45cb'
+REVIEWED_SITE = '068309c300b1a020e843297b9376de6f5f40a1bcba47c0ba9ece967a72001376'
 BUTTON_LESSON = 'lessons/sharing-or-packing.html'
 CART_LESSON = 'lessons/trades-across-empty-tens.html'
 AREA_LESSON = 'lessons/area-model-to-written-rows.html'
@@ -61,6 +61,13 @@ LESSON_HOMES = {
     'lessons/one-mark-per-visit.html': 'teaching/08-observations-to-graphs.html#give-one-visit-one-mark',
     'lessons/two-displays-of-seven-strips.html': 'teaching/08-observations-to-graphs.html#ask-two-questions-of-the-same-strips',
     'lessons/read-the-graph-key.html': 'teaching/08-observations-to-graphs.html#check-the-key-before-counting',
+    'lessons/choose-the-attribute.html': 'teaching/05-measuring-length.html#line-up-the-starting-ends',
+    'lessons/choose-a-length-tool.html': 'teaching/05-measuring-length.html#a-ruler-remembers-all-the-tile-ends',
+    'lessons/move-from-the-seam.html': 'teaching/05-measuring-length.html#the-seam-is-a-place-to-start-again',
+    'lessons/hour-hand-halfway.html': 'teaching/07-clock-readings.html#which-hour-has-the-short-hand-passed',
+    'lessons/five-minute-readings.html': 'teaching/07-clock-readings.html#what-the-station-clock-leaves-out',
+    'lessons/minutes-across-the-hour.html': 'teaching/07-clock-readings.html#cross-the-hour-in-two-pieces',
+    'lessons/buy-back-the-dollar.html': 'teaching/15-cents-and-hundredths.html#what-can-you-buy-back-with-the-change',
 }
 ASSETS = {'index.html', 'index.json', 'search.js', 'style.css', 'browse.html', 'browse.js'}
 
@@ -257,7 +264,7 @@ def check_standards(catalog, pages):
                 targets.remove(('a', href))
             original_readers[name] = [sorted(page.ids), sorted(page.headings), targets]
     graph = sha256(json.dumps(original_readers, sort_keys=True).encode()).hexdigest()
-    require(graph == '2b0e0433ceaeab11b3f293e86ec43ba695277ceed4ce56a467624c8527d682fd',
+    require(graph == '429023fbd91c8ddeaf3a5a975845f8a8c80199bfa9ce6e74928b3fe5ee259d3c',
             'Historical reader IDs, headings or links changed')
     for code, row in rows.items():
         require(Counter(physical[code]) == Counter(row['citations']), f'{code}: cited headings changed')
@@ -347,6 +354,13 @@ def check_site(site):
         'lessons/one-mark-per-visit.html': {'opening', 'match-across', 'parent'},
         'lessons/two-displays-of-seven-strips.html': {'opening', 'plot-lengths', 'graph-materials', 'read-the-table', 'parent'},
         'lessons/read-the-graph-key.html': {'opening', 'read-the-scales', 'compare-heights', 'parent', 'standards'},
+        'lessons/choose-the-attribute.html': {'opening', 'align-spines', 'swap-pans', 'equal-weight', 'parent'},
+        'lessons/choose-a-length-tool.html': {'opening', 'page-edge', 'shelf-edge', 'room-length', 'parent'},
+        'lessons/move-from-the-seam.html': {'opening', 'follow-the-arrows', 'parent'},
+        'lessons/hour-hand-halfway.html': {'opening', 'parent'},
+        'lessons/five-minute-readings.html': {'opening', 'same-face', 'parent'},
+        'lessons/minutes-across-the-hour.html': {'opening', 'split-at-four', 'reverse', 'parent', 'standard'},
+        'lessons/buy-back-the-dollar.html': {'opening', 'count-up', 'restore-the-dollar', 'parent'},
     }
     require(lesson_targets.keys() == LESSON_HOMES.keys(), 'Incomplete lesson expectations')
     for name, targets in lesson_targets.items():
@@ -422,7 +436,7 @@ def check_site(site):
             'Lost table, preformatted block or image')
     require(len(routes) == 139 and sum(len(d['claims']) for d in catalog['destinations']) == 234,
             'Incomplete search index')
-    require((internal, external) == (1228, 255), f'Course link inventory changed: {internal}, {external}')
+    require((internal, external) == (1310, 268), f'Course link inventory changed: {internal}, {external}')
     manifest = ''.join(f'{fingerprint(site / name)}  {name}\n' for name in sorted(files))
     require(sha256(manifest.encode('utf-8')).hexdigest() == REVIEWED_SITE, 'Site differs from reviewed course build')
     return dict(readers=len(readers), headings=sum(len(pages[n].headings) for n in readers),
