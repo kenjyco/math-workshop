@@ -101,7 +101,71 @@ Read from the left. The first four digits match and the tens are the first to di
 
 ## Following each exchange
 
-[4.NBT.B.4](https://www.thecorestandards.org/Math/Content/4/NBT/B/4/)
+<!-- lesson-part: follow-each-column-exchange-standard -->
+
+Standards · [4.NBT.B.4](https://www.thecorestandards.org/Math/Content/4/NBT/B/4/)
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: open-the-next-place -->
+
+Take 487 from 50,002. Two ones cannot supply seven ones. The nearest available bundle is a ten-thousand.
+
+```text
+  50002
+-   487
+-------
+  49515
+```
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: track-the-five-places -->
+
+Read all five columns as counts of units, from ten-thousands at the left to ones at the right. The second row opens a ten-thousand, then each row opens one unit from the place that just received ten.
+
+```text
+10000  1000  100  10   1
+    5     0    0   0   2
+    4    10    0   0   2
+    4     9   10   0   2
+    4     9    9  10   2
+    4     9    9   9  12
+```
+
+One ten-thousand becomes ten thousands. One of those thousands becomes ten hundreds, leaving nine thousands. One of those hundreds becomes ten tens, leaving nine hundreds. One of those tens becomes ten ones, leaving nine tens and making 12 ones.
+
+<!-- /lesson-part -->
+
+| Trade in order | Ten-thousands | Thousands | Hundreds | Tens | Ones | Check in ones |
+|---|---:|---:|---:|---:|---:|---|
+| Start | 5 | 0 | 0 | 0 | 2 | 50,000 + 2 |
+| Open a ten-thousand | 4 | 10 | 0 | 0 | 2 | 40,000 + 10,000 + 2 |
+| Open a thousand | 4 | 9 | 10 | 0 | 2 | 40,000 + 9,000 + 1,000 + 2 |
+| Open a hundred | 4 | 9 | 9 | 10 | 2 | 40,000 + 9,000 + 900 + 100 + 2 |
+| Open a ten | 4 | 9 | 9 | 9 | 12 | 40,000 + 9,000 + 900 + 90 + 12 |
+
+<!-- lesson-part: subtract-and-restore -->
+
+Every row still represents 50,002. Subtract right to left: 12 − 7 = 5, 9 − 8 = 1, 9 − 4 = 5, 9 − 0 = 9, 4 − 0 = 4. The difference is **49,515**. Add back 400, then 80, then 7: 49,915 → 49,995 → 50,002.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: practice-the-incoming-unit -->
+
+Add **59,986 and 78**. The ones are aligned below. Working from the right, record the digit you write and any unit you pass to the next place.
+
+```text
+  59986
++    78
+-------
+```
+
+Check by finding how much of 78 you need to reach 60,000, then adding the rest.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: check-the-incoming-unit -->
 
 Add 59,986 and 78. Align ones under ones. Work from the right, writing the digit kept in each column and carrying the exchanged unit one column left.
 
@@ -112,6 +176,16 @@ Add 59,986 and 78. Align ones under ones. Work from the right, writing the digit
   60064
 ```
 
+- Ones: 6 + 8 = 14 ones. Write 4 ones and pass 1 ten.
+- Tens: 8 + 7 + 1 = 16 tens. Write 6 tens and pass 1 hundred.
+- Hundreds: 9 + 1 = 10 hundreds. Write 0 hundreds and pass 1 thousand.
+- Thousands: 9 + 1 = 10 thousands. Write 0 thousands and pass 1 ten-thousand.
+- Ten-thousands: 5 + 1 = 6 ten-thousands. Write 6 ten-thousands.
+
+Check the values moved, in ones: 10 × 1 = 10, 10 × 10 = 100, 10 × 100 = 1,000 and 10 × 1,000 = 10,000. Independently split 78 into 14 + 64. The first 14 brings 59,986 to 60,000, so the sum is **60,064**.
+
+<!-- /lesson-part -->
+
 | Column | Incoming calculation | Write here | Trade for the next place |
 |---|---|---|---|
 | Ones | 6 + 8 = 14 ones | 4 ones | 10 ones = 1 ten |
@@ -120,25 +194,8 @@ Add 59,986 and 78. Align ones under ones. Work from the right, writing the digit
 | Thousands | 9 + 1 = 10 thousands | 0 thousands | 10 thousands = 1 ten-thousand |
 | Ten-thousands | 5 + 1 = 6 ten-thousands | 6 ten-thousands | finished |
 
-Check the values moved, in ones: 10 × 1 = 10, 10 × 10 = 100, 10 × 100 = 1,000 and 10 × 1,000 = 10,000. Independently split 78 into 14 + 64. The first 14 brings 59,986 to 60,000, so the sum is **60,064**.
-
-Now take 487 from 50,002. Two ones cannot supply seven ones. The nearest available bundle is a ten-thousand.
-
-```text
-  50002
--   487
--------
-  49515
-```
-
-| Trade in order | Ten-thousands | Thousands | Hundreds | Tens | Ones | Check in ones |
-|---|---:|---:|---:|---:|---:|---|
-| Start | 5 | 0 | 0 | 0 | 2 | 50,000 + 2 |
-| Open a ten-thousand | 4 | 10 | 0 | 0 | 2 | 40,000 + 10,000 + 2 |
-| Open a thousand | 4 | 9 | 10 | 0 | 2 | 40,000 + 9,000 + 1,000 + 2 |
-| Open a hundred | 4 | 9 | 9 | 10 | 2 | 40,000 + 9,000 + 900 + 100 + 2 |
-| Open a ten | 4 | 9 | 9 | 9 | 12 | 40,000 + 9,000 + 900 + 90 + 12 |
-
-Every row still represents 50,002. Subtract right to left: 12 − 7 = 5, 9 − 8 = 1, 9 − 4 = 5, 9 − 0 = 9, 4 − 0 = 4. The difference is **49,515**. Add back 400, then 80, then 7: 49,915 → 49,995 → 50,002.
+<!-- lesson-part: explain-the-retained-nine -->
 
 **Parent bridge.** Follow the opened bundle through the zeros. Each middle column receives ten units and passes one of them to the next column, leaving nine. [Earlier place-value trades](../grade-2/place-value-trades.md)
+
+<!-- /lesson-part -->
