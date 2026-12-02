@@ -3097,5 +3097,381 @@
         "target": "examples/four-region-multiplication.md#area-model-for-23--14"
       }
     ]
+  },
+  {
+    "id": "same-point-two-names",
+    "title": "How can two different fractions land on the same point?",
+    "chapter": "Chapter 13 · From equal shares to points on a line · Grade 3 lesson · Reading range 3–4",
+    "home": "chapter",
+    "goal": "G36",
+    "sources": {
+      "chapter": "teaching/13-shares-to-fractions.md#hold-the-endpoint-still",
+      "strips": "examples/grade-3/names-for-one-point.md#split-each-third-in-two",
+      "jumps": "examples/grade-3/names-for-one-point.md#when-a-fraction-lands-on-a-whole-number",
+      "compare": "examples/grade-3/names-for-one-point.md#which-way-does-the-sign-point"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "title": "Split each third in two",
+        "source": "strips",
+        "part": "keep-the-point"
+      },
+      {
+        "id": "whole-numbers",
+        "title": "Count jumps that fill a whole",
+        "source": "jumps",
+        "part": "count-to-a-whole"
+      },
+      {
+        "id": "same-whole",
+        "title": "Compare lengths on the same whole",
+        "source": "compare",
+        "part": "compare-on-the-same-whole"
+      },
+      {
+        "id": "different-wholes",
+        "title": "Compare halves of two ribbons",
+        "source": "compare",
+        "part": "compare-the-two-ribbons"
+      },
+      {
+        "id": "practice",
+        "title": "Locate a fraction and compare two pairs",
+        "source": "compare",
+        "part": "draw-jumps-and-compare",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show the landing and both comparisons",
+          "part": "check-jumps-and-comparisons"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Keep a finger on the endpoint",
+        "source": "strips",
+        "part": "hold-a-finger-on-the-point"
+      },
+      {
+        "id": "standards",
+        "source": "compare",
+        "part": "equivalent-location-standards"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Measure quarter jumps from zero",
+        "target": "examples/grade-3/shares-and-jumps.md#a-fifth-quarter-jump"
+      },
+      {
+        "label": "Check what makes two shares equal",
+        "target": "teaching/13-shares-to-fractions.md#different-outlines-can-share-equally"
+      },
+      {
+        "label": "Compare fractions by renaming",
+        "target": "teaching/14-fraction-arithmetic.md#keep-the-endpoint"
+      }
+    ]
+  },
+  {
+    "id": "rename-to-compare",
+    "title": "How can renaming both measures help me compare them?",
+    "chapter": "Chapter 14 · Renaming, joining and repeating fractions · Grade 4 lesson",
+    "home": "chapter",
+    "goal": "G50",
+    "sources": {
+      "chapter": "teaching/14-fraction-arithmetic.md#keep-the-endpoint",
+      "strips": "examples/grade-4/fraction-strips.md#g50--subdivide-and-compare",
+      "compare": "examples/grade-4/fraction-strips.md#two-ways-to-compare"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "title": "Rename without moving the endpoint",
+        "source": "strips",
+        "part": "subdivide-the-same-meter"
+      },
+      {
+        "id": "benchmark",
+        "title": "Compare both lengths with half a meter",
+        "source": "compare",
+        "part": "use-half-as-a-benchmark"
+      },
+      {
+        "id": "practice",
+        "title": "Compare two lengths in twelfths",
+        "source": "compare",
+        "part": "compare-in-twelfths",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show the two endpoints in twelfths",
+          "part": "check-the-twelfths"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Give each old part the same new cut",
+        "source": "compare",
+        "part": "explain-each-new-cut"
+      },
+      {
+        "id": "standards",
+        "source": "strips",
+        "part": "rename-fraction-standards"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Keep the whole fixed in thirds and sixths",
+        "target": "examples/grade-3/names-for-one-point.md#split-each-third-in-two"
+      },
+      {
+        "label": "Count equal distances between marks",
+        "target": "teaching/13-shares-to-fractions.md#count-spaces-from-zero"
+      }
+    ]
+  },
+  {
+    "id": "exchange-a-whole-meter",
+    "title": "How can I join or cut fractional lengths when the cut crosses a whole?",
+    "chapter": "Chapter 14 · Renaming, joining and repeating fractions · Grade 4 lesson",
+    "home": "chapter",
+    "goal": "G51",
+    "sources": {
+      "chapter": "teaching/14-fraction-arithmetic.md#cut-a-length-and-put-it-back",
+      "unit": "examples/grade-4/fraction-strips.md#g51--join-separate-and-exchange",
+      "cuts": "examples/grade-4/fraction-strips.md#two-cuts-in-five-eighths",
+      "lengths": "examples/grade-4/fraction-strips.md#lengths-joined-and-cut"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "title": "Count equal lengths beyond a whole",
+        "source": "unit",
+        "part": "five-equal-fourths"
+      },
+      {
+        "id": "two-cuts",
+        "title": "Move the cut within five eighths",
+        "source": "cuts",
+        "part": "move-the-cut"
+      },
+      {
+        "id": "join-eighths",
+        "title": "Join two lengths and separate them again",
+        "source": "lengths",
+        "part": "join-and-separate-eighths"
+      },
+      {
+        "id": "exchange-and-cut",
+        "title": "Open one meter before cutting",
+        "source": "lengths",
+        "part": "exchange-cut-and-restore"
+      },
+      {
+        "id": "practice",
+        "title": "Join two lengths written as mixed numbers",
+        "source": "lengths",
+        "part": "join-mixed-meter-lengths",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show the joined length and count all the fourths",
+          "part": "count-the-joined-fourths"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Compare a meter exchange with a base-ten exchange",
+        "source": "lengths",
+        "part": "compare-the-exchanges"
+      },
+      {
+        "id": "standards",
+        "source": "unit",
+        "part": "add-fractions-standards"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Keep the whole fixed while renaming a fraction",
+        "target": "teaching/14-fraction-arithmetic.md#keep-the-endpoint"
+      },
+      {
+        "label": "Revisit trades across the empty tens place",
+        "target": "examples/grade-2/place-value-trades.md#two-trades-across-the-empty-tens-place"
+      },
+      {
+        "label": "Follow equal-value exchanges in written subtraction",
+        "target": "examples/grade-4/place-and-exchanges.md#g42--following-each-exchange"
+      }
+    ]
+  },
+  {
+    "id": "repeat-a-fractional-length",
+    "title": "How much cord is in three equal lengths of two fifths?",
+    "chapter": "Chapter 14 · Renaming, joining and repeating fractions · Grade 4 lesson",
+    "home": "chapter",
+    "goal": "G52",
+    "sources": {
+      "chapter": "teaching/14-fraction-arithmetic.md#count-pieces-inside-each-persons-length",
+      "unit": "examples/grade-4/fraction-strips.md#g52--count-copies-of-a-measured-length",
+      "cord": "examples/grade-4/fraction-strips.md#cord-for-three-people"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "title": "Count five copies of one fourth",
+        "source": "unit",
+        "part": "read-five-fourths"
+      },
+      {
+        "id": "three-pairs",
+        "title": "Count the fifths in three pairs",
+        "source": "cord",
+        "part": "read-three-pairs"
+      },
+      {
+        "id": "practice",
+        "title": "Measure cord for four people",
+        "source": "cord",
+        "part": "draw-four-pairs",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show the four groups and the total",
+          "part": "check-four-pairs"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Mark the cord for one person first",
+        "source": "cord",
+        "part": "name-people-and-pieces"
+      },
+      {
+        "id": "standards",
+        "source": "unit",
+        "part": "repeated-length-standards"
+      }
+    ],
+    "reading": [
+      {
+        "label": "See how equal groups make a product",
+        "target": "teaching/09-equal-groups.md#keep-track-of-every-row"
+      },
+      {
+        "label": "Count equal pieces beyond one meter",
+        "target": "examples/grade-4/fraction-strips.md#g51--join-separate-and-exchange"
+      }
+    ]
+  },
+  {
+    "id": "tenths-as-hundredths",
+    "title": "How can three tenths and seven hundredths share one grid?",
+    "chapter": "Chapter 15 · Cents, tenths and hundredths · Grade 4 lesson",
+    "home": "chapter",
+    "goal": "G53",
+    "sources": {
+      "chapter": "teaching/15-cents-and-hundredths.md#give-the-grid-its-own-whole",
+      "grid": "examples/grade-4/decimal-places.md#g53--a-grid-and-a-unit-interval",
+      "point": "examples/grade-4/decimal-places.md#read-the-point"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "title": "Count tenths and hundredths on the same grid",
+        "source": "grid",
+        "part": "count-grid-cells"
+      },
+      {
+        "id": "read-the-point",
+        "title": "Find the same amount on a number line",
+        "source": "point",
+        "part": "locate-thirty-seven-hundredths"
+      },
+      {
+        "id": "practice",
+        "title": "Mark another number of hundredths",
+        "source": "point",
+        "part": "draw-fifty-four-hundredths",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show the enclosing tenths and the decimal point",
+          "part": "check-fifty-four-hundredths"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Point to one whole first",
+        "source": "point",
+        "part": "name-the-grid-whole"
+      },
+      {
+        "id": "standards",
+        "source": "grid",
+        "part": "tenths-and-hundredths-standards"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Rename fractions without changing the whole",
+        "target": "teaching/14-fraction-arithmetic.md#keep-the-endpoint"
+      },
+      {
+        "label": "Read what a digit counts in its place",
+        "target": "examples/grade-4/place-and-exchanges.md#g41--reading-the-places"
+      }
+    ]
+  },
+  {
+    "id": "which-place-holds-seven",
+    "title": "How can 0.7 equal 0.70 yet exceed 0.07?",
+    "chapter": "Chapter 15 · Cents, tenths and hundredths · Grade 4 lesson",
+    "home": "chapter",
+    "goal": "G53",
+    "sources": {
+      "chapter": "teaching/15-cents-and-hundredths.md#does-the-seven-count-rows-or-cells",
+      "places": "examples/grade-4/decimal-places.md#compare-the-places",
+      "standard": "examples/grade-4/decimal-places.md#g53--a-grid-and-a-unit-interval"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "title": "Count what the seven names",
+        "source": "places",
+        "part": "compare-the-sevens"
+      },
+      {
+        "id": "practice",
+        "title": "Compare two decimals in hundredths",
+        "source": "places",
+        "part": "compare-seventy-and-sixty-eight",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show the difference in hundredth-steps",
+          "part": "check-seventy-and-sixty-eight"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Read the place of the seven",
+        "source": "places",
+        "part": "read-each-decimal-place"
+      },
+      {
+        "id": "standards",
+        "source": "standard",
+        "part": "decimal-comparison-standard"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Read the grid and unit line",
+        "target": "examples/grade-4/decimal-places.md#g53--a-grid-and-a-unit-interval"
+      },
+      {
+        "label": "Compare two lengths with the same whole",
+        "target": "teaching/14-fraction-arithmetic.md#keep-the-endpoint"
+      }
+    ]
   }
 ]

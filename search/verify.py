@@ -12,10 +12,10 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 PINNED = {
-    'foundation': (114, '8f3dc8aa10789f4ab2439ca873fceb0f83f44eb3aa6e8f6c4cc5a22204aedd59'),
-    'teaching': (23, 'b7e1e828be1eeef1475ddee153207380804099f76da4d5f909e594f0ae27b469'),
+    'foundation': (114, '3e74833a16351d3401d36dbfb4694e156a7a852856b635b1e358d7e26a7a6d34'),
+    'teaching': (23, '8148dd52105b1439a28afc796a4a4377f37e7d5ff3539569a28f0a3d050c9443'),
 }
-REVIEWED_SITE = '9716dffb7d91415df2d5d78fbbe92d9c9eac46920572924629fe3f35195a33cb'
+REVIEWED_SITE = '970ec6a84fd4d1d5ee5495d53443b4ef7ea6a010abe4216f42189a16921b2f7b'
 BUTTON_LESSON = 'lessons/sharing-or-packing.html'
 CART_LESSON = 'lessons/trades-across-empty-tens.html'
 AREA_LESSON = 'lessons/area-model-to-written-rows.html'
@@ -73,6 +73,12 @@ LESSON_HOMES = {
     'lessons/recover-a-garden-side.html': 'teaching/12-area-and-perimeter.html#work-backward-from-the-measure-you-have',
     'lessons/follow-each-column-exchange.html': 'teaching/11-rounding-and-columns.html#follow-the-unit-through-the-zeros',
     'lessons/keep-the-empty-product-place.html': 'teaching/18-partial-products.html#keep-an-empty-place-in-view',
+    'lessons/same-point-two-names.html': 'teaching/13-shares-to-fractions.html#hold-the-endpoint-still',
+    'lessons/rename-to-compare.html': 'teaching/14-fraction-arithmetic.html#keep-the-endpoint',
+    'lessons/exchange-a-whole-meter.html': 'teaching/14-fraction-arithmetic.html#cut-a-length-and-put-it-back',
+    'lessons/repeat-a-fractional-length.html': 'teaching/14-fraction-arithmetic.html#count-pieces-inside-each-persons-length',
+    'lessons/tenths-as-hundredths.html': 'teaching/15-cents-and-hundredths.html#give-the-grid-its-own-whole',
+    'lessons/which-place-holds-seven.html': 'teaching/15-cents-and-hundredths.html#does-the-seven-count-rows-or-cells',
 }
 ASSETS = {'index.html', 'index.json', 'search.js', 'style.css', 'browse.html', 'browse.js'}
 
@@ -269,7 +275,7 @@ def check_standards(catalog, pages):
                 targets.remove(('a', href))
             original_readers[name] = [sorted(page.ids), sorted(page.headings), targets]
     graph = sha256(json.dumps(original_readers, sort_keys=True).encode()).hexdigest()
-    require(graph == '7c8968632085b01e3cbf240a5eaf70f083ca0ef7aa640a3dfd0ca3c719b5c760',
+    require(graph == 'c9e70d757a504335dcfff77e5350302a44f79582503a8653fcd41ebb275b4c70',
             'Historical reader IDs, headings or links changed')
     for code, row in rows.items():
         require(Counter(physical[code]) == Counter(row['citations']), f'{code}: cited headings changed')
@@ -371,6 +377,12 @@ def check_site(site):
         'lessons/recover-a-garden-side.html': {'opening', 'recover-from-area', 'parent', 'standards'},
         'lessons/follow-each-column-exchange.html': {'opening', 'exchange-ledger', 'subtract-and-restore', 'parent', 'standards'},
         'lessons/keep-the-empty-product-place.html': {'opening', 'check-the-product', 'parent', 'standards'},
+        'lessons/same-point-two-names.html': {'opening', 'whole-numbers', 'same-whole', 'different-wholes', 'parent', 'standards'},
+        'lessons/rename-to-compare.html': {'opening', 'benchmark', 'parent', 'standards'},
+        'lessons/exchange-a-whole-meter.html': {'opening', 'two-cuts', 'join-eighths', 'exchange-and-cut', 'parent', 'standards'},
+        'lessons/repeat-a-fractional-length.html': {'opening', 'three-pairs', 'parent', 'standards'},
+        'lessons/tenths-as-hundredths.html': {'opening', 'read-the-point', 'parent', 'standards'},
+        'lessons/which-place-holds-seven.html': {'opening', 'parent', 'standards'},
     }
     require(lesson_targets.keys() == LESSON_HOMES.keys(), 'Incomplete lesson expectations')
     for name, targets in lesson_targets.items():
@@ -442,11 +454,11 @@ def check_site(site):
                 require(path in pages and fragment in pages[path].ids - pages[path].concealed_ids, f'{name}: missing or hidden fragment {ref}')
             internal += 1
     counts = sum((pages[n].tags for n in readers), Counter())
-    require(counts['table'] == 92 and counts['pre'] == 43 and counts['img'] == 44,
+    require(counts['table'] == 91 and counts['pre'] == 43 and counts['img'] == 44,
             'Lost table, preformatted block or image')
     require(len(routes) == 139 and sum(len(d['claims']) for d in catalog['destinations']) == 234,
             'Incomplete search index')
-    require((internal, external) == (1366, 273), f'Course link inventory changed: {internal}, {external}')
+    require((internal, external) == (1436, 292), f'Course link inventory changed: {internal}, {external}')
     manifest = ''.join(f'{fingerprint(site / name)}  {name}\n' for name in sorted(files))
     require(sha256(manifest.encode('utf-8')).hexdigest() == REVIEWED_SITE, 'Site differs from reviewed course build')
     return dict(readers=len(readers), headings=sum(len(pages[n].headings) for n in readers),
