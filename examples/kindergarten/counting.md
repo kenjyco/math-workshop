@@ -4,32 +4,54 @@ Kindergarten · Counting and cardinality
 
 ## Two ways to reach 100
 
-**[K.CC.A.1](https://www.thecorestandards.org/Math/Content/K/CC/A/1/).** What numbers do we say on the way to 100? Start at 1 and say each number in order. At the end of a row, continue at the left of the next row.
+<!-- lesson-part: rows-of-ten -->
+
+Imagine putting one button on each cell as you say its number. Each step counts one new button. At a row end, start the next row with the very next word.
+
+**[K.CC.A.1](https://www.thecorestandards.org/Math/Content/K/CC/A/1/).** What numbers do we say on the way to 100? Start at 1 and say each number in order. At the end of a row, continue at the left of the next row. If only part of the path fits on your screen, slide it sideways to find the row end.
 
 ```text
-  1   2   3   4   5   6   7   8   9  10
- 11  12  13  14  15  16  17  18  19  20
- 21  22  23  24  25  26  27  28  29  30
- 31  32  33  34  35  36  37  38  39  40
- 41  42  43  44  45  46  47  48  49  50
- 51  52  53  54  55  56  57  58  59  60
- 61  62  63  64  65  66  67  68  69  70
- 71  72  73  74  75  76  77  78  79  80
- 81  82  83  84  85  86  87  88  89  90
- 91  92  93  94  95  96  97  98  99 100
+ 1  2  3  4  5  6  7  8  9 10
+11 12 13 14 15 16 17 18 19 20
+21 22 23 24 25 26 27 28 29 30
+31 32 33 34 35 36 37 38 39 40
+41 42 43 44 45 46 47 48 49 50
+51 52 53 54 55 56 57 58 59 60
+61 62 63 64 65 66 67 68 69 70
+71 72 73 74 75 76 77 78 79 80
+81 82 83 84 85 86 87 88 89 90
+91 92 93 94 95 96 97 98 99 100
 ```
 
 Now count by tens. Say just the last number in each row, in order.
 
 ```text
-10  20  30  40  50  60  70  80  90  100
+10 20 30 40 50 60 70 80 90 100
 ```
 
 Each row contains ten numbers. Ten rows finish at **100** either way.
 
+<!-- /lesson-part -->
+
+<!-- lesson-part: row-end-parent -->
+
+Ask your child to touch one cell for each button you hand over. At the end of each full row, pause. Saying “ten, twenty, thirty” tells how many buttons the finished rows hold together. Three finished rows hold thirty buttons.
+
+<!-- /lesson-part -->
+
 ## Start at 37
 
-**[K.CC.A.2](https://www.thecorestandards.org/Math/Content/K/CC/A/2/).** A friend stops at 37. Starting there, count through 43. Say **37, 38, 39, 40, 41, 42, 43**. The next word after 37 is 38. The row ending at 40 and the row starting at 41 show where the count continues.
+<!-- lesson-part: cross-the-row-prompt -->
+
+**[K.CC.A.2](https://www.thecorestandards.org/Math/Content/K/CC/A/2/).** A friend stops at 37. Starting there, count through 43. Use the path, or sketch two rows of ten spaces on paper and put 37 in the seventh space of the first row. Trace one space per word. Which number ends that row, and where does your finger go next?
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: cross-the-row-check -->
+
+Say **37, 38, 39, 40, 41, 42, 43**. The next word after 37 is 38. The row ending at 40 and the row starting at 41 show where the count continues. You took three steps from 37 to the row end and three more into the next row.
+
+<!-- /lesson-part -->
 
 ## Write how many
 
