@@ -1346,5 +1346,452 @@
         "target": "teaching/11-rounding-and-columns.md#follow-the-unit-through-the-zeros"
       }
     ]
+  },
+  {
+    "id": "trace-the-face",
+    "title": "What can a flat face tell me about a solid?",
+    "chapter": "Chapter 02 · What makes a shape? · Kindergarten lesson",
+    "home": "chapter",
+    "goal": "G03",
+    "sources": {
+      "chapter": "teaching/02-what-makes-a-shape.md#what-can-your-finger-trace",
+      "face": "examples/kindergarten/shapes.md#the-face-and-the-whole",
+      "figure": "examples/kindergarten/shapes.md#which-shape-do-you-see",
+      "position": "examples/kindergarten/shapes.md#where-is-it",
+      "turn": "examples/kindergarten/shapes.md#turn-it-or-make-it-smaller"
+    },
+    "blocks": [
+      {
+        "id": "trace-the-end",
+        "source": "face",
+        "part": "trace-the-end",
+        "title": "Trace the face and feel the whole can"
+      },
+      {
+        "id": "shelf-drawing",
+        "source": "figure",
+        "part": "shelf-drawing"
+      },
+      {
+        "id": "turn-and-compare",
+        "source": "turn",
+        "part": "same-shapes-after-a-turn",
+        "title": "Check what stays the same"
+      },
+      {
+        "id": "shelf-positions",
+        "source": "position",
+        "part": "shelf-positions",
+        "title": "Tell where an object is"
+      },
+      {
+        "id": "practice",
+        "source": "turn",
+        "part": "turned-card-prompt",
+        "title": "Trace a turned card",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Check the outline and your position words",
+          "part": "turned-card-check"
+        }
+      },
+      {
+        "id": "parent",
+        "source": "face",
+        "part": "trace-again-with-a-parent",
+        "summary": "For parents · Trace the other end"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Find familiar objects with each shape",
+        "target": "examples/kindergarten/shapes.md#which-shape-do-you-see"
+      },
+      {
+        "label": "Put two triangles together and trace around them",
+        "target": "examples/kindergarten/building-shapes.md#fit-the-paper-pieces-together"
+      }
+    ]
+  },
+  {
+    "id": "join-complete-edges",
+    "title": "Which edges become the outside of my new shape?",
+    "chapter": "Chapter 02 · What makes a shape? · Kindergarten lesson",
+    "home": "chapter",
+    "goal": "G07",
+    "sources": {
+      "chapter": "teaching/02-what-makes-a-shape.md#build-an-inside-and-an-outside",
+      "sticks": "examples/kindergarten/building-shapes.md#build-a-roof-outline-and-draw-it",
+      "triangles": "examples/kindergarten/building-shapes.md#fit-the-paper-pieces-together"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "source": "sticks",
+        "part": "closed-outside-opening"
+      },
+      {
+        "id": "practice",
+        "source": "sticks",
+        "part": "stick-roof-prompt",
+        "title": "Build and draw a stick roof",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Check the roof and drawing",
+          "part": "stick-roof-check"
+        }
+      },
+      {
+        "id": "join-complete-edges",
+        "source": "triangles",
+        "part": "match-both-ends",
+        "title": "Match the whole sloping edge"
+      },
+      {
+        "id": "trace-the-outside",
+        "source": "triangles",
+        "part": "outside-of-the-rectangle",
+        "title": "Trace the outside of the rectangle"
+      },
+      {
+        "id": "separate-the-pieces",
+        "source": "triangles",
+        "part": "separate-the-pieces",
+        "title": "Pull the triangles apart"
+      },
+      {
+        "id": "parent",
+        "source": "triangles",
+        "part": "paper-on-both-sides",
+        "summary": "For parents · Follow the same edge"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Check a shape by tracing its sides",
+        "target": "examples/kindergarten/shapes.md#which-shape-do-you-see"
+      },
+      {
+        "label": "Use a shape you built as another piece",
+        "target": "teaching/02-what-makes-a-shape.md#use-the-shape-you-just-built"
+      }
+    ]
+  },
+  {
+    "id": "use-a-shape-as-a-piece",
+    "title": "Can a shape I just built become one piece of another shape?",
+    "chapter": "Chapter 02 · What makes a shape? · Grade 1 lesson · Reading range 1–2",
+    "home": "chapter",
+    "goal": "G15",
+    "sources": {
+      "chapter": "teaching/02-what-makes-a-shape.md#use-the-shape-you-just-built",
+      "square": "examples/grade-1/triangles-and-composites.md#a-square-becomes-a-piece-of-a-rectangle",
+      "cubes": "examples/grade-1/triangles-and-composites.md#a-pair-of-cubes-becomes-a-layer"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "source": "square",
+        "part": "square-setup"
+      },
+      {
+        "id": "build-a-square-and-a-rectangle",
+        "source": "square",
+        "part": "build-and-reuse-square",
+        "title": "Build a square and use it again"
+      },
+      {
+        "id": "recover-the-triangles",
+        "source": "square",
+        "part": "take-apart-the-rectangle",
+        "title": "Take the rectangle apart"
+      },
+      {
+        "id": "practice",
+        "source": "cubes",
+        "part": "stack-pair-prompt",
+        "title": "Build a box from two pairs of cubes",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show which faces meet and how the box comes apart",
+          "part": "stack-pair-check"
+        }
+      },
+      {
+        "id": "parent",
+        "source": "cubes",
+        "part": "name-the-intermediate-piece",
+        "summary": "For parents · Name the piece you built"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Trace flat shapes and count their sides",
+        "target": "examples/kindergarten/shapes.md#which-shape-do-you-see"
+      },
+      {
+        "label": "Try fitting two paper triangles together",
+        "target": "examples/kindergarten/building-shapes.md#fit-the-paper-pieces-together"
+      },
+      {
+        "label": "Next, use a flat pattern to build a cube",
+        "target": "examples/grade-2/shapes-and-shares.md#drawing-from-the-attributes"
+      }
+    ]
+  },
+  {
+    "id": "name-the-whole",
+    "title": "What must I know before calling a piece a half or a fourth?",
+    "chapter": "Chapter 13 · From equal shares to points on a line · Grade 1 lesson · Reading range 1–3",
+    "home": "chapter",
+    "goal": "G16",
+    "sources": {
+      "chapter": "teaching/13-shares-to-fractions.md#choose-the-whole-before-naming-a-share",
+      "disks": "examples/grade-1/equal-shares.md#two-cuts-through-the-center-of-a-disk",
+      "rectangles": "examples/grade-1/equal-shares.md#checking-shares-of-a-rectangle"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "source": "disks",
+        "part": "point-to-the-disk"
+      },
+      {
+        "id": "two-halves",
+        "source": "disks",
+        "part": "rebuild-two-halves",
+        "title": "Rebuild the disk with two halves"
+      },
+      {
+        "id": "four-fourths",
+        "source": "disks",
+        "part": "rebuild-four-fourths",
+        "title": "Rebuild the disk with four fourths"
+      },
+      {
+        "id": "identify-the-whole",
+        "source": "disks",
+        "part": "say-which-whole",
+        "title": "Point to the whole before naming a share"
+      },
+      {
+        "id": "practice",
+        "source": "rectangles",
+        "part": "compare-sheet-shares-prompt",
+        "title": "Compare shares of two different sheets",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show the rectangle cuts and compare the shaded paper",
+          "part": "compare-sheet-shares-check"
+        }
+      },
+      {
+        "id": "parent",
+        "source": "rectangles",
+        "part": "keep-the-whole-nearby",
+        "summary": "For parents · Keep the whole beside the share"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Fit paper pieces together and trace their whole shape",
+        "target": "examples/kindergarten/building-shapes.md#fit-the-paper-pieces-together"
+      },
+      {
+        "label": "Next, compare halves whose outlines differ",
+        "target": "examples/grade-2/shapes-and-shares.md#halves-that-take-different-shapes"
+      }
+    ]
+  },
+  {
+    "id": "half-with-a-different-outline",
+    "title": "Can a rectangular half and a triangular half be equal shares?",
+    "chapter": "Chapter 13 · From equal shares to points on a line · Grade 2 lesson · Reading range 2–3",
+    "home": "chapter",
+    "goal": "G21",
+    "sources": {
+      "chapter": "teaching/13-shares-to-fractions.md#different-outlines-can-share-equally",
+      "sheets": "examples/grade-2/shapes-and-shares.md#halves-that-take-different-shapes",
+      "shares": "examples/grade-2/shapes-and-shares.md#naming-the-shares-and-the-whole"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "source": "sheets",
+        "part": "two-matching-sheets",
+        "title": "Cut the same whole two ways"
+      },
+      {
+        "id": "fit-the-pieces",
+        "source": "sheets",
+        "part": "fit-and-rebuild",
+        "title": "Put each sheet back together"
+      },
+      {
+        "id": "test-a-share",
+        "source": "shares",
+        "part": "use-equal-pieces",
+        "title": "Check that the pieces fill the whole"
+      },
+      {
+        "id": "practice",
+        "source": "sheets",
+        "part": "rebuild-thirds-and-fourths",
+        "title": "Rebuild wholes from thirds and fourths",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show how to rebuild the wholes",
+          "part": "check-the-rebuilt-wholes"
+        }
+      },
+      {
+        "id": "parent",
+        "source": "sheets",
+        "part": "put-the-sheet-back",
+        "summary": "For parents · Rebuild the matching sheets"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Choose the whole before naming a share",
+        "target": "teaching/13-shares-to-fractions.md#choose-the-whole-before-naming-a-share"
+      },
+      {
+        "label": "Fit paper pieces together and trace the outside",
+        "target": "examples/kindergarten/building-shapes.md#fit-the-paper-pieces-together"
+      },
+      {
+        "label": "Next, make equal shares of a sheet into equal jumps on a line",
+        "target": "teaching/13-shares-to-fractions.md#count-spaces-from-zero"
+      }
+    ]
+  },
+  {
+    "id": "draw-from-attributes",
+    "title": "How can I draw or build a figure from the attributes I am given?",
+    "chapter": "Chapter 13 · From equal shares to points on a line · Grade 2 lesson",
+    "home": "chapter",
+    "goal": "G21",
+    "sources": {
+      "chapter": "teaching/13-shares-to-fractions.md#different-outlines-can-share-equally",
+      "figures": "examples/grade-2/shapes-and-shares.md#drawing-from-the-attributes"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "source": "figures",
+        "part": "trace-one-side-at-a-time",
+        "title": "Draw and trace the closed outline"
+      },
+      {
+        "id": "cube-net",
+        "source": "figures",
+        "part": "fold-and-reopen",
+        "title": "Fold all six faces, then open them out"
+      },
+      {
+        "id": "practice",
+        "source": "figures",
+        "part": "draw-two-polygon-outlines",
+        "title": "Draw two closed outlines",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Compare your drawings with the marked outlines",
+          "part": "check-two-outlines"
+        }
+      },
+      {
+        "id": "parent",
+        "source": "figures",
+        "part": "side-and-face",
+        "summary": "For parents · Touch a side and a face"
+      },
+      {
+        "id": "standard",
+        "source": "figures",
+        "part": "drawing-standard"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Trace a closed triangle and check its corners",
+        "target": "examples/grade-1/triangles-and-composites.md#building-and-drawing-a-triangle"
+      },
+      {
+        "label": "See the face and the whole solid",
+        "target": "examples/kindergarten/shapes.md#the-face-and-the-whole"
+      },
+      {
+        "label": "Next, test which names fit a four-sided outline",
+        "target": "teaching/22-classifying-and-folding.md#let-a-figure-keep-every-name-it-earns"
+      }
+    ]
+  },
+  {
+    "id": "keep-every-shape-name",
+    "title": "How many names can a turned square keep?",
+    "chapter": "Chapter 22 · Which names and folds fit a figure? · Grade 3 lesson",
+    "home": "chapter",
+    "goal": "G34",
+    "sources": {
+      "chapter": "teaching/22-classifying-and-folding.md#let-a-figure-keep-every-name-it-earns",
+      "outlines": "examples/grade-3/four-sided-figures.md#four-closed-outlines"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "source": "outlines",
+        "part": "test-the-properties",
+        "title": "Which properties give a figure its names?"
+      },
+      {
+        "id": "turn-square-b",
+        "source": "outlines",
+        "part": "turn-the-square",
+        "title": "Draw, test and turn square B"
+      },
+      {
+        "id": "check-outline-c",
+        "source": "outlines",
+        "part": "check-equal-sides-and-corners",
+        "title": "Test the long, low outline C"
+      },
+      {
+        "id": "practice",
+        "source": "outlines",
+        "part": "draw-and-turn-d",
+        "title": "Draw and turn outline D",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show the side and corner tests for D",
+          "part": "compare-c-and-d"
+        }
+      },
+      {
+        "id": "parent",
+        "source": "outlines",
+        "part": "turn-with-a-corner-test",
+        "summary": "For parents · Turn the corner test with the page"
+      },
+      {
+        "id": "standard",
+        "source": "outlines",
+        "part": "classification-standard"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Draw a figure with a given number of sides",
+        "target": "examples/grade-2/shapes-and-shares.md#drawing-from-the-attributes"
+      },
+      {
+        "label": "Check whether a drawing closes after a turn",
+        "target": "examples/grade-1/triangles-and-composites.md#building-and-drawing-a-triangle"
+      },
+      {
+        "label": "Turn a square and check its corners again",
+        "target": "examples/kindergarten/shapes.md#turn-it-or-make-it-smaller"
+      }
+    ]
   }
 ]

@@ -12,10 +12,10 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 PINNED = {
-    'foundation': (114, '9b7292f581ae49f25e9c7975f272fb2e89266540044e55624e91842db0ec33e7'),
+    'foundation': (114, '74be4faff93725bbb9397aa9233d0b60904b0fb5190fb76ba2a110d28f40ce12'),
     'teaching': (23, 'a6b8239511e60eb036a915aeb90de39273b87355f03a63e4a3ab21e2c8b0cbab'),
 }
-REVIEWED_SITE = '28171f66c2d2fda9fb2c14a1a9e3d87b7a62797e3d652431448fb8f3b119fde2'
+REVIEWED_SITE = 'c571c7eb2951f20d20dd807062377de9fda2aa99213d8ff615b37d7773baacc0'
 BUTTON_LESSON = 'lessons/sharing-or-packing.html'
 CART_LESSON = 'lessons/trades-across-empty-tens.html'
 AREA_LESSON = 'lessons/area-model-to-written-rows.html'
@@ -45,6 +45,13 @@ LESSON_HOMES = {
     'lessons/find-the-rounding-neighbors.html': 'teaching/11-rounding-and-columns.html#find-the-neighbors-first',
     'lessons/estimate-or-preserve-the-sum.html': 'teaching/11-rounding-and-columns.html#find-the-neighbors-first',
     'lessons/move-a-digit-or-a-unit.html': 'teaching/11-rounding-and-columns.html#a-digit-takes-its-value-from-its-place',
+    'lessons/trace-the-face.html': 'teaching/02-what-makes-a-shape.html#what-can-your-finger-trace',
+    'lessons/join-complete-edges.html': 'teaching/02-what-makes-a-shape.html#build-an-inside-and-an-outside',
+    'lessons/use-a-shape-as-a-piece.html': 'teaching/02-what-makes-a-shape.html#use-the-shape-you-just-built',
+    'lessons/name-the-whole.html': 'teaching/13-shares-to-fractions.html#choose-the-whole-before-naming-a-share',
+    'lessons/half-with-a-different-outline.html': 'teaching/13-shares-to-fractions.html#different-outlines-can-share-equally',
+    'lessons/draw-from-attributes.html': 'teaching/13-shares-to-fractions.html#different-outlines-can-share-equally',
+    'lessons/keep-every-shape-name.html': 'teaching/22-classifying-and-folding.html#let-a-figure-keep-every-name-it-earns',
 }
 ASSETS = {'index.html', 'index.json', 'search.js', 'style.css', 'browse.html', 'browse.js'}
 
@@ -241,7 +248,7 @@ def check_standards(catalog, pages):
                 targets.remove(('a', href))
             original_readers[name] = [sorted(page.ids), sorted(page.headings), targets]
     graph = sha256(json.dumps(original_readers, sort_keys=True).encode()).hexdigest()
-    require(graph == '5523b746fe5089621c88f204fbb812ab32ce28562e05295203db8e1d549b26a9',
+    require(graph == '2b0e0433ceaeab11b3f293e86ec43ba695277ceed4ce56a467624c8527d682fd',
             'Historical reader IDs, headings or links changed')
     for code, row in rows.items():
         require(Counter(physical[code]) == Counter(row['citations']), f'{code}: cited headings changed')
@@ -315,6 +322,13 @@ def check_site(site):
         'lessons/find-the-rounding-neighbors.html': {'opening', 'compare-distances', 'parent', 'standard'},
         'lessons/estimate-or-preserve-the-sum.html': {'opening', 'compare-piles', 'check-by-place', 'compare-estimate', 'parent', 'standard'},
         'lessons/move-a-digit-or-a-unit.html': {'opening', 'move-the-nine', 'exchange-equal-units', 'parent', 'standards'},
+        'lessons/trace-the-face.html': {'trace-the-end', 'shelf-drawing', 'turn-and-compare', 'shelf-positions', 'parent'},
+        'lessons/join-complete-edges.html': {'opening', 'join-complete-edges', 'trace-the-outside', 'separate-the-pieces', 'parent'},
+        'lessons/use-a-shape-as-a-piece.html': {'opening', 'build-a-square-and-a-rectangle', 'recover-the-triangles', 'parent'},
+        'lessons/name-the-whole.html': {'opening', 'two-halves', 'four-fourths', 'identify-the-whole', 'parent'},
+        'lessons/half-with-a-different-outline.html': {'opening', 'fit-the-pieces', 'test-a-share', 'parent'},
+        'lessons/draw-from-attributes.html': {'opening', 'cube-net', 'parent', 'standard'},
+        'lessons/keep-every-shape-name.html': {'opening', 'turn-square-b', 'check-outline-c', 'parent', 'standard'},
     }
     require(lesson_targets.keys() == LESSON_HOMES.keys(), 'Incomplete lesson expectations')
     for name, targets in lesson_targets.items():
@@ -390,7 +404,7 @@ def check_site(site):
             'Lost table, preformatted block or image')
     require(len(routes) == 139 and sum(len(d['claims']) for d in catalog['destinations']) == 234,
             'Incomplete search index')
-    require((internal, external) == (1050, 230), f'Course link inventory changed: {internal}, {external}')
+    require((internal, external) == (1133, 241), f'Course link inventory changed: {internal}, {external}')
     manifest = ''.join(f'{fingerprint(site / name)}  {name}\n' for name in sorted(files))
     require(sha256(manifest.encode('utf-8')).hexdigest() == REVIEWED_SITE, 'Site differs from reviewed course build')
     return dict(readers=len(readers), headings=sum(len(pages[n].headings) for n in readers),
