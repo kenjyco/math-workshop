@@ -3473,5 +3473,330 @@
         "target": "teaching/14-fraction-arithmetic.md#keep-the-endpoint"
       }
     ]
+  },
+  {
+    "id": "read-the-instrument-unit",
+    "title": "Can two readings of three measure different things?",
+    "chapter": "Chapter 16 · Choosing and converting measurement units · Grade 3 lesson",
+    "home": "chapter",
+    "goal": "G38",
+    "sources": {
+      "chapter": "teaching/16-measurement-units.md#read-the-instrument-before-the-number",
+      "instruments": "examples/grade-3/weighing-and-pouring.md#three-sample-readings",
+      "stories": "examples/grade-3/weighing-and-pouring.md#four-questions-about-measured-amounts"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "title": "Name what the instrument measures",
+        "source": "instruments",
+        "part": "identify-the-attribute"
+      },
+      {
+        "id": "weigh-the-packet-and-sack",
+        "title": "Compare masses and read the scale",
+        "source": "instruments",
+        "part": "balance-and-scale-readings"
+      },
+      {
+        "id": "read-the-jug",
+        "title": "Read the water surface in liters",
+        "source": "instruments",
+        "part": "read-the-water-level"
+      },
+      {
+        "id": "same-unit-stories",
+        "title": "Keep the unit through the calculation",
+        "source": "stories",
+        "part": "join-masses-and-pour-out-water"
+      },
+      {
+        "id": "practice",
+        "title": "Share water equally among three cans",
+        "source": "stories",
+        "part": "share-water-among-cans",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show what each can holds and check the total",
+          "part": "check-the-equal-shares"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Read the instrument’s unit aloud",
+        "source": "instruments",
+        "part": "name-the-instrument-and-unit"
+      },
+      {
+        "id": "standards",
+        "source": "stories",
+        "part": "mass-and-liquid-volume-standard"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Use a product to check equal sharing",
+        "target": "teaching/09-equal-groups.md#what-does-the-missing-number-count"
+      },
+      {
+        "label": "Count the equal spaces between ruler marks",
+        "target": "teaching/05-measuring-length.md#a-ruler-remembers-all-the-tile-ends"
+      }
+    ]
+  },
+  {
+    "id": "read-a-conversion-row",
+    "title": "How can several smaller-unit counts represent the same measurement?",
+    "chapter": "Chapter 16 · Choosing and converting measurement units · Grade 4 lesson",
+    "home": "chapter",
+    "goal": "G54",
+    "sources": {
+      "chapter": "teaching/16-measurement-units.md#build-a-row-from-one-larger-unit",
+      "worked": "examples/grade-4/measuring-and-plotting.md#g54--read-across-a-conversion-table"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "title": "Read two names for one measurement",
+        "source": "worked",
+        "part": "name-the-same-quantity"
+      },
+      {
+        "id": "kilometer-rows",
+        "title": "Build the rows from one kilometer",
+        "source": "worked",
+        "part": "build-the-kilometer-rows"
+      },
+      {
+        "id": "foot-rows",
+        "title": "Build the rows from one foot",
+        "source": "worked",
+        "part": "build-the-foot-rows"
+      },
+      {
+        "id": "practice",
+        "title": "Complete a row for five pounds",
+        "source": "worked",
+        "part": "complete-the-five-pound-row",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show the ounce count and the regrouping",
+          "part": "regroup-the-ounces"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Compare the same span in feet and inches",
+        "source": "worked",
+        "part": "compare-unit-sizes"
+      },
+      {
+        "id": "standards",
+        "source": "worked",
+        "part": "conversion-standard"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Review equal groups to build the larger rows",
+        "target": "teaching/09-equal-groups.md#keep-track-of-every-row"
+      },
+      {
+        "label": "See all eight conversion tables",
+        "target": "examples/grade-4/measuring-and-plotting.md#g54--read-across-a-conversion-table"
+      },
+      {
+        "label": "Use matching units in a measurement story",
+        "target": "examples/grade-4/measuring-and-plotting.md#g55--what-does-the-answer-measure"
+      }
+    ]
+  },
+  {
+    "id": "choose-the-answer-unit",
+    "title": "Which unit will answer the measurement story?",
+    "chapter": "Chapter 16 · Choosing and converting measurement units · Grade 4 lesson",
+    "home": "chapter",
+    "goal": "G55",
+    "sources": {
+      "chapter": "teaching/16-measurement-units.md#what-must-the-answer-measure",
+      "worked": "examples/grade-4/measuring-and-plotting.md#g55--what-does-the-answer-measure"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "title": "Name the requested unit",
+        "source": "worked",
+        "part": "read-the-trip-question"
+      },
+      {
+        "id": "convert-the-legs",
+        "title": "Convert each leg and check the total",
+        "source": "worked",
+        "part": "convert-and-check-the-two-legs"
+      },
+      {
+        "id": "practice",
+        "title": "Find the time left in a rehearsal",
+        "source": "worked",
+        "part": "find-the-minutes-remaining",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show the minutes remaining and the check",
+          "part": "restore-the-rehearsal-hour"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Name the same interval in two units",
+        "source": "worked",
+        "part": "same-trip-two-unit-names"
+      },
+      {
+        "id": "standards",
+        "source": "worked",
+        "part": "measurement-story-standard"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Review how one larger unit breaks into smaller units",
+        "target": "examples/grade-4/measuring-and-plotting.md#g54--read-across-a-conversion-table"
+      },
+      {
+        "label": "Use an equation to check that parts make the whole",
+        "target": "teaching/03-parts-and-equality.md#read-both-sides"
+      },
+      {
+        "label": "Combine elapsed minutes across an hour",
+        "target": "teaching/07-clock-readings.md#cross-the-hour-in-two-pieces"
+      },
+      {
+        "label": "Read other measurement stories about liquid volume, mass and money",
+        "target": "examples/grade-4/measuring-and-plotting.md#g55--what-does-the-answer-measure"
+      }
+    ]
+  },
+  {
+    "id": "recover-the-strip-lengths",
+    "title": "Can I recover seven lengths from their stacks of marks?",
+    "chapter": "Chapter 17 · Reading lengths back from a line plot · Grade 3 lesson · Reading range 3–4",
+    "home": "chapter",
+    "goal": "G40",
+    "sources": {
+      "chapter": "teaching/17-fractional-line-plots.md#look-sideways-for-the-length",
+      "rulers": "examples/grade-3/strip-lengths.md#read-from-the-origin",
+      "plot": "examples/grade-3/strip-lengths.md#rebuild-the-list-from-the-plot"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "title": "Read each strip from the ruler’s zero",
+        "source": "rulers",
+        "part": "measure-seven-strips"
+      },
+      {
+        "id": "read-the-line-plot",
+        "title": "Read the length once for each cross",
+        "source": "plot",
+        "part": "recover-every-observation"
+      },
+      {
+        "id": "practice",
+        "title": "Recover seven new lengths, then replot them",
+        "source": "plot",
+        "part": "recover-and-replot-seven-new-lengths",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show the seven lengths and compare all five stacks",
+          "part": "compare-all-five-stacks"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Point sideways for length and up for frequency",
+        "source": "plot",
+        "part": "point-sideways-and-up"
+      },
+      {
+        "id": "standards",
+        "source": "plot",
+        "part": "fractional-length-plot-standard"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Read the equal spaces between ruler marks",
+        "target": "teaching/05-measuring-length.md#a-ruler-remembers-all-the-tile-ends"
+      },
+      {
+        "label": "Read one mark for each strip on a whole-centimeter plot",
+        "target": "teaching/08-observations-to-graphs.md#ask-two-questions-of-the-same-strips"
+      },
+      {
+        "label": "Revisit fractions as equal distances from zero",
+        "target": "teaching/13-shares-to-fractions.md#count-spaces-from-zero"
+      }
+    ]
+  },
+  {
+    "id": "choose-ribbons-from-the-plot",
+    "title": "Which ribbon lengths does the question ask me to combine?",
+    "chapter": "Chapter 17 · Reading lengths back from a line plot · Grade 4 lesson",
+    "home": "chapter",
+    "goal": "G56",
+    "sources": {
+      "chapter": "teaching/17-fractional-line-plots.md#two-questions-at-the-same-plot",
+      "worked": "examples/grade-4/measuring-and-plotting.md#g56--which-marks-belong-to-which-ribbons"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "title": "Read one ribbon length for each cross",
+        "source": "worked",
+        "part": "read-one-length-per-cross"
+      },
+      {
+        "id": "combine-the-half-yard-ribbons",
+        "title": "Join the two ribbons from the tallest stack",
+        "source": "worked",
+        "part": "join-the-two-half-yard-ribbons"
+      },
+      {
+        "id": "practice",
+        "title": "Compare the longest and shortest ribbons",
+        "source": "worked",
+        "part": "compare-the-extreme-ribbons",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show the difference and restore the longer length",
+          "part": "count-and-restore-the-difference"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Point sideways for length and upward for frequency",
+        "source": "worked",
+        "part": "separate-length-and-frequency"
+      },
+      {
+        "id": "standards",
+        "source": "worked",
+        "part": "fractional-line-plot-standard"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Read equal fractional steps from zero",
+        "target": "teaching/13-shares-to-fractions.md#count-spaces-from-zero"
+      },
+      {
+        "label": "Read repeated measurements in an earlier strip plot",
+        "target": "teaching/17-fractional-line-plots.md#look-sideways-for-the-length"
+      },
+      {
+        "label": "Add and subtract lengths in equal-sized parts",
+        "target": "teaching/14-fraction-arithmetic.md#cut-a-length-and-put-it-back"
+      }
+    ]
   }
 ]

@@ -12,10 +12,10 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 PINNED = {
-    'foundation': (114, '3e74833a16351d3401d36dbfb4694e156a7a852856b635b1e358d7e26a7a6d34'),
+    'foundation': (114, '3e20515275c2cd033d0e4dfbd7aaba1e1621b18a2035930f6b45648d76784b89'),
     'teaching': (23, '8148dd52105b1439a28afc796a4a4377f37e7d5ff3539569a28f0a3d050c9443'),
 }
-REVIEWED_SITE = '970ec6a84fd4d1d5ee5495d53443b4ef7ea6a010abe4216f42189a16921b2f7b'
+REVIEWED_SITE = '9c51f21adc74301b8f57b725c15722cad530d4eb2c4d082021331de37214b155'
 BUTTON_LESSON = 'lessons/sharing-or-packing.html'
 CART_LESSON = 'lessons/trades-across-empty-tens.html'
 AREA_LESSON = 'lessons/area-model-to-written-rows.html'
@@ -79,6 +79,11 @@ LESSON_HOMES = {
     'lessons/repeat-a-fractional-length.html': 'teaching/14-fraction-arithmetic.html#count-pieces-inside-each-persons-length',
     'lessons/tenths-as-hundredths.html': 'teaching/15-cents-and-hundredths.html#give-the-grid-its-own-whole',
     'lessons/which-place-holds-seven.html': 'teaching/15-cents-and-hundredths.html#does-the-seven-count-rows-or-cells',
+    'lessons/read-the-instrument-unit.html': 'teaching/16-measurement-units.html#read-the-instrument-before-the-number',
+    'lessons/read-a-conversion-row.html': 'teaching/16-measurement-units.html#build-a-row-from-one-larger-unit',
+    'lessons/choose-the-answer-unit.html': 'teaching/16-measurement-units.html#what-must-the-answer-measure',
+    'lessons/recover-the-strip-lengths.html': 'teaching/17-fractional-line-plots.html#look-sideways-for-the-length',
+    'lessons/choose-ribbons-from-the-plot.html': 'teaching/17-fractional-line-plots.html#two-questions-at-the-same-plot',
 }
 ASSETS = {'index.html', 'index.json', 'search.js', 'style.css', 'browse.html', 'browse.js'}
 
@@ -275,7 +280,7 @@ def check_standards(catalog, pages):
                 targets.remove(('a', href))
             original_readers[name] = [sorted(page.ids), sorted(page.headings), targets]
     graph = sha256(json.dumps(original_readers, sort_keys=True).encode()).hexdigest()
-    require(graph == 'c9e70d757a504335dcfff77e5350302a44f79582503a8653fcd41ebb275b4c70',
+    require(graph == '4ba044cda81f09a53d3a7aa1d5181b950c360ba9d9db2d2f2446d3902787a8e2',
             'Historical reader IDs, headings or links changed')
     for code, row in rows.items():
         require(Counter(physical[code]) == Counter(row['citations']), f'{code}: cited headings changed')
@@ -383,6 +388,11 @@ def check_site(site):
         'lessons/repeat-a-fractional-length.html': {'opening', 'three-pairs', 'parent', 'standards'},
         'lessons/tenths-as-hundredths.html': {'opening', 'read-the-point', 'parent', 'standards'},
         'lessons/which-place-holds-seven.html': {'opening', 'parent', 'standards'},
+        'lessons/read-the-instrument-unit.html': {'opening', 'weigh-the-packet-and-sack', 'read-the-jug', 'same-unit-stories', 'parent', 'standards'},
+        'lessons/read-a-conversion-row.html': {'opening', 'kilometer-rows', 'foot-rows', 'parent', 'standards'},
+        'lessons/choose-the-answer-unit.html': {'opening', 'convert-the-legs', 'parent', 'standards'},
+        'lessons/recover-the-strip-lengths.html': {'opening', 'read-the-line-plot', 'parent', 'standards'},
+        'lessons/choose-ribbons-from-the-plot.html': {'opening', 'combine-the-half-yard-ribbons', 'parent', 'standards'},
     }
     require(lesson_targets.keys() == LESSON_HOMES.keys(), 'Incomplete lesson expectations')
     for name, targets in lesson_targets.items():
@@ -454,11 +464,11 @@ def check_site(site):
                 require(path in pages and fragment in pages[path].ids - pages[path].concealed_ids, f'{name}: missing or hidden fragment {ref}')
             internal += 1
     counts = sum((pages[n].tags for n in readers), Counter())
-    require(counts['table'] == 91 and counts['pre'] == 43 and counts['img'] == 44,
+    require(counts['table'] == 92 and counts['pre'] == 44 and counts['img'] == 44,
             'Lost table, preformatted block or image')
     require(len(routes) == 139 and sum(len(d['claims']) for d in catalog['destinations']) == 234,
             'Incomplete search index')
-    require((internal, external) == (1436, 292), f'Course link inventory changed: {internal}, {external}')
+    require((internal, external) == (1496, 297), f'Course link inventory changed: {internal}, {external}')
     manifest = ''.join(f'{fingerprint(site / name)}  {name}\n' for name in sorted(files))
     require(sha256(manifest.encode('utf-8')).hexdigest() == REVIEWED_SITE, 'Site differs from reviewed course build')
     return dict(readers=len(readers), headings=sum(len(pages[n].headings) for n in readers),
