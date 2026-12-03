@@ -12,10 +12,10 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 PINNED = {
-    'foundation': (114, '3e20515275c2cd033d0e4dfbd7aaba1e1621b18a2035930f6b45648d76784b89'),
-    'teaching': (23, '8148dd52105b1439a28afc796a4a4377f37e7d5ff3539569a28f0a3d050c9443'),
+    'foundation': (114, 'a1cb2f0b5539cf0b636c1c80fbfaed2e364e6f096b3e8480dd67b59fd2bd0134'),
+    'teaching': (23, '96df2820798fb2fa506b79469d1b1c1d0ac9c594ece54d14790e9c8f41a936b9'),
 }
-REVIEWED_SITE = '9c51f21adc74301b8f57b725c15722cad530d4eb2c4d082021331de37214b155'
+REVIEWED_SITE = '5d7678afd04986b57c973451e198dcfa559d836c64e3820c286776af5e3e704e'
 BUTTON_LESSON = 'lessons/sharing-or-packing.html'
 CART_LESSON = 'lessons/trades-across-empty-tens.html'
 AREA_LESSON = 'lessons/area-model-to-written-rows.html'
@@ -84,6 +84,12 @@ LESSON_HOMES = {
     'lessons/choose-the-answer-unit.html': 'teaching/16-measurement-units.html#what-must-the-answer-measure',
     'lessons/recover-the-strip-lengths.html': 'teaching/17-fractional-line-plots.html#look-sideways-for-the-length',
     'lessons/choose-ribbons-from-the-plot.html': 'teaching/17-fractional-line-plots.html#two-questions-at-the-same-plot',
+    'lessons/credit-complete-groups.html': 'teaching/19-quotient-places.html#credit-the-groups-you-have-actually-made',
+    'lessons/write-the-zero-quotient-place.html': 'teaching/19-quotient-places.html#resume-at-the-zero-tens',
+    'lessons/name-the-stamp-subtotal.html': 'teaching/20-multistep-models.html#what-does-the-letter-count',
+    'lessons/follow-the-shipment-units.html': 'teaching/20-multistep-models.html#read-the-unit-after-the-subtotal',
+    'lessons/fix-the-budget-or-count.html': 'teaching/20-multistep-models.html#read-the-unit-after-the-subtotal',
+    'lessons/test-the-last-seat.html': 'teaching/20-multistep-models.html#test-the-last-seat',
 }
 ASSETS = {'index.html', 'index.json', 'search.js', 'style.css', 'browse.html', 'browse.js'}
 
@@ -280,7 +286,7 @@ def check_standards(catalog, pages):
                 targets.remove(('a', href))
             original_readers[name] = [sorted(page.ids), sorted(page.headings), targets]
     graph = sha256(json.dumps(original_readers, sort_keys=True).encode()).hexdigest()
-    require(graph == '4ba044cda81f09a53d3a7aa1d5181b950c360ba9d9db2d2f2446d3902787a8e2',
+    require(graph == '6155774e0a84dd73b3782273927e580b7530f17a7df6c02e9854d4242d187063',
             'Historical reader IDs, headings or links changed')
     for code, row in rows.items():
         require(Counter(physical[code]) == Counter(row['citations']), f'{code}: cited headings changed')
@@ -393,6 +399,12 @@ def check_site(site):
         'lessons/choose-the-answer-unit.html': {'opening', 'convert-the-legs', 'parent', 'standards'},
         'lessons/recover-the-strip-lengths.html': {'opening', 'read-the-line-plot', 'parent', 'standards'},
         'lessons/choose-ribbons-from-the-plot.html': {'opening', 'combine-the-half-yard-ribbons', 'parent', 'standards'},
+        'lessons/credit-complete-groups.html': {'opening', 'compare-two-paths', 'parent', 'standards'},
+        'lessons/write-the-zero-quotient-place.html': {'opening', 'read-the-aligned-places', 'check-the-quotient', 'parent', 'standards'},
+        'lessons/name-the-stamp-subtotal.html': {'opening', 'track-the-stamp-subtotal', 'seeds-in-four-beds', 'parent', 'standards'},
+        'lessons/follow-the-shipment-units.html': {'opening', 'packs-cartons-and-shipment', 'parent', 'standards'},
+        'lessons/fix-the-budget-or-count.html': {'opening', 'compare-eight-pad-bills', 'parent', 'standards'},
+        'lessons/test-the-last-seat.html': {'opening', 'neighboring-vehicle-capacities', 'exact-seat-threshold', 'parent', 'standards'},
     }
     require(lesson_targets.keys() == LESSON_HOMES.keys(), 'Incomplete lesson expectations')
     for name, targets in lesson_targets.items():
@@ -468,7 +480,7 @@ def check_site(site):
             'Lost table, preformatted block or image')
     require(len(routes) == 139 and sum(len(d['claims']) for d in catalog['destinations']) == 234,
             'Incomplete search index')
-    require((internal, external) == (1496, 297), f'Course link inventory changed: {internal}, {external}')
+    require((internal, external) == (1555, 303), f'Course link inventory changed: {internal}, {external}')
     manifest = ''.join(f'{fingerprint(site / name)}  {name}\n' for name in sorted(files))
     require(sha256(manifest.encode('utf-8')).hexdigest() == REVIEWED_SITE, 'Site differs from reviewed course build')
     return dict(readers=len(readers), headings=sum(len(pages[n].headings) for n in readers),

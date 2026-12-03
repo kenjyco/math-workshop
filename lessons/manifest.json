@@ -3798,5 +3798,378 @@
         "target": "teaching/14-fraction-arithmetic.md#cut-a-length-and-put-it-back"
       }
     ]
+  },
+  {
+    "id": "credit-complete-groups",
+    "title": "How many groups have I earned when an amount comes off?",
+    "chapter": "Chapter 19 · What each quotient digit counts · Grade 4 lesson",
+    "home": "chapter",
+    "goal": "G47",
+    "sources": {
+      "chapter": "teaching/19-quotient-places.md#credit-the-groups-you-have-actually-made",
+      "worked": "examples/grade-4/products-and-quotients.md#g47--count-groups-as-amounts-come-off"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "source": "worked",
+        "part": "count-removed-items-and-groups"
+      },
+      {
+        "id": "compare-two-paths",
+        "title": "Remove the items in two different ways",
+        "source": "worked",
+        "part": "compare-two-removal-paths"
+      },
+      {
+        "id": "practice",
+        "title": "Finish the record for 2,487 ÷ 6",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show two ways to finish and check both",
+          "part": "check-the-last-complete-group"
+        },
+        "source": "worked",
+        "part": "resume-from-eighty-seven"
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Say what each count measures",
+        "source": "worked",
+        "part": "read-both-counts"
+      },
+      {
+        "id": "standards",
+        "source": "worked",
+        "part": "partial-quotient-standard"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Review what the missing factor counts in equal groups",
+        "target": "teaching/09-equal-groups.md#what-does-the-missing-number-count"
+      },
+      {
+        "label": "Use place value to write the quotient one digit at a time",
+        "target": "teaching/19-quotient-places.md#resume-at-the-zero-tens"
+      }
+    ]
+  },
+  {
+    "id": "write-the-zero-quotient-place",
+    "title": "What should I write when three tens must be shared six ways?",
+    "chapter": "Chapter 19 · What each quotient digit counts · Grade 4 lesson",
+    "home": "chapter",
+    "goal": "G48",
+    "sources": {
+      "chapter": "teaching/19-quotient-places.md#resume-at-the-zero-tens",
+      "worked": "examples/grade-4/products-and-quotients.md#g48--which-zero-occupies-the-tens-place"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "source": "worked",
+        "part": "bound-the-quotient"
+      },
+      {
+        "id": "read-the-aligned-places",
+        "title": "Follow the hundreds, tens and ones",
+        "source": "worked",
+        "part": "follow-the-aligned-places"
+      },
+      {
+        "id": "check-the-quotient",
+        "title": "Multiply back and check the size",
+        "source": "worked",
+        "part": "check-the-written-quotient"
+      },
+      {
+        "id": "practice",
+        "title": "Share 1,205 four ways",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show the quotient places and final check",
+          "part": "check-twelve-hundred-five"
+        },
+        "source": "worked",
+        "part": "share-twelve-hundred-five"
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · See what each zero records",
+        "source": "worked",
+        "part": "name-the-two-zeros"
+      },
+      {
+        "id": "standards",
+        "source": "worked",
+        "part": "quotient-places-standard"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Review the ten-for-one exchange",
+        "target": "teaching/06-bundles-and-trades.md#trade-and-return"
+      },
+      {
+        "label": "Review equal sharing and grouping",
+        "target": "teaching/09-equal-groups.md#what-does-the-missing-number-count"
+      },
+      {
+        "label": "After practice, compare with the earlier place-by-place record",
+        "target": "examples/quotient-zero-and-capacity.md#write-the-quotient-by-place"
+      }
+    ]
+  },
+  {
+    "id": "name-the-stamp-subtotal",
+    "title": "Do twelve stamps answer how many are left?",
+    "chapter": "Chapter 20 · Which quantity answers the question? · Grade 3 lesson",
+    "home": "chapter",
+    "goal": "G31",
+    "sources": {
+      "chapter": "teaching/20-multistep-models.md#what-does-the-letter-count",
+      "stamps": "examples/grade-3/two-step-stories.md#stamps-left-on-a-sheet",
+      "seeds": "examples/grade-3/two-step-stories.md#seeds-for-four-beds",
+      "cards": "examples/grade-3/two-step-stories.md#cards-for-a-table"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "title": "Say what R counts",
+        "source": "stamps",
+        "part": "name-the-remaining-stamps"
+      },
+      {
+        "id": "track-the-stamp-subtotal",
+        "title": "Count stamps used, then stamps left",
+        "source": "stamps",
+        "part": "use-twelve-and-restore-thirty"
+      },
+      {
+        "id": "seeds-in-four-beds",
+        "title": "Gather both kinds of seeds for one bed",
+        "source": "seeds",
+        "part": "count-both-seeds-in-each-bed"
+      },
+      {
+        "id": "practice",
+        "title": "Find the cards at one table",
+        "source": "cards",
+        "part": "find-the-cards-on-one-table",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show the table’s cards and check the original deal",
+          "part": "undo-the-extra-cards"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Ask what each count names",
+        "source": "stamps",
+        "part": "name-both-stamp-counts"
+      },
+      {
+        "id": "standards",
+        "source": "cards",
+        "part": "two-step-story-standard"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Use equal groups and check by multiplying",
+        "target": "teaching/09-equal-groups.md#what-does-the-missing-number-count"
+      },
+      {
+        "label": "Find which part of a whole the story asks for",
+        "target": "teaching/04-additive-stories.md#cover-the-quantity-the-story-asks-for"
+      },
+      {
+        "label": "Follow units through a shipment of cartons and packs",
+        "target": "teaching/20-multistep-models.md#read-the-unit-after-the-subtotal"
+      }
+    ]
+  },
+  {
+    "id": "follow-the-shipment-units",
+    "title": "When does a correct subtotal still leave the story unfinished?",
+    "chapter": "Chapter 20 · Which quantity answers the question? · Grade 4 lesson",
+    "home": "chapter",
+    "goal": "G49",
+    "sources": {
+      "chapter": "teaching/20-multistep-models.md#read-the-unit-after-the-subtotal",
+      "worked": "examples/grade-4/shipment-and-capacity.md#g49--follow-the-units-to-the-question"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "title": "Decide what the shipment question counts",
+        "source": "worked",
+        "part": "name-the-shipment-total"
+      },
+      {
+        "id": "packs-cartons-and-shipment",
+        "title": "Follow the clips through packs and cartons",
+        "source": "worked",
+        "part": "follow-and-reverse-the-packing-chain"
+      },
+      {
+        "id": "practice",
+        "title": "Find the cost of renting enough tables",
+        "source": "worked",
+        "part": "find-the-table-rental-cost",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show the bill and check both the seats and the rate",
+          "part": "reverse-the-table-rental"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Read the role after the subtotal",
+        "source": "worked",
+        "part": "track-what-the-subtotal-counts"
+      },
+      {
+        "id": "standards",
+        "source": "worked",
+        "part": "multistep-story-standard"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Use equal groups and check by multiplying",
+        "target": "teaching/09-equal-groups.md#what-does-the-missing-number-count"
+      },
+      {
+        "label": "Name the part the subtraction question asks for",
+        "target": "teaching/04-additive-stories.md#cover-the-quantity-the-story-asks-for"
+      },
+      {
+        "label": "Compare a group count with the amount left over",
+        "target": "teaching/19-quotient-places.md#credit-the-groups-you-have-actually-made"
+      }
+    ]
+  },
+  {
+    "id": "fix-the-budget-or-count",
+    "title": "How does holding the budget fixed change a price comparison?",
+    "chapter": "Chapter 20 · Which quantity answers the question? · Grade 4 lesson",
+    "home": "chapter",
+    "goal": "G49",
+    "sources": {
+      "chapter": "teaching/20-multistep-models.md#read-the-unit-after-the-subtotal",
+      "worked": "examples/grade-4/shipment-and-capacity.md#g49--follow-the-units-to-the-question"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "title": "Decide what stays the same",
+        "source": "worked",
+        "part": "ask-what-stays-fixed"
+      },
+      {
+        "id": "compare-eight-pad-bills",
+        "title": "Keep the number of pads fixed",
+        "source": "worked",
+        "part": "compare-bills-for-eight-pads"
+      },
+      {
+        "id": "practice",
+        "title": "Compare what each shop sells for $36",
+        "source": "worked",
+        "part": "compare-pad-counts-for-an-equal-budget",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show both pad counts and check the bills",
+          "part": "rebuild-the-two-equal-bills"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Ask “Same amount of what?”",
+        "source": "worked",
+        "part": "say-same-amount-of-what"
+      },
+      {
+        "id": "standards",
+        "source": "worked",
+        "part": "multistep-story-standard"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Use equal groups and check by multiplying",
+        "target": "teaching/09-equal-groups.md#what-does-the-missing-number-count"
+      },
+      {
+        "label": "Keep dollars and cents in the right units",
+        "target": "teaching/16-measurement-units.md#what-must-the-answer-measure"
+      }
+    ]
+  },
+  {
+    "id": "test-the-last-seat",
+    "title": "How many vehicles can be filled and how many seat everyone?",
+    "chapter": "Chapter 20 · Which quantity answers the question? · Grade 4 lesson",
+    "home": "chapter",
+    "goal": "G49",
+    "sources": {
+      "chapter": "teaching/20-multistep-models.md#test-the-last-seat",
+      "vehicles": "examples/quotient-zero-and-capacity.md#find-the-vehicles-needed",
+      "jars": "examples/grade-4/shipment-and-capacity.md#g49--follow-the-units-to-the-question"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "title": "Read the two questions about the riders",
+        "source": "chapter",
+        "part": "ask-how-many-fill-and-how-many-are-needed"
+      },
+      {
+        "id": "neighboring-vehicle-capacities",
+        "title": "Check one more vehicle",
+        "source": "vehicles",
+        "part": "compare-two-vehicle-capacities"
+      },
+      {
+        "id": "exact-seat-threshold",
+        "title": "See what changes when one rider cancels",
+        "source": "jars",
+        "part": "test-the-exact-seat-threshold"
+      },
+      {
+        "id": "practice",
+        "title": "Find enough cases for the jars",
+        "source": "jars",
+        "part": "find-the-least-number-of-cases",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show which order is enough and which is one case short",
+          "part": "check-the-neighboring-case-capacities"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Ask when the full vehicles are enough",
+        "source": "jars",
+        "part": "spot-the-zero-remainder"
+      },
+      {
+        "id": "standards",
+        "source": "jars",
+        "part": "multistep-story-standard"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Read 301 as three hundreds, zero tens and one one",
+        "target": "teaching/19-quotient-places.md#read-each-place-as-an-amount-per-share"
+      },
+      {
+        "label": "Check a remainder against the group size",
+        "target": "examples/quotient-zero-and-capacity.md#write-the-quotient-by-place"
+      }
+    ]
   }
 ]
