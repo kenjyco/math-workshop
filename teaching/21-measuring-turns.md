@@ -14,6 +14,8 @@ Ask someone to follow the starting ray out to its printed zero on the [pair of p
 
 Now construct the second angle. Draw a leftward ray, put the center over its endpoint, then count five tens and five single-degree intervals from the **left** zero. Mark that direction and draw a second ray from the vertex through the mark. The chosen turn is 55°. Reading 125° here would use the rightward zero. To check either construction, put zero along its sloping ray and measure back toward the original starting ray on the side containing the angle.
 
+[Geometry vocabulary and the Grade 4 standards for the protractor work](../examples/grade-4/measuring-turns.md#g58--lines-endpoints-and-turns).
+
 ## Which intervals did you count twice?
 
 *Adjacent angles* share a vertex and a side and have separate interiors. In the [two divided turns](../examples/grade-4/adjacent-turns.svg), the first 32° of the right angle leaves 58° because 32 + 58 = 90. In the 120° fan, 45° leaves 75°. Put the pieces back together to check the original directions. Now inspect the [camera pans](../examples/grade-4/measuring-turns.md#g59--which-degree-intervals-belong-to-each-part). From the start, 25° followed by 40° in the same direction spans 65°. Measuring 0° to 40° and 25° to 65° gives two readings of 40° each. From 25° to 40° the camera directions belong to **both** readings. Subtract that duplicated 15° from 80° to recover 65°.

@@ -6,44 +6,162 @@ Grade 4 · Angle measurement and adjacent angles
 
 ## Lines, endpoints and turns
 
-[4.G.A.1](https://www.thecorestandards.org/Math/Content/4/G/A/1/), [4.MD.C.5](https://www.thecorestandards.org/Math/Content/4/MD/C/5/), [4.MD.C.5.a](https://www.thecorestandards.org/Math/Content/4/MD/C/5/a/), [4.MD.C.5.b](https://www.thecorestandards.org/Math/Content/4/MD/C/5/b/), [4.MD.C.6](https://www.thecorestandards.org/Math/Content/4/MD/C/6/)
+<!-- lesson-part: turn-and-line-standards -->
+
+[4.G.A.1](https://www.thecorestandards.org/Math/Content/4/G/A/1/), [4.MD.C.5](https://www.thecorestandards.org/Math/Content/4/MD/C/5/), [4.MD.C.5.a](https://www.thecorestandards.org/Math/Content/4/MD/C/5/a/), [4.MD.C.5.b](https://www.thecorestandards.org/Math/Content/4/MD/C/5/b/)
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: protractor-standard -->
+
+[4.MD.C.6](https://www.thecorestandards.org/Math/Content/4/MD/C/6/)
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: find-endpoints-and-continuation -->
 
 A **point** marks a position. A **segment** includes both endpoints and stops there. A **ray** starts at one endpoint and extends in one direction. A **line** extends in both directions. Dots locate endpoints or named positions. Arrowheads show continuation.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: inspect-the-right-trapezoid -->
+
+[Open the full-size endpoints and turns figure](lines-and-turns.svg).
 
 ![Separate point, segment, ray and line beside a right trapezoid. A circle below shows perpendicular radii enclosing a quarter-turn arc.](lines-and-turns.svg)
 
 In the trapezoid, the four vertices are points and the edges are segments. Imagine extending AB and DC in both directions: those lines stay parallel. AD meets both at right angles. At B the two rays starting at B through A and C make an acute interior angle. At C the rays toward B and D make an obtuse interior angle. At A the angle between AB and AD is right. A right angle measures 90°, an acute angle measures more than 0° and less than 90°, and an obtuse angle measures more than 90° and less than 180°.
 
+<!-- /lesson-part -->
+
 ### Degrees on a circle
+
+<!-- lesson-part: count-intervals-around-the-vertex -->
 
 An **angle** is formed by two rays with a common endpoint, the vertex. Measure the chosen turn by the arc it cuts off on a circle centered there. A full turn is 360°. One of 360 equal intervals is **one degree**, or 1/360 of a full turn. In the circle the radii enclose one of four equal quarter turns. The marked quarter-circle arc therefore spans 360 ÷ 4 = **90°**. Counting 40 adjacent one-degree intervals gives 40°, regardless of circle radius or ray length.
 
+For the quarter turn shown, start on the ray pointing right and end on the ray pointing up. The center dot is the vertex. A larger circle centered at the same point makes the quarter-circle arc longer, but the arc still covers one fourth of that circle. The turn still measures 90° as long as the rays point in the same directions.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: draw-a-reflected-trapezoid -->
+
+Use a pencil and a ruler. Draw a point, a line, a ray and a segment. Make the segment 4 cm long. Use dots to mark endpoints and arrows to show directions that continue.
+
+Draw a new trapezoid. Draw a 7 cm horizontal segment from E on the left to F on the right. Put G 3 cm directly above F. Put H 5 cm directly left of G. Connect E to F, F to G, G to H and H to E.
+
+Compare the inside corners at E and H with the corner of this page. Which is acute and which is obtuse? Identify the vertex and the two rays that form each angle.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: check-the-drawn-features-and-corners -->
+
+A point is a dot. A line has an arrow at each end of the drawn stroke. A ray has one endpoint and one arrow. The 4 cm segment has two endpoints. The arrows show where the line or ray continues.
+
+At E, the ray from E through H tilts up and right from the ray from E through F. The opening is smaller than the corner of the page, so the angle at E is acute. At H, the ray from H through E points down and left of the ray from H through G. The opening between those rays inside the trapezoid is larger than a right angle and smaller than a straight angle, so the angle at H is obtuse.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: trace-directions-with-a-larger-circle -->
+
+**Parent bridge.** Ask your child to name the starting direction before tracing a turn. Compare two quarter-circle arcs drawn around the same vertex. Count one fourth of 360° for each and use the two arc lengths to discuss what changed.
+
+<!-- /lesson-part -->
+
 ### Read and construct on a protractor
+
+<!-- lesson-part: measure-from-the-starting-ray -->
+
+[Open the full-size protractor pair](protractor-pair.svg).
 
 ![Two semicircular protractors have one-degree ticks and opposite scales. The first angle starts right and turns to 40 degrees. The second starts left and turns to 55 degrees.](protractor-pair.svg)
 
 **Measure from the right.** Place the center mark on the vertex and the horizontal zero line along the ray pointing right. Use the outer labels, starting at 0° on the right. Each short interval is one degree. The other ray reaches the fourth long ten-degree tick, so the angle is **40°**. The other scale reads 140° at the same mark. That is the obtuse angle made by the sloping ray and the leftward baseline. The rightward baseline selects the acute turn instead.
 
+<!-- /lesson-part -->
+
+<!-- lesson-part: construct-from-the-left-zero -->
+
 **Construct from either baseline.** For a 40° sketch, draw the rightward baseline, center the tool on its endpoint, mark the fourth ten-degree tick from the right and draw the ray through it. For a **55°** sketch, start with a leftward baseline. This time follow the inner labels from 0° at the left. Count five ten-degree spans and five more one-degree intervals, mark the point and draw the second ray from the center. From the right its direction reads 125°, a check since 180 − 125 = 55.
+
+At either of these ticks, the angle measured from the rightward baseline and the angle measured from the leftward baseline together span the 180° straight angle. These two readings are called supplementary. Choose the reading from the baseline that follows the starting ray.
 
 Check a sketch from the other ray: turn the protractor until its zero line follows the sloping ray, with the scale on the side containing the selected turn. The horizontal ray is 40 or 55 one-degree intervals away, respectively. In the first drawing a dot halfway along the sloping ray and its arrow tip line up with the same center and tick. Shortening the drawn arm to that dot leaves the turn at 40°.
 
-**Parent bridge.** Touch the center, follow the starting ray to its zero, then follow that scale to the second ray. The two printed scales allow either side to be the starting side.
+<!-- /lesson-part -->
+
+<!-- lesson-part: sketch-a-new-left-starting-turn -->
+
+Use a pencil, a ruler and a semicircular protractor marked in single degrees. Mark a vertex with room above it for the protractor. Draw a horizontal ray to the left, long enough to reach the zero tick at the edge of your protractor.
+
+Draw an ending ray above the baseline so the turn from the leftward ray to the ending ray measures 65°. Write which printed zero you used and the number on the opposite scale at the same tick. Rotate the protractor around the vertex, line up a zero with the ending ray, and measure back along the same opening. Record what you read.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: check-the-new-left-starting-turn -->
+
+Put the center mark at the vertex. Follow the leftward ray to its 0°. Count six groups of ten degree intervals and five more intervals, mark that tick, and draw the ending ray from the vertex through your mark.
+
+The other scale starts on the right. It reads **115°** at your mark because 65° + 115° = 180°. With zero aligned to the ending ray and the scale on the side of the opening, the original ray should now read **65°** to the nearest degree.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: keep-the-center-and-follow-the-zero -->
+
+**Parent bridge.** Touch the center, follow the starting ray to its zero, then follow that scale to the second ray. The two printed scales allow either side to be the starting side. Cover the outer half of the sloping ray with a slip of paper and use a ruler to follow the visible part to the same tick.
+
+<!-- /lesson-part -->
 
 <a name="g59--which-degree-intervals-belong-to-each-part"></a>
 
 ## Which degree intervals belong to each part?
 
+<!-- lesson-part: angle-addition-standard -->
+
 [4.MD.C.7](https://www.thecorestandards.org/Math/Content/4/MD/C/7/)
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: put-the-right-angle-back-together -->
+
+[Open the full-size angle fans](adjacent-turns.svg).
 
 ![Two scaled angle fans. A right angle has an interior ray at 32 degrees. A 120-degree angle has an interior ray at 45 degrees.](adjacent-turns.svg)
 
 In the left drawing let x be the remaining part of the right angle. The parts share a vertex and their interiors do not overlap. **32° + x = 90°**, so x = 90° − 32° = **58°**. Check by rebuilding the quarter turn: 32° + 58° = 90°.
 
-In the right drawing the whole turn is 120° from the rightward ray. The first part spans 45°. The remaining part y satisfies 45° + y = 120°, so **y = 75°**. Measuring the two sloping rays from the same baseline checks the difference, 120° − 45°.
+The two parts share the sloping ray between them. That ray is only their boundary, so no one-degree interval belongs to both parts.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: count-the-camera-pan-intervals -->
 
 **Applied turn.** A camera pans 25° from its starting direction, then another 40° in the same direction. Let t be the total pan. The first pan ends where the second begins. t = 25° + 40° = **65°**. Reversing 40° from the end returns to 25°.
 
 On that same pan, the region from 0° to 40° and the region from 25° to 65° each measure 40°. Adding them would give 80°. The interval from 25° to 40° is included twice. Removing its 15° gives the actual span of 65°.
 
-**Parent bridge.** Trace from the starting ray through the shared edge to the ending ray. Each one-degree interval gets counted once when the interiors of the parts are separate.
+The missing step is to count the overlap only once. Its measure is 40° − 25° = 15°, so **40° + 40° − 15° = 65°**.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: find-the-missing-part-of-a-turn -->
+
+Start from a ray pointing right. Turn counterclockwise 45° to an interior ray. From the same starting ray, the ending ray is 120° counterclockwise. Use y for the turn between the interior ray and the ending ray, staying within the 120° turn.
+
+Sketch and label both parts if it helps. Write an equation for the full turn, find y in degrees, and check by putting the two parts back together.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: check-the-missing-part-of-a-turn -->
+
+In the right drawing the whole turn is 120° from the rightward ray. The first part spans 45°. The remaining part y satisfies 45° + y = 120°, so **y = 75°**. Measuring the two sloping rays from the same baseline checks the difference, 120° − 45°.
+
+The two readings from the common baseline are 45° and 120°. Count the intervals after 45° through 120° to get 75°. Rebuild the whole to check: **45° + 75° = 120°**.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: trace-adjacent-and-overlapping-parts -->
+
+**Parent bridge.** Trace from the starting ray through the shared edge to the ending ray. Each one-degree interval gets counted once when the interiors of the parts are separate. For the camera pan, trace the 25° to 40° part on each reading so your child can see which intervals appeared twice.
+
+<!-- /lesson-part -->
