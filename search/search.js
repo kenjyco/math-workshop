@@ -5,38 +5,88 @@ const grade = document.querySelector("#grade");
 const results = document.querySelector("#results");
 const message = document.querySelector("#message");
 const announcement = document.querySelector("#announcement");
-const groupNames = {chapter: "Chapter sections", example: "Examples"};
-const typeNames = {chapter: "Chapter section", example: "Example"};
+const groupNames = {lesson: "Lessons", chapter: "Chapter sections", example: "Examples"};
+const typeNames = {lesson: "Lesson", chapter: "Chapter section", example: "Example"};
 const tiers = ["Direct match", "Also called", "Related representation", "Builds on this"];
 const filler = new Set("help with the how to for and".split(" "));
-const plurals = new Map();
+const historicalPlurals = new Map();
 for (const word of "block rod bundle group array model product quotient fraction strip plot number estimate bond line graph problem clock shape pattern factor pair multiple triangle quadrilateral decimal share conversion algorithm sum remainder".split(" ")) {
-  plurals.set(word + "s", word);
+  historicalPlurals.set(word + "s", word);
 }
-function normalize(text) {
+const plurals = new Map(historicalPlurals);
+function normalize(text, pluralPairs = plurals) {
   return (text.normalize("NFKC").toLowerCase().replace(/[-\p{Pd}]+/gu, " ")
-    .match(/[\p{L}\p{N}]+/gu) || []).map(word => plurals.get(word) || word).join(" ");
+    .match(/[\p{L}\p{N}]+/gu) || []).map(word => pluralPairs.get(word) || word).join(" ");
 }
 const vocabulary = new Map();
-let destinations, expanded, announceTimer;
+const historicalVocabulary = new Map();
+const routesByOrigin = new Map();
+const historicalCards = new Map();
+const ambiguities = new Map();
+let landings, fallbacks, expanded, announceTimer;
 
-function loadVocabulary(data) {
-  destinations = data.destinations;
-  for (const dest of destinations) {
+function prepareLandings(destinations, terms, pluralPairs) {
+  return destinations.flatMap(dest => {
+    const byGrade = new Map();
     for (const claim of dest.claims) {
-      claim.terms = claim.terms.map(normalize);
-      for (const term of claim.terms) vocabulary.set(term, term);
+      const normalized = claim.terms.map(label => normalize(label, pluralPairs));
+      for (const term of normalized) terms.set(term, term);
+      if (!byGrade.has(claim.grade)) byGrade.set(claim.grade, []);
+      byGrade.get(claim.grade).push({...claim, terms: normalized});
     }
-  }
-  for (const [variant, term] of Object.entries(data.variants)) vocabulary.set(normalize(variant), normalize(term));
+    return [...byGrade].map(([grade, claims]) => ({dest, grade, claims}));
+  });
 }
 
-function requestTerms(text) {
-  const phrase = normalize(text);
-  if (vocabulary.has(phrase)) return {exact: vocabulary.get(phrase)};
+function loadVocabulary(data) {
+  const projection = data.projection;
+  for (const [plural, singular] of Object.entries(projection?.pluralPairs || {})) plurals.set(plural, singular);
+  for (const [label, choices] of Object.entries(projection?.ambiguity || {})) {
+    ambiguities.set(normalize(label), choices);
+  }
+  const routed = projection?.destinations || data.destinations;
+  const historical = projection?.fallbacks || data.destinations;
+  landings = prepareLandings(routed, vocabulary, plurals);
+  fallbacks = projection ? prepareLandings(historical, historicalVocabulary, historicalPlurals) : [];
+  for (const dest of historical) historicalCards.set(dest.id, dest);
+  for (const {grade, claims} of landings) {
+    const byOrigin = new Map();
+    for (const claim of claims) {
+      for (const origin of claim.origin ? [claim.origin] : claim.replaces || []) {
+        const key = grade + "/" + origin;
+        if (!byOrigin.has(key)) byOrigin.set(key, []);
+        byOrigin.get(key).push(claim);
+      }
+    }
+    for (const [key, originClaims] of byOrigin) {
+      if (!routesByOrigin.has(key)) routesByOrigin.set(key, []);
+      routesByOrigin.get(key).push(originClaims);
+    }
+  }
+  for (const [label, term] of Object.entries(data.variants)) {
+    historicalVocabulary.set(normalize(label, historicalPlurals), normalize(term, historicalPlurals));
+  }
+  for (const dest of routed) {
+    for (const claim of dest.claims) {
+      for (const label of claim.terms) spellings.set(label, normalize(label));
+    }
+  }
+  for (const [label, term] of Object.entries({...data.variants, ...projection?.variants})) {
+    const target = normalize(term);
+    vocabulary.set(normalize(label), target);
+    spellings.set(label, target);
+  }
+  for (const label of Object.keys(data.phrases)) {
+    if (!spellings.has(label)) spellings.set(label, normalize(label));
+  }
+}
+
+function requestTerms(text, terms = vocabulary, pluralPairs = plurals) {
+  const phrase = normalize(text, pluralPairs);
+  if (terms.has(phrase)) return {exact: terms.get(phrase)};
   const tokens = new Set(phrase.split(" ").filter(word => word && !filler.has(word)));
   const phrases = [];
-  for (const [words, term] of vocabulary) {
+  for (const [words, term] of terms) {
     const parts = words.split(" ").filter(word => !filler.has(word));
     if (parts.every(word => tokens.has(word))) phrases.push({term, parts});
   }
@@ -82,21 +132,51 @@ function matchGrade(request, claims) {
   return best;
 }
 
+function compareHits(a, b) {
+  return compare(a, b) || a.dest.id.localeCompare(b.dest.id, "en") || lexical(a.dest.url, b.dest.url);
+}
+
+function hasHits(groups) {
+  return Object.values(groups).some(hits => hits.length);
+}
+
 function search(text, selected) {
-  const groups = {chapter: [], example: []};
+  const groups = {lesson: [], chapter: [], example: []};
+  if (ambiguities.has(normalize(text))) return groups;
   const request = requestTerms(text);
-  for (const dest of destinations) {
-    const byGrade = new Map();
-    for (const c of dest.claims) {
-      if (selected && c.grade !== selected) continue;
-      if (!byGrade.has(c.grade)) byGrade.set(c.grade, []);
-      byGrade.get(c.grade).push(c);
-    }
-    const hits = [...byGrade.values()].map(claims => matchGrade(request, claims)).filter(Boolean);
-    if (hits.length) groups[dest.type].push({...hits.sort(compare)[0], dest});
+  const winners = new Map();
+  function keep(hit, dest) {
+    const previous = winners.get(dest.id);
+    const current = {...hit, dest};
+    if (!previous || compareHits(current, previous) < 0) winners.set(dest.id, current);
   }
-  for (const list of Object.values(groups)) list.sort((a,b) => compare(a,b) || a.dest.id.localeCompare(b.dest.id, "en"));
-  return groups;
+  for (const {dest, grade, claims} of landings) {
+    if (selected && grade !== selected) continue;
+    const hit = matchGrade(request, claims);
+    if (hit) keep(hit, dest);
+  }
+  if (fallbacks.length) {
+    // Keep a complete historical explanation when its terms no longer meet at
+    // one supported landing. Check the origin and grade before deduplicating.
+    const historicalRequest = requestTerms(text, historicalVocabulary, historicalPlurals);
+    for (const {dest, grade, claims} of fallbacks) {
+      if (selected && grade !== selected) continue;
+      const hit = matchGrade(historicalRequest, claims);
+      if (!hit) continue;
+      const routes = routesByOrigin.get(grade + "/" + dest.id) || [];
+      const replaced = routes.some(route => {
+        const equivalent = matchGrade(request, route);
+        return equivalent && equivalent.tier <= hit.tier;
+      });
+      if (!replaced) keep(hit, dest);
+    }
+  }
+  for (const hit of winners.values()) groups[hit.dest.type].push(hit);
+  for (const list of Object.values(groups)) list.sort(compareHits);
+  if (!groups.lesson.length) return groups;
+  // Stable sorting preserves the preferred order among equally strong groups.
+  return Object.fromEntries(Object.entries(groups).sort(([, a], [, b]) =>
+    (a[0]?.tier ?? tiers.length) - (b[0]?.tier ?? tiers.length)));
 }
 
 function element(tag, text, className) {
@@ -126,26 +206,18 @@ const listbox = document.querySelector("#suggestions");
 const byId = new Map();
 const spellings = new Map();
 const suggestionRanks = new Map();
-let standards, phrases, optionLabels = [], activeOption = -1;
+let standards, phrases, standardReasons, optionLabels = [], activeOption = -1;
 let feedback = {};
 let composing = false, renderedQuery;
+let outsidePress;
 let urlTimer, nextUrlWrite = 0;
 const urlWriteInterval = 200, urlBurstAllowance = 8 * urlWriteInterval;
 
 function loadDiscovery(data) {
   standards = data.standards;
-  phrases = new Map(Object.entries(data.phrases).map(([text, hits]) => [normalize(text), hits]));
-  // Save the authored spellings before the historical matcher normalizes its claims.
-  for (const dest of data.destinations) {
-    byId.set(dest.id, dest);
-    for (const claim of dest.claims) {
-      for (const label of claim.terms) spellings.set(label, normalize(label));
-    }
-  }
-  for (const [label, target] of Object.entries(data.variants)) spellings.set(label, normalize(target));
-  for (const label of Object.keys(data.phrases)) {
-    if (!spellings.has(label)) spellings.set(label, normalize(label));
-  }
+  standardReasons = data.projection?.standardReasons || {};
+  phrases = new Map(Object.entries(data.phrases).map(([text, hits]) => [normalize(text, historicalPlurals), hits]));
+  for (const dest of data.destinations) byId.set(dest.id, dest);
 }
 
 // Codes keep every period and suffix. Phrase matching uses only the reviewed spellings.
@@ -157,7 +229,8 @@ function standardMatches(text, selected) {
     const row = standards[key];
     return !selected || row.grade === selected || row.boundary ? [{code: key}] : [];
   }
-  return (phrases.get(normalize(text)) || []).filter(({code}) => !selected || selected === standards[code].grade);
+  return (phrases.get(normalize(text, historicalPlurals)) || [])
+    .filter(({code}) => !selected || selected === standards[code].grade);
 }
 
 function standardCourses(matches) {
@@ -189,9 +262,10 @@ function standardLink(code) {
 }
 
 function standardCourseCard({dest, grade, codes, reasons}) {
+  const display = historicalCards.get(dest.id) || dest;
   const li = element("li", "", "card");
   const heading = element("h3");
-  const link = element("a", dest.title);
+  const link = element("a", display.title);
   link.id = dest.id;
   link.href = dest.url;
   heading.append(link);
@@ -202,9 +276,20 @@ function standardCourseCard({dest, grade, codes, reasons}) {
     if (index) reason.append(", ");
     reason.append(standardLink(code));
   });
-  if (reasons.length) reason.append(". " + reasons.join(" "));
+  if (reasons.length) {
+    const replacements = new Map();
+    for (const code of codes) {
+      const replacement = standardReasons[code]?.[dest.id];
+      if (replacement) {
+        const join = standards[code].teaching.find(({id}) => id === dest.id);
+        if (join) replacements.set(join.reason, replacement);
+      }
+    }
+    const displayed = new Set(reasons.map(text => replacements.get(text) || text));
+    reason.append(". " + [...displayed].join(" "));
+  }
   li.append(heading, element("p", typeNames[dest.type] + " · Grade " + grade, "meta"),
-    element("p", dest.preview), reason);
+    element("p", display.preview), reason);
   return li;
 }
 
@@ -215,7 +300,7 @@ const phraseSources = {
   worked: "A strategy demonstrated in the course"
 };
 
-function standardSection(matches, legacyHits) {
+function standardSection(matches, vocabularyHits) {
   const section = element("section", "", "standard-results");
   section.append(element("h2", "Standards (" + matches.length + ")"));
   const list = element("ol");
@@ -233,12 +318,11 @@ function standardSection(matches, legacyHits) {
       p.append(element("strong", "Cited standard · "), place);
       li.append(p);
     }
-    // Existing card copy and ordering stay intact for classroom-vocabulary matches.
-    if (legacyHits) {
+    if (vocabularyHits) {
       for (const [label, ids] of [["Worked example", row.worked], ["Teaching explanation", row.teaching.map(t => t.id)]]) {
         if (!ids.length) continue;
         const p = element("p");
-        p.append(element("strong", label + " · "), ids.map(id => byId.get(id).title).join(" · "));
+        p.append(element("strong", label + " · "), ids.map(id => (historicalCards.get(id) || byId.get(id)).title).join(" · "));
         li.append(p);
       }
     }
@@ -270,12 +354,15 @@ function prefixRank(key, typed, tokens) {
 function selectionRank(label, selected) {
   const cacheKey = selected + "/" + label;
   if (!suggestionRanks.has(cacheKey)) {
-    const {chapter, example} = search(label, selected);
-    const hit = [...chapter, ...example].sort(compare)[0];
+    const hit = Object.values(search(label, selected)).flat().sort(compareHits)[0];
     suggestionRanks.set(cacheKey, hit ? [hit.tier, hit.order] :
       standardMatches(label, selected).length ? [0, Infinity] : null);
   }
   return suggestionRanks.get(cacheKey);
+}
+
+function clarificationChoices(typed, selected) {
+  return (ambiguities.get(typed) || []).filter(label => selectionRank(label, selected)).slice(0, 5);
 }
 
 function suggestions(text, selected) {
@@ -285,6 +372,7 @@ function suggestions(text, selected) {
       (!selected || standards[code].grade === selected)).sort(lexical).slice(0, 5);
   }
   const typed = normalize(text);
+  if (ambiguities.has(typed)) return clarificationChoices(typed, selected);
   const tokens = typed.split(" ").filter(w => w && !filler.has(w)).sort((a, b) => b.length - a.length);
   if (tokens.join("").length < 2) return [];
   const options = [];
@@ -345,13 +433,24 @@ function highlight(index) {
 }
 
 function acceptSuggestion(index) {
+  selectSearch(optionLabels[index]);
+}
+
+function selectSearch(label) {
   // Replacing the composing text can end the browser's IME session without compositionend.
   composing = false;
-  const changed = query.value !== optionLabels[index];
-  query.value = optionLabels[index];
+  // The same rendered choice may be activated by its button or the combobox.
+  const choice = document.getElementById("clarify-" + encodeURIComponent(label));
+  if (choice) savePosition(choice.id);
+  const changed = query.value !== label;
+  query.value = label;
   query.focus({preventScroll: true});
   closeSuggestions();
-  if (changed) edit();
+  if (choice) {
+    expanded = new Set();
+    draw();
+    history.pushState({focus: query.id, y: window.scrollY}, "", searchUrl());
+  } else if (changed) edit();
   else flushPendingUrl();
 }
 
@@ -379,8 +478,9 @@ function savePosition(focus) {
 }
 function showFeedback() {
   clearTimeout(announceTimer);
-  let {status, counts, canComplete} = feedback;
-  query.form.classList.toggle("suggestion-only", canComplete && optionLabels.length > 0);
+  let {status, counts, canComplete, clarifications} = feedback;
+  query.form.classList.toggle("suggestion-only", Boolean(canComplete || clarifications) && optionLabels.length > 0);
+  if (clarifications) clarifications.hidden = optionLabels.length > 0;
   if (canComplete) status = optionLabels.length ? "Choose a suggested search, or keep typing." :
     "Keep typing to complete your search.";
   message.textContent = status;
@@ -400,19 +500,21 @@ function draw() {
   let status = "Search for a math skill or strategy to find a helpful explanation.";
   const counts = [];
   let canComplete = false;
+  let clarifications;
   if (query.value.trim()) {
     let groups = search(query.value, grade.value);
     const matches = standardMatches(query.value, grade.value);
-    const legacyHits = Boolean(groups.chapter.length || groups.example.length);
-    if (!legacyHits && matches.length) groups = standardCourses(matches);
+    const vocabularyHits = hasHits(groups);
+    if (!vocabularyHits && matches.length) groups = standardCourses(matches);
     for (const [type, hits] of Object.entries(groups)) {
+      if (type === "lesson" && !hits.length) continue;
       counts.push(hits.length + " " + groupNames[type].toLowerCase());
       if (!hits.length) continue;
       const section = element("section");
       section.append(element("h2", groupNames[type] + " (" + hits.length + ")"));
       const list = element("ol");
       for (const hit of (expanded.has(type) ? hits : hits.slice(0, 5))) {
-        list.append(legacyHits ? card(hit) : standardCourseCard(hit));
+        list.append(vocabularyHits ? card(hit) : standardCourseCard(hit));
       }
       section.append(list);
       if (hits.length > 5 && !expanded.has(type)) {
@@ -429,18 +531,29 @@ function draw() {
       results.append(section);
     }
     if (matches.length) {
-      const section = standardSection(matches, legacyHits);
+      const section = standardSection(matches, vocabularyHits);
       results.append(section);
       counts.push(matches.length + (matches.length === 1 ? " standard" : " standards"));
     }
     if (results.children.length) status = "";
     else {
-      canComplete = optionLabels.length > 0 || suggestions(query.value, grade.value).length > 0;
-      if (!canComplete) {
+      const choices = clarificationChoices(normalize(query.value), grade.value);
+      if (choices.length) {
+        status = "Choose a more specific search.";
+        clarifications = element("div");
+        for (const label of choices) {
+          const button = element("button", label);
+          button.id = "clarify-" + encodeURIComponent(label);
+          button.onclick = () => selectSearch(label);
+          clarifications.append(button, " ");
+        }
+        results.append(clarifications);
+      } else if (optionLabels.length || suggestions(query.value, grade.value).length) {
+        canComplete = true;
+      } else {
         status = "No matches for ‘" + query.value.trim() + "’ " + (grade.value ? "in Grade " + grade.value : "across all grades") + ". Try different words.";
-        if (normalize(query.value) === "block") {
-          const qualified = search("base-ten blocks", grade.value);
-          if (qualified.chapter.length || qualified.example.length) status += " Did you mean base-ten blocks?";
+        if (normalize(query.value) === "block" && hasHits(search("base-ten blocks", grade.value))) {
+          status += " Did you mean base-ten blocks?";
         }
       }
       if (grade.value) {
@@ -450,18 +563,22 @@ function draw() {
       }
     }
   }
-  feedback = {status, counts: counts.join(", "), canComplete};
+  feedback = {status, counts: counts.join(", "), canComplete, clarifications};
   showFeedback();
 }
 
-function writeUrl() {
-  clearTimeout(urlTimer);
-  urlTimer = undefined;
+function searchUrl() {
   const params = new URLSearchParams();
   if (query.value) params.set("q", query.value);
   if (grade.value) params.set("grade", grade.value);
   const url = new URL(location.href);
   url.hash = params.toString();
+  return url;
+}
+function writeUrl() {
+  clearTimeout(urlTimer);
+  urlTimer = undefined;
+  const url = searchUrl();
   if (url.href !== location.href || history.state) {
     history.replaceState(null, "", url);
     nextUrlWrite = Math.max(performance.now(), nextUrlWrite) + urlWriteInterval;
@@ -488,6 +605,7 @@ function restore() {
   clearTimeout(urlTimer);
   urlTimer = undefined;
   composing = false;
+  outsidePress = undefined;
   closeSuggestions();
   const params = new URLSearchParams(location.hash.slice(1));
   query.value = params.get("q") || "";
@@ -519,7 +637,7 @@ async function start() {
   query.addEventListener("focus", openSuggestions);
   query.addEventListener("blur", () => {
     composing = false;
-    closeSuggestions();
+    if (!outsidePress) closeSuggestions();
     flushPendingUrl();
   });
   query.addEventListener("keydown", handleSuggestionKey);
@@ -531,7 +649,29 @@ async function start() {
     if (option) acceptSuggestion(optionLabels.indexOf(option.textContent));
   });
   document.addEventListener("pointerdown", e => {
-    if (e.target !== query && !listbox.contains(e.target)) closeSuggestions();
+    // The narrow layout puts suggestions above the results. Keep the target
+    // stationary until the pointer's click has been dispatched.
+    if (!listbox.hidden && e.isPrimary && e.button === 0 &&
+        e.target !== query && !listbox.contains(e.target)) outsidePress = e;
+  });
+  document.addEventListener("pointerup", e => {
+    const press = outsidePress;
+    if (press?.pointerId !== e.pointerId) return;
+    requestAnimationFrame(() => {
+      if (outsidePress !== press) return;
+      outsidePress = undefined;
+      closeSuggestions();
+    });
+  });
+  document.addEventListener("pointercancel", e => {
+    if (outsidePress?.pointerId !== e.pointerId) return;
+    outsidePress = undefined;
+    if (document.activeElement !== query) closeSuggestions();
+  });
+  document.addEventListener("click", e => {
+    if (e.target === query || listbox.contains(e.target)) return;
+    outsidePress = undefined;
+    closeSuggestions();
   });
   grade.addEventListener("change", () => { closeSuggestions(); edit(); });
   results.addEventListener("click", e => {
