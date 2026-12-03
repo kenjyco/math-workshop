@@ -68,6 +68,8 @@ So **1,205 ÷ 4 = 301 R1**. The quotient is 300 + 0 + 1. Multiplying back gives 
 
 ## Find the vehicles needed
 
+<!-- lesson-part: compare-two-vehicle-capacities -->
+
 Let `v` be the fewest vehicles that can seat everyone. Since 1,200 ÷ 4 = 300 and 1,205 is close to 1,200, expect about 300 vehicles.
 
 The division gives 301 full vehicles with one person still needing a seat. That person needs one more vehicle, so `v = 301 + 1 = 302`.
@@ -76,5 +78,7 @@ The division gives 301 full vehicles with one person still needing a seat. That 
 | ---: | ---: | --- |
 | 301 | 301 × 4 = 1,204 | One seat short |
 | 302 | 302 × 4 = 1,208 | Seats everyone, with three seats free |
+
+<!-- /lesson-part -->
 
 **Parent bridge.** Read “301 remainder 1” as “301 full vehicles and 1 person left.” That last person makes **302 vehicles** necessary.

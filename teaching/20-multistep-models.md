@@ -16,8 +16,14 @@ Which price question are you answering? At equal counts, eight pads save eight c
 
 ## Test the last seat
 
+<!-- lesson-part: ask-how-many-fill-and-how-many-are-needed -->
+
+There are 1,205 riders and four passenger seats per vehicle. How many vehicles can be filled completely? How many vehicles are needed so everyone has a seat? A vehicle’s *capacity* is how many riders it can seat.
+
+<!-- /lesson-part -->
+
 *Capacity* is how many can fit. Bring the result of [1,205 divided by four](19-quotient-places.md#read-each-place-as-an-amount-per-share) to the [vehicle question](../examples/quotient-zero-and-capacity.md#find-the-vehicles-needed). The remainder of one counts a rider. For the **fewest** vehicles that seat everyone, test neighboring capacities. With 301 vehicles, 301 × 4 = 1,204 < 1,205. With 302, 302 × 4 = 1,208 ≥ 1,205. One vehicle fewer fails, so 302 is enough and is the least. At the *threshold*, the rider count that exactly fills 301 vehicles, all 1,204 riders fit. Three hundred vehicles would seat only 1,200.
 
-For 247 jars in cases of six, 240 and 300 are both easy to divide by six. The estimate using 240 misses by seven jars, compared with 53 for the other estimate. Even the closer estimate cannot tell you the least sufficient order. Forty-one cases hold 246 jars. One more case gives 252 spaces. Compare the two capacities again if you're unsure what to do with the leftover jar.
+For [247 jars in cases of six](../examples/grade-4/shipment-and-capacity.md#g49--follow-the-units-to-the-question), 240 and 300 are both easy to divide by six. The estimate using 240 misses by seven jars, compared with 53 for the other estimate. Even the closer estimate cannot tell you the least sufficient order. Forty-one cases hold 246 jars. One more case gives 252 spaces. Compare the two capacities again if you're unsure what to do with the leftover jar.
 
 [Teaching index](README.md)
