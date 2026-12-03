@@ -3,7 +3,9 @@ import argparse
 from collections import defaultdict
 from copy import deepcopy
 from functools import partial
+from hashlib import sha256
 from html import escape
+from html.parser import HTMLParser
 import json
 import os
 from pathlib import Path
@@ -13,6 +15,7 @@ import shutil
 import subprocess
 import sys
 from tempfile import TemporaryDirectory
+import unicodedata
 from urllib.parse import urlsplit, urlunsplit
 from xml.etree import ElementTree
 
@@ -262,6 +265,316 @@ def resolve_standards(inventory, docs, evidence, links, grades, catalog):
     return result
 
 
+def reader_url(source):
+    path, heading = source.split('#')
+    return path[:-3] + '.html#' + heading
+
+
+class RoutePage(HTMLParser):
+    """Collect displayed HTML inside lesson blocks and historical heading sections."""
+
+    VOID = set('area base br col embed hr img input link meta param source track wbr'.split())
+
+    def __init__(self, path, name):
+        super().__init__()
+        self.lesson = name.startswith('lessons/')
+        self.directory = posixpath.dirname(name)
+        self.stack, self.records = [], {}
+        self.heading = self.table = self.row = self.cell = None
+        self.feed(path.read_text(encoding='utf-8'))
+        self.close()
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        _, parent, concealed, _ = self.stack[-1] if self.stack else (None, None, False, '')
+        concealed = (concealed or 'hidden' in attrs or attrs.get('aria-hidden') == 'true'
+                     or tag in ('script', 'style', 'template')
+                     or (tag == 'details' and 'open' not in attrs)
+                     or re.search(r'(?:display:\s*none|visibility:\s*hidden)', attrs.get('style', '')))
+        ident = attrs.get('id')
+        if ident and (self.lesson or re.fullmatch(r'h[1-6]', tag)):
+            require(ident not in self.records, f'Duplicate route anchor: {ident}')
+            self.records[ident] = dict(text=[], images=[], tables=[], pre=0, panels=[], hidden=concealed)
+            if not self.lesson:
+                self.heading = ident
+        record = self.records.get((ident or parent) if self.lesson else self.heading)
+        if record is not None and not concealed:
+            if tag == 'img':
+                record['images'].append(posixpath.normpath(posixpath.join(self.directory, attrs['src'])))
+                record['panels'].extend(self.image_panels())
+            elif tag == 'pre':
+                record['pre'] += 1
+            elif tag == 'table':
+                self.table = []
+                record['tables'].append(self.table)
+            elif tag == 'tr' and self.table is not None:
+                self.row = []
+                self.table.append(self.row)
+            elif tag in ('td', 'th') and self.row is not None:
+                self.cell = []
+                self.row.append(self.cell)
+        if tag not in self.VOID:
+            self.stack.append((tag, (ident or parent) if self.lesson else None, concealed, attrs.get('class', '')))
+
+    def image_panels(self):
+        for _, _, _, classes in self.stack:
+            names = classes.split()
+            if 'button-panel' in names:
+                for panel in ('top', 'bottom'):
+                    if panel in names:
+                        yield panel
+
+    def handle_endtag(self, tag):
+        if self.stack and self.stack[-1][0] == tag:
+            self.stack.pop()
+        if tag in ('td', 'th'):
+            self.cell = None
+        elif tag == 'tr':
+            self.row = None
+        elif tag == 'table':
+            self.table = None
+        elif tag == 'main':
+            self.heading = None
+
+    def handle_data(self, data):
+        if not self.stack or self.stack[-1][2]:
+            return
+        ident = self.stack[-1][1] if self.lesson else self.heading
+        if ident in self.records:
+            self.records[ident]['text'].append(data)
+            if self.cell is not None:
+                self.cell.append(data)
+
+
+def route_fields(row, required, optional=()):
+    require(isinstance(row, dict) and set(required) <= row.keys() <= set(required) | set(optional),
+            f'Unrecognized search routing fields: {row}')
+
+
+def route_copy(copy):
+    route_fields(copy, ('reason', 'preview'))
+    require(all(isinstance(text, str) and text.strip() for text in copy.values()), 'Empty route card copy')
+    return copy
+
+
+def route_vocabulary(catalog, data, projected):
+    legacy = ('block rod bundle group array model product quotient fraction strip plot number estimate bond line '
+              'graph problem clock shape pattern factor pair multiple triangle quadrilateral decimal share conversion '
+              'algorithm sum remainder').split()
+    plurals = {word + 's': word for word in legacy}
+    for plural, singular in data['pluralPairs'].items():
+        require(isinstance(singular, str) and re.fullmatch(r'[a-z]+', plural) and re.fullmatch(r'[a-z]+', singular)
+                and plural == singular + 's' and plural not in plurals, f'Invalid plural pair: {plural}')
+        plurals[plural] = singular
+
+    def normalize(label):
+        require(isinstance(label, str) and label.strip(), 'Empty search vocabulary')
+        words = re.findall(r'[^\W_]+', unicodedata.normalize('NFKC', label).lower())
+        require(words, f'No words in vocabulary: {label}')
+        return ' '.join(plurals.get(word, word) for word in words)
+
+    terms = {normalize(term) for dest in projected for claim in dest['claims'] for term in claim['terms']}
+    vocabulary = {term: term for term in terms}
+    for variants in (catalog['variants'], data['variants']):
+        for spelling, target in variants.items():
+            key, term = normalize(spelling), normalize(target)
+            require(term in terms and vocabulary.setdefault(key, term) == term,
+                    f'Conflicting or missing vocabulary target: {spelling}')
+    for label, options in data['ambiguity'].items():
+        key = normalize(label)
+        require(isinstance(options, list), f'{label}: expected ambiguity choices')
+        choices = [normalize(option) for option in options]
+        require(key not in vocabulary and choices and len(set(choices)) == len(choices)
+                and all(choice in vocabulary for choice in choices), f'Invalid ambiguity: {label}')
+
+
+def compile_routes(out, catalog, lessons, grades, evidence, sections):
+    """Keep the historical ledger intact and compile claims at checked visible landings."""
+    data = json.loads((SEARCH / 'routes.json').read_text(encoding='utf-8'), object_pairs_hook=unique_object)
+    route_fields(data, ('version', 'bindings', 'claims', 'additionalClaims', 'variants', 'pluralPairs',
+                        'ambiguity', 'standardReasons', 'lessonTitles'))
+    require(type(data['version']) is int and data['version'] == 1, 'Unsupported search routing version')
+    authored = json.loads((SEARCH / 'catalog.json').read_text(encoding='utf-8'), object_pairs_hook=unique_object)
+    origins = {row['id']: row for row in authored['destinations']}
+    old_cards = {row['id']: row for row in catalog['destinations']}
+    decisions, used_bindings, entries, pages = {}, set(), {}, {}
+    manifest = {lesson['id']: lesson for lesson in lessons}
+    actual = {}
+    titles = data['lessonTitles']
+    require(titles.keys() <= manifest.keys() and all(title.strip() for title in titles.values()),
+            'Invalid lesson search card titles')
+
+    def rendered(url):
+        name, frag = url.split('#')
+        if name not in pages:
+            pages[name] = RoutePage(out / name, name)
+        record = pages[name].records.get(frag)
+        require(record is not None and not record['hidden'], f'{url}: missing or concealed search target')
+        return record
+
+    def validate_witness(url, witness):
+        route_fields(witness, ('text', 'images', 'tables', 'pre'), ('panel', 'math', 'table'))
+        record = rendered(url)
+        compact = lambda text: ''.join(text.split())
+        text = compact(''.join(record['text']))
+        samples = [witness['text'], *witness.get('math', [])]
+        require(all(compact(sample) and compact(sample) in text for sample in samples),
+                f'{url}: visible mathematical text differs from review')
+        require((record['images'], record['pre'], len(record['tables'])) ==
+                (witness['images'], witness['pre'], witness['tables']),
+                f'{url}: displayed image, table, or text diagram differs from review')
+        require(record['panels'] == ([witness['panel']] if 'panel' in witness else []),
+                f'{url}: displayed image panel differs from review')
+        if 'table' in witness:
+            expected = [['×', *map(str, range(10))]]
+            expected.extend([[str(a), *(str(a * b) for b in range(10))] for a in range(10)])
+            tables = [[[''.join(cell).strip() for cell in row] for row in table] for table in record['tables']]
+            require(witness['table'] == 'multiplication-facts-0-9' and tables == [expected],
+                    f'{url}: expected the complete 0–9 multiplication table')
+
+    for key, binding in data['bindings'].items():
+        route_fields(binding, ('source', 'part', 'goal', 'witness'))
+        slug, _, block_id = key.partition('#')
+        lesson = manifest.get(slug)
+        require(lesson and lesson['goal'] == binding['goal'], f'{key}: mismatched lesson or goal')
+        index = next((i for i, block in enumerate(lesson['blocks']) if block['id'] == block_id), None)
+        require(index is not None, f'{key}: missing or concealed lesson block')
+        block = lesson['blocks'][index]
+        ref = lesson['sources'][block['source']]
+        require(not ('summary' in block or 'feedback' in block) and
+                (ref, block.get('part')) == (binding['source'], binding['part']),
+                f'{key}: wrong source part, disclosure or practice')
+        src, heading = ref.split('#')
+        require(sections[src][heading, binding['part']], f'{key}: empty source part')
+        url = 'lessons/' + slug + '.html#' + block_id
+        validate_witness(url, binding['witness'])
+        actual[key] = (lesson, index, url)
+
+    def route_landing(route, goal):
+        key = route['target']
+        require(key in actual, f'Unknown lesson binding: {key}')
+        lesson, index, url = actual[key]
+        require(lesson['goal'] == goal, f'{key}: wrong goal or grade for {goal}')
+        adjacent = route.get('alongside', [])
+        block_keys = [key, *adjacent]
+        require(len(set(block_keys)) == len(block_keys) and all(k in actual for k in adjacent),
+                f'{key}: invalid accompanying blocks')
+        indexes = sorted(actual[k][1] for k in block_keys)
+        require(all(actual[k][0] is lesson for k in block_keys)
+                and indexes == list(range(indexes[0], indexes[-1] + 1)),
+                f'{key}: evidence must come from consecutive visible blocks of the same lesson')
+        used_bindings.update(block_keys)
+        return dict(id='lesson-' + lesson['id'], url=url, title=titles.get(lesson['id'], lesson['title']),
+                    type='lesson', preview='')
+
+    def add(card, claim):
+        landing = entries.setdefault(card['url'], dict(card, claims=[]))
+        require((landing['id'], landing['type']) == (card['id'], card['type']),
+                f'{card["url"]}: conflicting search IDs')
+        landing['claims'].append(claim)
+
+    for row in data['claims']:
+        route_fields(row, ('id', 'source', 'order', 'signature', 'partitions'), ('fallbackCopy',))
+        key = row['id'], row['order']
+        require(key not in decisions, f'Duplicate historical claim: {key}')
+        decisions[key] = row
+
+    fallbacks = []
+    partitions_by_origin = {}
+    for ident, card in old_cards.items():
+        rendered(card['url'])
+        origin = origins[ident]
+        public = {key: value for key, value in card.items() if key != 'claims'}
+        safe = []
+        heading_copy = None
+        for raw, claim in zip(origin['claims'], card['claims']):
+            key = ident, raw['order']
+            require(key in decisions, f'Missing historical claim: {key}')
+            row = decisions.pop(key)
+            signature = [ident, origin['source'], origin['title'], origin['preview'], claim['grade'], raw]
+            encoded = json.dumps(signature, ensure_ascii=False, sort_keys=True, separators=(',', ':')).encode()
+            require(row['source'] == origin['source'] and row['signature'] == sha256(encoded).hexdigest(),
+                    f'{key}: original search evidence changed')
+            common = dict(claim, origin=ident, preview=claim.get('preview', card['preview']))
+            fallback = route_copy(row['fallbackCopy']) if 'fallbackCopy' in row else {}
+            if fallback and heading_copy is None:
+                heading_copy = fallback['preview']
+            safe.append(dict(common, **fallback))
+            parts = row['partitions']
+            require(isinstance(parts, list) and parts, f'{key}: missing term partitions')
+            for part in parts:
+                route_fields(part, ('terms',), ('target', 'alongside', 'copy'))
+                require(isinstance(part['terms'], list) and part['terms'], f'{key}: empty term partition')
+            terms = [term for part in parts for term in part['terms']]
+            require(len(terms) == len(set(terms)) and set(terms) == set(claim['terms']),
+                    f'{key}: historical terms must form an exhaustive disjoint partition')
+            targets = set()
+            for part in parts:
+                landing = route_landing(part, raw['goal']) if 'target' in part else public
+                require('target' in part or 'alongside' not in part, f'{key}: historical companion block')
+                require(landing['url'] not in targets, f'{key}: duplicate partition at {landing["url"]}')
+                targets.add(landing['url'])
+                copy = route_copy(part['copy']) if 'copy' in part else {}
+                add(landing, dict(common, terms=part['terms'], **copy))
+            partitions_by_origin[f'{ident}@{raw["order"]}'] = (claim['grade'], targets)
+        fallbacks.append(dict(public, claims=safe, preview=heading_copy or public['preview']))
+    require(not decisions, f'Unknown original claim keys: {list(decisions)}')
+
+    keys = set()
+    orders = {claim['order'] for row in old_cards.values() for claim in row['claims']}
+    historical = set(old_cards)
+    for row in data['additionalClaims']:
+        route_fields(row, ('key', 'terms', 'goal', 'worked', 'relation', 'order', 'reason', 'preview'),
+                     ('target', 'historical', 'alongside', 'replaces'))
+        key, goal = row['key'], row['goal']
+        require(re.fullmatch(r'[a-z0-9-]+', key) and key not in keys and
+                type(row['order']) is int and row['order'] not in orders, f'{key}: duplicate addition identity')
+        require(row['relation'] in ('direct', 'related', 'prerequisite') and isinstance(row['terms'], list) and row['terms'] and
+                len(row['terms']) == len(set(row['terms'])) and
+                evidence.get(tuple(row['worked'].split('#'))) == goal, f'{key}: invalid worked evidence or claim')
+        keys.add(key)
+        orders.add(row['order'])
+        copy = route_copy({field: row[field] for field in ('reason', 'preview')})
+        claim = dict(copy, key=key, terms=row['terms'], order=row['order'], relation=row['relation'],
+                     grade=grades[goal])
+        require(('target' in row) != ('historical' in row), f'{key}: expected one destination')
+        if 'target' in row:
+            card = route_landing(row, goal)
+            lesson = actual[row['target']][0]
+            require(row['worked'] in lesson['sources'].values(), f'{key}: worked passage is not bound to the lesson')
+        else:
+            old = row['historical']
+            route_fields(old, ('id', 'type', 'title', 'source', 'witness'))
+            require(old['id'] not in historical and re.fullmatch(r'[a-z0-9-]+', old['id']) and
+                    old['title'].strip() and old['type'] == 'example' and old['source'] == row['worked'] and
+                    'alongside' not in row and 'replaces' not in row, f'{key}: invalid historical addition')
+            historical.add(old['id'])
+            url = reader_url(old['source'])
+            validate_witness(url, old['witness'])
+            card = dict(id=old['id'], title=old['title'], type=old['type'], url=url, preview=copy['preview'])
+        if 'replaces' in row:
+            urls = {card['url'], *(actual[k][2] for k in row.get('alongside', []))}
+            replaced = row['replaces']
+            require(replaced and len(set(replaced)) == len(replaced), f'{key}: duplicate replacement origin')
+            for ref in replaced:
+                grade, targets = partitions_by_origin.get(ref, (None, set()))
+                require(grade == claim['grade'] and len(targets) > 1 and targets <= urls,
+                        f'{key}: replacement lacks visible evidence for the original conjunction {ref}')
+            claim['replaces'] = [ref.rsplit('@', 1)[0] for ref in replaced]
+        add(card, claim)
+
+    require(used_bindings == set(actual), f'Unreferenced routing bindings: {sorted(set(actual) - used_bindings)}')
+    projected = list(entries.values())
+    route_vocabulary(catalog, data, projected)
+    for code, reasons in data['standardReasons'].items():
+        joins = {join['id'] for join in catalog['standards'].get(code, {}).get('teaching', [])}
+        require(reasons and reasons.keys() <= joins and all(copy.strip() for copy in reasons.values()),
+                f'{code}: unsupported standards card copy')
+    return {key: data[key] for key in ('variants', 'pluralPairs', 'ambiguity', 'standardReasons')} | {
+        'destinations': projected, 'fallbacks': fallbacks,
+    }
+
+
 def reader_citations(src, blocks):
     # The three early records mix reference prose with publisher citations.
     # Project only these five bibliographic paragraphs into the published reader.
@@ -380,6 +693,7 @@ def render(out):
     shutil.copyfile(ROOT / 'lessons/reading-position.js', out / 'lessons/reading-position.js')
     for asset in ('index.html', 'style.css', 'search.js', 'browse.js'):
         shutil.copyfile(SEARCH / asset, out / asset)
+    catalog['projection'] = compile_routes(out, catalog, lessons, grades, evidence, sections)
     (out / 'index.json').write_text(json.dumps(catalog, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     return check_site(out)
 
