@@ -1,10 +1,12 @@
 """Check the pinned course, rendered bundle and reproducibility without Git."""
 import argparse
 from collections import Counter, defaultdict
+from functools import lru_cache
 from hashlib import sha256
 from html.parser import HTMLParser
 import json
 from pathlib import Path
+import posixpath
 import re
 import subprocess
 import sys
@@ -12,10 +14,23 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 PINNED = {
-    'foundation': (114, '83a3e3a7441a1e7c954c619169d745d2fd8f47834b8e60200ade2814661efde6'),
+    'foundation': (114, '0415fad1553dfed8e698c352a2c705562d753f842c44e5f59362bf7072063efa'),
     'teaching': (23, '2d9074936aec8132f3dc068c8e4d35612586b92e135b446bee170ee0b2538f95'),
 }
-REVIEWED_SITE = '5d5e258b9deb03925e8ff1dd6c9c6a16a388db76b9030b5f4b3eed2376415052'
+REVIEWED_SITE = '9e85a1fb3bc74a654887aa5658f7eca78eb0835dfb453d83dc598f725331ecb0'
+SEARCH_FILES = {
+    'README.md', 'browse.js', 'browse.py', 'build.py', 'catalog.json', 'index.html',
+    'lesson.py', 'routes.json', 'search.js', 'standards.json', 'style.css', 'verify.py',
+}
+PROTECTED_SEARCH = {
+    'browse.js': 'd6e59097768b46588daa7b816cebed1dc74665922a2fc97e85ade4489fd5f62c',
+    'browse.py': 'bad8ad7dc3b14584bd216ab661261356235c4a7ae79a526ad81f45cb5a448b92',
+    'index.html': '0d06a51485f14f2a37a384899cd516571eb26d81774a6d3f76e0b70fc503e7ce',
+    'lesson.py': '2674b0834b73e6af6a6452fc8598a96ffcbac9e13f44ad4b2c3d8dcc8c5f71ee',
+    'style.css': '30643ab5d32f468d4c3184e6e6b9669502793124dc6831016406b1fd398fc30a',
+}
+REVIEWED_ROUTES = 'a7a9e1ff370b05bd14574db20e8a4087f0a5ee043fab22fefd1377dd5e13020e'
+PROTECTED_SITE = 'c58a8eeb5603f250f437846a82a467d183c8ba26064c8bf285ea436e50cd068f'
 BUTTON_LESSON = 'lessons/sharing-or-packing.html'
 CART_LESSON = 'lessons/trades-across-empty-tens.html'
 AREA_LESSON = 'lessons/area-model-to-written-rows.html'
@@ -116,16 +131,36 @@ def load_standards():
     return json.loads(path.read_text(encoding='utf-8'))
 
 
+def read_json(path):
+    def unique(pairs):
+        result = dict(pairs)
+        require(len(result) == len(pairs), f'{path.name}: duplicate JSON key')
+        return result
+
+    return json.loads(path.read_text(encoding='utf-8'), object_pairs_hook=unique)
+
+
 def check_sources():
     load_standards()
     require(fingerprint(ROOT / 'search/catalog.json') ==
             '4d78ef619df4248b0d5bbef555955e3ec7e1685add0a88843235e59d259b93fd', 'Historical catalog changed')
     groups = {key: [] for key in PINNED}
+    search = set()
     for path in ROOT.rglob('*'):
         first = path.relative_to(ROOT).parts[0]
-        if first in ('.git', 'search') or not path.is_file():
+        if first == '.git':
+            continue
+        require(not path.is_symlink(), f'Unexpected source symbolic link: {path}')
+        if path.is_dir() and any(path.iterdir()):
+            continue
+        require(path.is_file(), f'Unexpected source entry: {path}')
+        if first == 'search':
+            search.add(path.relative_to(ROOT / 'search').as_posix())
             continue
         groups['teaching' if first == 'teaching' else 'foundation'].append(path)
+    require(search == SEARCH_FILES, f'Incorrect search source membership: {sorted(search ^ SEARCH_FILES)}')
+    for name, digest in PROTECTED_SEARCH.items():
+        require(fingerprint(ROOT / 'search' / name) == digest, f'Protected search source changed: {name}')
     for group, paths in groups.items():
         rows = ''.join(f'{fingerprint(p)}  {p.relative_to(ROOT).as_posix()}\n' for p in sorted(paths))
         require((len(paths), sha256(rows.encode()).hexdigest()) == PINNED[group], f'{group}: source bytes or paths changed')
@@ -249,13 +284,22 @@ class Page(HTMLParser):
 def check_public_claims(catalog):
     """Independently check emitted grades against the cited worked reader's own grade."""
     source = json.loads((ROOT / 'search/catalog.json').read_text(encoding='utf-8'))
-    require(set(catalog) == {'variants', 'destinations', 'standards', 'phrases'} and catalog['variants'] == source['variants'],
+    require(set(catalog) == {'variants', 'destinations', 'standards', 'phrases', 'projection'}
+            and catalog['variants'] == source['variants'],
             'Unexpected public vocabulary')
     require(len(catalog['destinations']) == len(source['destinations']), 'Missing public result')
+    require(Counter(d['type'] for d in source['destinations']) == {'example': 78, 'chapter': 61},
+            'Incorrect historical destination types')
+    claims = [c for d in source['destinations'] for c in d['claims']]
+    require(Counter(c['relation'] for c in claims) == {'direct': 206, 'related': 24, 'prerequisite': 4}
+            and sum(c.get('alias', False) for c in claims if c['relation'] == 'direct') == 18
+            and len(source['variants']) == 22, 'Incorrect historical claim relationships or vocabulary')
     grades = {}
     for dest, authored in zip(catalog['destinations'], source['destinations']):
         require(dest['id'] == authored['id'] and dest['url'] == authored['source'].replace('.md#', '.html#')
                 and len(dest['claims']) == len(authored['claims']), 'Changed public route or claim order')
+        require(all(dest[field] == authored[field] for field in ('title', 'preview', 'type')),
+                f'{dest["id"]}: changed historical card copy')
         for claim, original in zip(dest['claims'], authored['claims']):
             worked = original.get('worked', authored['source']).partition('#')[0]
             if worked not in grades:
@@ -312,6 +356,462 @@ def check_standards(catalog, pages):
         require(catalog['standards'][code] == expected, f'{code}: incorrect standards result')
 
 
+class PassageNode:
+    def __init__(self, tag, attrs=()):
+        self.tag = tag
+        self.attrs = dict(attrs)
+        self.children = []
+
+    def find(self, tag):
+        return [node for node in self.walk() if node.tag == tag]
+
+    def walk(self):
+        yield self
+        for child in self.children:
+            if isinstance(child, PassageNode):
+                yield from child.walk()
+
+    def text(self):
+        if self.hidden():
+            return ''
+        return ''.join(child if isinstance(child, str) else child.text() for child in self.children)
+
+    def hidden(self):
+        return (self.tag in ('details', 'script', 'style', 'template') or 'hidden' in self.attrs
+                or self.attrs.get('aria-hidden') == 'true'
+                or re.search(r'(?:display\s*:\s*none|visibility\s*:\s*hidden)', self.attrs.get('style', ''), re.I))
+
+
+class PassageHTML(HTMLParser):
+    # A separate parser for complete ordered passage content, including table
+    # cells and preformatted characters that the reader/link checks omit.
+    void = set('area base br col embed hr img input link meta param source track wbr'.split())
+
+    def __init__(self, html):
+        super().__init__()
+        self.root = PassageNode('')
+        self.stack = [self.root]
+        self.visible = {}
+        self.feed(html)
+        self.close()
+
+    def handle_starttag(self, tag, attrs):
+        node = PassageNode(tag, attrs)
+        self.stack[-1].children.append(node)
+        hidden = any(item.hidden() for item in [*self.stack, node])
+        if not hidden and 'id' in node.attrs:
+            self.visible[node.attrs['id']] = node
+        if tag not in self.void:
+            self.stack.append(node)
+
+    def handle_endtag(self, tag):
+        if tag not in self.void:
+            require(self.stack[-1].tag == tag, f'Unexpected end of rendered {tag}')
+            self.stack.pop()
+
+    def handle_data(self, data):
+        self.stack[-1].children.append(data)
+
+
+def clean_text(text):
+    return ' '.join(text.split())
+
+
+def passage_content(nodes, location):
+    """Compare meaningful HTML structure, full cell/diagram text, and displayed media."""
+    structural = {'p', 'ol', 'ul', 'li', 'dl', 'dt', 'dd', 'figure', 'figcaption',
+                  'table', 'thead', 'tbody', 'tr', 'th', 'td', 'caption', 'blockquote', 'br', 'hr'}
+    result = []
+
+    def visit(node):
+        if isinstance(node, str):
+            # Preserve inter-element spaces until the entire run has been collected.
+            if result and result[-1][0] == 'text':
+                result[-1] = ('text', result[-1][1] + node)
+            else:
+                result.append(('text', node))
+            return
+        tag = node.tag
+        if node.hidden():
+            return
+        if tag == 'img':
+            path = posixpath.normpath(posixpath.join(posixpath.dirname(location), node.attrs['src']))
+            result.append(('image', path, clean_text(node.attrs['alt'])))
+            return
+        if tag == 'pre':
+            result.append(('pre', node.text().strip('\n')))
+            return
+        if tag in structural:
+            attributes = tuple((k, node.attrs[k]) for k in ('colspan', 'rowspan', 'start') if k in node.attrs)
+            result.append(('start', tag, attributes))
+        for child in node.children:
+            visit(child)
+        if tag in structural:
+            result.append(('end', tag))
+
+    for node in nodes:
+        visit(node)
+    return tuple(('text', clean_text(token[1])) if token[0] == 'text' else token
+                 for token in result if token[0] != 'text' or clean_text(token[1]))
+
+
+def pandoc_passage(data, source, target):
+    return subprocess.run(['pandoc', '--from', source, '--to', target, '--wrap=none'],
+                          input=data, stdout=subprocess.PIPE, check=True).stdout
+
+
+@lru_cache(maxsize=None)
+def canonical_passages(source):
+    # Read headings and selected parts from the original Markdown. Do not use
+    # build.py's section table or lesson.py's binding and rendering functions.
+    ast = json.loads(pandoc_passage((ROOT / source).read_bytes(), 'gfm-tex_math_dollars-tex_math_gfm', 'json'))
+    passages, parents, stack = {}, {}, []
+    heading = part = alias = None
+    for block in ast.pop('blocks'):
+        kind, content = block['t'], block.get('c')
+        if kind == 'Header':
+            heading = alias or content[1][0]
+            level = content[0]
+            while stack and stack[-1][0] >= level:
+                stack.pop()
+            parents[heading] = [key for _, key in reversed(stack)]
+            stack.append((level, heading))
+            passages[heading, None] = []
+            alias = None
+        elif kind == 'Para' and len(content) == 2 and all(n['t'] == 'RawInline' for n in content):
+            anchor = re.fullmatch(r'<a name="([^"]+)"></a>', ''.join(n['c'][1] for n in content))
+            require(anchor, f'{source}: unexpected standalone HTML')
+            alias = anchor[1]
+        elif kind == 'RawBlock' and content[0] == 'html':
+            marker = re.fullmatch(r'<!-- lesson-part: ([a-z0-9-]+) -->', content[1].strip())
+            if marker:
+                part = marker[1]
+                passages[heading, part] = []
+            else:
+                require(content[1].strip() == '<!-- /lesson-part -->', f'{source}: unexpected raw block')
+                part = None
+        elif heading:
+            passages[heading, None].append(block)
+            if part:
+                passages[heading, part].append(block)
+    return ast, passages, parents
+
+
+@lru_cache(maxsize=None)
+def canonical_content(source, part):
+    path, heading = source.split('#')
+    ast, passages, _ = canonical_passages(path)
+    blocks = passages.get((heading, part))
+    require(blocks, f'{source}: missing canonical passage {part}')
+    html = pandoc_passage(json.dumps(dict(ast, blocks=blocks)).encode(), 'json', 'html5').decode()
+    content = passage_content(PassageHTML(html).root.children, path)
+    if source == 'examples/four-region-multiplication.md#parent-bridge':
+        # The original reader policy presents this bibliographic entry as links.
+        old = ('text', 'Grade 5 5.NBT.B.5. Common Core State Standards for Mathematics, p. 35')
+        content = tuple(('text', old[1].replace('5.NBT.B.5.', '5.NBT.B.5')) if token == old else token
+                        for token in content)
+    return content
+
+
+class PassageChecks:
+    def __init__(self, site):
+        self.site = site
+        self.pages = {}
+        self.selections = {}
+        self.lessons = {lesson['id']: lesson for lesson in read_json(ROOT / 'lessons/manifest.json')}
+        self.worked = read_json(ROOT / 'goals/worked-evidence.json')
+        self.grades = {}
+        for path in (ROOT / 'goals').glob('*.md'):
+            for goal, body in re.findall(r'^## (G\d{2})\. [^\n]+(.*?)(?=^## |\Z)', path.read_text(), re.M | re.S):
+                grades = set(re.findall(r'^\| \[([K1-4])\.', body, re.M))
+                require(len(grades) == 1, f'{goal}: inconsistent goal grade')
+                self.grades[goal] = grades.pop()
+
+    def worked_goal(self, source):
+        path, heading = source.split('#')
+        goal = self.worked.get(path)
+        if isinstance(goal, dict):
+            _, _, parents = canonical_passages(path)
+            goal = next((goal[key] for key in [heading, *parents.get(heading, [])] if key in goal), None)
+        return goal
+
+    def page(self, path):
+        if path not in self.pages:
+            self.pages[path] = PassageHTML((self.site / path).read_text(encoding='utf-8'))
+        return self.pages[path]
+
+    def lesson(self, lesson_id, block_id, source, part, goal):
+        lesson = self.lessons.get(lesson_id)
+        require(lesson and lesson['goal'] == goal, f'{lesson_id}: wrong lesson goal')
+        path = f'lessons/{lesson_id}.html'
+        label = f'{path}#{block_id}'
+        block = next((block for block in lesson['blocks'] if block['id'] == block_id), None)
+        require(block and 'summary' not in block and 'feedback' not in block,
+                f'{label}: expected visible worked instruction')
+        require(lesson['sources'][block['source']] == source and block.get('part') == part,
+                f'{label}: wrong source or selected part')
+        if label in self.selections:
+            return self.selections[label]
+        node = self.page(path).visible.get(block_id)
+        require(node and node.tag in ('section', 'div') and node.attrs.get('class') in ('passage', 'worked-story'),
+                f'{label}: rendered target is hidden or not an instructional block')
+        children = [child for child in node.children if not isinstance(child, str) or child.strip()]
+        require(children, f'{label}: empty rendered target')
+        if 'title' in block:
+            heading = children.pop(0)
+            require(isinstance(heading, PassageNode) and heading.tag == 'h2' and heading.text() == block['title'],
+                    f'{label}: wrong rendered heading')
+        media = []
+        if 'panel' in block:
+            wrapper = children.pop(0)
+            panels = wrapper.find('img')
+            panel = block['panel']
+            expected_image = posixpath.normpath(posixpath.join(posixpath.dirname(source), panel['image']))
+            require(len(panels) == 1 and panels[0].attrs.get('alt') == panel['alt']
+                    and any(div.attrs.get('class') == 'button-panel ' + panel['view'] for div in wrapper.find('div')),
+                    f'{label}: wrong displayed illustration panel')
+            media = passage_content(panels, path)
+            require(media == (('image', expected_image, clean_text(panel['alt'])),),
+                    f'{label}: wrong displayed panel image')
+        actual = passage_content(children, path)
+        expected = canonical_content(source, part)
+        require(actual == expected, f'{label}: rendered content differs from selected canonical passage')
+        self.selections[label] = (*media, *actual)
+        return self.selections[label]
+
+    def historical(self, url):
+        path, fragment = url.split('#')
+        page = self.page(path)
+        heading = page.visible.get(fragment)
+        require(heading and re.fullmatch('h[1-6]', heading.tag), f'{url}: historical target is hidden or absent')
+        children = page.root.find('main')[0].children
+        start = children.index(heading) + 1
+        end = next((i for i in range(start, len(children)) if isinstance(children[i], PassageNode)
+                    and re.fullmatch('h[1-6]', children[i].tag)), len(children))
+        passage = [child for child in children[start:end] if not (
+            isinstance(child, PassageNode) and child.tag == 'p' and child.text().startswith('Read the lesson · '))]
+        require(passage_content(passage, path), f'{url}: empty historical passage')
+        return passage
+
+    def historical_source(self, source):
+        url = source.replace('.md#', '.html#')
+        content = passage_content(self.historical(url), url.split('#')[0])
+        require(content == canonical_content(source, None), f'{url}: rendered historical passage differs from source')
+        return content
+
+    def facts_table(self, url):
+        exact = 'examples/grade-3/turning-and-splitting-arrays.html#the-one-digit-product-table'
+        require(url == exact, f'{url}: wrong full facts table destination')
+        passage = self.historical(url)
+        tables = [table for node in passage if isinstance(node, PassageNode) for table in node.find('table')]
+        require(len(tables) == 1, f'{url}: missing full facts table')
+        rows = [[cell.text().strip() for cell in row.walk() if cell.tag in ('th', 'td')]
+                for row in tables[0].find('tr')]
+        expected = [['×', *map(str, range(10))]]
+        expected.extend([str(n), *(str(n * m) for m in range(10))] for n in range(10))
+        require(rows == expected, f'{url}: incorrect 0–9 product table')
+
+
+def stable_json(value):
+    return json.dumps(value, sort_keys=True, ensure_ascii=False, separators=(',', ':'))
+
+
+def check_witness(label, witness, content, text, panel=None):
+    required = {'text', 'images', 'tables', 'pre'}
+    require(required <= set(witness) <= required | {'math', 'panel', 'table'}, f'{label}: invalid witness fields')
+    images = sorted(token[1] for token in content if token[0] == 'image')
+    require(images == sorted(witness['images']), f'{label}: unsupported displayed image witness')
+    require(witness.get('panel') == panel, f'{label}: wrong witness panel')
+    require(witness['tables'] == content.count(('start', 'table', ()))
+            and witness['pre'] == sum(token[0] == 'pre' for token in content),
+            f'{label}: wrong table or preformatted witness')
+    compact = ''.join(text.split())
+    for phrase in (witness['text'], *witness.get('math', [])):
+        require(phrase and ''.join(phrase.split()) in compact, f'{label}: the visible evidence is missing {phrase!r}')
+
+
+def checked_cards(cards, key):
+    result = {}
+    for card in cards:
+        ident = card[key]
+        require(ident not in result, f'Duplicate projected card {ident}')
+        result[ident] = dict(card, claims=sorted(card['claims'], key=lambda claim: (claim['order'], claim['terms'])))
+    return result
+
+
+def check_projection(catalog, site):
+    checks = PassageChecks(site)
+    old = read_json(ROOT / 'search/catalog.json')
+    path = ROOT / 'search/routes.json'
+    routes = read_json(path)
+    vocabulary_fields = {'variants', 'pluralPairs', 'ambiguity', 'standardReasons'}
+    require(set(routes) == vocabulary_fields | {'version', 'bindings', 'claims', 'additionalClaims', 'lessonTitles'}
+            and routes['version'] == 1, 'Unknown routing inventory schema')
+    projected = catalog['projection']
+    require(set(projected) == vocabulary_fields | {'destinations', 'fallbacks'}, 'Unexpected public projection fields')
+    for field in vocabulary_fields:
+        require(projected[field] == routes[field], f'Changed projected {field}')
+    for code, overrides in projected['standardReasons'].items():
+        require(code in catalog['standards'], f'{code}: incorrect standards override code')
+        joins = {row['id'] for row in catalog['standards'][code]['teaching']}
+        require(set(overrides) <= joins and all(reason.strip() for reason in overrides.values()),
+                f'{code}: incorrect standards override join')
+    require(set(routes['lessonTitles']) <= set(checks.lessons)
+            and all(title.strip() for title in routes['lessonTitles'].values()), 'Invalid search-only lesson title')
+
+    bindings = routes['bindings']
+    for key, binding in bindings.items():
+        require(set(binding) == {'source', 'part', 'goal', 'witness'}, f'{key}: invalid binding fields')
+        lesson_id, block = key.split('#')
+        source = binding['source']
+        content = checks.lesson(lesson_id, block, source, binding['part'], binding['goal'])
+        if source.startswith('examples/'):
+            require(checks.worked_goal(source) == binding['goal'], f'{key}: wrong worked goal for binding')
+        manifest_block = next(b for b in checks.lessons[lesson_id]['blocks'] if b['id'] == block)
+        rendered = checks.page(f'lessons/{lesson_id}.html').visible[block]
+        check_witness(key, binding['witness'], content, rendered.text(), manifest_block.get('panel', {}).get('view'))
+
+    used = set()
+
+    def landing(route, goal):
+        target = route['target']
+        alongside = route.get('alongside', [])
+        require(target in bindings and all(k in bindings for k in alongside), f'{target}: missing witness binding')
+        key, block = target.split('#')
+        lesson = checks.lessons[key]
+        visible_order = {f'{key}#{b["id"]}': index for index, b in enumerate(lesson['blocks'])}
+        indexes = sorted(visible_order[k] for k in [target, *alongside] if k in visible_order)
+        require(len(indexes) == len(alongside) + 1 and indexes == list(range(indexes[0], indexes[-1] + 1)),
+                f'{target}: cross-block aggregation is outside consecutive instruction')
+        require(all(bindings[k]['goal'] == goal for k in [target, *alongside]),
+                f'{target}: wrong goal or grade for landing')
+        used.update([target, *alongside])
+        return {'id': 'lesson-' + key, 'type': 'lesson', 'title': routes['lessonTitles'].get(key, lesson['title']),
+                'url': f'lessons/{key}.html#{block}', 'preview': ''}
+
+    expected, fallbacks = {}, {}
+
+    def collect(card, claim):
+        url = card['url']
+        if url not in expected:
+            expected[url] = dict(card, claims=[])
+        require({k: v for k, v in expected[url].items() if k not in ('claims', 'preview')}
+                == {k: v for k, v in card.items() if k != 'preview'}, f'{url}: inconsistent card identity')
+        expected[url]['claims'].append(claim)
+
+    route_rows = {(r['id'], r['order']): r for r in routes['claims']}
+    original_rows = {(d['id'], c['order']) for d in old['destinations'] for c in d['claims']}
+    require(len(route_rows) == len(routes['claims']) == 234 and set(route_rows) == original_rows,
+            'Missing or duplicate historical claim partition')
+    counts, migrated = Counter(), set()
+    originals = {}
+    for source, public in zip(old['destinations'], catalog['destinations']):
+        checks.historical_source(source['source'])
+        card = {k: v for k, v in public.items() if k != 'claims'}
+        fallback = dict(card, claims=[])
+        fallbacks[source['id']] = fallback
+        for original, historical in zip(source['claims'], public['claims']):
+            row = route_rows[source['id'], original['order']]
+            label = f'{source["id"]}@{original["order"]}'
+            grade = historical['grade']
+            originals[label] = original
+            signature = stable_json([source['id'], source['source'], source['title'], source['preview'], grade, original])
+            require(set(row) <= {'id', 'order', 'source', 'signature', 'partitions', 'fallbackCopy'}
+                    and row['source'] == source['source'] and row['signature'] == sha256(signature.encode()).hexdigest(),
+                    f'{label}: incorrect historical claim provenance')
+            partitions = row['partitions']
+            require(all(part['terms'] for part in partitions) and
+                    Counter(term for part in partitions for term in part['terms']) == Counter(original['terms']),
+                    f'{label}: missing or overlapping original term partitions')
+            counts['split' if len(partitions) > 1 else 'migrate' if 'target' in partitions[0] else 'retain'] += 1
+            historical = dict(historical, origin=source['id'])
+            historical.setdefault('preview', source['preview'])
+            fallback_copy = row.get('fallbackCopy', {})
+            require(not fallback_copy or set(fallback_copy) == {'reason', 'preview'}, f'{label}: invalid fallback copy')
+            fallback['claims'].append(dict(historical, **fallback_copy))
+            for part in partitions:
+                require(set(part) <= {'terms', 'target', 'alongside', 'copy'}, f'{label}: unexpected partition fields')
+                copy = part.get('copy', {})
+                require(not copy or set(copy) == {'reason', 'preview'}, f'{label}: invalid partition copy')
+                counts['migrated' if 'target' in part else 'retained'] += 1
+                claim = dict(historical, terms=part['terms'])
+                if 'target' in part:
+                    dest = landing(part, original['goal'])
+                    migrated.add(dest['url'])
+                else:
+                    require('alongside' not in part, f'{label}: retained historical passage has additional witnesses')
+                    dest = card
+                collect(dest, dict(claim, **copy))
+        fallback['preview'] = next((route_rows[source['id'], c['order']]['fallbackCopy']['preview']
+                                    for c in source['claims'] if 'fallbackCopy' in route_rows[source['id'], c['order']]),
+                                   source['preview'])
+
+    require(counts == {'migrate': 162, 'retain': 58, 'split': 14, 'migrated': 189, 'retained': 59}
+            and len(migrated) == 75 and len({p.split('#')[0] for p in migrated}) == 60,
+            f'Incorrect reviewed migration inventory {dict(counts)}')
+    migrated_lessons = {p.split('#')[0] for p in migrated}
+    additions, keys, terms, extra_lessons = routes['additionalClaims'], set(), set(), set()
+    for row in additions:
+        key, goal = row['key'], row['goal']
+        require(key not in keys and row['relation'] in ('direct', 'related', 'prerequisite'),
+                f'{key}: duplicate or invalid additional claim')
+        keys.add(key)
+        terms.update(row['terms'])
+        require(checks.worked_goal(row['worked']) == goal, f'{key}: wrong worked evidence or goal')
+        grade = checks.grades[goal]
+        claim = {field: row[field] for field in ('key', 'terms', 'order', 'relation', 'preview', 'reason')}
+        claim['grade'] = grade
+        if 'target' in row:
+            dest = landing(row, goal)
+            extra_lessons.add(dest['url'].split('#')[0])
+        else:
+            new = row['historical']
+            url = new['source'].replace('.md#', '.html#')
+            require(new['source'] == row['worked'] and key == 'full-facts', f'{key}: unsupported historical addition')
+            checks.facts_table(url)
+            require(new['witness'].get('table') == 'multiplication-facts-0-9', f'{url}: missing complete table witness')
+            content = checks.historical_source(new['source'])
+            text = ''.join(n.text() for n in checks.historical(url) if isinstance(n, PassageNode))
+            heading = checks.page(url.split('#')[0]).visible[url.split('#')[1]].text()
+            check_witness(url, new['witness'], content, heading + text)
+            dest = {**{field: new[field] for field in ('id', 'type', 'title')}, 'url': url, 'preview': row['preview']}
+        if 'replaces' in row:
+            origins = row['replaces']
+            require('target' in row and len(set(origins)) == len(origins) and origins,
+                    f'{key}: invalid replacement identities')
+            accessible = {row['target'], *row.get('alongside', [])}
+            claim['replaces'] = []
+            for reference in origins:
+                ident, order = reference.rsplit('@', 1)
+                replaced = route_rows.get((ident, int(order)), {}).get('partitions', [])
+                require(reference in originals and originals[reference]['goal'] == goal and len(replaced) > 1
+                        and all(part.get('target') in accessible for part in replaced),
+                        f'{key}: replacement does not teach the complete original conjunction {reference}')
+                claim['replaces'].append(ident)
+        collect(dest, claim)
+    require(len(additions) == 30 and len(terms) == 24 and len(extra_lessons - migrated_lessons) == 14
+            and len(routes['variants']) == 15 and used == set(bindings), 'Incorrect reviewed vocabulary inventory')
+
+    # A valid but different block is still a changed editorial decision. The
+    # frozen inventory follows the independent claim-by-claim planning comparison.
+    require(fingerprint(path) == REVIEWED_ROUTES, 'Unreviewed route decisions or card copy')
+    actual = checked_cards(projected['destinations'], 'url')
+    if actual != checked_cards(expected.values(), 'url'):
+        for url in sorted(set(actual) & set(expected)):
+            wanted = checked_cards([expected[url]], 'url')[url]
+            got = actual[url]
+            if wanted == got:
+                continue
+            for attr in ('grade', 'relation'):
+                if [c[attr] for c in wanted['claims']] != [c[attr] for c in got['claims']]:
+                    raise ValueError(f'{url}: incorrect projected claim {attr}')
+            raise ValueError(f'{url}: incorrect projected card, terms or copy')
+        raise ValueError('Missing or unexpected projected landing')
+    require(checked_cards(projected['fallbacks'], 'id') == checked_cards(fallbacks.values(), 'id'),
+            'Incorrect historical fallback grade, relation, terms or copy')
+    return {**counts, 'migrated_lessons': len(migrated_lessons), 'additional': len(additions)}
+
+
 def check_site(site):
     files = set()
     for path in site.rglob('*'):
@@ -336,9 +836,10 @@ def check_site(site):
     urls = standard_urls()
     standards = sum((page.check_copy(urls) for page in pages.values()), Counter())
     require(set(standards) == set(urls) and sum(standards.values()) == 174, 'Incomplete standard links')
-    catalog = json.loads((site / 'index.json').read_text(encoding='utf-8'))
+    catalog = read_json(site / 'index.json')
     check_public_claims(catalog)
     check_standards(catalog, pages)
+    projection = check_projection(catalog, site)
     lesson_targets = {
         BUTTON_LESSON: {'deal-to-six', 'fill-bags', 'practice'},
         CART_LESSON: {'opening', 'exchanges', 'subtract', 'check', 'practice', 'practice-explanation', 'parent'},
@@ -491,11 +992,14 @@ def check_site(site):
     require(len(routes) == 139 and sum(len(d['claims']) for d in catalog['destinations']) == 234,
             'Incomplete search index')
     require((internal, external) == (1624, 311), f'Course link inventory changed: {internal}, {external}')
-    manifest = ''.join(f'{fingerprint(site / name)}  {name}\n' for name in sorted(files))
-    require(sha256(manifest.encode('utf-8')).hexdigest() == REVIEWED_SITE, 'Site differs from reviewed course build')
+    rows = {name: f'{fingerprint(site / name)}  {name}\n' for name in sorted(files)}
+    protected = ''.join(row for name, row in rows.items() if name not in {'index.json', 'search.js'})
+    require(sha256(protected.encode()).hexdigest() == PROTECTED_SITE, 'Protected site differs from accepted L')
+    require(fingerprint(site / 'search.js') == fingerprint(ROOT / 'search/search.js'), 'Search script differs from source')
+    require(sha256(''.join(rows.values()).encode()).hexdigest() == REVIEWED_SITE, 'Site differs from reviewed course build')
     return dict(readers=len(readers), headings=sum(len(pages[n].headings) for n in readers),
                 tables=counts['table'], pre=counts['pre'], images=len(images),
-                internal_links_and_assets=internal, external_links=external, results=len(routes))
+                internal_links_and_assets=internal, external_links=external, results=len(routes), projection=projection)
 
 
 def compare_sites(a, b):

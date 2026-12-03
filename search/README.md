@@ -12,9 +12,11 @@ Open <http://127.0.0.1:8000/>. Stop the preview with Ctrl+C. The generated direc
 
 ## Catalog and reader
 
-Each result opens a specific heading. Its card gives the grade, a preview and the reason the section matches your search.
+Each card gives a grade, a preview and a reason. Look under **Lessons**, **Chapter sections** and **Examples**. A lesson opens at the block that teaches the requested idea. A chapter or worked example can cover a question that spans two lesson blocks.
 
-Phrases use Unicode normalization, case folding to lowercase, dash/space equivalence, a finite plural list and reviewed variants. Full recognized terms take precedence. For other wording, the words “help”, “with”, “the”, “how”, “to”, “for” and “and” can be skipped. All remaining words must be covered by complete supported terms for one heading and grade. Within each group, direct instruction comes first, followed by supported names, related representations and prerequisites. A combined request takes the weakest relationship required. Where possible, one claim explains the combination. Editorial order and the stable ID break ties.
+Try **bar diagram** in Grade 4 to compare three copies of a bead bar with three extra beads. **Bar graph** in Grade 3 opens a graph with categories and a scale. **Times table** in Grade 3 opens the complete table with row and column factors from 0 through 9. For **grid**, select a more specific search from the choices available in your grade.
+
+Phrases use Unicode normalization, case folding to lowercase, dash/space equivalence, a finite plural list and reviewed variants. Full recognized terms take precedence. For other wording, the words “help”, “with”, “the”, “how”, “to”, “for” and “and” can be skipped. All remaining words must be covered by complete supported terms for one supported passage and grade. Each lesson appears once. A group with a direct match comes before a group whose strongest lesson or historical result is related. Within each group, direct instruction comes first, followed by supported names, related representations and prerequisites. A combined request takes the weakest relationship required. Where possible, one claim explains the combination. Editorial order and the stable ID break ties.
 
 Query and grade appear in the URL fragment. Browser history also remembers the expanded groups, last link and position. A normal reader navigation link starts a fresh search. Future activities would need real playable local destinations with verified grade and term claims before adding another result type.
 
@@ -22,9 +24,11 @@ Query and grade appear in the URL fragment. Browser history also remembers the e
 
 The builder parses GFM with Pandoc’s dollar and GFM math extensions disabled. It preserves heading identifiers and rewrites course links to HTML. It validates the result destinations, relative link graph, tables, preformatted blocks and original SVGs before installing a fresh output directory.
 
+The historical catalog preserves the original terms, worked sources and chapter headings used for standard-code lookups. The routing records in `routes.json` assign those claims by term to a historical heading or a named lesson block. Additional classroom terms identify their own worked passage. When reviewing a model name, check that the indicated part actually shows the representation and that the reasoning is visible on arrival.
+
 The verifier checks pinned path-and-byte fingerprints of the original foundation and teaching files. With `--site` it inspects an existing build. With `--work` it builds twice into a new directory and compares every output byte. Supply both to compare a third bundle. Neither step uses repository history.
 
-For a browser check, try “place-value blocks” in Grade 2, then “partial quotients” in Grade 4. Open the rods or group ledger, check the exact heading and use Back. Try “compatible numbers” in Grades 4 and 2. For a longer list, use “addition” across all grades, expand both groups and return from a later result. Tab through the controls and results, check the counts after a grade change, and try a narrow window and 200% browser zoom.
+For a browser check, try “place-value blocks” in Grade 2, then “partial quotients” in Grade 4. Open the rods or group ledger, check the exact heading and use Back. Try “compatible numbers” in Grades 4 and 2. For a longer list, use “addition” across all grades, expand a group and return from its sixth result. Tab through the controls and results, check the counts after a grade change, and try a narrow window and 200% browser zoom.
 
 ## Suggestions and standards
 
