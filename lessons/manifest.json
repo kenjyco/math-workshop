@@ -4171,5 +4171,343 @@
         "target": "examples/quotient-zero-and-capacity.md#write-the-quotient-by-place"
       }
     ]
+  },
+  {
+    "id": "measure-a-turn",
+    "title": "What stays fixed when the rays get longer?",
+    "chapter": "Chapter 21 · Measuring a turn from its starting ray · Grade 4 lesson",
+    "home": "chapter",
+    "goal": "G58",
+    "sources": {
+      "chapter": "teaching/21-measuring-turns.md#where-does-the-turn-begin",
+      "lines": "examples/grade-4/measuring-turns.md#g58--lines-endpoints-and-turns",
+      "degrees": "examples/grade-4/measuring-turns.md#degrees-on-a-circle"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "title": "Find endpoints and continuing directions",
+        "source": "lines",
+        "part": "find-endpoints-and-continuation"
+      },
+      {
+        "id": "right-trapezoid",
+        "title": "Read the corners of a trapezoid",
+        "source": "lines",
+        "part": "inspect-the-right-trapezoid"
+      },
+      {
+        "id": "degree-intervals",
+        "title": "Count the degrees in a quarter turn",
+        "source": "degrees",
+        "part": "count-intervals-around-the-vertex"
+      },
+      {
+        "id": "practice",
+        "title": "Draw lines and compare two corners",
+        "source": "degrees",
+        "part": "draw-a-reflected-trapezoid",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Check your drawings and corner names",
+          "part": "check-the-drawn-features-and-corners"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Compare the two arcs",
+        "source": "degrees",
+        "part": "trace-directions-with-a-larger-circle"
+      },
+      {
+        "id": "standards",
+        "source": "lines",
+        "part": "turn-and-line-standards"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Review what equal shares of one whole mean",
+        "target": "teaching/13-shares-to-fractions.md#choose-the-whole-before-naming-a-share"
+      },
+      {
+        "label": "Count the spaces between marks on a scale",
+        "target": "teaching/13-shares-to-fractions.md#count-spaces-from-zero"
+      },
+      {
+        "label": "See how rotating a figure affects its corner tests",
+        "target": "teaching/22-classifying-and-folding.md#rotate-the-corner-test-with-the-triangle"
+      }
+    ]
+  },
+  {
+    "id": "choose-the-protractor-zero",
+    "title": "Which zero on a protractor measures this turn?",
+    "chapter": "Chapter 21 · Measuring a turn from its starting ray · Grade 4 lesson",
+    "home": "chapter",
+    "goal": "G58",
+    "sources": {
+      "chapter": "teaching/21-measuring-turns.md#choose-zero-before-reading-a-number",
+      "worked": "examples/grade-4/measuring-turns.md#read-and-construct-on-a-protractor",
+      "standard": "examples/grade-4/measuring-turns.md#g58--lines-endpoints-and-turns"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "title": "Measure from the rightward zero",
+        "source": "worked",
+        "part": "measure-from-the-starting-ray"
+      },
+      {
+        "id": "construct-and-check",
+        "title": "Build a turn from the left and measure it back",
+        "source": "worked",
+        "part": "construct-from-the-left-zero"
+      },
+      {
+        "id": "practice",
+        "title": "Construct a new left-starting angle",
+        "source": "worked",
+        "part": "sketch-a-new-left-starting-turn",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Check both scale readings and measure back",
+          "part": "check-the-new-left-starting-turn"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Follow the ray to its zero",
+        "source": "worked",
+        "part": "keep-the-center-and-follow-the-zero"
+      },
+      {
+        "id": "standards",
+        "source": "standard",
+        "part": "protractor-standard"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Review rays, vertices and the degree intervals of a turn",
+        "target": "teaching/21-measuring-turns.md#where-does-the-turn-begin"
+      },
+      {
+        "label": "Read intervals on another measuring tool",
+        "target": "teaching/05-measuring-length.md#a-ruler-remembers-all-the-tile-ends"
+      },
+      {
+        "label": "Measure parts of a turn from one baseline",
+        "target": "teaching/21-measuring-turns.md#which-intervals-did-you-count-twice"
+      }
+    ]
+  },
+  {
+    "id": "add-turns-without-overlap",
+    "title": "When can I add two angle readings?",
+    "chapter": "Chapter 21 · Measuring a turn from its starting ray · Grade 4 lesson",
+    "home": "chapter",
+    "goal": "G59",
+    "sources": {
+      "chapter": "teaching/21-measuring-turns.md#which-intervals-did-you-count-twice",
+      "worked": "examples/grade-4/measuring-turns.md#g59--which-degree-intervals-belong-to-each-part"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "title": "Count each part of a right angle once",
+        "source": "worked",
+        "part": "put-the-right-angle-back-together"
+      },
+      {
+        "id": "overlapping-camera-pans",
+        "title": "Find the intervals shared by two camera readings",
+        "source": "worked",
+        "part": "count-the-camera-pan-intervals"
+      },
+      {
+        "id": "practice",
+        "title": "Find the missing part of a 120° turn",
+        "source": "worked",
+        "part": "find-the-missing-part-of-a-turn",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Check the missing angle from the same starting ray",
+          "part": "check-the-missing-part-of-a-turn"
+        }
+      },
+      {
+        "id": "parent",
+        "summary": "For parents · Trace each part of the turn",
+        "source": "worked",
+        "part": "trace-adjacent-and-overlapping-parts"
+      },
+      {
+        "id": "standards",
+        "source": "worked",
+        "part": "angle-addition-standard"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Review how to read both rays from the same zero",
+        "target": "teaching/21-measuring-turns.md#choose-zero-before-reading-a-number"
+      },
+      {
+        "label": "Review how two parts make a whole",
+        "target": "teaching/03-parts-and-equality.md#put-the-buttons-back"
+      },
+      {
+        "label": "Compare a turn swept by moving clock hands",
+        "target": "teaching/07-clock-readings.md#cross-the-hour-in-two-pieces"
+      }
+    ]
+  },
+  {
+    "id": "rotate-the-corner-test",
+    "title": "Does a tilted triangle still contain a right angle?",
+    "home": "chapter",
+    "goal": "G60",
+    "sources": {
+      "chapter": "teaching/22-classifying-and-folding.md#rotate-the-corner-test-with-the-triangle",
+      "figures": "examples/grade-4/sorting-and-folding.md#g60--sort-by-the-actual-corners"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "source": "figures",
+        "part": "compare-directions-at-a-corner",
+        "title": "Line up a paper corner"
+      },
+      {
+        "id": "triangle-a",
+        "source": "figures",
+        "part": "turn-one-side-a-quarter-turn",
+        "title": "Find an exact quarter turn in triangle A"
+      },
+      {
+        "id": "near-miss-and-rectangle",
+        "source": "figures",
+        "part": "test-the-near-miss-and-rectangle",
+        "title": "Test the near miss and the rectangle"
+      },
+      {
+        "id": "rotate-the-grid",
+        "source": "figures",
+        "part": "turn-the-page-and-retest",
+        "title": "Turn the page and test again"
+      },
+      {
+        "id": "practice",
+        "source": "figures",
+        "part": "sort-three-new-outlines",
+        "title": "Draw and sort three outlines",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show which sides earn each place",
+          "part": "check-the-new-side-pairs"
+        }
+      },
+      {
+        "id": "parent",
+        "source": "figures",
+        "part": "fit-and-turn-a-paper-corner",
+        "summary": "For parents · Turn the drawing and the paper corner together"
+      },
+      {
+        "id": "standards",
+        "source": "figures",
+        "part": "figure-sorting-standard"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Find the two rays that form a turn",
+        "target": "examples/grade-4/measuring-turns.md#g58--lines-endpoints-and-turns"
+      },
+      {
+        "label": "Check the names a turned square keeps",
+        "target": "examples/grade-3/four-sided-figures.md#four-closed-outlines"
+      }
+    ],
+    "chapter": "Chapter 22 · Which names and folds fit a figure? · Grade 4 lesson"
+  },
+  {
+    "id": "test-the-whole-fold",
+    "title": "Can equal-area halves fail the fold test?",
+    "home": "chapter",
+    "goal": "G61",
+    "sources": {
+      "chapter": "teaching/22-classifying-and-folding.md#follow-one-corner-and-its-two-edges",
+      "folds": "examples/rectangle-reflection.md#test-the-folds",
+      "other-folds": "examples/rectangle-reflection.md#check-for-other-folds",
+      "parent": "examples/rectangle-reflection.md#parent-bridge",
+      "transfer": "examples/grade-4/sorting-and-folding.md#g61--test-an-entire-boundary"
+    },
+    "blocks": [
+      {
+        "id": "opening",
+        "source": "chapter",
+        "part": "reflect-a-point-and-its-edges",
+        "title": "Follow both ends of an edge"
+      },
+      {
+        "id": "rectangle-diagram",
+        "source": "chapter",
+        "part": "see-the-rectangle-folds",
+        "title": "See three folds on the rectangle"
+      },
+      {
+        "id": "rectangle-midlines",
+        "source": "folds",
+        "part": "match-the-two-midlines",
+        "title": "Match the rectangle across its midlines"
+      },
+      {
+        "id": "rectangle-diagonal",
+        "source": "folds",
+        "part": "trace-the-diagonal-miss",
+        "title": "Follow the corner past the bottom edge"
+      },
+      {
+        "id": "all-rectangle-axes",
+        "source": "other-folds",
+        "part": "follow-the-long-edge",
+        "title": "Find every fold that could work"
+      },
+      {
+        "id": "practice",
+        "source": "transfer",
+        "part": "draw-and-test-two-folds",
+        "title": "Find the folds for a square and a triangle",
+        "feedback": {
+          "id": "practice-explanation",
+          "summary": "Show how the corners and sides land",
+          "part": "verify-every-square-and-triangle-fold"
+        }
+      },
+      {
+        "id": "parent",
+        "source": "parent",
+        "part": "compare-a-half-turn-and-a-fold",
+        "summary": "For parents · Compare the diagonal fold with a half turn"
+      },
+      {
+        "id": "standards",
+        "source": "transfer",
+        "part": "reflection-standard"
+      }
+    ],
+    "reading": [
+      {
+        "label": "Compare two pieces with equal area and different outlines",
+        "target": "teaching/13-shares-to-fractions.md#different-outlines-can-share-equally"
+      },
+      {
+        "label": "Use a paper corner after turning a figure",
+        "target": "teaching/22-classifying-and-folding.md#rotate-the-corner-test-with-the-triangle"
+      }
+    ],
+    "chapter": "Chapter 22 · Which names and folds fit a figure? · Grade 4 lesson"
   }
 ]

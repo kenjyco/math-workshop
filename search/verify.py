@@ -12,10 +12,10 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 PINNED = {
-    'foundation': (114, 'a1cb2f0b5539cf0b636c1c80fbfaed2e364e6f096b3e8480dd67b59fd2bd0134'),
-    'teaching': (23, '96df2820798fb2fa506b79469d1b1c1d0ac9c594ece54d14790e9c8f41a936b9'),
+    'foundation': (114, '83a3e3a7441a1e7c954c619169d745d2fd8f47834b8e60200ade2814661efde6'),
+    'teaching': (23, '2d9074936aec8132f3dc068c8e4d35612586b92e135b446bee170ee0b2538f95'),
 }
-REVIEWED_SITE = '5d7678afd04986b57c973451e198dcfa559d836c64e3820c286776af5e3e704e'
+REVIEWED_SITE = '5d5e258b9deb03925e8ff1dd6c9c6a16a388db76b9030b5f4b3eed2376415052'
 BUTTON_LESSON = 'lessons/sharing-or-packing.html'
 CART_LESSON = 'lessons/trades-across-empty-tens.html'
 AREA_LESSON = 'lessons/area-model-to-written-rows.html'
@@ -90,6 +90,11 @@ LESSON_HOMES = {
     'lessons/follow-the-shipment-units.html': 'teaching/20-multistep-models.html#read-the-unit-after-the-subtotal',
     'lessons/fix-the-budget-or-count.html': 'teaching/20-multistep-models.html#read-the-unit-after-the-subtotal',
     'lessons/test-the-last-seat.html': 'teaching/20-multistep-models.html#test-the-last-seat',
+    'lessons/measure-a-turn.html': 'teaching/21-measuring-turns.html#where-does-the-turn-begin',
+    'lessons/choose-the-protractor-zero.html': 'teaching/21-measuring-turns.html#choose-zero-before-reading-a-number',
+    'lessons/add-turns-without-overlap.html': 'teaching/21-measuring-turns.html#which-intervals-did-you-count-twice',
+    'lessons/rotate-the-corner-test.html': 'teaching/22-classifying-and-folding.html#rotate-the-corner-test-with-the-triangle',
+    'lessons/test-the-whole-fold.html': 'teaching/22-classifying-and-folding.html#follow-one-corner-and-its-two-edges',
 }
 ASSETS = {'index.html', 'index.json', 'search.js', 'style.css', 'browse.html', 'browse.js'}
 
@@ -286,7 +291,7 @@ def check_standards(catalog, pages):
                 targets.remove(('a', href))
             original_readers[name] = [sorted(page.ids), sorted(page.headings), targets]
     graph = sha256(json.dumps(original_readers, sort_keys=True).encode()).hexdigest()
-    require(graph == '6155774e0a84dd73b3782273927e580b7530f17a7df6c02e9854d4242d187063',
+    require(graph == '4ec46644c9c2cb5bc1b9f45cb4658ba5a36841a0147142ef280f2da184af725c',
             'Historical reader IDs, headings or links changed')
     for code, row in rows.items():
         require(Counter(physical[code]) == Counter(row['citations']), f'{code}: cited headings changed')
@@ -405,6 +410,11 @@ def check_site(site):
         'lessons/follow-the-shipment-units.html': {'opening', 'packs-cartons-and-shipment', 'parent', 'standards'},
         'lessons/fix-the-budget-or-count.html': {'opening', 'compare-eight-pad-bills', 'parent', 'standards'},
         'lessons/test-the-last-seat.html': {'opening', 'neighboring-vehicle-capacities', 'exact-seat-threshold', 'parent', 'standards'},
+        'lessons/measure-a-turn.html': {'opening', 'right-trapezoid', 'degree-intervals', 'parent', 'standards'},
+        'lessons/choose-the-protractor-zero.html': {'opening', 'construct-and-check', 'parent', 'standards'},
+        'lessons/add-turns-without-overlap.html': {'opening', 'overlapping-camera-pans', 'parent', 'standards'},
+        'lessons/rotate-the-corner-test.html': {'opening', 'triangle-a', 'near-miss-and-rectangle', 'rotate-the-grid', 'parent', 'standards'},
+        'lessons/test-the-whole-fold.html': {'opening', 'rectangle-diagram', 'rectangle-midlines', 'rectangle-diagonal', 'all-rectangle-axes', 'parent', 'standards'},
     }
     require(lesson_targets.keys() == LESSON_HOMES.keys(), 'Incomplete lesson expectations')
     for name, targets in lesson_targets.items():
@@ -476,11 +486,11 @@ def check_site(site):
                 require(path in pages and fragment in pages[path].ids - pages[path].concealed_ids, f'{name}: missing or hidden fragment {ref}')
             internal += 1
     counts = sum((pages[n].tags for n in readers), Counter())
-    require(counts['table'] == 92 and counts['pre'] == 44 and counts['img'] == 44,
+    require(counts['table'] == 92 and counts['pre'] == 44 and counts['img'] == 45,
             'Lost table, preformatted block or image')
     require(len(routes) == 139 and sum(len(d['claims']) for d in catalog['destinations']) == 234,
             'Incomplete search index')
-    require((internal, external) == (1555, 303), f'Course link inventory changed: {internal}, {external}')
+    require((internal, external) == (1624, 311), f'Course link inventory changed: {internal}, {external}')
     manifest = ''.join(f'{fingerprint(site / name)}  {name}\n' for name in sorted(files))
     require(sha256(manifest.encode('utf-8')).hexdigest() == REVIEWED_SITE, 'Site differs from reviewed course build')
     return dict(readers=len(readers), headings=sum(len(pages[n].headings) for n in readers),
