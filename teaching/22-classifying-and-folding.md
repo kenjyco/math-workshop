@@ -12,9 +12,25 @@ In Grade 4 a *right triangle* needs one right angle. At the bottom of A on the [
 
 ## Follow one corner and its two edges
 
-In a *reflection*, points on the fold line stay fixed. Every other point travels straight across at a right angle, the same distance beyond the line as it started from it. An *axis of symmetry* is a fold line that matches the entire figure. Ask a parent to name one corner and follow both adjoining edges as you [test the folds](../examples/rectangle-reflection.md#test-the-folds). On the [four-by-two rectangle](../examples/rectangle-reflection.svg), the horizontal midline swaps top and bottom edges, each one unit from the crease. The vertical midline swaps left and right edges, each two units from that crease. In both cases the other sides fold onto themselves and the interiors match.
+<!-- lesson-part: reflect-a-point-and-its-edges -->
 
-Across diagonal AC, corner A stays fixed. B is four units from A. The opposite corner D is only two units from A. A fold keeps distances, so B must miss D. Follow the perpendicular through B to see it land beyond the bottom edge. The halves have equal area, four square units each, but the edges miss. To [check for any other crease](../examples/rectangle-reflection.md#check-for-other-folds), follow the long top edge. If its ends swap on that edge, the crease must be the vertical midline. Fixing both ends would crease the top edge and send the figure outside. If the edge swaps with the bottom, their midpoints must swap, forcing the horizontal midline. That's exactly two axes. Compare the [half-turn that swaps the diagonal pieces](../examples/rectangle-reflection.md#parent-bridge) with a fold that keeps A and C still.
+In a *reflection*, points on the fold line stay fixed. Every other point travels straight across at a right angle, the same distance beyond the line as it started from it. An *axis of symmetry* is a fold line that matches the entire figure. A fold keeps lengths the same. A straight edge lands on the segment joining the two places its endpoints land.
+
+<!-- /lesson-part -->
+
+Ask a parent to name one corner and follow both adjoining edges as you [test the folds](../examples/rectangle-reflection.md#test-the-folds).
+
+<!-- lesson-part: see-the-rectangle-folds -->
+
+![A four-by-two rectangle with dashed horizontal and vertical midlines and a solid diagonal from A to C. A dotted line goes from B through the diagonal at a right angle to B prime below the rectangle.](../examples/rectangle-reflection.svg)
+
+[Open the full-size four-by-two rectangle](../examples/rectangle-reflection.svg).
+
+<!-- /lesson-part -->
+
+On this rectangle, the horizontal midline swaps top and bottom edges, each one unit from the crease. The vertical midline swaps left and right edges, each two units from that crease. In both cases the other sides fold onto themselves and the interiors match.
+
+Across diagonal AC, corner A stays fixed. B is four units from A. The opposite corner D is only two units from A. A fold keeps distances, so B must miss D. Follow the perpendicular through B to see it land beyond the bottom edge. The halves have equal area, four square units each, but the edges miss. To [check for any other crease](../examples/rectangle-reflection.md#check-for-other-folds), follow the long top edge. If its ends swap on that edge, the crease must be the vertical midline. Fixing both ends would crease the top edge and send the figure outside. If the edge swaps with the bottom, their midpoints must swap, forcing the horizontal midline. That's exactly two axes. Compare the [half-turn that swaps the diagonal pieces](../examples/rectangle-reflection.md#parent-bridge) with a fold that keeps A and C still. Then [test the entire boundary of a square and a triangle](../examples/grade-4/sorting-and-folding.md#g61--test-an-entire-boundary).
 
 ## How can you finish the search?
 
