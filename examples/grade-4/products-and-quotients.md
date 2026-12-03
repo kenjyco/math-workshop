@@ -101,19 +101,57 @@ Half of 8,064 is 4,032. Half of 4,032 is 2,016. Two halvings undo the two doubli
 
 ## Count groups as amounts come off
 
+<!-- lesson-part: partial-quotient-standard -->
+
 [4.NBT.B.6](https://www.thecorestandards.org/Math/Content/4/NBT/B/6/)
 
-Use dividends of up to four digits and positive one-digit divisors. For 84 ÷ 4, one partial quotient counts **groups of four**. Removing 40 items credits ten groups. Start each path at 84 items and zero groups.
+<!-- /lesson-part -->
+
+<!-- lesson-part: count-removed-items-and-groups -->
+
+Use dividends of up to four digits and positive one-digit divisors. For 84 ÷ 4, the **dividend** is 84 items and the **divisor** is 4 items per group. A **partial quotient** counts the complete groups made in one step. Removing 40 items credits ten groups because 4 × 10 = 40.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: compare-two-removal-paths -->
+
+Start each path at 84 items and zero groups. At every row, multiply the total groups credited so far by 4 and add the items left. Each row must give back 84.
 
 | Path | Groups this step | Items removed | Groups so far | Items left | Rebuild 84 |
 |---|---:|---:|---:|---:|---|
-| A | 10 | 40 | 10 | 44 | 4 × 10 + 44 |
-| A | 10 | 40 | 20 | 4 | 4 × 20 + 4 |
-| A | 1 | 4 | 21 | 0 | 4 × 21 + 0 |
-| B | 20 | 80 | 20 | 4 | 4 × 20 + 4 |
-| B | 1 | 4 | 21 | 0 | 4 × 21 + 0 |
+| A | 10 | 40 | 10 | 44 | 4 × 10 + 44 = 84 |
+| A | 10 | 40 | 20 | 4 | 4 × 20 + 4 = 84 |
+| A | 1 | 4 | 21 | 0 | 4 × 21 + 0 = 84 |
+| B | 20 | 80 | 20 | 4 | 4 × 20 + 4 = 84 |
+| B | 1 | 4 | 21 | 0 | 4 × 21 + 0 = 84 |
 
-Both paths give **21 groups** and zero remaining. For 2,487 ÷ 6 start again with zero groups. Each row removes six items for each new group. The last column adds the remaining items back to all items accounted for.
+Follow path A. Remove 40 items and credit 10 groups, leaving 44 items. Remove another 40 and credit 10 more, bringing the total to 20 groups with 4 items left. The last 4 items make one more group.
+
+Follow path B. Remove 80 items in one step and credit 20 groups with 4 items left. The last 4 items also make one more group on this path.
+
+Both paths give **21 groups** and zero remaining. At 20 groups the check 4 × 20 + 4 = 84 already works, but there is still enough for a group of four. Division is finished when the dividend check works and the items left are fewer than the divisor.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: resume-from-eighty-seven -->
+
+You are dividing **2,487 items into groups of 6**. So far the record shows 400 groups credited, 2,400 items accounted for and 87 items left.
+
+Continue from 87. For each new step, write the groups credited, the items removed, the total groups so far and the items left. Finish when fewer than six items remain. State the total groups and the remainder, then multiply and add to rebuild 2,487. Why does the check 6 × 400 + 87 = 2,487 let you trust the paused row without showing that the division is finished?
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: check-the-last-complete-group -->
+
+One way to continue is to credit 10 more groups. They use 60 items, leaving 410 groups so far and 27 items left. Check 6 × 410 + 27 = 2,460 + 27 = 2,487. Credit 4 more groups. They use 24 items, leaving 414 groups so far and 3 items left.
+
+You can also credit 14 groups at once. They use 84 items and leave 3. That brings the total to 400 + 14 = 414 groups.
+
+Both paths give **414 R3**. Check 6 × 414 + 3 = 2,484 + 3 = 2,487 and 0 ≤ 3 < 6. The paused row also rebuilds 2,487. At that pause, the 87 items left still contain complete groups of six. The final 3 items are too few to make another group.
+
+<!-- /lesson-part -->
+
+For 2,487 ÷ 6 start again with zero groups. Each row removes six items for each new group. The last column adds the remaining items back to all items accounted for.
 
 | Groups this step | Items removed | Groups so far | Items left | Rebuild 2,487 |
 |---:|---:|---:|---:|---|
@@ -132,17 +170,35 @@ The last 3 items cannot make another group of six: **414 R3**, with 0 ≤ 3 < 6.
 
 The [ledger for 1,205 ÷ 4](../quotient-zero-and-capacity.md#count-groups-of-four) uses either one removal of 300 groups or three removals of 100 groups before the last group. Both paths give 301 groups and one item left.
 
-**Parent bridge.** Join A's two tens of groups to see B's twenty. Likewise, 400 groups, 10 groups and 4 groups appear as hundreds, tens and ones in 414. The amount removed always includes the factor six in this last problem.
+<!-- lesson-part: read-both-counts -->
+
+**Parent bridge.** Join A's two tens of groups to see B's twenty. Ask what 40 counts and what 10 counts in the first row. Say the units aloud: 4 items per group times 10 groups accounts for 40 items.
+
+<!-- /lesson-part -->
+
+In the 2,487 record, 400 groups, 10 groups and 4 groups appear as hundreds, tens and ones in 414. The amount removed always includes the factor six.
 
 <a name="g48--which-zero-occupies-the-tens-place"></a>
 
 ## Which zero occupies the tens place?
 
+<!-- lesson-part: quotient-places-standard -->
+
 [4.NBT.B.6](https://www.thecorestandards.org/Math/Content/4/NBT/B/6/)
+
+<!-- /lesson-part -->
 
 In the [1,205 ÷ 4 example](../quotient-zero-and-capacity.md#write-the-quotient-by-place), twelve hundreds shared among four give three **hundreds** per share. The zero tens digit keeps the final one in the ones place. Check 4 × 301 + 1 = 1,205. The dividend lies between 4 × 300 and 4 × 310, so 31 R1 cannot fit either the size or the reconstruction (125).
 
-Now share 2,436 among six. Before calculating, 6 × 400 = 2,400 and 6 × 410 = 2,460. The quotient lies from 400 to just below 410.
+<!-- lesson-part: bound-the-quotient -->
+
+Share 2,436 items equally among six shares. Use place value to find how many items each share gets and how many are left. Before calculating, check what fits. Since 6 × 400 = 2,400, each share can get at least 400. Since 6 × 410 = 2,460, there are too few items for each share to get 410. The whole-number quotient is at least 400 and less than 410.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: follow-the-aligned-places -->
+
+The quotient is written above the dividend. Its 4 lines up with the dividend's hundreds digit 4, its 0 with the tens digit 3, and its 6 with the ones digit 6. Read the steps below the dividend in this order.
 
 ```text
       406
@@ -168,7 +224,37 @@ Now share 2,436 among six. Before calculating, 6 × 400 = 2,400 and 6 × 410 = 2
 
 “03” in the tens step reads **three tens**. Writing 30 in that column calculation would mean thirty tens. The same three tens become thirty **ones** only at the exchange. A stopped record ending at 03 can continue on a new line with 0 in the tens quotient place, then 36 ones to share.
 
+Start by exchanging 2 thousands for 20 hundreds and including the dividend's 4 hundreds. Share 24 hundreds among six. Each share gets 4 hundreds and zero hundreds remain.
+
+In the line marked 03, the first 0 is what remains from the hundreds subtraction. The 3 is the dividend's tens digit brought down. Giving even one ten to each share would use six tens. Write 0 in the tens place above the 3. Subtract 0 tens below, so all 3 tens are still available.
+
+Exchange those 3 tens for 30 ones, then bring in the last dividend digit, 6 ones. The line marked 36 counts all 36 ones. Share them among six, write 6 in the ones place above, and subtract 36 ones. The 0 at the bottom records zero ones left.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: check-the-written-quotient -->
+
 Result **406 R0**. Check 6 × (400 + 0 + 6) + 0 = 2,400 + 36 = 2,436 and 0 ≤ 0 < 6.
+
+If you copy 406 as 46, it is below 400 and 6 × 46 = 276. If you copy it as 460, it is above the bound and 6 × 460 = 2,760. Read the quotient by place to keep the four hundreds and six ones in their columns.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: share-twelve-hundred-five -->
+
+Share **1,205 items equally among 4 shares**. Set up a place-aligned division record. Write the quotient and remainder, explain what each share gets in the tens place, and state what is left at the end. Check your result by multiplying the quotient by 4 and adding the remainder. Check that the remainder is small enough.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: check-twelve-hundred-five -->
+
+Exchange 1 thousand for 10 hundreds. Include the 2 hundreds to make 12 hundreds. Shared four ways, each share gets 3 hundreds and zero hundreds remain.
+
+There are zero tens from the hundreds step and zero tens in 1,205. Each share gets 0 tens. Write 0 above the dividend's tens digit. The zero holds the tens place between the 3 hundreds and the ones digit. There are still zero tens to exchange. Include the 5 ones and give 1 one to each share, leaving 1 one.
+
+The quotient is **301 R1**. Check 4 × 301 + 1 = 1,204 + 1 = 1,205 and 0 ≤ 1 < 4. Writing 31 would move the 3 from hundreds to tens, and 4 × 31 + 1 gives only 125.
+
+<!-- /lesson-part -->
 
 | Scratch and answer field | What the evidence says |
 |---|---|
@@ -177,4 +263,8 @@ Result **406 R0**. Check 6 × (400 + 0 + 6) + 0 = 2,400 + 36 = 2,436 and 0 ≤ 0
 | Scratch says “03 tens ÷ 6 gives 3 tens per share.” Selected answer 406. | The selection reconstructs the dividend. The written tens allocation would require 18 tens, exceeding the 3 available. The selection alone cannot support the scratch step. |
 | Only 460 recorded | Its magnitude and inverse product fail. No intermediate line identifies a first faulty step. |
 
-**Parent bridge.** Point to the zero below 24, then to the zero above the 3. The first records hundreds left after subtraction. The second records tens allocated to each share. Bringing down the next digit exchanges the remainder into a smaller unit.
+<!-- lesson-part: name-the-two-zeros -->
+
+**Parent bridge.** Point to the zero below 24, then to the zero above the 3. The first records hundreds left after subtraction. The second records tens allocated to each share. Bringing down the next digit means exchanging what remains for smaller units and adding the dividend's digit in that place.
+
+<!-- /lesson-part -->
