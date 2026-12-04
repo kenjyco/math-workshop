@@ -839,6 +839,12 @@
         "title": "Carry the subtotal into the comparison"
       },
       {
+        "id": "adult-and-child-tickets",
+        "source": "tray",
+        "part": "two-ticket-categories",
+        "title": "Count the two kinds of tickets"
+      },
+      {
         "id": "practice",
         "source": "tray",
         "part": "tray-start-prompt",
@@ -883,7 +889,8 @@
       "digits": "examples/grade-1/bundles-and-counting.md#reading-both-digits-of-42",
       "teens": "examples/grade-1/bundles-and-counting.md#keeping-one-ten-in-every-teen",
       "exact": "examples/grade-1/bundles-and-counting.md#exact-tens-and-an-empty-ones-place",
-      "compare": "examples/grade-1/bundles-and-counting.md#comparing-two-trays"
+      "compare": "examples/grade-1/bundles-and-counting.md#comparing-two-trays",
+      "counting": "examples/grade-1/bundles-and-counting.md#counting-from-97-to-120"
     },
     "blocks": [
       {
@@ -907,6 +914,12 @@
         "source": "teens",
         "title": "Keep one bundle tied",
         "part": "one-ten-in-teens"
+      },
+      {
+        "id": "count-to-120",
+        "source": "counting",
+        "title": "Count from 97 to 120",
+        "part": "cross-a-hundred"
       },
       {
         "id": "practice",
@@ -1079,7 +1092,8 @@
     "sources": {
       "chapter": "teaching/06-bundles-and-trades.md#open-a-pack-before-taking-any-away",
       "sheets": "examples/grade-2/place-value-trades.md#composing-a-ten-and-a-hundred",
-      "tickets": "examples/grade-2/place-value-trades.md#four-bundles-of-tickets"
+      "tickets": "examples/grade-2/place-value-trades.md#four-bundles-of-tickets",
+      "sticks": "examples/grade-2/place-value-trades.md#trading-a-ten-in-fifty-two"
     },
     "blocks": [
       {
@@ -1099,6 +1113,12 @@
         "source": "sheets",
         "title": "Open the new packs in reverse order",
         "part": "open-again"
+      },
+      {
+        "id": "jump-through-fifty",
+        "source": "sticks",
+        "title": "Jump through fifty and back",
+        "part": "jump-through-fifty"
       },
       {
         "id": "practice",
@@ -2020,6 +2040,12 @@
         "source": "comparison",
         "part": "recover-beads-per-copy",
         "title": "Find the beads in one copy"
+      },
+      {
+        "id": "meet-both-conditions",
+        "source": "comparison",
+        "part": "one-pair-two-conditions",
+        "title": "Use both clues about the button boxes"
       },
       {
         "id": "practice",

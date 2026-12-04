@@ -169,7 +169,9 @@
       "goal": "G04",
       "witness": {
         "text": "Compare the spines from the same startLay the books flat with their spines",
-        "images": [],
+        "images": [
+          "examples/kindergarten/book-spines-at-a-ledge.svg"
+        ],
         "tables": 0,
         "pre": 0
       }
@@ -180,7 +182,9 @@
       "goal": "G04",
       "witness": {
         "text": "Weigh the books and switch the pans",
-        "images": [],
+        "images": [
+          "examples/kindergarten/swap-books-on-a-balance.svg"
+        ],
         "tables": 0,
         "pre": 0,
         "math": [
@@ -194,12 +198,30 @@
       "part": "measure-from-the-starting-ray",
       "goal": "G58",
       "witness": {
-        "text": "Measure from the rightward zeroOpen the full-size protractor pair. Measure",
+        "text": "Use the outer labels, starting at 0° on the right. Each short interval is one degree. The other ray reaches the fourth long ten-degree tick, so the angle is 40°. The other scale reads 140° at the same mark.",
         "images": [
-          "examples/grade-4/protractor-pair.svg"
+          "examples/grade-4/protractor-right-forty.svg"
         ],
         "tables": 0,
         "pre": 0
+      }
+    },
+    "choose-the-reference#meet-both-conditions": {
+      "source": "examples/grade-4/bars-factors-and-patterns.md#g43--which-amount-is-the-reference",
+      "part": "one-pair-two-conditions",
+      "goal": "G43",
+      "witness": {
+        "text": "The large box has five times as many buttons as the small box.",
+        "images": [
+          "examples/grade-4/one-reference-four-extra.svg"
+        ],
+        "tables": 0,
+        "pre": 0,
+        "math": [
+          "The four groups left over must hold the 36 extra buttons.",
+          "36 ÷ 4 = 9 buttons",
+          "45 − 9 = 36 more buttons"
+        ]
       }
     },
     "choose-the-reference#opening": {
@@ -241,7 +263,9 @@
       "goal": "G19",
       "witness": {
         "text": "Make a ten, then a hundredFirst pack ten of the fourteen loose sheets into",
-        "images": [],
+        "images": [
+          "examples/grade-2/pack-two-deliveries.svg"
+        ],
         "tables": 1,
         "pre": 0
       }
@@ -252,7 +276,9 @@
       "goal": "G01",
       "witness": {
         "text": "Follow one cell for each countImagine putting one button on each cell as you",
-        "images": [],
+        "images": [
+          "examples/kindergarten/hundred-counting-cells.svg"
+        ],
         "tables": 0,
         "pre": 2,
         "math": [
@@ -360,7 +386,10 @@
       "goal": "G47",
       "witness": {
         "text": "Remove the items in two different waysStart each path at 84 items and zero",
-        "images": [],
+        "images": [
+          "examples/grade-4/removals-by-tens.svg",
+          "examples/grade-4/removals-by-twenties.svg"
+        ],
         "tables": 1,
         "pre": 0,
         "math": [
@@ -375,7 +404,10 @@
       "goal": "G32",
       "witness": {
         "text": "Count the same floor two ways Cut straight down. Three rows of four in the",
-        "images": [],
+        "images": [
+          "examples/grade-3/floor-vertical-cut.svg",
+          "examples/grade-3/floor-horizontal-cut.svg"
+        ],
         "tables": 0,
         "pre": 0,
         "math": [
@@ -428,7 +460,9 @@
       "goal": "G06",
       "witness": {
         "text": "Count the ones outsideK.NBT.A.1. Once both rows of five are full, every new",
-        "images": [],
+        "images": [
+          "examples/kindergarten/two-frames-eleven.svg"
+        ],
         "tables": 0,
         "pre": 0
       }
@@ -439,7 +473,10 @@
       "goal": "G06",
       "witness": {
         "text": "Count the empty spacesK.OA.A.4. A ten-frame has two rows of five spaces. Each",
-        "images": [],
+        "images": [
+          "examples/kindergarten/five-and-ten-spaces.svg",
+          "examples/kindergarten/rack-for-seven.svg"
+        ],
         "tables": 0,
         "pre": 1,
         "math": [
@@ -464,7 +501,9 @@
       "goal": "G09",
       "witness": {
         "text": "Find the parts that are here together1.OA.A.1. The tray holds only round and",
-        "images": [],
+        "images": [
+          "examples/grade-1/round-and-square-parts.svg"
+        ],
         "tables": 1,
         "pre": 0
       }
@@ -531,7 +570,8 @@
       "witness": {
         "text": "Count five minutes between clock numbers2.MD.C.7. The long thin hand counts",
         "images": [
-          "examples/grade-2/station-clocks.svg"
+          "examples/grade-2/station-clocks.svg",
+          "examples/grade-2/five-minutes-near-eight.svg"
         ],
         "tables": 1,
         "pre": 0
@@ -543,7 +583,9 @@
       "goal": "G24",
       "witness": {
         "text": "Use the schedule to choose a.m. or p.m.2.MD.C.7. The morning train departs at",
-        "images": [],
+        "images": [
+          "examples/grade-2/same-dial-two-trains.svg"
+        ],
         "tables": 0,
         "pre": 0
       }
@@ -569,7 +611,9 @@
       "goal": "G42",
       "witness": {
         "text": "Track what each column receives and passes onRead all five columns as counts",
-        "images": [],
+        "images": [
+          "examples/grade-4/follow-four-exchanges.svg"
+        ],
         "tables": 0,
         "pre": 1
       }
@@ -591,7 +635,9 @@
       "goal": "G49",
       "witness": {
         "text": "Follow the clips through packs and cartons One pack holds 6 clips. Four packs",
-        "images": [],
+        "images": [
+          "examples/grade-4/packing-chain.svg"
+        ],
         "tables": 0,
         "pre": 0
       }
@@ -602,7 +648,9 @@
       "goal": "G21",
       "witness": {
         "text": "Put each sheet back togetherSlide one middle-cut rectangle onto the other.",
-        "images": [],
+        "images": [
+          "examples/grade-2/matching-sheet-halves.svg"
+        ],
         "tables": 0,
         "pre": 0
       }
@@ -614,7 +662,9 @@
       "witness": {
         "text": "Follow both hands from 3:00 to 3:301.MD.B.3. A long minute hand shows how far",
         "images": [
-          "examples/grade-1/clock-faces.svg"
+          "examples/grade-1/clock-three.svg",
+          "examples/grade-1/clock-half-past-three.svg",
+          "examples/grade-1/clock-half-past-twelve.svg"
         ],
         "tables": 1,
         "pre": 0
@@ -626,7 +676,9 @@
       "goal": "G07",
       "witness": {
         "text": "Match the whole sloping edgeK.G.B.6. Cut a rectangular card from its",
-        "images": [],
+        "images": [
+          "examples/kindergarten/paper-triangle-join.svg"
+        ],
         "tables": 0,
         "pre": 0,
         "math": [
@@ -640,7 +692,9 @@
       "goal": "G34",
       "witness": {
         "text": "Draw, test and turn square BTo make outline B on square grid paper, start at",
-        "images": [],
+        "images": [
+          "examples/grade-3/turn-square-b.svg"
+        ],
         "tables": 0,
         "pre": 0
       }
@@ -651,7 +705,9 @@
       "goal": "G46",
       "witness": {
         "text": "Multiply each place by fourA rectangle has length 2,036 units and width 4",
-        "images": [],
+        "images": [
+          "examples/grade-4/open-area-four-copies.svg"
+        ],
         "tables": 0,
         "pre": 1,
         "math": [
@@ -665,7 +721,9 @@
       "goal": "G02",
       "witness": {
         "text": "Give each cup one spoonK.CC.C.6. Six spoons lie close together. Four cups",
-        "images": [],
+        "images": [
+          "examples/kindergarten/spoons-and-four-cups.svg"
+        ],
         "tables": 0,
         "pre": 1
       }
@@ -755,7 +813,9 @@
       "goal": "G05",
       "witness": {
         "text": "Follow the same button across and backK.OA.A.3. Put seven buttons on a mat.",
-        "images": [],
+        "images": [
+          "examples/kindergarten/seven-buttons-and-bonds.svg"
+        ],
         "tables": 1,
         "pre": 0
       }
@@ -766,7 +826,9 @@
       "goal": "G08",
       "witness": {
         "text": "Follow the two lettered counters1.OA.B.3 · 1.OA.C.6. There are eight counters",
-        "images": [],
+        "images": [
+          "examples/grade-1/make-ten-transfer.svg"
+        ],
         "tables": 0,
         "pre": 1,
         "math": [
@@ -780,7 +842,9 @@
       "goal": "G31",
       "witness": {
         "text": "Count stamps used, then stamps left Three sets of four use 4 + 4 + 4 = 12",
-        "images": [],
+        "images": [
+          "examples/grade-3/sheet-and-three-envelopes.svg"
+        ],
         "tables": 0,
         "pre": 0
       }
@@ -791,7 +855,9 @@
       "goal": "G16",
       "witness": {
         "text": "Rebuild the disk with four fourthsMake the same top-to-bottom cut on the",
-        "images": [],
+        "images": [
+          "examples/grade-1/disk-fourths.svg"
+        ],
         "tables": 0,
         "pre": 0
       }
@@ -802,7 +868,9 @@
       "goal": "G16",
       "witness": {
         "text": "Rebuild the disk with two halvesOn the first disk, a straight cut runs from",
-        "images": [],
+        "images": [
+          "examples/grade-1/disk-halves.svg"
+        ],
         "tables": 0,
         "pre": 0
       }
@@ -813,7 +881,9 @@
       "goal": "G14",
       "witness": {
         "text": "Follow one visit into a column1.MD.C.4. A watcher writes down one bird name",
-        "images": [],
+        "images": [
+          "examples/grade-1/tallies-for-the-feeder.svg"
+        ],
         "tables": 1,
         "pre": 1
       }
@@ -849,7 +919,9 @@
       "goal": "G17",
       "witness": {
         "text": "Carry the subtotal into the comparison How many did the first window sell?",
-        "images": [],
+        "images": [
+          "examples/grade-2/ticket-window-difference.svg"
+        ],
         "tables": 0,
         "pre": 0
       }
@@ -893,7 +965,9 @@
       "goal": "G18",
       "witness": {
         "text": "Build the two labels2.NBT.A.3. Say the names as you build each tray. Four",
-        "images": [],
+        "images": [
+          "examples/grade-2/two-empty-places.svg"
+        ],
         "tables": 0,
         "pre": 0
       }
@@ -904,7 +978,9 @@
       "goal": "G18",
       "witness": {
         "text": "Cover a flat with ten rods2.NBT.A.1.a. A rod holds ten ones in a straight",
-        "images": [],
+        "images": [
+          "examples/grade-2/rods-cover-one-flat.svg"
+        ],
         "tables": 0,
         "pre": 1
       }
@@ -928,7 +1004,9 @@
       "goal": "G38",
       "witness": {
         "text": "Read the water surface in litersThe water looks close to three 1 L bottles.",
-        "images": [],
+        "images": [
+          "examples/grade-3/read-the-jug-level.svg"
+        ],
         "tables": 0,
         "pre": 1
       }
@@ -939,7 +1017,10 @@
       "goal": "G38",
       "witness": {
         "text": "Compare masses and read the scaleStart with the empty pans level and the",
-        "images": [],
+        "images": [
+          "examples/grade-3/balance-the-packet.svg",
+          "examples/grade-3/read-the-sack-scale.svg"
+        ],
         "tables": 0,
         "pre": 0
       }
@@ -988,7 +1069,7 @@
       "witness": {
         "text": "Rename without moving the endpointThe fractional units used in this grade",
         "images": [
-          "examples/grade-4/same-meter.svg"
+          "examples/grade-4/meter-equivalent-endpoints.svg"
         ],
         "tables": 0,
         "pre": 0
@@ -1068,7 +1149,8 @@
       "witness": {
         "text": "Deal to six peopleShare all 24 buttons equally among six people. Deal one",
         "images": [
-          "examples/grade-3/share-or-pack-buttons.svg"
+          "examples/grade-3/share-or-pack-buttons.svg",
+          "examples/grade-3/six-shares-of-buttons.svg"
         ],
         "tables": 0,
         "pre": 0,
@@ -1082,7 +1164,8 @@
       "witness": {
         "text": "Fill bags six at a timeOpen the full-size button drawingNow pack those same",
         "images": [
-          "examples/grade-3/share-or-pack-buttons.svg"
+          "examples/grade-3/share-or-pack-buttons.svg",
+          "examples/grade-3/six-buttons-per-bag.svg"
         ],
         "tables": 0,
         "pre": 0,
@@ -1095,7 +1178,9 @@
       "goal": "G28",
       "witness": {
         "text": "Count both parts of every rowA wider tray has seven rows of eight. Slide a",
-        "images": [],
+        "images": [
+          "examples/grade-3/seven-rows-split.svg"
+        ],
         "tables": 0,
         "pre": 1
       }
@@ -1106,7 +1191,9 @@
       "goal": "G28",
       "witness": {
         "text": "Follow the dots through a quarter turnTurn a tray a quarter turn clockwise.",
-        "images": [],
+        "images": [
+          "examples/grade-3/quarter-turn-twelve.svg"
+        ],
         "tables": 0,
         "pre": 1,
         "math": [
@@ -1200,7 +1287,9 @@
       "goal": "G11",
       "witness": {
         "text": "Find ten ones to tie1.NBT.C.4. Put the 26 sticks and the 17 sticks on one",
-        "images": [],
+        "images": [
+          "examples/grade-1/tie-ten-of-thirteen.svg"
+        ],
         "tables": 0,
         "pre": 1
       }
@@ -1286,7 +1375,9 @@
       "witness": {
         "text": "What does one cross record?2.MD.D.9. On the line plot, place one cross above",
         "images": [
-          "examples/grade-2/lengths-and-materials.svg"
+          "examples/grade-2/seven-rounded-lengths.svg",
+          "examples/grade-2/seven-material-pictures.svg",
+          "examples/grade-2/seven-material-bars.svg"
         ],
         "tables": 0,
         "pre": 0,
@@ -1328,7 +1419,9 @@
       "goal": "G10",
       "witness": {
         "text": "Pick up ten sticks with one tie1.NBT.B.2.a. Count the sticks in two rows of",
-        "images": [],
+        "images": [
+          "examples/grade-1/tie-and-open-ten.svg"
+        ],
         "tables": 0,
         "pre": 1
       }
@@ -1339,7 +1432,9 @@
       "goal": "G53",
       "witness": {
         "text": "Count what the seven namesSeven complete rows of a ten-by-ten grid count",
-        "images": [],
+        "images": [
+          "examples/grade-4/seven-cells-or-seven-rows.svg"
+        ],
         "tables": 0,
         "pre": 0,
         "math": [
@@ -1353,9 +1448,51 @@
       "goal": "G48",
       "witness": {
         "text": "Follow the hundreds, tens and onesThe quotient is written above the dividend.",
-        "images": [],
+        "images": [
+          "examples/grade-4/allocate-hundreds-and-tens.svg",
+          "examples/grade-4/exchange-three-waiting-tens.svg"
+        ],
         "tables": 1,
         "pre": 1
+      }
+    },
+    "compose-the-deliveries#jump-through-fifty": {
+      "source": "examples/grade-2/place-value-trades.md#trading-a-ten-in-fifty-two",
+      "part": "jump-through-fifty",
+      "goal": "G19",
+      "witness": {
+        "text": "Move four of the 27 to the 46 to make 50.",
+        "images": [
+          "examples/grade-2/jumps-through-fifty.svg"
+        ],
+        "tables": 0,
+        "pre": 0
+      }
+    },
+    "what-one-tie-holds#count-to-120": {
+      "source": "examples/grade-1/bundles-and-counting.md#counting-from-97-to-120",
+      "part": "cross-a-hundred",
+      "goal": "G10",
+      "witness": {
+        "text": "A box already holds 97 sticks.",
+        "images": [
+          "examples/grade-1/twelve-rows-of-ten.svg"
+        ],
+        "tables": 0,
+        "pre": 2
+      }
+    },
+    "past-the-ticket-subtotal#adult-and-child-tickets": {
+      "source": "examples/grade-2/fact-families-and-stories.md#a-tray-of-tickets",
+      "part": "two-ticket-categories",
+      "goal": "G17",
+      "witness": {
+        "text": "One tray holds 24 adult tickets and 9 child tickets at the same time.",
+        "images": [
+          "examples/grade-2/two-kinds-of-tickets.svg"
+        ],
+        "tables": 0,
+        "pre": 0
       }
     }
   },
@@ -5412,7 +5549,9 @@
       "reason": "The three bars share an origin and a bead unit. Their lengths distinguish multiplying from adding.",
       "preview": "Compare four reference beads with three copies and with three extra beads.",
       "terms": [
-        "bar diagram"
+        "bar diagram",
+        "comparison bar",
+        "bars showing copies"
       ],
       "worked": "examples/grade-4/bars-factors-and-patterns.md#g43--which-amount-is-the-reference",
       "target": "choose-the-reference#opening"
@@ -5528,7 +5667,7 @@
       "goal": "G28",
       "relation": "direct",
       "order": 308,
-      "reason": "The text array preserves the counters as the tray turns.",
+      "reason": "The same twelve counters turn with the tray. Each original column becomes a row.",
       "preview": "Follow the rows and columns in a rectangular arrangement.",
       "terms": [
         "rectangular array"
@@ -5644,7 +5783,7 @@
       "relation": "direct",
       "order": 316,
       "reason": "The picture and bar panels each count strips by material. The following block explains what one bar unit records.",
-      "preview": "Find the material categories in the lower panels.",
+      "preview": "Count strips by material in the picture graph and the bar graph.",
       "terms": [
         "picture graphs"
       ],
@@ -5660,7 +5799,7 @@
       "relation": "direct",
       "order": 317,
       "reason": "The picture and bar panels each count strips by material. The following block explains what one bar unit records.",
-      "preview": "Find the material categories in the lower panels.",
+      "preview": "Count strips by material in the picture graph and the bar graph.",
       "terms": [
         "bar graphs"
       ],
@@ -5828,14 +5967,187 @@
       ],
       "worked": "examples/grade-4/shipment-and-capacity.md#g49--follow-the-units-to-the-question",
       "target": "fix-the-budget-or-count#compare-eight-pad-bills"
+    },
+    {
+      "key": "branching-bond",
+      "goal": "G05",
+      "relation": "direct",
+      "order": 330,
+      "reason": "The branching number bond keeps the same whole through each split.",
+      "preview": "Follow one button as it changes parts.",
+      "terms": [
+        "number bonds"
+      ],
+      "worked": "examples/kindergarten/joining-and-splitting.md#one-whole-and-two-parts",
+      "target": "move-the-divider#seven-on-the-mat"
+    },
+    {
+      "key": "jumps-through-fifty",
+      "goal": "G19",
+      "relation": "direct",
+      "order": 331,
+      "reason": "A few labeled endpoints show how the addend splits across the jumps.",
+      "preview": "Read the forward and return jumps.",
+      "terms": [
+        "open number line"
+      ],
+      "worked": "examples/grade-2/place-value-trades.md#trading-a-ten-in-fifty-two",
+      "target": "compose-the-deliveries#jump-through-fifty"
+    },
+    {
+      "key": "twelve-rows",
+      "goal": "G10",
+      "relation": "direct",
+      "order": 332,
+      "reason": "Twelve rows of ten connect each numeral to the next count.",
+      "preview": "Follow the last rows of the counting chart.",
+      "terms": [
+        "120 chart"
+      ],
+      "worked": "examples/grade-1/bundles-and-counting.md#counting-from-97-to-120",
+      "target": "what-one-tie-holds#count-to-120"
+    },
+    {
+      "key": "five-cell-frame",
+      "goal": "G06",
+      "relation": "direct",
+      "order": 333,
+      "reason": "A five-cell frame makes the full row in a ten-frame visible.",
+      "preview": "Move a group of five between frames.",
+      "terms": [
+        "five frame"
+      ],
+      "worked": "examples/kindergarten/tens-and-teens.md#how-many-more-will-fill-the-frame",
+      "target": "fill-ten-or-go-beyond#empty-spaces"
+    },
+    {
+      "key": "rack-for-seven",
+      "goal": "G06",
+      "relation": "direct",
+      "order": 334,
+      "reason": "Two rods of ten beads show which beads are selected and which are waiting.",
+      "preview": "Compare selected beads with occupied spaces.",
+      "terms": [
+        "number rack"
+      ],
+      "worked": "examples/kindergarten/tens-and-teens.md#how-many-more-will-fill-the-frame",
+      "target": "fill-ten-or-go-beyond#empty-spaces"
+    },
+    {
+      "key": "second-ten-frame",
+      "goal": "G06",
+      "relation": "direct",
+      "order": 335,
+      "reason": "A full frame and the start of the next show the ten and the extra ones.",
+      "preview": "Build a teen count across two frames.",
+      "terms": [
+        "double ten frame"
+      ],
+      "worked": "examples/kindergarten/tens-and-teens.md#how-many-beyond-a-full-frame",
+      "target": "fill-ten-or-go-beyond#beyond-ten"
+    },
+    {
+      "key": "ticket-comparison",
+      "goal": "G17",
+      "relation": "direct",
+      "order": 336,
+      "reason": "The shared origin separates a subtotal from the extra tickets at the other window.",
+      "preview": "Compare sales at two ticket windows on aligned bars.",
+      "terms": [
+        "bar diagram",
+        "comparison bar"
+      ],
+      "worked": "examples/grade-2/fact-families-and-stories.md#two-steps-at-the-ticket-window",
+      "target": "past-the-ticket-subtotal#subtotal-and-difference"
+    },
+    {
+      "key": "ticket-categories",
+      "goal": "G17",
+      "relation": "direct",
+      "order": 337,
+      "reason": "Adjacent segments make up the entire tray at the same time.",
+      "preview": "Find two ticket categories on one tape.",
+      "terms": [
+        "part whole tape diagram"
+      ],
+      "worked": "examples/grade-2/fact-families-and-stories.md#a-tray-of-tickets",
+      "target": "past-the-ticket-subtotal#adult-and-child-tickets"
+    },
+    {
+      "key": "sharing-and-packing-tapes",
+      "goal": "G27",
+      "relation": "direct",
+      "order": 338,
+      "reason": "A fixed total can be split by the number of shares or by the size of a bag.",
+      "preview": "Compare a share with a bag on two equal-group tapes.",
+      "terms": [
+        "bar diagram",
+        "equal group tape diagram"
+      ],
+      "worked": "examples/grade-3/bags-rows-and-lengths.md#sharing-or-packing-the-same-buttons",
+      "target": "sharing-or-packing#deal-to-six",
+      "alongside": [
+        "sharing-or-packing#fill-bags"
+      ]
+    },
+    {
+      "key": "schematic-product",
+      "goal": "G46",
+      "relation": "direct",
+      "order": 339,
+      "reason": "Each positive-width region represents a partial product; the empty place contributes no area.",
+      "preview": "Read the place labels on a schematic rectangle.",
+      "terms": [
+        "open area model"
+      ],
+      "worked": "examples/grade-4/products-and-quotients.md#four-copies-of-2036",
+      "target": "keep-the-empty-product-place#opening"
+    },
+    {
+      "key": "packing-chain",
+      "goal": "G49",
+      "relation": "direct",
+      "order": 340,
+      "reason": "The enclosures distinguish clips per pack, packs per carton and cartons per shipment.",
+      "preview": "Trace the unit from one pack to the shipment.",
+      "terms": [
+        "nested groups"
+      ],
+      "worked": "examples/grade-4/shipment-and-capacity.md#g49--follow-the-units-to-the-question",
+      "target": "follow-the-shipment-units#packs-cartons-and-shipment"
+    },
+    {
+      "key": "feeder-tallies",
+      "goal": "G14",
+      "relation": "direct",
+      "order": 341,
+      "reason": "A fifth stroke crosses four singles in the total while the category rows preserve their individual counts.",
+      "preview": "Follow a feeder visit into a tally.",
+      "terms": [
+        "tally marks"
+      ],
+      "worked": "examples/grade-1/bird-counts.md#from-feeder-visits-to-three-columns",
+      "target": "one-mark-per-visit#opening"
+    },
+    {
+      "key": "two-conditions",
+      "goal": "G43",
+      "relation": "direct",
+      "order": 342,
+      "reason": "A shared reference and the bracketed gap connect a multiplier and a difference for the same pair.",
+      "preview": "Find two collections that meet both clues.",
+      "terms": [
+        "simultaneous comparison",
+        "5 times as many and 36 more"
+      ],
+      "worked": "examples/grade-4/bars-factors-and-patterns.md#g43--which-amount-is-the-reference",
+      "target": "choose-the-reference#meet-both-conditions"
     }
   ],
   "variants": {
     "bar model": "bar diagram",
     "tape diagram": "bar diagram",
     "strip diagram": "bar diagram",
-    "comparison bar": "bar diagram",
-    "bars showing copies": "bar diagram",
     "times as many": "comparison sentence",
     "counting path": "number path",
     "hundred chart": "number path",
@@ -5845,7 +6157,9 @@
     "multiplication chart": "multiplication table",
     "grid multiplication": "box method",
     "four-part multiplication grid": "box method",
-    "estimate the quotient": "estimate quotient"
+    "estimate the quotient": "estimate quotient",
+    "rekenrek": "number rack",
+    "tally mark": "tally marks"
   },
   "pluralPairs": {
     "diagrams": "diagram",
