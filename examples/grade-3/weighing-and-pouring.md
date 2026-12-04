@@ -22,7 +22,15 @@ A reading of 3 by itself leaves out both what was measured and the unit used. Lo
 
 Start with the empty pans level and the balance at zero. The packet of buttons feels close to 50 g. Place it on one pan. A 50 g mass and a 5 g mass on the other pan bring the beam back to level. The two reference masses total **50 g + 5 g = 55 g**. The packet has the same mass.
 
+[Open the full-size packet balance](balance-the-packet.svg).
+
+![The empty pans hang level. In the loaded state, a 50-gram mass and a separate 5-gram mass balance the packet. Its measured mass is 55 grams.](balance-the-packet.svg)
+
 Put the platform scale on a level surface and zero it with the platform empty. The sack feels close to three 1 kg bags. Set it on the calibrated scale. The pointer stops at the middle of the equally spaced marks labeled 2, 3 and 4 kg. Read **3 kg**, the sack’s mass.
+
+[Open the full-size sack scale](read-the-sack-scale.svg).
+
+![The empty scale reads zero kilograms. With the sack on the platform, the pointer stops at 3 kilograms, midway between 2 and 4 kilograms.](read-the-sack-scale.svg)
 
 <!-- /lesson-part -->
 
@@ -42,6 +50,10 @@ empty level       0 ├
 From empty to the 4 L mark there are four equal volume intervals, so each is 1 L. The water reaches the third mark above zero, giving **3 L**.
 
 The sack and the jug both show 3. The mass scale tells us 3 kilograms of mass and the jug tells us 3 liters of liquid volume. Neither reading gives the other measurement.
+
+[Open the full-size jug reading](read-the-jug-level.svg).
+
+![A horizontal sightline goes from the eye through the lowest point of the curved water surface to the 3-liter mark. Equal intervals above the empty level each represent one liter.](read-the-jug-level.svg)
 
 <!-- /lesson-part -->
 

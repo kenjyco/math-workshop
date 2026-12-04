@@ -10,6 +10,10 @@ Grade 2 · Five-minute time readings
 
 [Open the station clocks at full size](station-clocks.svg).
 
+![From 7:50 to 7:55, the long hand moves from 10 to 11 and the short hand moves a little closer to 8.](five-minutes-near-eight.svg)
+
+[Open the 7:50 and 7:55 clocks at full size](five-minutes-near-eight.svg).
+
 Read the morning faces from left to right, one row at a time. For the minutes, count five for each numeral spacing past 12. For the hour, start with the numeral the short hand has most recently reached. When the hand is between two numbers, follow its path from the earlier number.
 
 | Long hand at | Digital reading | Long hand at | Digital reading |
@@ -28,6 +32,10 @@ Read the other direction from **7:20 a.m.** Four five-minute steps take the long
 <!-- lesson-part: match-the-faces-to-the-schedule -->
 
 **[2.MD.C.7](https://www.thecorestandards.org/Math/Content/2/MD/C/7/).** The morning train departs at the last morning face. Write **7:55 a.m.** The evening train departs at the separate evening face. Write **7:55 p.m.** On both faces the long hand points to 11 and the short hand is just before 8. Checking from the digital display, 55 minutes puts the minute hand five minutes short of a full turn and the hour hand five minutes short of the next hour mark. The morning or evening schedule tells you which departure the clock is showing.
+
+![Morning and evening train dials show the same hand positions. The long hand is at 11 and the short hand is just before 8.](same-dial-two-trains.svg)
+
+[Open the two train dials at full size](same-dial-two-trains.svg).
 
 <!-- /lesson-part -->
 

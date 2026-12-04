@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-labelledby="title description">
+  <title id="title">Blank clock face</title>
+  <desc id="description">A circle with a marked center for drawing your own clock face.</desc>
+  <circle cx="120" cy="120" r="115" fill="#fff" stroke="#24343b" stroke-width="2.5"/>
+  <circle cx="120" cy="120" r="2.5" fill="#24343b"/>
+</svg>

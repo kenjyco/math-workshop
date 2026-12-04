@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="234" viewBox="0 0 288 234" role="img" aria-labelledby="title desc">
+<title id="title">Compare the two book spines</title>
+<desc id="desc">The picture book and dictionary lie flat with parallel spines. Both spines start at the same straight ledge. The picture book stretches farther along the spine.</desc>
+<rect x="0" y="0" width="288" height="234" fill="#fff"/>
+<text x="41" y="28" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#26343a">Same start at the ledge</text>
+<rect id="picture-book-cover" x="41" y="56" width="201" height="43" fill="#b3d4d5" stroke="#26343a" stroke-width="1.4"/>
+<rect id="dictionary-cover" x="41" y="137" width="136" height="43" fill="#e7f0f0" stroke="#26343a" stroke-width="1.4"/>
+<line id="picture-book-spine" x1="41" y1="99" x2="242" y2="99" stroke="#26343a" stroke-width="4" stroke-linecap="round"/>
+<line id="dictionary-spine" x1="41" y1="180" x2="177" y2="180" stroke="#26343a" stroke-width="4" stroke-linecap="round"/>
+<line id="common-ledge" x1="41" y1="44" x2="41" y2="193" stroke="#26343a" stroke-width="3" stroke-linecap="round"/>
+<line x1="177" y1="112" x2="177" y2="134" stroke="#597174" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="3 4"/>
+<line x1="242" y1="100" x2="242" y2="164" stroke="#597174" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="3 4"/>
+<text x="53" y="84" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">Picture book</text>
+<text x="53" y="165" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">Dictionary</text>
+<text x="144" y="221" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">The picture book is longer.</text>
+</svg>

@@ -72,9 +72,9 @@ At E, the ray from E through H tilts up and right from the ray from E through F.
 
 <!-- lesson-part: measure-from-the-starting-ray -->
 
-[Open the full-size protractor pair](protractor-pair.svg).
+[Open the full-size right-start protractor](protractor-right-forty.svg).
 
-![Two semicircular protractors have one-degree ticks and opposite scales. The first angle starts right and turns to 40 degrees. The second starts left and turns to 55 degrees.](protractor-pair.svg)
+![The rightward ray points to the boxed outer zero. The sloping ray reaches 40° on that scale and 140° on the inner scale. The dot halfway along the sloping ray points to the same tick.](protractor-right-forty.svg)
 
 **Measure from the right.** Place the center mark on the vertex and the horizontal zero line along the ray pointing right. Use the outer labels, starting at 0° on the right. Each short interval is one degree. The other ray reaches the fourth long ten-degree tick, so the angle is **40°**. The other scale reads 140° at the same mark. That is the obtuse angle made by the sloping ray and the leftward baseline. The rightward baseline selects the acute turn instead.
 
@@ -82,19 +82,25 @@ At E, the ray from E through H tilts up and right from the ray from E through F.
 
 <!-- lesson-part: construct-from-the-left-zero -->
 
+[Open the full-size left-start protractor](protractor-left-fifty-five.svg).
+
+![The leftward ray points to the boxed inner zero. The sloping ray reaches 55° on that scale and 125° on the outer scale.](protractor-left-fifty-five.svg)
+
 **Construct from either baseline.** For a 40° sketch, draw the rightward baseline, center the tool on its endpoint, mark the fourth ten-degree tick from the right and draw the ray through it. For a **55°** sketch, start with a leftward baseline. This time follow the inner labels from 0° at the left. Count five ten-degree spans and five more one-degree intervals, mark the point and draw the second ray from the center. From the right its direction reads 125°, a check since 180 − 125 = 55.
 
 At either of these ticks, the angle measured from the rightward baseline and the angle measured from the leftward baseline together span the 180° straight angle. These two readings are called supplementary. Choose the reading from the baseline that follows the starting ray.
 
-Check a sketch from the other ray: turn the protractor until its zero line follows the sloping ray, with the scale on the side containing the selected turn. The horizontal ray is 40 or 55 one-degree intervals away, respectively. In the first drawing a dot halfway along the sloping ray and its arrow tip line up with the same center and tick. Shortening the drawn arm to that dot leaves the turn at 40°.
+Check a sketch from the other ray: turn the protractor until its zero line follows the sloping ray, with the scale on the side containing the selected turn. The horizontal ray is 40 or 55 one-degree intervals away, respectively. In the right-start drawing a dot halfway along the sloping ray and its arrow tip line up with the same center and tick. Shortening the drawn arm to that dot leaves the turn at 40°.
 
 <!-- /lesson-part -->
 
 <!-- lesson-part: sketch-a-new-left-starting-turn -->
 
-Use a pencil, a ruler and a semicircular protractor marked in single degrees. Mark a vertex with room above it for the protractor. Draw a horizontal ray to the left, long enough to reach the zero tick at the edge of your protractor.
+Use a pencil, a ruler and a semicircular protractor marked in single degrees. Start with the [left-start template](protractor-left-blank.svg) below, or mark a vertex on blank paper. Leave room above it and draw a horizontal ray left to the edge of your protractor.
 
-Draw an ending ray above the baseline so the turn from the leftward ray to the ending ray measures 65°. Write which printed zero you used and the number on the opposite scale at the same tick. Rotate the protractor around the vertex, line up a zero with the ending ray, and measure back along the same opening. Record what you read.
+![A vertex and a horizontal starting ray pointing left, with room above for a movable protractor.](protractor-left-blank.svg)
+
+Draw an ending ray for a 65° turn above the leftward ray. Record the zero you used and the opposite scale’s reading at the same tick. Rotate the protractor around the vertex. Align a zero with the ending ray and record the reading back along the same opening.
 
 <!-- /lesson-part -->
 

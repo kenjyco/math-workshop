@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="270" viewBox="0 0 500 270" role="img" aria-labelledby="title desc">
+  <title id="title">Blank left-starting turn</title>
+  <desc id="desc">A vertex with a horizontal starting ray pointing left and open space above it for a movable protractor.</desc>
+  <line x1="318" y1="262" x2="25" y2="262" stroke="#22353e" stroke-width="3.8"/>
+  <polygon points="10,262 25,255.4 25,268.6" fill="#22353e"/>
+  <circle cx="318" cy="262" r="4.5" fill="#22353e"/>
+</svg>

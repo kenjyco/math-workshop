@@ -20,6 +20,10 @@ Compare the short edge of a page with a 1-inch tile. It looks about eight tile w
 
 The shelf looks about as long as five 1-foot rulers. Estimate **5 feet**. Lay a yardstick along the straight edge with zero at the start and mark the far end at 3 feet. Move zero to that mark. The shelf ends at the 1-foot mark on the second placement. In all, 3 feet plus 1 foot makes **4 feet**. That is **1 foot shorter** than the estimate.
 
+[Open the full-size yardstick placements](yardstick-two-placements.svg).
+
+![The first yardstick placement runs from zero to three feet. Its far end is the zero of the second placement. The shelf ends at that placement’s one-foot mark, giving four feet measured against an estimate of five feet.](yardstick-two-placements.svg)
+
 <!-- /lesson-part -->
 
 <!-- lesson-part: meter-stick-across-the-room -->
@@ -43,6 +47,10 @@ The measured length along the curve is **28 centimeters**. Is the trim longer or
 Three lengths of 10 centimeters give an estimate of **30 centimeters**. Put the zero of a flexible measuring tape at the first seam and lay the tape along the curve to the other seam. The tape reads **28 centimeters** there. A straight ruler would leave the curved path.
 
 30 cm − 28 cm = **2 cm**, so the measured length is **2 centimeters shorter** than the estimate. Add the difference back to the measured length to recover the estimate, 28 cm + 2 cm = 30 cm.
+
+[Open the full-size curved-tape measurement](tape-along-trim.svg).
+
+![The flexible tape follows the curved trim, from zero at the first seam to 28 centimeters at the last seam. The measured length is 2 centimeters shorter than the 30-centimeter estimate.](tape-along-trim.svg)
 
 <!-- /lesson-part -->
 

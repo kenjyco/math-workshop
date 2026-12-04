@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="296" viewBox="0 0 288 296" role="img" aria-labelledby="title desc">
+<title id="title">Measure one shelf with two placements</title>
+<desc id="desc">The first placement runs from zero to three feet. Place the same yardstick again with its zero at the first placement’s end. The shelf ends at the second placement’s one-foot mark, although the yardstick extends farther. The estimate was five feet. The measured length is four feet.</desc>
+<rect x="0" y="0" width="288" height="296" fill="#fff"/>
+<text x="24" y="26" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#26343a">Shelf edge</text>
+<text x="176" y="52" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">Shelf end</text>
+<rect id="shelf-edge" x="24" y="61" width="152" height="13" fill="#26343a"/>
+<line id="shelf-end-guide" x1="176" y1="74" x2="176" y2="224" stroke="#597174" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="24" y="106" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#26343a">First placement</text>
+<text x="24" y="205" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#26343a">Second</text>
+<text x="24" y="226" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#26343a">placement</text>
+<g id="first-placement">
+  <rect id="first-placement-body" x="24" y="122" width="114" height="26" fill="#b3d4d5" stroke="#26343a" stroke-width="1.4"/>
+  <line id="first-placement-tick-0" x1="24" y1="122" x2="24" y2="134" stroke="#26343a" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="24" y="168" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">0</text>
+  <line id="first-placement-tick-1" x1="62" y1="122" x2="62" y2="134" stroke="#26343a" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="62" y="168" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">1</text>
+  <line id="first-placement-tick-2" x1="100" y1="122" x2="100" y2="134" stroke="#26343a" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="100" y="168" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">2</text>
+  <line id="first-placement-tick-3" x1="138" y1="122" x2="138" y2="134" stroke="#26343a" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="138" y="168" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">3</text>
+</g>
+<g id="second-placement">
+  <rect id="second-placement-body" x="138" y="198" width="114" height="26" fill="#b3d4d5" stroke="#26343a" stroke-width="1.4"/>
+  <line id="second-placement-tick-0" x1="138" y1="198" x2="138" y2="210" stroke="#26343a" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="138" y="244" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">0</text>
+  <line id="second-placement-tick-1" x1="176" y1="198" x2="176" y2="210" stroke="#26343a" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="176" y="244" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">1</text>
+  <line id="second-placement-tick-2" x1="214" y1="198" x2="214" y2="210" stroke="#26343a" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="214" y="244" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">2</text>
+  <line id="second-placement-tick-3" x1="252" y1="198" x2="252" y2="210" stroke="#26343a" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="252" y="244" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">3</text>
+</g>
+<line id="end-to-zero-guide-upper" x1="138" y1="148" x2="138" y2="154" stroke="#597174" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line id="end-to-zero-guide-lower" x1="138" y1="175" x2="138" y2="198" stroke="#597174" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="268" y="244" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">ft</text>
+<text x="24" y="283" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">Estimate 5 ft</text>
+<text x="264" y="283" text-anchor="end" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#26343a">Measured 4 ft</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="206" viewBox="0 0 288 206" role="img" aria-labelledby="title desc">
+<title id="title">Two identical washers balance</title>
+<desc id="desc">One identical washer rests in each pan. Both arms have the same length, both pans hang at the same height, and the beam stays level.</desc>
+<rect x="0" y="0" width="288" height="206" fill="#fff"/>
+<text x="18" y="27" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#26343a">One washer in each pan</text>
+<g id="equal-washers">
+  <path id="equal-washers-stand" d="M 144 52 L 126 163 H 162 Z" fill="#e7f0f0" stroke="#26343a" stroke-width="1.5" stroke-linejoin="round"/>
+  <line x1="115" y1="163" x2="173" y2="163" stroke="#26343a" stroke-width="2" stroke-linecap="round"/>
+  <line id="equal-washers-beam" x1="59" y1="52" x2="229" y2="52" stroke="#26343a" stroke-width="4" stroke-linecap="round"/>
+  <circle id="equal-washers-pivot" cx="144" cy="52" r="4.5" fill="#fff" stroke="#26343a" stroke-width="1.4"/>
+  <g id="equal-washers-left-suspension">
+    <line x1="59" y1="52" x2="59" y2="63" stroke="#26343a" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="17" y1="63" x2="101" y2="63" stroke="#26343a" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="17" y1="63" x2="17" y2="123" stroke="#26343a" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="101" y1="63" x2="101" y2="123" stroke="#26343a" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <circle id="equal-washers-left-washer-edge" cx="59" cy="108" r="15" fill="#b3d4d5" stroke="#26343a" stroke-width="1.4"/>
+  <circle id="equal-washers-left-washer-hole" cx="59" cy="108" r="6" fill="#fff" stroke="#26343a" stroke-width="1.4"/>
+  <path id="equal-washers-left-pan" d="M 17 123 H 101 L 95 131 H 23 Z" fill="#b3d4d5" stroke="#26343a" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="59" cy="52" r="2.6" fill="#26343a" stroke="#26343a" stroke-width="1.4"/>
+  <g id="equal-washers-right-suspension">
+    <line x1="229" y1="52" x2="229" y2="63" stroke="#26343a" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="187" y1="63" x2="271" y2="63" stroke="#26343a" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="187" y1="63" x2="187" y2="123" stroke="#26343a" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="271" y1="63" x2="271" y2="123" stroke="#26343a" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <circle id="equal-washers-right-washer-edge" cx="229" cy="108" r="15" fill="#b3d4d5" stroke="#26343a" stroke-width="1.4"/>
+  <circle id="equal-washers-right-washer-hole" cx="229" cy="108" r="6" fill="#fff" stroke="#26343a" stroke-width="1.4"/>
+  <path id="equal-washers-right-pan" d="M 187 123 H 271 L 265 131 H 193 Z" fill="#b3d4d5" stroke="#26343a" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="229" cy="52" r="2.6" fill="#26343a" stroke="#26343a" stroke-width="1.4"/>
+</g>
+<text x="144" y="191" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">The beam stays level.</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="394" viewBox="0 0 288 394" role="img" aria-labelledby="title desc">
+<title id="title">Balance a packet with two reference masses</title>
+<desc id="desc">The empty equal-arm balance is level. The packet of buttons is on one pan. A fifty-gram reference mass and a separate five-gram reference mass sit on the other pan. The beam is level again, so the packet has a mass of fifty-five grams. The estimate was about fifty grams.</desc>
+<rect x="0" y="0" width="288" height="394" fill="#fff"/>
+<text x="18" y="27" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#26343a">Empty pans</text>
+<g id="empty">
+  <path id="empty-stand" d="M 144 49 L 126 160 H 162 Z" fill="#e7f0f0" stroke="#26343a" stroke-width="1.5" stroke-linejoin="round"/>
+  <line x1="115" y1="160" x2="173" y2="160" stroke="#26343a" stroke-width="2" stroke-linecap="round"/>
+  <line id="empty-beam" x1="59" y1="49" x2="229" y2="49" stroke="#26343a" stroke-width="4" stroke-linecap="round"/>
+  <circle id="empty-pivot" cx="144" cy="49" r="4.5" fill="#fff" stroke="#26343a" stroke-width="1.4"/>
+  <g id="empty-left-suspension">
+    <line x1="59" y1="49" x2="59" y2="60" stroke="#26343a" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="17" y1="60" x2="101" y2="60" stroke="#26343a" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="17" y1="60" x2="17" y2="120" stroke="#26343a" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="101" y1="60" x2="101" y2="120" stroke="#26343a" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <path id="empty-left-pan" d="M 17 120 H 101 L 95 128 H 23 Z" fill="#b3d4d5" stroke="#26343a" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="59" cy="49" r="2.6" fill="#26343a" stroke="#26343a" stroke-width="1.4"/>
+  <g id="empty-right-suspension">
+    <line x1="229" y1="49" x2="229" y2="60" stroke="#26343a" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="187" y1="60" x2="271" y2="60" stroke="#26343a" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="187" y1="60" x2="187" y2="120" stroke="#26343a" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="271" y1="60" x2="271" y2="120" stroke="#26343a" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <path id="empty-right-pan" d="M 187 120 H 271 L 265 128 H 193 Z" fill="#b3d4d5" stroke="#26343a" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="229" cy="49" r="2.6" fill="#26343a" stroke="#26343a" stroke-width="1.4"/>
+</g>
+<text x="18" y="189" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#26343a">Packet and reference masses</text>
+<g id="packet-balanced">
+  <path id="packet-balanced-stand" d="M 144 216 L 126 327 H 162 Z" fill="#e7f0f0" stroke="#26343a" stroke-width="1.5" stroke-linejoin="round"/>
+  <line x1="115" y1="327" x2="173" y2="327" stroke="#26343a" stroke-width="2" stroke-linecap="round"/>
+  <line id="packet-balanced-beam" x1="59" y1="216" x2="229" y2="216" stroke="#26343a" stroke-width="4" stroke-linecap="round"/>
+  <circle id="packet-balanced-pivot" cx="144" cy="216" r="4.5" fill="#fff" stroke="#26343a" stroke-width="1.4"/>
+  <g id="packet-balanced-left-suspension">
+    <line x1="59" y1="216" x2="59" y2="227" stroke="#26343a" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="17" y1="227" x2="101" y2="227" stroke="#26343a" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="17" y1="227" x2="17" y2="287" stroke="#26343a" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="101" y1="227" x2="101" y2="287" stroke="#26343a" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <path id="packet-balanced-left-button-packet" d="M 25 287 V 253 L 33 246 H 87 L 93 253 V 287 Z" fill="#b3d4d5" stroke="#26343a" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="59" y="276" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">Packet</text>
+  <path id="packet-balanced-left-pan" d="M 17 287 H 101 L 95 295 H 23 Z" fill="#b3d4d5" stroke="#26343a" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="59" cy="216" r="2.6" fill="#26343a" stroke="#26343a" stroke-width="1.4"/>
+  <g id="packet-balanced-right-suspension">
+    <line x1="229" y1="216" x2="229" y2="227" stroke="#26343a" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="187" y1="227" x2="271" y2="227" stroke="#26343a" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="187" y1="227" x2="187" y2="287" stroke="#26343a" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="271" y1="227" x2="271" y2="287" stroke="#26343a" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <rect id="packet-balanced-right-reference-50g" x="191" y="258" width="42" height="29" fill="#b3d4d5" stroke="#26343a" stroke-width="1.4" rx="2"/>
+  <rect id="packet-balanced-right-reference-5g" x="237" y="263" width="30" height="24" fill="#e7f0f0" stroke="#26343a" stroke-width="1.4" rx="2"/>
+  <text x="212" y="279" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#26343a">50 g</text>
+  <text x="252" y="281" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#26343a">5 g</text>
+  <path id="packet-balanced-right-pan" d="M 187 287 H 271 L 265 295 H 193 Z" fill="#b3d4d5" stroke="#26343a" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="229" cy="216" r="2.6" fill="#26343a" stroke="#26343a" stroke-width="1.4"/>
+</g>
+<text x="20" y="355" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">Estimate about 50 g</text>
+<text x="20" y="381" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#26343a">Measured 55 g</text>
+</svg>

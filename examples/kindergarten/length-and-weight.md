@@ -14,11 +14,19 @@ Kindergarten · Direct comparison of measurable attributes
 
 Lay the books flat with their spines parallel and their bottom ends against the same straight ledge. The picture book's spine extends past the other at the far end. **The picture book is longer along its spine.**
 
+[Open the full-size book-spine comparison](book-spines-at-a-ledge.svg).
+
+![The picture book and dictionary have parallel spines and start against the same ledge. The picture book extends farther along its spine.](book-spines-at-a-ledge.svg)
+
 <!-- /lesson-part -->
 
 <!-- lesson-part: swap-the-books -->
 
 For weight, use an equal-arm pan balance that sits level when empty. Center one book in each pan and let the balance settle. The pan holding the heavier object hangs lower. In this example the dictionary's pan hangs lower. **The dictionary is heavier and the longer picture book is lighter.** Swap the books between pans. The dictionary again goes down, now on the other side.
+
+[Open the full-size book balance](swap-books-on-a-balance.svg).
+
+![The empty equal-arm balance is level. The dictionary lowers the right pan first. The same dictionary lowers the left pan after the books swap sides.](swap-books-on-a-balance.svg)
 
 <!-- /lesson-part -->
 
@@ -49,5 +57,9 @@ The card strip is **heavier**. Its pan hangs lower after the balance settles. Ma
 <!-- lesson-part: equal-weight -->
 
 Place one of two identical metal washers in each pan of the balance. After settling, the beam is level. The washers **weigh the same**.
+
+[Open the full-size washer balance](washers-level-the-beam.svg).
+
+![One identical washer sits in each pan. The beam is level and the pans hang at the same height.](washers-level-the-beam.svg)
 
 <!-- /lesson-part -->

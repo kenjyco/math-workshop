@@ -10,9 +10,17 @@ Read and write whole hours and half-hours.
 
 **[1.MD.B.3](https://www.thecorestandards.org/Math/Content/1/MD/B/3/).** A long **minute hand** shows how far the clock has moved through an hour. The short **hour hand** moves along with it. In one hour the long hand goes all the way around, and the short hand moves from one number to the next. What would a digital clock show for each face?
 
-![A shows the short hand at 3 and long hand at 12. B shows the short hand midway from 3 to 4 and long hand at 6. C shows the short hand midway from 12 to 1 and long hand at 6.](clock-faces.svg)
+![Face A. The short hand points to 3 and the long hand points to 12.](clock-three.svg)
 
-[Open the three clock faces at full size](clock-faces.svg).
+[Open Face A at full size](clock-three.svg).
+
+![Face B. The short hand is halfway from 3 to 4 and the long hand points to 6.](clock-half-past-three.svg)
+
+[Open Face B at full size](clock-half-past-three.svg).
+
+![Face C. The short hand is halfway from 12 to 1 and the long hand points to 6.](clock-half-past-twelve.svg)
+
+[Open Face C at full size](clock-half-past-twelve.svg).
 
 | Face | Read the minute hand | Read the hour hand | Write the time |
 |---|---|---|---|
@@ -38,9 +46,11 @@ Check the drawings with the displays covered. The two downward minute hands both
 
 <!-- lesson-part: draw-half-past-eight -->
 
-Draw a circle on paper. Put 12 at the top, 3 at the right, 6 at the bottom and 9 at the left. Fill in the other numbers in order around the circle. Mark a dot at the center.
+Use the [blank circle](clock-blank.svg) or draw a circle on paper and mark its center. Put 12 at the top, 3 at the right, 6 at the bottom and 9 at the left. Fill in the other numbers in order around the circle.
 
 The digital clock shows **8:30**. Draw a short hand and a long hand starting at your center dot. Cover the digital time and read it back from your drawing. Which hour has the short hand already reached?
+
+![A blank circle with a marked center. Add the clock numbers and both hands.](clock-blank.svg)
 
 <!-- /lesson-part -->
 

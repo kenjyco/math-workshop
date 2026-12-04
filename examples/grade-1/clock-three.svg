@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="228" height="260" viewBox="0 0 228 260" role="img" aria-labelledby="title description">
+  <title id="title">Face A</title>
+  <desc id="description">The short hour hand points to 3 and the long minute hand points to 12.</desc>
+  <g fill="#24343b" font-family="sans-serif" text-anchor="middle">
+    <g id="face-a" transform="translate(114 113)">
+      <circle cx="0" cy="0" r="104" fill="#fff" stroke="#24343b" stroke-width="2.5"/>
+      <g stroke="#24343b" stroke-width="1.7">
+        <line x1="0" y1="-97" x2="0" y2="-99"/>
+        <line x1="48.5" y1="-84.004464" x2="49.5" y2="-85.736515"/>
+        <line x1="84.004464" y1="-48.5" x2="85.736515" y2="-49.5"/>
+        <line x1="97" y1="0" x2="99" y2="0"/>
+        <line x1="84.004464" y1="48.5" x2="85.736515" y2="49.5"/>
+        <line x1="48.5" y1="84.004464" x2="49.5" y2="85.736515"/>
+        <line x1="0" y1="97" x2="0" y2="99"/>
+        <line x1="-48.5" y1="84.004464" x2="-49.5" y2="85.736515"/>
+        <line x1="-84.004464" y1="48.5" x2="-85.736515" y2="49.5"/>
+        <line x1="-97" y1="0" x2="-99" y2="0"/>
+        <line x1="-84.004464" y1="-48.5" x2="-85.736515" y2="-49.5"/>
+        <line x1="-48.5" y1="-84.004464" x2="-49.5" y2="-85.736515"/>
+      </g>
+      <g dominant-baseline="central" font-size="24" font-weight="600">
+        <text x="42" y="-72.746134">1</text>
+        <text x="72.746134" y="-42">2</text>
+        <text x="84" y="0">3</text>
+        <text x="72.746134" y="42">4</text>
+        <text x="42" y="72.746134">5</text>
+        <text x="0" y="84">6</text>
+        <text x="-42" y="72.746134">7</text>
+        <text x="-72.746134" y="42">8</text>
+        <text x="-84" y="0">9</text>
+        <text x="-72.746134" y="-42">10</text>
+        <text x="-42" y="-72.746134">11</text>
+        <text x="0" y="-84">12</text>
+      </g>
+      <line id="face-a-hour-hand" x1="0" y1="0" x2="52" y2="0" stroke="#24343b" stroke-width="7" stroke-linecap="round"/>
+      <line id="face-a-minute-hand" x1="0" y1="0" x2="0" y2="-66" stroke="#245b56" stroke-width="3.4" stroke-linecap="butt"/>
+      <circle cx="0" cy="0" r="4.5" fill="#24343b"/>
+    </g>
+    <text x="114" y="250" font-size="24" font-weight="650">Face A</text>
+  </g>
+</svg>
