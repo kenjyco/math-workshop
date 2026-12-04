@@ -1,0 +1,573 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="1150.5" viewBox="0 0 288 767" role="img" aria-labelledby="title desc">
+<title id="title">Opening four packets in 50,002</title>
+<desc id="desc">Five rows show the same value. Start with five ten-thousands and the two dotted original ones. For each forward arrow, open the ringed packet into ten units in the next column. After four exchanges, the counts are four, nine, nine, nine and twelve. Follow the arrows back to bundle the same units in reverse order.</desc>
+<style>
+  text {font-family: system-ui, sans-serif; font-size: 16px; fill: #273835}
+  .label {font-weight: 700}
+  .heading {font-size: 18px; font-weight: 700}
+  .line {fill: none; stroke: #273835; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round}
+  .open {fill: #fff; stroke: #273835; stroke-dasharray: 3 2}
+  .packet {fill: #d9ece7; stroke: #273835}
+</style>
+<rect width="288" height="767" fill="#fff"/>
+<text x="10" y="22" text-anchor="start" class="label">Down to open · Up to bundle</text>
+<g id="exchange-state-0">
+<text x="10" y="52" text-anchor="start" class="heading">Start with 50,002</text>
+<g data-place="10000">
+<rect x="7" y="59" width="54" height="91" rx="3" fill="#f5faf8" stroke="#273835"/>
+<text x="34" y="78" text-anchor="middle" class="label">10,000</text>
+<path d="M7 84h54" stroke="#273835"/>
+<text x="34" y="102" text-anchor="middle">5</text>
+<g data-unit="a">
+<rect x="14.0" y="109" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="b">
+<rect x="24.5" y="109" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="c">
+<rect x="35.0" y="109" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="d">
+<rect x="45.5" y="109" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e" data-open-next="true">
+<rect x="14.0" y="121" width="8" height="8" rx="1" class="packet"/>
+<circle cx="18.0" cy="125" r="6.2" fill="none" stroke="#273835" stroke-width="1.6"/>
+</g>
+</g>
+<g data-place="1000">
+<rect x="62" y="59" width="54" height="91" rx="3" fill="#f5faf8" stroke="#273835"/>
+<text x="89" y="78" text-anchor="middle" class="label">1,000</text>
+<path d="M62 84h54" stroke="#273835"/>
+<text x="89" y="102" text-anchor="middle">0</text>
+</g>
+<g data-place="100">
+<rect x="117" y="59" width="54" height="91" rx="3" fill="#f5faf8" stroke="#273835"/>
+<text x="144" y="78" text-anchor="middle" class="label">100</text>
+<path d="M117 84h54" stroke="#273835"/>
+<text x="144" y="102" text-anchor="middle">0</text>
+</g>
+<g data-place="10">
+<rect x="172" y="59" width="54" height="91" rx="3" fill="#f5faf8" stroke="#273835"/>
+<text x="199" y="78" text-anchor="middle" class="label">10</text>
+<path d="M172 84h54" stroke="#273835"/>
+<text x="199" y="102" text-anchor="middle">0</text>
+</g>
+<g data-place="1">
+<rect x="227" y="59" width="54" height="91" rx="3" fill="#f5faf8" stroke="#273835"/>
+<text x="254" y="78" text-anchor="middle" class="label">1</text>
+<path d="M227 84h54" stroke="#273835"/>
+<text x="254" y="102" text-anchor="middle">2</text>
+<g data-unit="o1">
+<rect x="234.0" y="109" width="8" height="8" rx="1" class="packet"/>
+<circle cx="238.0" cy="113" r="2" fill="#273835"/>
+</g>
+<g data-unit="o2">
+<rect x="244.5" y="109" width="8" height="8" rx="1" class="packet"/>
+<circle cx="248.5" cy="113" r="2" fill="#273835"/>
+</g>
+</g>
+</g>
+<path data-exchange="1" d="M34 154v7h55v8m-4-4l4 4 4-4 M30 158l4-4 4 4" class="line"/>
+<g id="exchange-state-1">
+<text x="10" y="193" text-anchor="start" class="heading">Open one ten-thousand</text>
+<g data-place="10000">
+<rect x="7" y="200" width="54" height="91" rx="3" fill="#f5faf8" stroke="#273835"/>
+<text x="34" y="219" text-anchor="middle" class="label">10,000</text>
+<path d="M7 225h54" stroke="#273835"/>
+<text x="34" y="243" text-anchor="middle">4</text>
+<g data-unit="a">
+<rect x="14.0" y="250" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="b">
+<rect x="24.5" y="250" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="c">
+<rect x="35.0" y="250" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="d">
+<rect x="45.5" y="250" width="8" height="8" rx="1" class="packet"/>
+</g>
+</g>
+<g data-place="1000">
+<rect x="62" y="200" width="54" height="91" rx="3" fill="#f5faf8" stroke="#273835"/>
+<text x="89" y="219" text-anchor="middle" class="label">1,000</text>
+<path d="M62 225h54" stroke="#273835"/>
+<text x="89" y="243" text-anchor="middle">10</text>
+<g data-unit="e.1">
+<rect x="69.0" y="250" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.2">
+<rect x="79.5" y="250" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.3">
+<rect x="90.0" y="250" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.4">
+<rect x="100.5" y="250" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.5">
+<rect x="69.0" y="262" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.6">
+<rect x="79.5" y="262" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.7">
+<rect x="90.0" y="262" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.8">
+<rect x="100.5" y="262" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.9">
+<rect x="69.0" y="274" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10" data-open-next="true">
+<rect x="79.5" y="274" width="8" height="8" rx="1" class="packet"/>
+<circle cx="83.5" cy="278" r="6.2" fill="none" stroke="#273835" stroke-width="1.6"/>
+</g>
+</g>
+<g data-place="100">
+<rect x="117" y="200" width="54" height="91" rx="3" fill="#f5faf8" stroke="#273835"/>
+<text x="144" y="219" text-anchor="middle" class="label">100</text>
+<path d="M117 225h54" stroke="#273835"/>
+<text x="144" y="243" text-anchor="middle">0</text>
+</g>
+<g data-place="10">
+<rect x="172" y="200" width="54" height="91" rx="3" fill="#f5faf8" stroke="#273835"/>
+<text x="199" y="219" text-anchor="middle" class="label">10</text>
+<path d="M172 225h54" stroke="#273835"/>
+<text x="199" y="243" text-anchor="middle">0</text>
+</g>
+<g data-place="1">
+<rect x="227" y="200" width="54" height="91" rx="3" fill="#f5faf8" stroke="#273835"/>
+<text x="254" y="219" text-anchor="middle" class="label">1</text>
+<path d="M227 225h54" stroke="#273835"/>
+<text x="254" y="243" text-anchor="middle">2</text>
+<g data-unit="o1">
+<rect x="234.0" y="250" width="8" height="8" rx="1" class="packet"/>
+<circle cx="238.0" cy="254" r="2" fill="#273835"/>
+</g>
+<g data-unit="o2">
+<rect x="244.5" y="250" width="8" height="8" rx="1" class="packet"/>
+<circle cx="248.5" cy="254" r="2" fill="#273835"/>
+</g>
+</g>
+</g>
+<path data-exchange="2" d="M89 295v7h55v8m-4-4l4 4 4-4 M85 299l4-4 4 4" class="line"/>
+<g id="exchange-state-2">
+<text x="10" y="334" text-anchor="start" class="heading">Open one thousand</text>
+<g data-place="10000">
+<rect x="7" y="341" width="54" height="91" rx="3" fill="#f5faf8" stroke="#273835"/>
+<text x="34" y="360" text-anchor="middle" class="label">10,000</text>
+<path d="M7 366h54" stroke="#273835"/>
+<text x="34" y="384" text-anchor="middle">4</text>
+<g data-unit="a">
+<rect x="14.0" y="391" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="b">
+<rect x="24.5" y="391" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="c">
+<rect x="35.0" y="391" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="d">
+<rect x="45.5" y="391" width="8" height="8" rx="1" class="packet"/>
+</g>
+</g>
+<g data-place="1000">
+<rect x="62" y="341" width="54" height="91" rx="3" fill="#f5faf8" stroke="#273835"/>
+<text x="89" y="360" text-anchor="middle" class="label">1,000</text>
+<path d="M62 366h54" stroke="#273835"/>
+<text x="89" y="384" text-anchor="middle">9</text>
+<g data-unit="e.1">
+<rect x="69.0" y="391" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.2">
+<rect x="79.5" y="391" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.3">
+<rect x="90.0" y="391" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.4">
+<rect x="100.5" y="391" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.5">
+<rect x="69.0" y="403" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.6">
+<rect x="79.5" y="403" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.7">
+<rect x="90.0" y="403" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.8">
+<rect x="100.5" y="403" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.9">
+<rect x="69.0" y="415" width="8" height="8" rx="1" class="packet"/>
+</g>
+</g>
+<g data-place="100">
+<rect x="117" y="341" width="54" height="91" rx="3" fill="#f5faf8" stroke="#273835"/>
+<text x="144" y="360" text-anchor="middle" class="label">100</text>
+<path d="M117 366h54" stroke="#273835"/>
+<text x="144" y="384" text-anchor="middle">10</text>
+<g data-unit="e.10.1">
+<rect x="124.0" y="391" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.2">
+<rect x="134.5" y="391" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.3">
+<rect x="145.0" y="391" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.4">
+<rect x="155.5" y="391" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.5">
+<rect x="124.0" y="403" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.6">
+<rect x="134.5" y="403" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.7">
+<rect x="145.0" y="403" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.8">
+<rect x="155.5" y="403" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.9">
+<rect x="124.0" y="415" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.10" data-open-next="true">
+<rect x="134.5" y="415" width="8" height="8" rx="1" class="packet"/>
+<circle cx="138.5" cy="419" r="6.2" fill="none" stroke="#273835" stroke-width="1.6"/>
+</g>
+</g>
+<g data-place="10">
+<rect x="172" y="341" width="54" height="91" rx="3" fill="#f5faf8" stroke="#273835"/>
+<text x="199" y="360" text-anchor="middle" class="label">10</text>
+<path d="M172 366h54" stroke="#273835"/>
+<text x="199" y="384" text-anchor="middle">0</text>
+</g>
+<g data-place="1">
+<rect x="227" y="341" width="54" height="91" rx="3" fill="#f5faf8" stroke="#273835"/>
+<text x="254" y="360" text-anchor="middle" class="label">1</text>
+<path d="M227 366h54" stroke="#273835"/>
+<text x="254" y="384" text-anchor="middle">2</text>
+<g data-unit="o1">
+<rect x="234.0" y="391" width="8" height="8" rx="1" class="packet"/>
+<circle cx="238.0" cy="395" r="2" fill="#273835"/>
+</g>
+<g data-unit="o2">
+<rect x="244.5" y="391" width="8" height="8" rx="1" class="packet"/>
+<circle cx="248.5" cy="395" r="2" fill="#273835"/>
+</g>
+</g>
+</g>
+<path data-exchange="3" d="M144 436v7h55v8m-4-4l4 4 4-4 M140 440l4-4 4 4" class="line"/>
+<g id="exchange-state-3">
+<text x="10" y="475" text-anchor="start" class="heading">Open one hundred</text>
+<g data-place="10000">
+<rect x="7" y="482" width="54" height="91" rx="3" fill="#f5faf8" stroke="#273835"/>
+<text x="34" y="501" text-anchor="middle" class="label">10,000</text>
+<path d="M7 507h54" stroke="#273835"/>
+<text x="34" y="525" text-anchor="middle">4</text>
+<g data-unit="a">
+<rect x="14.0" y="532" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="b">
+<rect x="24.5" y="532" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="c">
+<rect x="35.0" y="532" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="d">
+<rect x="45.5" y="532" width="8" height="8" rx="1" class="packet"/>
+</g>
+</g>
+<g data-place="1000">
+<rect x="62" y="482" width="54" height="91" rx="3" fill="#f5faf8" stroke="#273835"/>
+<text x="89" y="501" text-anchor="middle" class="label">1,000</text>
+<path d="M62 507h54" stroke="#273835"/>
+<text x="89" y="525" text-anchor="middle">9</text>
+<g data-unit="e.1">
+<rect x="69.0" y="532" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.2">
+<rect x="79.5" y="532" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.3">
+<rect x="90.0" y="532" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.4">
+<rect x="100.5" y="532" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.5">
+<rect x="69.0" y="544" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.6">
+<rect x="79.5" y="544" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.7">
+<rect x="90.0" y="544" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.8">
+<rect x="100.5" y="544" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.9">
+<rect x="69.0" y="556" width="8" height="8" rx="1" class="packet"/>
+</g>
+</g>
+<g data-place="100">
+<rect x="117" y="482" width="54" height="91" rx="3" fill="#f5faf8" stroke="#273835"/>
+<text x="144" y="501" text-anchor="middle" class="label">100</text>
+<path d="M117 507h54" stroke="#273835"/>
+<text x="144" y="525" text-anchor="middle">9</text>
+<g data-unit="e.10.1">
+<rect x="124.0" y="532" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.2">
+<rect x="134.5" y="532" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.3">
+<rect x="145.0" y="532" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.4">
+<rect x="155.5" y="532" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.5">
+<rect x="124.0" y="544" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.6">
+<rect x="134.5" y="544" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.7">
+<rect x="145.0" y="544" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.8">
+<rect x="155.5" y="544" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.9">
+<rect x="124.0" y="556" width="8" height="8" rx="1" class="packet"/>
+</g>
+</g>
+<g data-place="10">
+<rect x="172" y="482" width="54" height="91" rx="3" fill="#f5faf8" stroke="#273835"/>
+<text x="199" y="501" text-anchor="middle" class="label">10</text>
+<path d="M172 507h54" stroke="#273835"/>
+<text x="199" y="525" text-anchor="middle">10</text>
+<g data-unit="e.10.10.1">
+<rect x="179.0" y="532" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.10.2">
+<rect x="189.5" y="532" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.10.3">
+<rect x="200.0" y="532" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.10.4">
+<rect x="210.5" y="532" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.10.5">
+<rect x="179.0" y="544" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.10.6">
+<rect x="189.5" y="544" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.10.7">
+<rect x="200.0" y="544" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.10.8">
+<rect x="210.5" y="544" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.10.9">
+<rect x="179.0" y="556" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.10.10" data-open-next="true">
+<rect x="189.5" y="556" width="8" height="8" rx="1" class="packet"/>
+<circle cx="193.5" cy="560" r="6.2" fill="none" stroke="#273835" stroke-width="1.6"/>
+</g>
+</g>
+<g data-place="1">
+<rect x="227" y="482" width="54" height="91" rx="3" fill="#f5faf8" stroke="#273835"/>
+<text x="254" y="501" text-anchor="middle" class="label">1</text>
+<path d="M227 507h54" stroke="#273835"/>
+<text x="254" y="525" text-anchor="middle">2</text>
+<g data-unit="o1">
+<rect x="234.0" y="532" width="8" height="8" rx="1" class="packet"/>
+<circle cx="238.0" cy="536" r="2" fill="#273835"/>
+</g>
+<g data-unit="o2">
+<rect x="244.5" y="532" width="8" height="8" rx="1" class="packet"/>
+<circle cx="248.5" cy="536" r="2" fill="#273835"/>
+</g>
+</g>
+</g>
+<path data-exchange="4" d="M199 577v7h55v8m-4-4l4 4 4-4 M195 581l4-4 4 4" class="line"/>
+<g id="exchange-state-4">
+<text x="10" y="616" text-anchor="start" class="heading">Open one ten</text>
+<g data-place="10000">
+<rect x="7" y="623" width="54" height="91" rx="3" fill="#f5faf8" stroke="#273835"/>
+<text x="34" y="642" text-anchor="middle" class="label">10,000</text>
+<path d="M7 648h54" stroke="#273835"/>
+<text x="34" y="666" text-anchor="middle">4</text>
+<g data-unit="a">
+<rect x="14.0" y="673" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="b">
+<rect x="24.5" y="673" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="c">
+<rect x="35.0" y="673" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="d">
+<rect x="45.5" y="673" width="8" height="8" rx="1" class="packet"/>
+</g>
+</g>
+<g data-place="1000">
+<rect x="62" y="623" width="54" height="91" rx="3" fill="#f5faf8" stroke="#273835"/>
+<text x="89" y="642" text-anchor="middle" class="label">1,000</text>
+<path d="M62 648h54" stroke="#273835"/>
+<text x="89" y="666" text-anchor="middle">9</text>
+<g data-unit="e.1">
+<rect x="69.0" y="673" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.2">
+<rect x="79.5" y="673" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.3">
+<rect x="90.0" y="673" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.4">
+<rect x="100.5" y="673" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.5">
+<rect x="69.0" y="685" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.6">
+<rect x="79.5" y="685" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.7">
+<rect x="90.0" y="685" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.8">
+<rect x="100.5" y="685" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.9">
+<rect x="69.0" y="697" width="8" height="8" rx="1" class="packet"/>
+</g>
+</g>
+<g data-place="100">
+<rect x="117" y="623" width="54" height="91" rx="3" fill="#f5faf8" stroke="#273835"/>
+<text x="144" y="642" text-anchor="middle" class="label">100</text>
+<path d="M117 648h54" stroke="#273835"/>
+<text x="144" y="666" text-anchor="middle">9</text>
+<g data-unit="e.10.1">
+<rect x="124.0" y="673" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.2">
+<rect x="134.5" y="673" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.3">
+<rect x="145.0" y="673" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.4">
+<rect x="155.5" y="673" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.5">
+<rect x="124.0" y="685" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.6">
+<rect x="134.5" y="685" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.7">
+<rect x="145.0" y="685" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.8">
+<rect x="155.5" y="685" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.9">
+<rect x="124.0" y="697" width="8" height="8" rx="1" class="packet"/>
+</g>
+</g>
+<g data-place="10">
+<rect x="172" y="623" width="54" height="91" rx="3" fill="#f5faf8" stroke="#273835"/>
+<text x="199" y="642" text-anchor="middle" class="label">10</text>
+<path d="M172 648h54" stroke="#273835"/>
+<text x="199" y="666" text-anchor="middle">9</text>
+<g data-unit="e.10.10.1">
+<rect x="179.0" y="673" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.10.2">
+<rect x="189.5" y="673" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.10.3">
+<rect x="200.0" y="673" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.10.4">
+<rect x="210.5" y="673" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.10.5">
+<rect x="179.0" y="685" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.10.6">
+<rect x="189.5" y="685" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.10.7">
+<rect x="200.0" y="685" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.10.8">
+<rect x="210.5" y="685" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.10.9">
+<rect x="179.0" y="697" width="8" height="8" rx="1" class="packet"/>
+</g>
+</g>
+<g data-place="1">
+<rect x="227" y="623" width="54" height="91" rx="3" fill="#f5faf8" stroke="#273835"/>
+<text x="254" y="642" text-anchor="middle" class="label">1</text>
+<path d="M227 648h54" stroke="#273835"/>
+<text x="254" y="666" text-anchor="middle">12</text>
+<g data-unit="o1">
+<rect x="234.0" y="673" width="8" height="8" rx="1" class="packet"/>
+<circle cx="238.0" cy="677" r="2" fill="#273835"/>
+</g>
+<g data-unit="o2">
+<rect x="244.5" y="673" width="8" height="8" rx="1" class="packet"/>
+<circle cx="248.5" cy="677" r="2" fill="#273835"/>
+</g>
+<g data-unit="e.10.10.10.1">
+<rect x="255.0" y="673" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.10.10.2">
+<rect x="265.5" y="673" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.10.10.3">
+<rect x="234.0" y="685" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.10.10.4">
+<rect x="244.5" y="685" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.10.10.5">
+<rect x="255.0" y="685" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.10.10.6">
+<rect x="265.5" y="685" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.10.10.7">
+<rect x="234.0" y="697" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.10.10.8">
+<rect x="244.5" y="697" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.10.10.9">
+<rect x="255.0" y="697" width="8" height="8" rx="1" class="packet"/>
+</g>
+<g data-unit="e.10.10.10.10">
+<rect x="265.5" y="697" width="8" height="8" rx="1" class="packet"/>
+</g>
+</g>
+</g>
+<text x="10" y="751" text-anchor="start">Dots mark the two original ones.</text>
+</svg>

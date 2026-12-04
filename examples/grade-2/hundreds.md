@@ -21,6 +21,10 @@ Grade 2 · Hundreds and three-digit place value
 
 Count the rows by tens to 100. Now count the ten columns of ten ones in the square. Both counts reach 100, so all ten rods can be exchanged for one flat.
 
+[![Ten separate rods of ten unit squares slide together to fill one square flat. The striped top rod becomes the striped top row.](rods-cover-one-flat.svg)](rods-cover-one-flat.svg)
+
+*Each rod covers one row of the flat. The squares keep their size when the rows meet edge to edge.*
+
 ## Four flats and six loose ones
 
 <!-- lesson-part: tray-of-406 -->
@@ -90,6 +94,10 @@ The step stays the same across a change of hundreds digit. For instance, ten mor
 <!-- lesson-part: two-labels -->
 
 **[2.NBT.A.3](https://www.thecorestandards.org/Math/Content/2/NBT/A/3/).** Say the names as you build each tray. **Four hundred six** has four flats and six loose ones: 400 + 0 + 6. **Four hundred sixty** has four flats and six rods: 400 + 60 + 0. The position of the 6 tells you what to pick up.
+
+[![Two trays with matching Hundreds, Tens and Ones compartments. Both hold four flats. The 406 tray holds six ones and no rods. The 460 tray holds six rods and no loose ones.](two-empty-places.svg)](two-empty-places.svg)
+
+*Look for the empty compartment in each tray. A rod holds ten unit squares, so the six rods hold sixty ones.*
 
 <!-- /lesson-part -->
 

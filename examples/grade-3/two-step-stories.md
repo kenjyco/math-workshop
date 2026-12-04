@@ -19,6 +19,12 @@ Write R = 30 − 3 × 4. Without parentheses, multiplication comes before subtra
 
 Using a little more than ten should leave a little less than twenty. Check by returning the twelve used stamps. There are 18 + 12 = 30 stamps in all.
 
+![A sheet has three rows of ten stamps. The last four in each row go to its matching envelope, leaving six in each row. Follow the arrows back to restore the four stamps to each row.](sheet-and-three-envelopes.svg)
+
+Stamps 7–10 go to envelope A, 17–20 to B and 27–30 to C. The envelopes hold 12 stamps used. The sheet still holds **R = 18 stamps**. Return each set to its four empty places to rebuild the sheet of 30. The drawing counts stamps by their marks.
+
+[Open the full-size sheet and envelopes](sheet-and-three-envelopes.svg).
+
 <!-- /lesson-part -->
 
 <!-- lesson-part: name-both-stamp-counts -->

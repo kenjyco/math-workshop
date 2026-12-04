@@ -135,6 +135,12 @@ Read all five columns as counts of units, from ten-thousands at the left to ones
 
 One ten-thousand becomes ten thousands. One of those thousands becomes ten hundreds, leaving nine thousands. One of those hundreds becomes ten tens, leaving nine hundreds. One of those tens becomes ten ones, leaving nine tens and making 12 ones.
 
+![Five columns show the same 50,002 in each state. Open the ringed packet into ten units in the next column. The two dotted ones stay in place, and ten new ones join them after the last exchange. Read upward to bundle the units again.](follow-four-exchanges.svg)
+
+Each mark counts one unit of its column. The ring shows which packet opens next. To undo the trades, keep the two dotted ones loose. Bundle the ten new ones into one ten, then the ten tens into one hundred, the ten hundreds into one thousand, and the ten thousands into one ten-thousand.
+
+[Open the full-size exchange drawing](follow-four-exchanges.svg).
+
 <!-- /lesson-part -->
 
 | Trade in order | Ten-thousands | Thousands | Hundreds | Tens | Ones | Check in ones |

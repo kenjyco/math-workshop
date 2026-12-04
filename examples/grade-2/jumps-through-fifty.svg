@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="408" height="498"
+     viewBox="0 0 272 332" role="img" aria-labelledby="title desc"
+     font-family="system-ui, sans-serif" fill="#193644">
+<title id="title">Add 27 by jumping through fifty</title>
+<desc id="desc">On the top open number line, move right from 46 by 4 to 50, then move right by 23 to 73. On the lower line, move left from 73 by 20 to 53, then move left by 7 back to 46. Read the labels to find the size of each jump.</desc>
+<defs><marker id="arrow" viewBox="0 0 9 8" refX="8.5" refY="4" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 9 4 L 0 8 Z" fill="#193644"/></marker></defs>
+<rect x="0" y="0" width="272" height="332" fill="white" stroke="none" />
+<rect x="3" y="4" width="266" height="130" fill="white" stroke="#6d868a" rx="6"/>
+<text x="14" y="27" font-size="18" text-anchor="start" font-weight="700">Add 27</text>
+<path d="M 14 97 h 245" fill="none" stroke="#193644" />
+<path d="M 21 92 v 10" fill="none" stroke="#193644" stroke-width="1.6"/>
+<text x="21" y="122" font-size="17" text-anchor="middle" font-weight="700">46</text>
+<path d="M 108 92 v 10" fill="none" stroke="#193644" stroke-width="1.6"/>
+<text x="108" y="122" font-size="17" text-anchor="middle" font-weight="700">50</text>
+<path d="M 251 92 v 10" fill="none" stroke="#193644" stroke-width="1.6"/>
+<text x="251" y="122" font-size="17" text-anchor="middle" font-weight="700">73</text>
+<path d="M 21 90 Q 64.5 35 108 90" fill="none" stroke="#193644" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="64.5" y="56" font-size="17" text-anchor="middle" font-weight="700">+4</text>
+<path d="M 108 90 Q 179.5 35 251 90" fill="none" stroke="#193644" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="179.5" y="56" font-size="17" text-anchor="middle" font-weight="700">+23</text>
+<rect x="3" y="145" width="266" height="130" fill="white" stroke="#6d868a" rx="6"/>
+<text x="14" y="168" font-size="18" text-anchor="start" font-weight="700">Take away 27</text>
+<path d="M 14 238 h 245" fill="none" stroke="#193644" />
+<path d="M 21 233 v 10" fill="none" stroke="#193644" stroke-width="1.6"/>
+<text x="21" y="263" font-size="17" text-anchor="middle" font-weight="700">46</text>
+<path d="M 108 233 v 10" fill="none" stroke="#193644" stroke-width="1.6"/>
+<text x="108" y="263" font-size="17" text-anchor="middle" font-weight="700">53</text>
+<path d="M 251 233 v 10" fill="none" stroke="#193644" stroke-width="1.6"/>
+<text x="251" y="263" font-size="17" text-anchor="middle" font-weight="700">73</text>
+<path d="M 108 231 Q 64.5 176 21 231" fill="none" stroke="#193644" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="64.5" y="197" font-size="17" text-anchor="middle" font-weight="700">−7</text>
+<path d="M 251 231 Q 179.5 176 108 231" fill="none" stroke="#193644" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="179.5" y="197" font-size="17" text-anchor="middle" font-weight="700">−20</text>
+<text x="136" y="299" font-size="16" text-anchor="middle">Jump labels give the amounts.</text>
+<text x="136" y="322" font-size="16" text-anchor="middle">The line has no scale.</text>
+</svg>

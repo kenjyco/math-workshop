@@ -16,6 +16,10 @@ I I I I I      [IIIIIIIIII]
 
 How many sticks can you lift by picking up the one bundle? **Ten.** Undo the band and lay them back in two rows. Five and five still give ten. In the [Kindergarten frame](../kindergarten/tens-and-teens.md#how-many-beyond-a-full-frame), the ten were individual ones. The bundle lets us count that same quantity as **one ten**. Below, `T` means one such bundle and `i` means one loose stick.
 
+[![Sticks A through J lie in two rows of five, come together under one band, and return to the same two rows when untied.](tie-and-open-ten.svg)](tie-and-open-ten.svg)
+
+Follow the letters A through J. Ten single sticks make one bundle, and untying it returns the same ten.
+
 ## Reading both digits of 42
 
 **[1.NBT.B.2](https://www.thecorestandards.org/Math/Content/1/NBT/B/2/).** A tray holds `T T T T   i i`. How should we label it? Count the bundles by tens to 10, 20, 30, 40. Touch the loose ones to count 41, 42. Write **42**, read *forty-two*. The left digit counts four tens and the right digit counts two ones. To check, rebuild from the label. Four piles of ten and a pair give 10 + 10 + 10 + 10 + 2 = 42. Untying one bundle gives three tens and twelve loose sticks, still 30 + 12 = 42.
@@ -94,6 +98,8 @@ Try two trays that each hold two tens and three ones. Every bundle and loose sti
 
 ## Counting from 97 to 120
 
+<!-- lesson-part: cross-a-hundred -->
+
 **[1.NBT.A.1](https://www.thecorestandards.org/Math/Content/1/NBT/A/1/).** A box already holds **97** sticks. Start at that number and add one stick at each step until the box holds 120.
 
 ```text
@@ -111,3 +117,9 @@ T T T T T    T T T T T    T    i i i i
 ```
 
 The first two groups each hold fifty sticks. The last bundle and four loose sticks give fourteen more. Count 100, 110, then 111, 112, 113, 114. Write **114**, read *one hundred fourteen*. Check the other direction from the spoken number. Lay out one hundred sticks in ten bundles, then one more bundle and four sticks. That rebuilds the pictured box. At 119 the eleventh bundle has nine loose sticks beside it. One more completes a twelfth bundle. Twelve bundles count to **120**, *one hundred twenty*.
+
+[![A 120 chart with twelve rows of ten. The final two rows are shown again to trace 110 to 111 and 119 to 120.](twelve-rows-of-ten.svg)](twelve-rows-of-ten.svg)
+
+On the chart, move right from 99 to 100 and from 119 to 120. After 100 and after 110, start the next row at the left with 101 and 111. Moving down the same column adds ten. Each complete row accounts for one more bundle of ten sticks.
+
+<!-- /lesson-part -->

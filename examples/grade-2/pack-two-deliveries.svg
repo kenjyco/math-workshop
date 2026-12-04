@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="408" height="1296"
+     viewBox="0 0 272 864" role="img" aria-labelledby="title desc"
+     font-family="system-ui, sans-serif" fill="#193644">
+<title id="title">Pack two sheet deliveries into tens and hundreds</title>
+<desc id="desc">The first truck’s packs and sheets are plain and the second’s are striped. Bringing 278 and 146 sheets together gives 3 hundreds, 11 tens and 14 ones. Box 8 plain ones and 2 striped ones to make one ten-pack. There are now 12 tens and 4 loose sheets. Box 7 plain tens and 3 striped tens to make one hundred-pack. The final tray has 4 hundreds, 2 tens and 4 ones, still 424 sheets.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 9 8" refX="8.5" refY="4" markerWidth="9" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 9 4 L 0 8 Z" fill="#193644"/></marker>
+<pattern id="second-truck-stripes" patternUnits="userSpaceOnUse" width="5" height="5">
+  <rect width="5" height="5" fill="white"/>
+  <path d="M -1 1 l 2 -2 M 0 5 l 5 -5 M 4 6 l 2 -2" stroke="#193644" stroke-width="0.8"/>
+</pattern>
+</defs>
+<rect x="0" y="0" width="272" height="864" fill="white" stroke="none" />
+<g id="truck-a">
+<rect x="3" y="5" width="266" height="143" fill="white" stroke="#6d868a" rx="6"/>
+<text x="12" y="27" font-size="17" text-anchor="start" font-weight="700">First truck</text>
+<text x="49" y="52" font-size="16" text-anchor="middle">Hundreds</text>
+<text x="139" y="52" font-size="16" text-anchor="middle">Tens</text>
+<text x="229" y="52" font-size="16" text-anchor="middle">Ones</text>
+<path d="M 90 38 v 83 M 180 38 v 83" fill="none" stroke="#6d868a" />
+<rect x="14" y="62" width="23" height="23" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="49" y="62" width="23" height="23" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="102" y="63" width="7" height="16" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="117" y="63" width="7" height="16" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="132" y="63" width="7" height="16" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="147" y="63" width="7" height="16" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="162" y="63" width="7" height="16" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="102" y="84" width="7" height="16" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="117" y="84" width="7" height="16" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="194" y="64" width="10" height="10" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="209" y="64" width="10" height="10" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="224" y="64" width="10" height="10" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="239" y="64" width="10" height="10" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="254" y="64" width="10" height="10" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="194" y="83" width="10" height="10" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="209" y="83" width="10" height="10" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="224" y="83" width="10" height="10" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<text x="12" y="138" font-size="16" text-anchor="start">200 + 70 + 8 = 278 sheets</text>
+</g>
+<g id="truck-b">
+<rect x="3" y="158" width="266" height="143" fill="white" stroke="#6d868a" rx="6"/>
+<text x="12" y="180" font-size="17" text-anchor="start" font-weight="700">Second truck</text>
+<text x="49" y="205" font-size="16" text-anchor="middle">Hundreds</text>
+<text x="139" y="205" font-size="16" text-anchor="middle">Tens</text>
+<text x="229" y="205" font-size="16" text-anchor="middle">Ones</text>
+<path d="M 90 191 v 83 M 180 191 v 83" fill="none" stroke="#6d868a" />
+<rect x="14" y="215" width="23" height="23" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="102" y="216" width="7" height="16" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="117" y="216" width="7" height="16" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="132" y="216" width="7" height="16" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="147" y="216" width="7" height="16" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="194" y="217" width="10" height="10" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="209" y="217" width="10" height="10" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="224" y="217" width="10" height="10" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="239" y="217" width="10" height="10" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="254" y="217" width="10" height="10" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="194" y="236" width="10" height="10" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<text x="12" y="291" font-size="16" text-anchor="start">100 + 40 + 6 = 146 sheets</text>
+</g>
+<path d="M 27 308 v 28" fill="none" stroke="#193644" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="44" y="328" font-size="16" text-anchor="start">Combine the two loads</text>
+<g id="both-loads">
+<rect x="3" y="344" width="266" height="143" fill="white" stroke="#6d868a" rx="6"/>
+<text x="12" y="366" font-size="17" text-anchor="start" font-weight="700">Both loads</text>
+<text x="49" y="391" font-size="16" text-anchor="middle">Hundreds</text>
+<text x="139" y="391" font-size="16" text-anchor="middle">Tens</text>
+<text x="229" y="391" font-size="16" text-anchor="middle">Ones</text>
+<path d="M 90 377 v 83 M 180 377 v 83" fill="none" stroke="#6d868a" />
+<rect x="14" y="401" width="23" height="23" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="49" y="401" width="23" height="23" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="14" y="429" width="23" height="23" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="102" y="402" width="7" height="16" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="117" y="402" width="7" height="16" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="132" y="402" width="7" height="16" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="147" y="402" width="7" height="16" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="162" y="402" width="7" height="16" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="102" y="423" width="7" height="16" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="117" y="423" width="7" height="16" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="132" y="423" width="7" height="16" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="147" y="423" width="7" height="16" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="162" y="423" width="7" height="16" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="102" y="447" width="7" height="16" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="194" y="403" width="10" height="10" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="209" y="403" width="10" height="10" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="224" y="403" width="10" height="10" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="239" y="403" width="10" height="10" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="254" y="403" width="10" height="10" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="194" y="422" width="10" height="10" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="209" y="422" width="10" height="10" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="224" y="422" width="10" height="10" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="239" y="422" width="10" height="10" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="254" y="422" width="10" height="10" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="194" y="444" width="10" height="10" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="209" y="444" width="10" height="10" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="224" y="444" width="10" height="10" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="239" y="444" width="10" height="10" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="190" y="397" width="76" height="43" fill="none" stroke="#193644" rx="4" stroke-dasharray="4 3" stroke-width="1.4"/>
+<text x="12" y="477" font-size="16" text-anchor="start">300 + 110 + 14 = 424 sheets</text>
+</g>
+<path d="M 27 494 v 28" fill="none" stroke="#193644" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="44" y="514" font-size="16" text-anchor="start">Pack the boxed ones</text>
+<g id="after-packing-ones">
+<rect x="3" y="530" width="266" height="143" fill="white" stroke="#6d868a" rx="6"/>
+<text x="12" y="552" font-size="17" text-anchor="start" font-weight="700">One new ten-pack</text>
+<text x="49" y="577" font-size="16" text-anchor="middle">Hundreds</text>
+<text x="139" y="577" font-size="16" text-anchor="middle">Tens</text>
+<text x="229" y="577" font-size="16" text-anchor="middle">Ones</text>
+<path d="M 90 563 v 83 M 180 563 v 83" fill="none" stroke="#6d868a" />
+<rect x="14" y="587" width="23" height="23" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="49" y="587" width="23" height="23" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="14" y="615" width="23" height="23" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="102" y="588" width="7" height="16" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="117" y="588" width="7" height="16" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="132" y="588" width="7" height="16" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="147" y="588" width="7" height="16" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="162" y="588" width="7" height="16" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="102" y="609" width="7" height="16" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="117" y="609" width="7" height="16" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="132" y="609" width="7" height="16" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="147" y="609" width="7" height="16" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="162" y="609" width="7" height="16" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="102" y="633" width="7" height="16" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="114" y="630" width="15" height="19" fill="white" stroke="#193644" rx="2" stroke-width="1.3"/>
+<rect x="116" y="632" width="4" height="2" fill="#dcece9" stroke="#193644" stroke-width="0.55"/>
+<rect x="121" y="632" width="4" height="2" fill="#dcece9" stroke="#193644" stroke-width="0.55"/>
+<rect x="116" y="635" width="4" height="2" fill="#dcece9" stroke="#193644" stroke-width="0.55"/>
+<rect x="121" y="635" width="4" height="2" fill="#dcece9" stroke="#193644" stroke-width="0.55"/>
+<rect x="116" y="638" width="4" height="2" fill="#dcece9" stroke="#193644" stroke-width="0.55"/>
+<rect x="121" y="638" width="4" height="2" fill="#dcece9" stroke="#193644" stroke-width="0.55"/>
+<rect x="116" y="641" width="4" height="2" fill="#dcece9" stroke="#193644" stroke-width="0.55"/>
+<rect x="121" y="641" width="4" height="2" fill="#dcece9" stroke="#193644" stroke-width="0.55"/>
+<rect x="116" y="644" width="4" height="2" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="0.55"/>
+<rect x="121" y="644" width="4" height="2" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="0.55"/>
+<rect x="194" y="589" width="10" height="10" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="209" y="589" width="10" height="10" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="224" y="589" width="10" height="10" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="239" y="589" width="10" height="10" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="96" y="583" width="78" height="43" fill="none" stroke="#193644" rx="4" stroke-dasharray="4 3" stroke-width="1.4"/>
+<text x="12" y="663" font-size="16" text-anchor="start">300 + 120 + 4 = 424 sheets</text>
+</g>
+<path d="M 27 680 v 28" fill="none" stroke="#193644" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="44" y="700" font-size="16" text-anchor="start">Pack the boxed tens</text>
+<g id="after-packing-tens">
+<rect x="3" y="716" width="266" height="143" fill="white" stroke="#6d868a" rx="6"/>
+<text x="12" y="738" font-size="17" text-anchor="start" font-weight="700">One new hundred-pack</text>
+<text x="49" y="763" font-size="16" text-anchor="middle">Hundreds</text>
+<text x="139" y="763" font-size="16" text-anchor="middle">Tens</text>
+<text x="229" y="763" font-size="16" text-anchor="middle">Ones</text>
+<path d="M 90 749 v 83 M 180 749 v 83" fill="none" stroke="#6d868a" />
+<rect x="14" y="773" width="23" height="23" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="49" y="773" width="23" height="23" fill="#dcece9" stroke="#193644" stroke-width="1"/>
+<rect x="14" y="801" width="23" height="23" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="47" y="801" width="33" height="23" fill="white" stroke="#193644" rx="2" stroke-width="1.3"/>
+<rect x="49" y="804" width="4" height="7" fill="#dcece9" stroke="#193644" stroke-width="0.65"/>
+<rect x="55" y="804" width="4" height="7" fill="#dcece9" stroke="#193644" stroke-width="0.65"/>
+<rect x="61" y="804" width="4" height="7" fill="#dcece9" stroke="#193644" stroke-width="0.65"/>
+<rect x="67" y="804" width="4" height="7" fill="#dcece9" stroke="#193644" stroke-width="0.65"/>
+<rect x="73" y="804" width="4" height="7" fill="#dcece9" stroke="#193644" stroke-width="0.65"/>
+<rect x="49" y="813" width="4" height="7" fill="#dcece9" stroke="#193644" stroke-width="0.65"/>
+<rect x="55" y="813" width="4" height="7" fill="#dcece9" stroke="#193644" stroke-width="0.65"/>
+<rect x="61" y="813" width="4" height="7" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="0.65"/>
+<rect x="67" y="813" width="4" height="7" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="0.65"/>
+<rect x="73" y="813" width="4" height="7" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="0.65"/>
+<rect x="102" y="774" width="7" height="16" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="114" y="771" width="15" height="19" fill="white" stroke="#193644" rx="2" stroke-width="1.3"/>
+<rect x="116" y="773" width="4" height="2" fill="#dcece9" stroke="#193644" stroke-width="0.55"/>
+<rect x="121" y="773" width="4" height="2" fill="#dcece9" stroke="#193644" stroke-width="0.55"/>
+<rect x="116" y="776" width="4" height="2" fill="#dcece9" stroke="#193644" stroke-width="0.55"/>
+<rect x="121" y="776" width="4" height="2" fill="#dcece9" stroke="#193644" stroke-width="0.55"/>
+<rect x="116" y="779" width="4" height="2" fill="#dcece9" stroke="#193644" stroke-width="0.55"/>
+<rect x="121" y="779" width="4" height="2" fill="#dcece9" stroke="#193644" stroke-width="0.55"/>
+<rect x="116" y="782" width="4" height="2" fill="#dcece9" stroke="#193644" stroke-width="0.55"/>
+<rect x="121" y="782" width="4" height="2" fill="#dcece9" stroke="#193644" stroke-width="0.55"/>
+<rect x="116" y="785" width="4" height="2" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="0.55"/>
+<rect x="121" y="785" width="4" height="2" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="0.55"/>
+<rect x="194" y="775" width="10" height="10" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="209" y="775" width="10" height="10" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="224" y="775" width="10" height="10" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<rect x="239" y="775" width="10" height="10" fill="url(#second-truck-stripes)" stroke="#193644" stroke-width="1"/>
+<text x="12" y="849" font-size="16" text-anchor="start">400 + 20 + 4 = 424 sheets</text>
+</g>
+</svg>

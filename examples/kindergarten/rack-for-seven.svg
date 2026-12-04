@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="186" viewBox="0 0 288 124" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif" fill="#193644">
+  <title id="title">Seven beads on a number rack</title>
+  <desc id="description">The rack has two fixed rods. Each holds five plain beads followed by five striped beads. On the top rod the five plain beads and two striped beads have slid left, and three striped beads wait at the right. All ten beads on the bottom rod are parked at the right.</desc>
+  <rect width="288" height="124" fill="#ffffff" />
+
+  <g fill="none" stroke="#193644" stroke-linecap="round">
+    <path d="M11 31v77 M277 31v77" stroke-width="4" />
+    <path id="top-rod" d="M11 47h266" stroke-width="2" />
+    <path id="bottom-rod" d="M11 94h266" stroke-width="2" />
+  </g>
+
+  <g id="top-beads" stroke="#193644" stroke-width="1.5">
+    <g fill="#e2f0ec">
+      <circle cx="25" cy="47" r="6.75" />
+      <circle cx="41" cy="47" r="6.75" />
+      <circle cx="57" cy="47" r="6.75" />
+      <circle cx="73" cy="47" r="6.75" />
+      <circle cx="89" cy="47" r="6.75" />
+    </g>
+    <g fill="#ffffff">
+      <circle cx="105" cy="47" r="6.75" />
+      <circle cx="121" cy="47" r="6.75" />
+      <circle cx="231" cy="47" r="6.75" />
+      <circle cx="247" cy="47" r="6.75" />
+      <circle cx="263" cy="47" r="6.75" />
+    </g>
+    <path d="M105 42v10 M121 42v10 M231 42v10 M247 42v10 M263 42v10" stroke-width="2.5" />
+  </g>
+
+  <g id="bottom-beads" stroke="#193644" stroke-width="1.5">
+    <g fill="#e2f0ec">
+      <circle cx="119" cy="94" r="6.75" />
+      <circle cx="135" cy="94" r="6.75" />
+      <circle cx="151" cy="94" r="6.75" />
+      <circle cx="167" cy="94" r="6.75" />
+      <circle cx="183" cy="94" r="6.75" />
+    </g>
+    <g fill="#ffffff">
+      <circle cx="199" cy="94" r="6.75" />
+      <circle cx="215" cy="94" r="6.75" />
+      <circle cx="231" cy="94" r="6.75" />
+      <circle cx="247" cy="94" r="6.75" />
+      <circle cx="263" cy="94" r="6.75" />
+    </g>
+    <path d="M199 89v10 M215 89v10 M231 89v10 M247 89v10 M263 89v10" stroke-width="2.5" />
+  </g>
+
+  <g text-anchor="middle" font-size="16">
+    <text x="73" y="22" font-weight="700">7 slid left</text>
+    <text x="233" y="22">3 waiting</text>
+    <text x="191" y="118">10 parked</text>
+  </g>
+</svg>

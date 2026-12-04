@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="312" viewBox="0 0 288 208" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif" fill="#193644">
+  <title id="title">The same seven counters in a five-frame and a ten-frame</title>
+  <desc id="description">Counters A through E fill the five-frame and F and G sit beside it. In the ten-frame, A through E fill the upper row. F and G occupy the first two cells below, leaving three open.</desc>
+  <rect width="288" height="208" fill="#ffffff" />
+
+  <g id="five-frame">
+    <text x="16" y="24" font-size="17" font-weight="700">Five-frame</text>
+    <text x="228" y="24" text-anchor="middle" font-size="16">Beside it</text>
+    <g fill="none" stroke="#193644" stroke-width="1.6">
+      <rect x="16" y="34" width="170" height="34" />
+      <path d="M50 34v34 M84 34v34 M118 34v34 M152 34v34" />
+    </g>
+    <g fill="#e2f0ec" stroke="#193644" stroke-width="1.5">
+      <circle cx="33" cy="51" r="12" />
+      <circle cx="67" cy="51" r="12" />
+      <circle cx="101" cy="51" r="12" />
+      <circle cx="135" cy="51" r="12" />
+      <circle cx="169" cy="51" r="12" />
+      <circle cx="211" cy="51" r="12" />
+      <circle cx="245" cy="51" r="12" />
+    </g>
+    <g text-anchor="middle" font-size="14" font-weight="700">
+      <text x="33" y="56">A</text>
+      <text x="67" y="56">B</text>
+      <text x="101" y="56">C</text>
+      <text x="135" y="56">D</text>
+      <text x="169" y="56">E</text>
+      <text x="211" y="56">F</text>
+      <text x="245" y="56">G</text>
+    </g>
+  </g>
+
+  <g id="ten-frame">
+    <text x="16" y="100" font-size="17" font-weight="700">Ten-frame</text>
+    <g fill="none" stroke="#193644" stroke-width="1.6">
+      <rect x="16" y="110" width="170" height="68" />
+      <path d="M50 110v68 M84 110v68 M118 110v68 M152 110v68 M16 144h170" />
+    </g>
+    <g fill="#e2f0ec" stroke="#193644" stroke-width="1.5">
+      <circle cx="33" cy="127" r="12" />
+      <circle cx="67" cy="127" r="12" />
+      <circle cx="101" cy="127" r="12" />
+      <circle cx="135" cy="127" r="12" />
+      <circle cx="169" cy="127" r="12" />
+      <circle cx="33" cy="161" r="12" />
+      <circle cx="67" cy="161" r="12" />
+    </g>
+    <g text-anchor="middle" font-size="14" font-weight="700">
+      <text x="33" y="132">A</text>
+      <text x="67" y="132">B</text>
+      <text x="101" y="132">C</text>
+      <text x="135" y="132">D</text>
+      <text x="169" y="132">E</text>
+      <text x="33" y="166">F</text>
+      <text x="67" y="166">G</text>
+    </g>
+    <path d="M84 182v5h102v-5" fill="none" stroke="#193644" stroke-width="1.5" />
+    <text x="135" y="204" text-anchor="middle" font-size="16">3 open spaces</text>
+  </g>
+</svg>

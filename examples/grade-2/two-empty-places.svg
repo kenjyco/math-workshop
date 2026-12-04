@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="408" height="558"
+     viewBox="0 0 272 372" role="img" aria-labelledby="title desc"
+     font-family="system-ui, sans-serif" fill="#193644">
+<title id="title">Which space is empty in 406 and 460?</title>
+<desc id="desc">The 406 tray has four flats in Hundreds, no rods in Tens and six unit squares in Ones. The 460 tray has four flats, six rods and no ones. Every small square has the same size. Each rod contains ten squares.</desc>
+<rect x="0" y="0" width="272" height="372" fill="white" stroke="none" />
+<text x="9" y="22" font-size="21" text-anchor="start" font-weight="700">406</text>
+<text x="60" y="47" font-size="16" text-anchor="middle" font-weight="700">Hundreds</text>
+<text x="160" y="47" font-size="16" text-anchor="middle" font-weight="700">Tens</text>
+<text x="231" y="47" font-size="16" text-anchor="middle" font-weight="700">Ones</text>
+<rect x="8" y="55" width="256" height="101" fill="white" stroke="#193644" rx="3"/>
+<path d="M 112 55 v 101 M 198 55 v 101" fill="none" stroke="#193644" />
+<text x="60" y="177" font-size="16" text-anchor="middle">4 flats</text>
+<text x="155" y="177" font-size="16" text-anchor="middle">0 rods</text>
+<text x="231" y="177" font-size="16" text-anchor="middle">6 ones</text>
+<rect x="16" y="63" width="40" height="40" fill="#dcece9" stroke="#193644" stroke-width="0.65"/>
+<path d="M 20 63 v 40 M 24 63 v 40 M 28 63 v 40 M 32 63 v 40 M 36 63 v 40 M 40 63 v 40 M 44 63 v 40 M 48 63 v 40 M 52 63 v 40 M 16 67 h 40 M 16 71 h 40 M 16 75 h 40 M 16 79 h 40 M 16 83 h 40 M 16 87 h 40 M 16 91 h 40 M 16 95 h 40 M 16 99 h 40" fill="none" stroke="#193644" stroke-width="0.65"/>
+<rect x="62" y="63" width="40" height="40" fill="#dcece9" stroke="#193644" stroke-width="0.65"/>
+<path d="M 66 63 v 40 M 70 63 v 40 M 74 63 v 40 M 78 63 v 40 M 82 63 v 40 M 86 63 v 40 M 90 63 v 40 M 94 63 v 40 M 98 63 v 40 M 62 67 h 40 M 62 71 h 40 M 62 75 h 40 M 62 79 h 40 M 62 83 h 40 M 62 87 h 40 M 62 91 h 40 M 62 95 h 40 M 62 99 h 40" fill="none" stroke="#193644" stroke-width="0.65"/>
+<rect x="16" y="109" width="40" height="40" fill="#dcece9" stroke="#193644" stroke-width="0.65"/>
+<path d="M 20 109 v 40 M 24 109 v 40 M 28 109 v 40 M 32 109 v 40 M 36 109 v 40 M 40 109 v 40 M 44 109 v 40 M 48 109 v 40 M 52 109 v 40 M 16 113 h 40 M 16 117 h 40 M 16 121 h 40 M 16 125 h 40 M 16 129 h 40 M 16 133 h 40 M 16 137 h 40 M 16 141 h 40 M 16 145 h 40" fill="none" stroke="#193644" stroke-width="0.65"/>
+<rect x="62" y="109" width="40" height="40" fill="#dcece9" stroke="#193644" stroke-width="0.65"/>
+<path d="M 66 109 v 40 M 70 109 v 40 M 74 109 v 40 M 78 109 v 40 M 82 109 v 40 M 86 109 v 40 M 90 109 v 40 M 94 109 v 40 M 98 109 v 40 M 62 113 h 40 M 62 117 h 40 M 62 121 h 40 M 62 125 h 40 M 62 129 h 40 M 62 133 h 40 M 62 137 h 40 M 62 141 h 40 M 62 145 h 40" fill="none" stroke="#193644" stroke-width="0.65"/>
+<rect x="216" y="95" width="4" height="4" fill="#dcece9" stroke="#193644" />
+<rect x="228" y="95" width="4" height="4" fill="#dcece9" stroke="#193644" />
+<rect x="240" y="95" width="4" height="4" fill="#dcece9" stroke="#193644" />
+<rect x="216" y="108" width="4" height="4" fill="#dcece9" stroke="#193644" />
+<rect x="228" y="108" width="4" height="4" fill="#dcece9" stroke="#193644" />
+<rect x="240" y="108" width="4" height="4" fill="#dcece9" stroke="#193644" />
+<text x="9" y="207" font-size="21" text-anchor="start" font-weight="700">460</text>
+<text x="60" y="232" font-size="16" text-anchor="middle" font-weight="700">Hundreds</text>
+<text x="160" y="232" font-size="16" text-anchor="middle" font-weight="700">Tens</text>
+<text x="231" y="232" font-size="16" text-anchor="middle" font-weight="700">Ones</text>
+<rect x="8" y="240" width="256" height="101" fill="white" stroke="#193644" rx="3"/>
+<path d="M 112 240 v 101 M 198 240 v 101" fill="none" stroke="#193644" />
+<text x="60" y="362" font-size="16" text-anchor="middle">4 flats</text>
+<text x="155" y="362" font-size="16" text-anchor="middle">6 rods</text>
+<text x="231" y="362" font-size="16" text-anchor="middle">0 ones</text>
+<rect x="16" y="248" width="40" height="40" fill="#dcece9" stroke="#193644" stroke-width="0.65"/>
+<path d="M 20 248 v 40 M 24 248 v 40 M 28 248 v 40 M 32 248 v 40 M 36 248 v 40 M 40 248 v 40 M 44 248 v 40 M 48 248 v 40 M 52 248 v 40 M 16 252 h 40 M 16 256 h 40 M 16 260 h 40 M 16 264 h 40 M 16 268 h 40 M 16 272 h 40 M 16 276 h 40 M 16 280 h 40 M 16 284 h 40" fill="none" stroke="#193644" stroke-width="0.65"/>
+<rect x="62" y="248" width="40" height="40" fill="#dcece9" stroke="#193644" stroke-width="0.65"/>
+<path d="M 66 248 v 40 M 70 248 v 40 M 74 248 v 40 M 78 248 v 40 M 82 248 v 40 M 86 248 v 40 M 90 248 v 40 M 94 248 v 40 M 98 248 v 40 M 62 252 h 40 M 62 256 h 40 M 62 260 h 40 M 62 264 h 40 M 62 268 h 40 M 62 272 h 40 M 62 276 h 40 M 62 280 h 40 M 62 284 h 40" fill="none" stroke="#193644" stroke-width="0.65"/>
+<rect x="16" y="294" width="40" height="40" fill="#dcece9" stroke="#193644" stroke-width="0.65"/>
+<path d="M 20 294 v 40 M 24 294 v 40 M 28 294 v 40 M 32 294 v 40 M 36 294 v 40 M 40 294 v 40 M 44 294 v 40 M 48 294 v 40 M 52 294 v 40 M 16 298 h 40 M 16 302 h 40 M 16 306 h 40 M 16 310 h 40 M 16 314 h 40 M 16 318 h 40 M 16 322 h 40 M 16 326 h 40 M 16 330 h 40" fill="none" stroke="#193644" stroke-width="0.65"/>
+<rect x="62" y="294" width="40" height="40" fill="#dcece9" stroke="#193644" stroke-width="0.65"/>
+<path d="M 66 294 v 40 M 70 294 v 40 M 74 294 v 40 M 78 294 v 40 M 82 294 v 40 M 86 294 v 40 M 90 294 v 40 M 94 294 v 40 M 98 294 v 40 M 62 298 h 40 M 62 302 h 40 M 62 306 h 40 M 62 310 h 40 M 62 314 h 40 M 62 318 h 40 M 62 322 h 40 M 62 326 h 40 M 62 330 h 40" fill="none" stroke="#193644" stroke-width="0.65"/>
+<rect x="135" y="259" width="40" height="4" fill="#dcece9" stroke="#193644" stroke-width="0.65"/>
+<path d="M 139 259 v 4 M 143 259 v 4 M 147 259 v 4 M 151 259 v 4 M 155 259 v 4 M 159 259 v 4 M 163 259 v 4 M 167 259 v 4 M 171 259 v 4" fill="none" stroke="#193644" stroke-width="0.65"/>
+<rect x="135" y="269" width="40" height="4" fill="#dcece9" stroke="#193644" stroke-width="0.65"/>
+<path d="M 139 269 v 4 M 143 269 v 4 M 147 269 v 4 M 151 269 v 4 M 155 269 v 4 M 159 269 v 4 M 163 269 v 4 M 167 269 v 4 M 171 269 v 4" fill="none" stroke="#193644" stroke-width="0.65"/>
+<rect x="135" y="279" width="40" height="4" fill="#dcece9" stroke="#193644" stroke-width="0.65"/>
+<path d="M 139 279 v 4 M 143 279 v 4 M 147 279 v 4 M 151 279 v 4 M 155 279 v 4 M 159 279 v 4 M 163 279 v 4 M 167 279 v 4 M 171 279 v 4" fill="none" stroke="#193644" stroke-width="0.65"/>
+<rect x="135" y="289" width="40" height="4" fill="#dcece9" stroke="#193644" stroke-width="0.65"/>
+<path d="M 139 289 v 4 M 143 289 v 4 M 147 289 v 4 M 151 289 v 4 M 155 289 v 4 M 159 289 v 4 M 163 289 v 4 M 167 289 v 4 M 171 289 v 4" fill="none" stroke="#193644" stroke-width="0.65"/>
+<rect x="135" y="299" width="40" height="4" fill="#dcece9" stroke="#193644" stroke-width="0.65"/>
+<path d="M 139 299 v 4 M 143 299 v 4 M 147 299 v 4 M 151 299 v 4 M 155 299 v 4 M 159 299 v 4 M 163 299 v 4 M 167 299 v 4 M 171 299 v 4" fill="none" stroke="#193644" stroke-width="0.65"/>
+<rect x="135" y="309" width="40" height="4" fill="#dcece9" stroke="#193644" stroke-width="0.65"/>
+<path d="M 139 309 v 4 M 143 309 v 4 M 147 309 v 4 M 151 309 v 4 M 155 309 v 4 M 159 309 v 4 M 163 309 v 4 M 167 309 v 4 M 171 309 v 4" fill="none" stroke="#193644" stroke-width="0.65"/>
+</svg>

@@ -30,6 +30,10 @@ Tie ten of the thirteen ones. The tray now holds four tens and three ones. Both 
 
 **Check the trade.** Untie the new bundle. Its ten sticks and the three still loose rebuild thirteen, exactly the ones subtotal. Count the finished tray another way, 10, 20, 30, 40, 41, 42, 43. Check against the original trays by moving four of the seventeen to the twenty-six. That makes thirty, with thirteen still to add.
 
+![The three older bundles stay tied. The ten loose sticks in the dashed box get a double band, and three sticks stay loose. Opening the new band makes thirteen loose sticks again.](tie-ten-of-thirteen.svg)
+
+A dot near the top marks a stick from the tray of 26. A dot near the bottom marks one from the tray of 17. The new band goes around six loose sticks from the first tray and four from the second. Follow those ten sticks as the band goes on and comes off. [Open the full-size stick trays](tie-ten-of-thirteen.svg).
+
 <!-- /lesson-part -->
 
 <!-- lesson-part: written-ten -->

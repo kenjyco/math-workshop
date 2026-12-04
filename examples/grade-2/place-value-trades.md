@@ -20,7 +20,19 @@ Five tens and two ones are **50 + 2 = 52**. Untying one bundle gives **40 + 12 =
 
 <!-- /lesson-part -->
 
-For the inverse calculation, 38 + 14 = (30 + 10) + (8 + 4) = 40 + 12 = 52. A second quick addition within 100 is 46 + 27. Move four of the 27 to the 46 to make 50. Then 50 + 23 = **73**. Subtract 20 and then 7 from 73 to return to 53 and then 46. These strategies support fluency within 100. A learner's fluency needs evidence from their own calculations.
+For the inverse calculation, 38 + 14 = (30 + 10) + (8 + 4) = 40 + 12 = 52.
+
+<!-- lesson-part: jump-through-fifty -->
+
+A second quick addition within 100 is 46 + 27. Move four of the 27 to the 46 to make 50. Then 50 + 23 = **73**. Subtract 20 and then 7 from 73 to return to 53 and then 46.
+
+[![On the open number line, jump right from 46 by 4 to 50, then right by 23 to 73. On the return line, jump left from 73 by 20 to 53, then left by 7 to 46.](jumps-through-fifty.svg)](jumps-through-fifty.svg)
+
+*On this open number line, the arrow labels give the jump amounts. The spaces between marks do not represent measured distances.*
+
+<!-- /lesson-part -->
+
+These strategies support fluency within 100. A learner's fluency needs evidence from their own calculations.
 
 ## Four bundles of tickets
 
@@ -124,6 +136,10 @@ Pack ten of the twelve tens into one hundred. Two tens stay. The new hundred joi
 | Both loads | 3 | 11 | 14 |
 | Pack ten ones | 3 | 12 | 4 |
 | Pack ten tens | 4 | 2 | 4 |
+
+[![Plain marks follow the first truck's sheets and stripes follow the second truck's sheets. Ten boxed singles become one ten-pack. Ten boxed ten-packs become one hundred-pack. Every combined tray holds 424 sheets.](pack-two-deliveries.svg)](pack-two-deliveries.svg)
+
+*The first truck’s marks are plain, and the second truck’s marks are striped. Pack eight plain sheets and two striped sheets into the new ten. Pack seven plain tens and three striped tens into the new hundred. The ten just made stays beside one striped ten. Four striped singles stay loose.*
 
 <!-- /lesson-part -->
 

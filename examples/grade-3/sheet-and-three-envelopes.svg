@@ -1,0 +1,368 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="900" viewBox="0 0 288 600" role="img" aria-labelledby="title desc">
+<title id="title">From thirty stamps to eighteen on the sheet</title>
+<desc id="desc">Start with three rows of ten stamps. Move the last four stamps from row A to envelope A, and do the same for B and C. Eighteen stamps stay on the sheet and twelve are on the envelopes. Follow the arrows back to return each group&#x27;s four numbered stamps to its four empty places.</desc>
+<style>
+  text {font-family: system-ui, sans-serif; font-size: 16px; fill: #273835}
+  .label {font-weight: 700}
+  .heading {font-size: 18px; font-weight: 700}
+  .line {fill: none; stroke: #273835; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round}
+  .open {fill: #fff; stroke: #273835; stroke-dasharray: 3 2}
+  .packet {fill: #d9ece7; stroke: #273835}
+</style>
+<rect width="288" height="600" fill="#fff"/>
+<text x="10" y="25" text-anchor="start" class="heading">Start · 30 stamps on the sheet</text>
+<g id="starting-sheet">
+<rect x="7" y="39" width="269" height="116" rx="5" fill="#f5faf8" stroke="#273835"/>
+<text x="19" y="68" text-anchor="middle" class="label">A</text>
+<g data-stamp="1">
+<rect x="31" y="49" width="22" height="26" rx="2" class="packet"/>
+<path d="M31 53h3m16 0h3M31 71h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="42" y="67" text-anchor="middle">1</text>
+</g>
+<g data-stamp="2">
+<rect x="55" y="49" width="22" height="26" rx="2" class="packet"/>
+<path d="M55 53h3m16 0h3M55 71h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="66" y="67" text-anchor="middle">2</text>
+</g>
+<g data-stamp="3">
+<rect x="79" y="49" width="22" height="26" rx="2" class="packet"/>
+<path d="M79 53h3m16 0h3M79 71h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="90" y="67" text-anchor="middle">3</text>
+</g>
+<g data-stamp="4">
+<rect x="103" y="49" width="22" height="26" rx="2" class="packet"/>
+<path d="M103 53h3m16 0h3M103 71h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="114" y="67" text-anchor="middle">4</text>
+</g>
+<g data-stamp="5">
+<rect x="127" y="49" width="22" height="26" rx="2" class="packet"/>
+<path d="M127 53h3m16 0h3M127 71h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="138" y="67" text-anchor="middle">5</text>
+</g>
+<g data-stamp="6">
+<rect x="151" y="49" width="22" height="26" rx="2" class="packet"/>
+<path d="M151 53h3m16 0h3M151 71h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="162" y="67" text-anchor="middle">6</text>
+</g>
+<g data-stamp="7">
+<rect x="175" y="49" width="22" height="26" rx="2" class="packet"/>
+<path d="M175 53h3m16 0h3M175 71h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="186" y="67" text-anchor="middle">7</text>
+</g>
+<g data-stamp="8">
+<rect x="199" y="49" width="22" height="26" rx="2" class="packet"/>
+<path d="M199 53h3m16 0h3M199 71h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="210" y="67" text-anchor="middle">8</text>
+</g>
+<g data-stamp="9">
+<rect x="223" y="49" width="22" height="26" rx="2" class="packet"/>
+<path d="M223 53h3m16 0h3M223 71h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="234" y="67" text-anchor="middle">9</text>
+</g>
+<g data-stamp="10">
+<rect x="247" y="49" width="22" height="26" rx="2" class="packet"/>
+<path d="M247 53h3m16 0h3M247 71h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="258" y="67" text-anchor="middle">10</text>
+</g>
+<rect x="173" y="46" width="98" height="32" rx="3" fill="none" stroke="#273835" stroke-width="1.35" stroke-dasharray="3 2"/>
+<text x="19" y="104" text-anchor="middle" class="label">B</text>
+<g data-stamp="11">
+<rect x="31" y="85" width="22" height="26" rx="2" class="packet"/>
+<path d="M31 89h3m16 0h3M31 107h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="42" y="103" text-anchor="middle">11</text>
+</g>
+<g data-stamp="12">
+<rect x="55" y="85" width="22" height="26" rx="2" class="packet"/>
+<path d="M55 89h3m16 0h3M55 107h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="66" y="103" text-anchor="middle">12</text>
+</g>
+<g data-stamp="13">
+<rect x="79" y="85" width="22" height="26" rx="2" class="packet"/>
+<path d="M79 89h3m16 0h3M79 107h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="90" y="103" text-anchor="middle">13</text>
+</g>
+<g data-stamp="14">
+<rect x="103" y="85" width="22" height="26" rx="2" class="packet"/>
+<path d="M103 89h3m16 0h3M103 107h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="114" y="103" text-anchor="middle">14</text>
+</g>
+<g data-stamp="15">
+<rect x="127" y="85" width="22" height="26" rx="2" class="packet"/>
+<path d="M127 89h3m16 0h3M127 107h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="138" y="103" text-anchor="middle">15</text>
+</g>
+<g data-stamp="16">
+<rect x="151" y="85" width="22" height="26" rx="2" class="packet"/>
+<path d="M151 89h3m16 0h3M151 107h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="162" y="103" text-anchor="middle">16</text>
+</g>
+<g data-stamp="17">
+<rect x="175" y="85" width="22" height="26" rx="2" class="packet"/>
+<path d="M175 89h3m16 0h3M175 107h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="186" y="103" text-anchor="middle">17</text>
+</g>
+<g data-stamp="18">
+<rect x="199" y="85" width="22" height="26" rx="2" class="packet"/>
+<path d="M199 89h3m16 0h3M199 107h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="210" y="103" text-anchor="middle">18</text>
+</g>
+<g data-stamp="19">
+<rect x="223" y="85" width="22" height="26" rx="2" class="packet"/>
+<path d="M223 89h3m16 0h3M223 107h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="234" y="103" text-anchor="middle">19</text>
+</g>
+<g data-stamp="20">
+<rect x="247" y="85" width="22" height="26" rx="2" class="packet"/>
+<path d="M247 89h3m16 0h3M247 107h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="258" y="103" text-anchor="middle">20</text>
+</g>
+<rect x="173" y="82" width="98" height="32" rx="3" fill="none" stroke="#273835" stroke-width="1.35" stroke-dasharray="3 2"/>
+<text x="19" y="140" text-anchor="middle" class="label">C</text>
+<g data-stamp="21">
+<rect x="31" y="121" width="22" height="26" rx="2" class="packet"/>
+<path d="M31 125h3m16 0h3M31 143h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="42" y="139" text-anchor="middle">21</text>
+</g>
+<g data-stamp="22">
+<rect x="55" y="121" width="22" height="26" rx="2" class="packet"/>
+<path d="M55 125h3m16 0h3M55 143h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="66" y="139" text-anchor="middle">22</text>
+</g>
+<g data-stamp="23">
+<rect x="79" y="121" width="22" height="26" rx="2" class="packet"/>
+<path d="M79 125h3m16 0h3M79 143h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="90" y="139" text-anchor="middle">23</text>
+</g>
+<g data-stamp="24">
+<rect x="103" y="121" width="22" height="26" rx="2" class="packet"/>
+<path d="M103 125h3m16 0h3M103 143h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="114" y="139" text-anchor="middle">24</text>
+</g>
+<g data-stamp="25">
+<rect x="127" y="121" width="22" height="26" rx="2" class="packet"/>
+<path d="M127 125h3m16 0h3M127 143h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="138" y="139" text-anchor="middle">25</text>
+</g>
+<g data-stamp="26">
+<rect x="151" y="121" width="22" height="26" rx="2" class="packet"/>
+<path d="M151 125h3m16 0h3M151 143h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="162" y="139" text-anchor="middle">26</text>
+</g>
+<g data-stamp="27">
+<rect x="175" y="121" width="22" height="26" rx="2" class="packet"/>
+<path d="M175 125h3m16 0h3M175 143h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="186" y="139" text-anchor="middle">27</text>
+</g>
+<g data-stamp="28">
+<rect x="199" y="121" width="22" height="26" rx="2" class="packet"/>
+<path d="M199 125h3m16 0h3M199 143h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="210" y="139" text-anchor="middle">28</text>
+</g>
+<g data-stamp="29">
+<rect x="223" y="121" width="22" height="26" rx="2" class="packet"/>
+<path d="M223 125h3m16 0h3M223 143h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="234" y="139" text-anchor="middle">29</text>
+</g>
+<g data-stamp="30">
+<rect x="247" y="121" width="22" height="26" rx="2" class="packet"/>
+<path d="M247 125h3m16 0h3M247 143h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="258" y="139" text-anchor="middle">30</text>
+</g>
+<rect x="173" y="118" width="98" height="32" rx="3" fill="none" stroke="#273835" stroke-width="1.35" stroke-dasharray="3 2"/>
+</g>
+<path d="M16 164v19m-4-5l4 5 4-5" class="line"/>
+<text x="28" y="180" text-anchor="start">Move the last four in each row</text>
+<text x="10" y="211" text-anchor="start" class="heading">After · R = 18 stamps left</text>
+<g id="stamps-left-on-the-sheet">
+<rect x="7" y="222" width="269" height="116" rx="5" fill="#f5faf8" stroke="#273835"/>
+<text x="19" y="251" text-anchor="middle" class="label">A</text>
+<g data-stamp="1">
+<rect x="31" y="232" width="22" height="26" rx="2" class="packet"/>
+<path d="M31 236h3m16 0h3M31 254h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="42" y="250" text-anchor="middle">1</text>
+</g>
+<g data-stamp="2">
+<rect x="55" y="232" width="22" height="26" rx="2" class="packet"/>
+<path d="M55 236h3m16 0h3M55 254h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="66" y="250" text-anchor="middle">2</text>
+</g>
+<g data-stamp="3">
+<rect x="79" y="232" width="22" height="26" rx="2" class="packet"/>
+<path d="M79 236h3m16 0h3M79 254h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="90" y="250" text-anchor="middle">3</text>
+</g>
+<g data-stamp="4">
+<rect x="103" y="232" width="22" height="26" rx="2" class="packet"/>
+<path d="M103 236h3m16 0h3M103 254h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="114" y="250" text-anchor="middle">4</text>
+</g>
+<g data-stamp="5">
+<rect x="127" y="232" width="22" height="26" rx="2" class="packet"/>
+<path d="M127 236h3m16 0h3M127 254h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="138" y="250" text-anchor="middle">5</text>
+</g>
+<g data-stamp="6">
+<rect x="151" y="232" width="22" height="26" rx="2" class="packet"/>
+<path d="M151 236h3m16 0h3M151 254h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="162" y="250" text-anchor="middle">6</text>
+</g>
+<rect data-empty-stamp-slot="7" x="175" y="232" width="22" height="26" rx="2" class="open"/>
+<rect data-empty-stamp-slot="8" x="199" y="232" width="22" height="26" rx="2" class="open"/>
+<rect data-empty-stamp-slot="9" x="223" y="232" width="22" height="26" rx="2" class="open"/>
+<rect data-empty-stamp-slot="10" x="247" y="232" width="22" height="26" rx="2" class="open"/>
+<text x="19" y="287" text-anchor="middle" class="label">B</text>
+<g data-stamp="11">
+<rect x="31" y="268" width="22" height="26" rx="2" class="packet"/>
+<path d="M31 272h3m16 0h3M31 290h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="42" y="286" text-anchor="middle">11</text>
+</g>
+<g data-stamp="12">
+<rect x="55" y="268" width="22" height="26" rx="2" class="packet"/>
+<path d="M55 272h3m16 0h3M55 290h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="66" y="286" text-anchor="middle">12</text>
+</g>
+<g data-stamp="13">
+<rect x="79" y="268" width="22" height="26" rx="2" class="packet"/>
+<path d="M79 272h3m16 0h3M79 290h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="90" y="286" text-anchor="middle">13</text>
+</g>
+<g data-stamp="14">
+<rect x="103" y="268" width="22" height="26" rx="2" class="packet"/>
+<path d="M103 272h3m16 0h3M103 290h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="114" y="286" text-anchor="middle">14</text>
+</g>
+<g data-stamp="15">
+<rect x="127" y="268" width="22" height="26" rx="2" class="packet"/>
+<path d="M127 272h3m16 0h3M127 290h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="138" y="286" text-anchor="middle">15</text>
+</g>
+<g data-stamp="16">
+<rect x="151" y="268" width="22" height="26" rx="2" class="packet"/>
+<path d="M151 272h3m16 0h3M151 290h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="162" y="286" text-anchor="middle">16</text>
+</g>
+<rect data-empty-stamp-slot="17" x="175" y="268" width="22" height="26" rx="2" class="open"/>
+<rect data-empty-stamp-slot="18" x="199" y="268" width="22" height="26" rx="2" class="open"/>
+<rect data-empty-stamp-slot="19" x="223" y="268" width="22" height="26" rx="2" class="open"/>
+<rect data-empty-stamp-slot="20" x="247" y="268" width="22" height="26" rx="2" class="open"/>
+<text x="19" y="323" text-anchor="middle" class="label">C</text>
+<g data-stamp="21">
+<rect x="31" y="304" width="22" height="26" rx="2" class="packet"/>
+<path d="M31 308h3m16 0h3M31 326h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="42" y="322" text-anchor="middle">21</text>
+</g>
+<g data-stamp="22">
+<rect x="55" y="304" width="22" height="26" rx="2" class="packet"/>
+<path d="M55 308h3m16 0h3M55 326h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="66" y="322" text-anchor="middle">22</text>
+</g>
+<g data-stamp="23">
+<rect x="79" y="304" width="22" height="26" rx="2" class="packet"/>
+<path d="M79 308h3m16 0h3M79 326h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="90" y="322" text-anchor="middle">23</text>
+</g>
+<g data-stamp="24">
+<rect x="103" y="304" width="22" height="26" rx="2" class="packet"/>
+<path d="M103 308h3m16 0h3M103 326h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="114" y="322" text-anchor="middle">24</text>
+</g>
+<g data-stamp="25">
+<rect x="127" y="304" width="22" height="26" rx="2" class="packet"/>
+<path d="M127 308h3m16 0h3M127 326h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="138" y="322" text-anchor="middle">25</text>
+</g>
+<g data-stamp="26">
+<rect x="151" y="304" width="22" height="26" rx="2" class="packet"/>
+<path d="M151 308h3m16 0h3M151 326h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="162" y="322" text-anchor="middle">26</text>
+</g>
+<rect data-empty-stamp-slot="27" x="175" y="304" width="22" height="26" rx="2" class="open"/>
+<rect data-empty-stamp-slot="28" x="199" y="304" width="22" height="26" rx="2" class="open"/>
+<rect data-empty-stamp-slot="29" x="223" y="304" width="22" height="26" rx="2" class="open"/>
+<rect data-empty-stamp-slot="30" x="247" y="304" width="22" height="26" rx="2" class="open"/>
+</g>
+<text x="10" y="365" text-anchor="start" class="heading">Used · 12 stamps on envelopes</text>
+<g id="envelope-a">
+<rect x="7" y="381" width="246" height="49" rx="4" fill="#f5faf8" stroke="#273835"/>
+<path d="M8 385l18 13m209 0l17-13" class="line"/>
+<text x="17" y="413" text-anchor="start" class="label">Envelope A</text>
+<g data-stamp="7">
+<rect x="119" y="392" width="22" height="26" rx="2" class="packet"/>
+<path d="M119 396h3m16 0h3M119 414h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="130" y="410" text-anchor="middle">7</text>
+</g>
+<g data-stamp="8">
+<rect x="149" y="392" width="22" height="26" rx="2" class="packet"/>
+<path d="M149 396h3m16 0h3M149 414h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="160" y="410" text-anchor="middle">8</text>
+</g>
+<g data-stamp="9">
+<rect x="179" y="392" width="22" height="26" rx="2" class="packet"/>
+<path d="M179 396h3m16 0h3M179 414h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="190" y="410" text-anchor="middle">9</text>
+</g>
+<g data-stamp="10">
+<rect x="209" y="392" width="22" height="26" rx="2" class="packet"/>
+<path d="M209 396h3m16 0h3M209 414h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="220" y="410" text-anchor="middle">10</text>
+</g>
+</g>
+<g id="envelope-b">
+<rect x="7" y="438" width="246" height="49" rx="4" fill="#f5faf8" stroke="#273835"/>
+<path d="M8 442l18 13m209 0l17-13" class="line"/>
+<text x="17" y="470" text-anchor="start" class="label">Envelope B</text>
+<g data-stamp="17">
+<rect x="119" y="449" width="22" height="26" rx="2" class="packet"/>
+<path d="M119 453h3m16 0h3M119 471h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="130" y="467" text-anchor="middle">17</text>
+</g>
+<g data-stamp="18">
+<rect x="149" y="449" width="22" height="26" rx="2" class="packet"/>
+<path d="M149 453h3m16 0h3M149 471h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="160" y="467" text-anchor="middle">18</text>
+</g>
+<g data-stamp="19">
+<rect x="179" y="449" width="22" height="26" rx="2" class="packet"/>
+<path d="M179 453h3m16 0h3M179 471h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="190" y="467" text-anchor="middle">19</text>
+</g>
+<g data-stamp="20">
+<rect x="209" y="449" width="22" height="26" rx="2" class="packet"/>
+<path d="M209 453h3m16 0h3M209 471h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="220" y="467" text-anchor="middle">20</text>
+</g>
+</g>
+<g id="envelope-c">
+<rect x="7" y="495" width="246" height="49" rx="4" fill="#f5faf8" stroke="#273835"/>
+<path d="M8 499l18 13m209 0l17-13" class="line"/>
+<text x="17" y="527" text-anchor="start" class="label">Envelope C</text>
+<g data-stamp="27">
+<rect x="119" y="506" width="22" height="26" rx="2" class="packet"/>
+<path d="M119 510h3m16 0h3M119 528h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="130" y="524" text-anchor="middle">27</text>
+</g>
+<g data-stamp="28">
+<rect x="149" y="506" width="22" height="26" rx="2" class="packet"/>
+<path d="M149 510h3m16 0h3M149 528h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="160" y="524" text-anchor="middle">28</text>
+</g>
+<g data-stamp="29">
+<rect x="179" y="506" width="22" height="26" rx="2" class="packet"/>
+<path d="M179 510h3m16 0h3M179 528h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="190" y="524" text-anchor="middle">29</text>
+</g>
+<g data-stamp="30">
+<rect x="209" y="506" width="22" height="26" rx="2" class="packet"/>
+<path d="M209 510h3m16 0h3M209 528h3m16 0h3" stroke="#273835" fill="none"/>
+<text x="220" y="524" text-anchor="middle">30</text>
+</g>
+</g>
+<path d="M269 317H273V519H254" fill="none" stroke="#fff" stroke-width="3.5"/>
+<path data-row="C" d="M269 317H273V519H254 M272 314l-3 3 3 3M257 516l-3 3 3 3" class="line"/>
+<path d="M269 281H278V462H254" fill="none" stroke="#fff" stroke-width="3.5"/>
+<path data-row="B" d="M269 281H278V462H254 M272 278l-3 3 3 3M257 459l-3 3 3 3" class="line"/>
+<path d="M269 245H283V405H254" fill="none" stroke="#fff" stroke-width="3.5"/>
+<path data-row="A" d="M269 245H283V405H254 M272 242l-3 3 3 3M257 402l-3 3 3 3" class="line"/>
+<text x="10" y="574" text-anchor="start">Return stamps to their rows.</text>
+<text x="10" y="594" text-anchor="start" class="label">18 + 12 = 30 stamps</text>
+</svg>

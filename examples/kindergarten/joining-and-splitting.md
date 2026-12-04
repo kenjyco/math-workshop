@@ -52,6 +52,10 @@ Move one button across the ribbon from the five to the two. One side gains the b
 
 Try the one-button move backward. Begin with three on the left and four on the right. Slide one from left to right. The left goes back to two and the right goes back to five. Lift the ribbon and count all seven again.
 
+![Three mats show the same seven lettered buttons. The double-ringed C moves left to change 2 and 5 into 3 and 4. Moving A, B and C right shows 0 and 7. The branches under each mat join the two parts to the whole seven.](seven-buttons-and-bonds.svg)
+
+Point to C on each mat. To get back to two on the left, move only C from left to right. To get an empty left side from three and four, move A, B and C. Each branch of the number bond leads from seven to the number of buttons on one side of the ribbon. [Open the full-size button mats](seven-buttons-and-bonds.svg).
+
 <!-- /lesson-part -->
 
 <!-- lesson-part: whole-mat-parent -->

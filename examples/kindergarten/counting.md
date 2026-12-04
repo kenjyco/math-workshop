@@ -31,6 +31,10 @@ Now count by tens. Say just the last number in each row, in order.
 
 Each row contains ten numbers. Ten rows finish at **100** either way.
 
+[![A chart of 1 through 100 in ten rows. The inset shows the move from 10 at the right edge to 11 at the left of the next row.](hundred-counting-cells.svg)](hundred-counting-cells.svg)
+
+Follow one numbered cell per count. The chart folds the count into rows, so after 10 at the right edge, continue at 11 on the left of the next row. Moving straight down a column adds ten. The outlined last column shows the count by tens. On a number line, equal steps continue along one straight scale. Here you count cells and return to the left at each row end.
+
 <!-- /lesson-part -->
 
 <!-- lesson-part: row-end-parent -->

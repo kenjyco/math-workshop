@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="753" viewBox="0 0 288 502" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif" fill="#193644">
+  <title id="title">Seven buttons on both sides of a ribbon</title>
+  <desc id="description">The seven buttons are labeled A through G. At first A and B are left of the ribbon and five are right. Move the double-ringed C left to make three and four. Moving C back restores two and five. From three and four, move A, B and C right to make zero and seven. The branches under each mat show the two parts of the whole seven.</desc>
+  <rect width="288" height="502" fill="#ffffff" />
+  <g id="start" transform="translate(0 0)">
+    <rect x="2" y="2" width="284" height="158" rx="8" fill="#f4f8f7" stroke="#90a5a8" />
+    <text x="14" y="26" text-anchor="start" font-size="18" font-weight="700">Start with seven buttons</text>
+    <rect x="8" y="36" width="272" height="45" rx="6" fill="#ffffff" stroke="#193644" />
+    <rect x="88" y="38" width="6" height="41" rx="2" fill="#6a818a" />
+    <g id="start-button-A" transform="translate(24 59)">
+      <circle cx="0" cy="0" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+      <text x="0" y="3" text-anchor="middle" font-size="14" font-weight="700">A</text>
+      <path d="M -2,6 h 0.1 M 2,6 h 0.1" stroke="#193644" stroke-width="1.5" stroke-linecap="round" />
+    </g>
+    <g id="start-button-B" transform="translate(49 59)">
+      <circle cx="0" cy="0" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+      <text x="0" y="3" text-anchor="middle" font-size="14" font-weight="700">B</text>
+      <path d="M -2,6 h 0.1 M 2,6 h 0.1" stroke="#193644" stroke-width="1.5" stroke-linecap="round" />
+    </g>
+    <g id="start-button-C" transform="translate(160 59)">
+      <circle cx="0" cy="0" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+      <circle cx="0" cy="0" r="13" fill="none" stroke="#193644" stroke-width="1.6" />
+      <text x="0" y="3" text-anchor="middle" font-size="14" font-weight="700">C</text>
+      <path d="M -2,6 h 0.1 M 2,6 h 0.1" stroke="#193644" stroke-width="1.5" stroke-linecap="round" />
+    </g>
+    <g id="start-button-D" transform="translate(185 59)">
+      <circle cx="0" cy="0" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+      <text x="0" y="3" text-anchor="middle" font-size="14" font-weight="700">D</text>
+      <path d="M -2,6 h 0.1 M 2,6 h 0.1" stroke="#193644" stroke-width="1.5" stroke-linecap="round" />
+    </g>
+    <g id="start-button-E" transform="translate(210 59)">
+      <circle cx="0" cy="0" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+      <text x="0" y="3" text-anchor="middle" font-size="14" font-weight="700">E</text>
+      <path d="M -2,6 h 0.1 M 2,6 h 0.1" stroke="#193644" stroke-width="1.5" stroke-linecap="round" />
+    </g>
+    <g id="start-button-F" transform="translate(235 59)">
+      <circle cx="0" cy="0" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+      <text x="0" y="3" text-anchor="middle" font-size="14" font-weight="700">F</text>
+      <path d="M -2,6 h 0.1 M 2,6 h 0.1" stroke="#193644" stroke-width="1.5" stroke-linecap="round" />
+    </g>
+    <g id="start-button-G" transform="translate(260 59)">
+      <circle cx="0" cy="0" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+      <text x="0" y="3" text-anchor="middle" font-size="14" font-weight="700">G</text>
+      <path d="M -2,6 h 0.1 M 2,6 h 0.1" stroke="#193644" stroke-width="1.5" stroke-linecap="round" />
+    </g>
+    <path d="M 132,110 L 61,137 M 155,110 L 198,137" fill="none" stroke="#193644" stroke-width="1.8" />
+    <circle cx="144" cy="105" r="13" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+    <text x="144" y="111" text-anchor="middle" font-size="16" font-weight="700">7</text>
+    <text x="164" y="109" text-anchor="start" font-size="16" font-weight="500">whole</text>
+    <circle cx="49" cy="140" r="13" fill="#ffffff" stroke="#193644" stroke-width="1.6" />
+    <text x="49" y="146" text-anchor="middle" font-size="16" font-weight="700">2</text>
+    <text x="69" y="146" text-anchor="start" font-size="16" font-weight="500">left</text>
+    <circle cx="210" cy="140" r="13" fill="#ffffff" stroke="#193644" stroke-width="1.6" />
+    <text x="210" y="146" text-anchor="middle" font-size="16" font-weight="700">5</text>
+    <text x="230" y="146" text-anchor="start" font-size="16" font-weight="500">right</text>
+  </g>
+  <g id="move-one" transform="translate(0 170)">
+    <rect x="2" y="2" width="284" height="158" rx="8" fill="#f4f8f7" stroke="#90a5a8" />
+    <text x="14" y="26" text-anchor="start" font-size="18" font-weight="700">Move C to the left</text>
+    <rect x="8" y="36" width="272" height="45" rx="6" fill="#ffffff" stroke="#193644" />
+    <rect x="88" y="38" width="6" height="41" rx="2" fill="#6a818a" />
+    <g id="move-one-button-A" transform="translate(24 59)">
+      <circle cx="0" cy="0" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+      <text x="0" y="3" text-anchor="middle" font-size="14" font-weight="700">A</text>
+      <path d="M -2,6 h 0.1 M 2,6 h 0.1" stroke="#193644" stroke-width="1.5" stroke-linecap="round" />
+    </g>
+    <g id="move-one-button-B" transform="translate(49 59)">
+      <circle cx="0" cy="0" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+      <text x="0" y="3" text-anchor="middle" font-size="14" font-weight="700">B</text>
+      <path d="M -2,6 h 0.1 M 2,6 h 0.1" stroke="#193644" stroke-width="1.5" stroke-linecap="round" />
+    </g>
+    <g id="move-one-button-C" transform="translate(74 59)">
+      <circle cx="0" cy="0" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+      <circle cx="0" cy="0" r="13" fill="none" stroke="#193644" stroke-width="1.6" />
+      <text x="0" y="3" text-anchor="middle" font-size="14" font-weight="700">C</text>
+      <path d="M -2,6 h 0.1 M 2,6 h 0.1" stroke="#193644" stroke-width="1.5" stroke-linecap="round" />
+    </g>
+    <g id="move-one-button-D" transform="translate(185 59)">
+      <circle cx="0" cy="0" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+      <text x="0" y="3" text-anchor="middle" font-size="14" font-weight="700">D</text>
+      <path d="M -2,6 h 0.1 M 2,6 h 0.1" stroke="#193644" stroke-width="1.5" stroke-linecap="round" />
+    </g>
+    <g id="move-one-button-E" transform="translate(210 59)">
+      <circle cx="0" cy="0" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+      <text x="0" y="3" text-anchor="middle" font-size="14" font-weight="700">E</text>
+      <path d="M -2,6 h 0.1 M 2,6 h 0.1" stroke="#193644" stroke-width="1.5" stroke-linecap="round" />
+    </g>
+    <g id="move-one-button-F" transform="translate(235 59)">
+      <circle cx="0" cy="0" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+      <text x="0" y="3" text-anchor="middle" font-size="14" font-weight="700">F</text>
+      <path d="M -2,6 h 0.1 M 2,6 h 0.1" stroke="#193644" stroke-width="1.5" stroke-linecap="round" />
+    </g>
+    <g id="move-one-button-G" transform="translate(260 59)">
+      <circle cx="0" cy="0" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+      <text x="0" y="3" text-anchor="middle" font-size="14" font-weight="700">G</text>
+      <path d="M -2,6 h 0.1 M 2,6 h 0.1" stroke="#193644" stroke-width="1.5" stroke-linecap="round" />
+    </g>
+    <path d="M 132,110 L 61,137 M 155,110 L 198,137" fill="none" stroke="#193644" stroke-width="1.8" />
+    <circle cx="144" cy="105" r="13" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+    <text x="144" y="111" text-anchor="middle" font-size="16" font-weight="700">7</text>
+    <text x="164" y="109" text-anchor="start" font-size="16" font-weight="500">whole</text>
+    <circle cx="49" cy="140" r="13" fill="#ffffff" stroke="#193644" stroke-width="1.6" />
+    <text x="49" y="146" text-anchor="middle" font-size="16" font-weight="700">3</text>
+    <text x="69" y="146" text-anchor="start" font-size="16" font-weight="500">left</text>
+    <circle cx="210" cy="140" r="13" fill="#ffffff" stroke="#193644" stroke-width="1.6" />
+    <text x="210" y="146" text-anchor="middle" font-size="16" font-weight="700">4</text>
+    <text x="230" y="146" text-anchor="start" font-size="16" font-weight="500">right</text>
+  </g>
+  <g id="move-three" transform="translate(0 340)">
+    <rect x="2" y="2" width="284" height="158" rx="8" fill="#f4f8f7" stroke="#90a5a8" />
+    <text x="14" y="26" text-anchor="start" font-size="18" font-weight="700">Move A, B and C to the right</text>
+    <rect x="8" y="36" width="272" height="45" rx="6" fill="#ffffff" stroke="#193644" />
+    <rect x="88" y="38" width="6" height="41" rx="2" fill="#6a818a" />
+    <g id="move-three-button-A" transform="translate(110 59)">
+      <circle cx="0" cy="0" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+      <text x="0" y="3" text-anchor="middle" font-size="14" font-weight="700">A</text>
+      <path d="M -2,6 h 0.1 M 2,6 h 0.1" stroke="#193644" stroke-width="1.5" stroke-linecap="round" />
+    </g>
+    <g id="move-three-button-B" transform="translate(135 59)">
+      <circle cx="0" cy="0" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+      <text x="0" y="3" text-anchor="middle" font-size="14" font-weight="700">B</text>
+      <path d="M -2,6 h 0.1 M 2,6 h 0.1" stroke="#193644" stroke-width="1.5" stroke-linecap="round" />
+    </g>
+    <g id="move-three-button-C" transform="translate(160 59)">
+      <circle cx="0" cy="0" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+      <circle cx="0" cy="0" r="13" fill="none" stroke="#193644" stroke-width="1.6" />
+      <text x="0" y="3" text-anchor="middle" font-size="14" font-weight="700">C</text>
+      <path d="M -2,6 h 0.1 M 2,6 h 0.1" stroke="#193644" stroke-width="1.5" stroke-linecap="round" />
+    </g>
+    <g id="move-three-button-D" transform="translate(185 59)">
+      <circle cx="0" cy="0" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+      <text x="0" y="3" text-anchor="middle" font-size="14" font-weight="700">D</text>
+      <path d="M -2,6 h 0.1 M 2,6 h 0.1" stroke="#193644" stroke-width="1.5" stroke-linecap="round" />
+    </g>
+    <g id="move-three-button-E" transform="translate(210 59)">
+      <circle cx="0" cy="0" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+      <text x="0" y="3" text-anchor="middle" font-size="14" font-weight="700">E</text>
+      <path d="M -2,6 h 0.1 M 2,6 h 0.1" stroke="#193644" stroke-width="1.5" stroke-linecap="round" />
+    </g>
+    <g id="move-three-button-F" transform="translate(235 59)">
+      <circle cx="0" cy="0" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+      <text x="0" y="3" text-anchor="middle" font-size="14" font-weight="700">F</text>
+      <path d="M -2,6 h 0.1 M 2,6 h 0.1" stroke="#193644" stroke-width="1.5" stroke-linecap="round" />
+    </g>
+    <g id="move-three-button-G" transform="translate(260 59)">
+      <circle cx="0" cy="0" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+      <text x="0" y="3" text-anchor="middle" font-size="14" font-weight="700">G</text>
+      <path d="M -2,6 h 0.1 M 2,6 h 0.1" stroke="#193644" stroke-width="1.5" stroke-linecap="round" />
+    </g>
+    <path d="M 132,110 L 61,137 M 155,110 L 198,137" fill="none" stroke="#193644" stroke-width="1.8" />
+    <circle cx="144" cy="105" r="13" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+    <text x="144" y="111" text-anchor="middle" font-size="16" font-weight="700">7</text>
+    <text x="164" y="109" text-anchor="start" font-size="16" font-weight="500">whole</text>
+    <circle cx="49" cy="140" r="13" fill="#ffffff" stroke="#193644" stroke-width="1.6" />
+    <text x="49" y="146" text-anchor="middle" font-size="16" font-weight="700">0</text>
+    <text x="69" y="146" text-anchor="start" font-size="16" font-weight="500">left</text>
+    <circle cx="210" cy="140" r="13" fill="#ffffff" stroke="#193644" stroke-width="1.6" />
+    <text x="210" y="146" text-anchor="middle" font-size="16" font-weight="700">7</text>
+    <text x="230" y="146" text-anchor="start" font-size="16" font-weight="500">right</text>
+  </g>
+</svg>

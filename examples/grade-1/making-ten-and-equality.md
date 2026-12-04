@@ -24,6 +24,10 @@ Move the two *b* counters into the empty spaces. Six splits into two and four. T
 
 Reverse the move. Lift the two *b* counters out of the frame and put them back beside the four *c* counters. You can see the original eight in the frame and all six beside it again.
 
+![The striped and crossed counters move from the six outside into the last two spaces of the ten-frame. The frame now holds ten and four remain outside. The return arrows lead back to the two empty outlines.](make-ten-transfer.svg)
+
+The stripe and the cross mark the two *b* counters. Follow the stripe to the fourth space of the bottom row and the cross to the fifth. To undo the move, follow each one back to its dashed outline. [Open the full-size ten-frames](make-ten-transfer.svg).
+
 <!-- /lesson-part -->
 
 <!-- lesson-part: regroup-parent -->

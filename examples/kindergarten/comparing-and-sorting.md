@@ -15,6 +15,8 @@ C       C       C       C
 
 Put one spoon in each cup. Four cup–spoon pairs use every cup. Two spoons still need cups. There are **more spoons than cups**, and **fewer cups than spoons**. Check by counting the spoons as four in cups and two on the table, six in all.
 
+[![Six spoons take up less space than four spread-out cups. Put one spoon in each cup. Two spoons still need partners.](spoons-and-four-cups.svg)](spoons-and-four-cups.svg)
+
 <!-- /lesson-part -->
 
 <!-- lesson-part: spacing-parent -->
@@ -26,6 +28,8 @@ Put one spoon in each cup. Four cup–spoon pairs use every cup. Two spoons stil
 <!-- lesson-part: rematch -->
 
 Bring two more cups and give each leftover spoon its own cup. There are six pairs and nothing left over. The two counts are **equal**. Matching works for collections of up to ten objects each in these Kindergarten comparisons.
+
+[![Add two cups. Each of the same six spoons now has one cup.](two-more-cups.svg)](two-more-cups.svg)
 
 <!-- /lesson-part -->
 
@@ -39,9 +43,9 @@ Bring two more cups and give each leftover spoon its own cup. There are six pair
 
 **[K.MD.B.3](https://www.thecorestandards.org/Math/Content/K/MD/B/3/).** Each tile is stamped with exactly one mark. Sort by that mark into the supplied categories star, moon and sun. Which categories occur least often? Here is the handful in the order it came out of the bag.
 
-```text
-moon  star  sun  star  moon  sun  star  sun  moon  star
-```
+[![Read across each row. Moon, star, sun, star, moon. Sun, star, sun, moon, star.](unsorted-ten-tiles.svg)](unsorted-ten-tiles.svg)
+
+Read each row from left to right. The top row shows moon, star, sun, star, moon. The bottom row shows sun, star, sun, moon, star.
 
 Draw one mark for each tile in its category. Put the categories in order from fewest to most. How could you match tiles to check for a tie?
 

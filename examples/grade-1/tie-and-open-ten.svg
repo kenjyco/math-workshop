@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="561" viewBox="0 0 288 374" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif" fill="#193644">
+  <title id="title">Tie and open ten sticks</title>
+  <desc id="description">Sticks A through E and F through J sit in two rows of five. They are brought together under a single band, then returned untied to the original rows. Each stick keeps its letter.</desc>
+  <rect width="288" height="374" fill="#ffffff" />
+  <rect x="2" y="2" width="284" height="124" rx="8" fill="#f4f8f7" stroke="#90a5a8" />
+  <g id="loose">
+    <text x="14" y="26" text-anchor="start" font-size="18" font-weight="700">Lay out two rows of five</text>
+    <g id="loose-stick-A">
+      <rect x="48" y="35" width="16" height="37" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.3" />
+    <text x="56" y="51" text-anchor="middle" font-size="14" font-weight="700">A</text>
+    </g>
+    <g id="loose-stick-B">
+      <rect x="92" y="35" width="16" height="37" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.3" />
+    <text x="100" y="51" text-anchor="middle" font-size="14" font-weight="700">B</text>
+    </g>
+    <g id="loose-stick-C">
+      <rect x="136" y="35" width="16" height="37" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.3" />
+    <text x="144" y="51" text-anchor="middle" font-size="14" font-weight="700">C</text>
+    </g>
+    <g id="loose-stick-D">
+      <rect x="180" y="35" width="16" height="37" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.3" />
+    <text x="188" y="51" text-anchor="middle" font-size="14" font-weight="700">D</text>
+    </g>
+    <g id="loose-stick-E">
+      <rect x="224" y="35" width="16" height="37" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.3" />
+    <text x="232" y="51" text-anchor="middle" font-size="14" font-weight="700">E</text>
+    </g>
+    <g id="loose-stick-F">
+      <rect x="48" y="79" width="16" height="37" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.3" />
+    <text x="56" y="95" text-anchor="middle" font-size="14" font-weight="700">F</text>
+    </g>
+    <g id="loose-stick-G">
+      <rect x="92" y="79" width="16" height="37" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.3" />
+    <text x="100" y="95" text-anchor="middle" font-size="14" font-weight="700">G</text>
+    </g>
+    <g id="loose-stick-H">
+      <rect x="136" y="79" width="16" height="37" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.3" />
+    <text x="144" y="95" text-anchor="middle" font-size="14" font-weight="700">H</text>
+    </g>
+    <g id="loose-stick-I">
+      <rect x="180" y="79" width="16" height="37" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.3" />
+    <text x="188" y="95" text-anchor="middle" font-size="14" font-weight="700">I</text>
+    </g>
+    <g id="loose-stick-J">
+      <rect x="224" y="79" width="16" height="37" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.3" />
+    <text x="232" y="95" text-anchor="middle" font-size="14" font-weight="700">J</text>
+    </g>
+  </g>
+  <rect x="2" y="147" width="284" height="80" rx="8" fill="#f4f8f7" stroke="#90a5a8" />
+  <g id="tied">
+    <text x="14" y="171" text-anchor="start" font-size="18" font-weight="700">Tie one bundle</text>
+    <g id="tied-stick-A">
+      <rect x="37" y="180" width="16" height="37" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.3" />
+    <text x="45" y="196" text-anchor="middle" font-size="14" font-weight="700">A</text>
+    </g>
+    <g id="tied-stick-B">
+      <rect x="59" y="180" width="16" height="37" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.3" />
+    <text x="67" y="196" text-anchor="middle" font-size="14" font-weight="700">B</text>
+    </g>
+    <g id="tied-stick-C">
+      <rect x="81" y="180" width="16" height="37" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.3" />
+    <text x="89" y="196" text-anchor="middle" font-size="14" font-weight="700">C</text>
+    </g>
+    <g id="tied-stick-D">
+      <rect x="103" y="180" width="16" height="37" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.3" />
+    <text x="111" y="196" text-anchor="middle" font-size="14" font-weight="700">D</text>
+    </g>
+    <g id="tied-stick-E">
+      <rect x="125" y="180" width="16" height="37" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.3" />
+    <text x="133" y="196" text-anchor="middle" font-size="14" font-weight="700">E</text>
+    </g>
+    <g id="tied-stick-F">
+      <rect x="147" y="180" width="16" height="37" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.3" />
+    <text x="155" y="196" text-anchor="middle" font-size="14" font-weight="700">F</text>
+    </g>
+    <g id="tied-stick-G">
+      <rect x="169" y="180" width="16" height="37" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.3" />
+    <text x="177" y="196" text-anchor="middle" font-size="14" font-weight="700">G</text>
+    </g>
+    <g id="tied-stick-H">
+      <rect x="191" y="180" width="16" height="37" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.3" />
+    <text x="199" y="196" text-anchor="middle" font-size="14" font-weight="700">H</text>
+    </g>
+    <g id="tied-stick-I">
+      <rect x="213" y="180" width="16" height="37" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.3" />
+    <text x="221" y="196" text-anchor="middle" font-size="14" font-weight="700">I</text>
+    </g>
+    <g id="tied-stick-J">
+      <rect x="235" y="180" width="16" height="37" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.3" />
+    <text x="243" y="196" text-anchor="middle" font-size="14" font-weight="700">J</text>
+    </g>
+    <rect id="band" x="34" y="202" width="220" height="9" rx="4.5" fill="#ffffff" stroke="#193644" stroke-width="2" />
+  </g>
+  <rect x="2" y="248" width="284" height="124" rx="8" fill="#f4f8f7" stroke="#90a5a8" />
+  <g id="opened">
+    <text x="14" y="272" text-anchor="start" font-size="18" font-weight="700">Open the bundle</text>
+    <g id="opened-stick-A">
+      <rect x="48" y="281" width="16" height="37" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.3" />
+    <text x="56" y="297" text-anchor="middle" font-size="14" font-weight="700">A</text>
+    </g>
+    <g id="opened-stick-B">
+      <rect x="92" y="281" width="16" height="37" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.3" />
+    <text x="100" y="297" text-anchor="middle" font-size="14" font-weight="700">B</text>
+    </g>
+    <g id="opened-stick-C">
+      <rect x="136" y="281" width="16" height="37" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.3" />
+    <text x="144" y="297" text-anchor="middle" font-size="14" font-weight="700">C</text>
+    </g>
+    <g id="opened-stick-D">
+      <rect x="180" y="281" width="16" height="37" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.3" />
+    <text x="188" y="297" text-anchor="middle" font-size="14" font-weight="700">D</text>
+    </g>
+    <g id="opened-stick-E">
+      <rect x="224" y="281" width="16" height="37" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.3" />
+    <text x="232" y="297" text-anchor="middle" font-size="14" font-weight="700">E</text>
+    </g>
+    <g id="opened-stick-F">
+      <rect x="48" y="325" width="16" height="37" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.3" />
+    <text x="56" y="341" text-anchor="middle" font-size="14" font-weight="700">F</text>
+    </g>
+    <g id="opened-stick-G">
+      <rect x="92" y="325" width="16" height="37" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.3" />
+    <text x="100" y="341" text-anchor="middle" font-size="14" font-weight="700">G</text>
+    </g>
+    <g id="opened-stick-H">
+      <rect x="136" y="325" width="16" height="37" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.3" />
+    <text x="144" y="341" text-anchor="middle" font-size="14" font-weight="700">H</text>
+    </g>
+    <g id="opened-stick-I">
+      <rect x="180" y="325" width="16" height="37" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.3" />
+    <text x="188" y="341" text-anchor="middle" font-size="14" font-weight="700">I</text>
+    </g>
+    <g id="opened-stick-J">
+      <rect x="224" y="325" width="16" height="37" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.3" />
+    <text x="232" y="341" text-anchor="middle" font-size="14" font-weight="700">J</text>
+    </g>
+  </g>
+  <path d="M 144,130 v 13 m -4,-4 4,4 4,-4 M 144,231 v 13 m -4,-4 4,4 4,-4" fill="none" stroke="#193644" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

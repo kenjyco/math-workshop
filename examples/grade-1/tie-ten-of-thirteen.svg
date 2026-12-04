@@ -1,0 +1,565 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="874.5" viewBox="0 0 288 583" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif" fill="#193644">
+  <title id="title">Tie and untie ten of the thirteen loose sticks</title>
+  <desc id="description">Three older ties each hold ten sticks. Of the thirteen loose sticks, six with a dot at the top come from the tray of twenty-six and seven with a dot at the bottom come from the tray of seventeen. The dashed box picks six from the first tray and four from the second. Tie those same ten with a double band. Three sticks stay loose. Untie the new bundle and thirteen sticks are loose again.</desc>
+  <rect width="288" height="583" fill="#ffffff" />
+  <g id="start" transform="translate(0 0)">
+    <rect x="2" y="2" width="284" height="185" rx="8" fill="#f4f8f7" stroke="#90a5a8" />
+    <text x="14" y="26" text-anchor="start" font-size="18" font-weight="700">Put 26 and 17 together</text>
+    <rect x="23" y="39" width="75" height="46" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M 23,62 h 75" stroke="#6a818a" stroke-width="1.6" />
+    <g id="start-stick-old-A-1">
+      <path d="M 29,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="29" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-old-A-2">
+      <path d="M 36,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="36" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-old-A-3">
+      <path d="M 43,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="43" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-old-A-4">
+      <path d="M 50,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="50" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-old-A-5">
+      <path d="M 57,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="57" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-old-A-6">
+      <path d="M 64,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="64" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-old-A-7">
+      <path d="M 71,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="71" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-old-A-8">
+      <path d="M 78,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="78" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-old-A-9">
+      <path d="M 85,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="85" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-old-A-10">
+      <path d="M 92,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="92" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <rect x="107" y="39" width="75" height="46" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M 107,62 h 75" stroke="#6a818a" stroke-width="1.6" />
+    <g id="start-stick-old-B-1">
+      <path d="M 113,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="113" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-old-B-2">
+      <path d="M 120,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="120" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-old-B-3">
+      <path d="M 127,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="127" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-old-B-4">
+      <path d="M 134,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="134" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-old-B-5">
+      <path d="M 141,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="141" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-old-B-6">
+      <path d="M 148,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="148" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-old-B-7">
+      <path d="M 155,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="155" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-old-B-8">
+      <path d="M 162,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="162" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-old-B-9">
+      <path d="M 169,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="169" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-old-B-10">
+      <path d="M 176,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="176" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <rect x="191" y="39" width="75" height="46" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M 191,62 h 75" stroke="#6a818a" stroke-width="1.6" />
+    <g id="start-stick-old-C-1">
+      <path d="M 197,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="197" cy="75" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-old-C-2">
+      <path d="M 204,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="204" cy="75" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-old-C-3">
+      <path d="M 211,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="211" cy="75" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-old-C-4">
+      <path d="M 218,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="218" cy="75" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-old-C-5">
+      <path d="M 225,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="225" cy="75" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-old-C-6">
+      <path d="M 232,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="232" cy="75" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-old-C-7">
+      <path d="M 239,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="239" cy="75" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-old-C-8">
+      <path d="M 246,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="246" cy="75" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-old-C-9">
+      <path d="M 253,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="253" cy="75" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-old-C-10">
+      <path d="M 260,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="260" cy="75" r="2.25" fill="#193644" />
+    </g>
+    <text x="144" y="109" text-anchor="middle" font-size="16" font-weight="700">3 older bundles</text>
+    <rect x="41" y="119" width="75" height="46" rx="5" fill="#ffffff" stroke="#193644" stroke-width="1.5" stroke-dasharray="4 3" />
+    <g id="start-stick-A1">
+      <path d="M 47,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="47" cy="129" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-A2">
+      <path d="M 54,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="54" cy="129" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-A3">
+      <path d="M 61,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="61" cy="129" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-A4">
+      <path d="M 68,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="68" cy="129" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-A5">
+      <path d="M 75,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="75" cy="129" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-A6">
+      <path d="M 82,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="82" cy="129" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-B1">
+      <path d="M 89,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="89" cy="155" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-B2">
+      <path d="M 96,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="96" cy="155" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-B3">
+      <path d="M 103,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="103" cy="155" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-B4">
+      <path d="M 110,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="110" cy="155" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-B5">
+      <path d="M 220,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="220" cy="155" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-B6">
+      <path d="M 227,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="227" cy="155" r="2.25" fill="#193644" />
+    </g>
+    <g id="start-stick-B7">
+      <path d="M 234,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="234" cy="155" r="2.25" fill="#193644" />
+    </g>
+    <text x="78.5" y="180" text-anchor="middle" font-size="16" font-weight="700">10 ready to tie</text>
+    <text x="227" y="180" text-anchor="middle" font-size="16" font-weight="700">3 stay loose</text>
+  </g>
+  <g id="tie" transform="translate(0 197)">
+    <rect x="2" y="2" width="284" height="185" rx="8" fill="#f4f8f7" stroke="#90a5a8" />
+    <text x="14" y="26" text-anchor="start" font-size="18" font-weight="700">Tie ten loose sticks</text>
+    <rect x="23" y="39" width="75" height="46" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M 23,62 h 75" stroke="#6a818a" stroke-width="1.6" />
+    <g id="tie-stick-old-A-1">
+      <path d="M 29,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="29" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-old-A-2">
+      <path d="M 36,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="36" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-old-A-3">
+      <path d="M 43,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="43" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-old-A-4">
+      <path d="M 50,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="50" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-old-A-5">
+      <path d="M 57,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="57" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-old-A-6">
+      <path d="M 64,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="64" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-old-A-7">
+      <path d="M 71,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="71" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-old-A-8">
+      <path d="M 78,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="78" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-old-A-9">
+      <path d="M 85,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="85" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-old-A-10">
+      <path d="M 92,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="92" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <rect x="107" y="39" width="75" height="46" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M 107,62 h 75" stroke="#6a818a" stroke-width="1.6" />
+    <g id="tie-stick-old-B-1">
+      <path d="M 113,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="113" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-old-B-2">
+      <path d="M 120,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="120" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-old-B-3">
+      <path d="M 127,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="127" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-old-B-4">
+      <path d="M 134,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="134" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-old-B-5">
+      <path d="M 141,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="141" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-old-B-6">
+      <path d="M 148,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="148" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-old-B-7">
+      <path d="M 155,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="155" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-old-B-8">
+      <path d="M 162,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="162" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-old-B-9">
+      <path d="M 169,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="169" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-old-B-10">
+      <path d="M 176,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="176" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <rect x="191" y="39" width="75" height="46" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M 191,62 h 75" stroke="#6a818a" stroke-width="1.6" />
+    <g id="tie-stick-old-C-1">
+      <path d="M 197,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="197" cy="75" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-old-C-2">
+      <path d="M 204,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="204" cy="75" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-old-C-3">
+      <path d="M 211,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="211" cy="75" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-old-C-4">
+      <path d="M 218,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="218" cy="75" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-old-C-5">
+      <path d="M 225,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="225" cy="75" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-old-C-6">
+      <path d="M 232,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="232" cy="75" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-old-C-7">
+      <path d="M 239,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="239" cy="75" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-old-C-8">
+      <path d="M 246,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="246" cy="75" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-old-C-9">
+      <path d="M 253,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="253" cy="75" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-old-C-10">
+      <path d="M 260,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="260" cy="75" r="2.25" fill="#193644" />
+    </g>
+    <text x="144" y="109" text-anchor="middle" font-size="16" font-weight="700">3 older bundles</text>
+    <rect x="41" y="119" width="75" height="46" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M 41,142 h 75" stroke="#6a818a" stroke-width="1.6" />
+    <path d="M 41,146 h 75" stroke="#193644" stroke-width="1.6" />
+    <g id="tie-stick-A1">
+      <path d="M 47,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="47" cy="129" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-A2">
+      <path d="M 54,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="54" cy="129" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-A3">
+      <path d="M 61,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="61" cy="129" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-A4">
+      <path d="M 68,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="68" cy="129" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-A5">
+      <path d="M 75,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="75" cy="129" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-A6">
+      <path d="M 82,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="82" cy="129" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-B1">
+      <path d="M 89,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="89" cy="155" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-B2">
+      <path d="M 96,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="96" cy="155" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-B3">
+      <path d="M 103,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="103" cy="155" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-B4">
+      <path d="M 110,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="110" cy="155" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-B5">
+      <path d="M 220,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="220" cy="155" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-B6">
+      <path d="M 227,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="227" cy="155" r="2.25" fill="#193644" />
+    </g>
+    <g id="tie-stick-B7">
+      <path d="M 234,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="234" cy="155" r="2.25" fill="#193644" />
+    </g>
+    <text x="78.5" y="180" text-anchor="middle" font-size="16" font-weight="700">1 new bundle</text>
+    <text x="227" y="180" text-anchor="middle" font-size="16" font-weight="700">3 loose</text>
+  </g>
+  <g id="undo" transform="translate(0 394)">
+    <rect x="2" y="2" width="284" height="185" rx="8" fill="#f4f8f7" stroke="#90a5a8" />
+    <text x="14" y="26" text-anchor="start" font-size="18" font-weight="700">Untie the new bundle</text>
+    <rect x="23" y="39" width="75" height="46" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M 23,62 h 75" stroke="#6a818a" stroke-width="1.6" />
+    <g id="undo-stick-old-A-1">
+      <path d="M 29,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="29" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-old-A-2">
+      <path d="M 36,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="36" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-old-A-3">
+      <path d="M 43,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="43" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-old-A-4">
+      <path d="M 50,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="50" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-old-A-5">
+      <path d="M 57,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="57" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-old-A-6">
+      <path d="M 64,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="64" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-old-A-7">
+      <path d="M 71,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="71" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-old-A-8">
+      <path d="M 78,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="78" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-old-A-9">
+      <path d="M 85,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="85" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-old-A-10">
+      <path d="M 92,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="92" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <rect x="107" y="39" width="75" height="46" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M 107,62 h 75" stroke="#6a818a" stroke-width="1.6" />
+    <g id="undo-stick-old-B-1">
+      <path d="M 113,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="113" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-old-B-2">
+      <path d="M 120,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="120" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-old-B-3">
+      <path d="M 127,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="127" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-old-B-4">
+      <path d="M 134,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="134" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-old-B-5">
+      <path d="M 141,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="141" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-old-B-6">
+      <path d="M 148,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="148" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-old-B-7">
+      <path d="M 155,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="155" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-old-B-8">
+      <path d="M 162,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="162" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-old-B-9">
+      <path d="M 169,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="169" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-old-B-10">
+      <path d="M 176,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="176" cy="49" r="2.25" fill="#193644" />
+    </g>
+    <rect x="191" y="39" width="75" height="46" rx="5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M 191,62 h 75" stroke="#6a818a" stroke-width="1.6" />
+    <g id="undo-stick-old-C-1">
+      <path d="M 197,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="197" cy="75" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-old-C-2">
+      <path d="M 204,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="204" cy="75" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-old-C-3">
+      <path d="M 211,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="211" cy="75" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-old-C-4">
+      <path d="M 218,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="218" cy="75" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-old-C-5">
+      <path d="M 225,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="225" cy="75" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-old-C-6">
+      <path d="M 232,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="232" cy="75" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-old-C-7">
+      <path d="M 239,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="239" cy="75" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-old-C-8">
+      <path d="M 246,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="246" cy="75" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-old-C-9">
+      <path d="M 253,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="253" cy="75" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-old-C-10">
+      <path d="M 260,44 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="260" cy="75" r="2.25" fill="#193644" />
+    </g>
+    <text x="144" y="109" text-anchor="middle" font-size="16" font-weight="700">3 older bundles</text>
+    <rect x="41" y="119" width="75" height="46" rx="5" fill="#ffffff" stroke="#193644" stroke-width="1.5" stroke-dasharray="4 3" />
+    <g id="undo-stick-A1">
+      <path d="M 47,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="47" cy="129" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-A2">
+      <path d="M 54,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="54" cy="129" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-A3">
+      <path d="M 61,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="61" cy="129" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-A4">
+      <path d="M 68,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="68" cy="129" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-A5">
+      <path d="M 75,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="75" cy="129" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-A6">
+      <path d="M 82,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="82" cy="129" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-B1">
+      <path d="M 89,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="89" cy="155" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-B2">
+      <path d="M 96,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="96" cy="155" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-B3">
+      <path d="M 103,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="103" cy="155" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-B4">
+      <path d="M 110,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="110" cy="155" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-B5">
+      <path d="M 220,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="220" cy="155" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-B6">
+      <path d="M 227,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="227" cy="155" r="2.25" fill="#193644" />
+    </g>
+    <g id="undo-stick-B7">
+      <path d="M 234,124 v 36" stroke="#193644" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="234" cy="155" r="2.25" fill="#193644" />
+    </g>
+    <text x="78.5" y="180" text-anchor="middle" font-size="16" font-weight="700">10 loose again</text>
+    <text x="227" y="180" text-anchor="middle" font-size="16" font-weight="700">3 stay loose</text>
+  </g>
+</svg>

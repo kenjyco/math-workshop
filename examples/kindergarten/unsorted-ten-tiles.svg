@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="213" viewBox="0 0 288 142" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif" fill="#193644">
+  <title id="title">Unsorted handful of tiles</title>
+  <desc id="description">Read across each row. Moon, star, sun, star, moon. Sun, star, sun, moon, star.</desc>
+  <defs>
+    <rect id="tile" x="-21" y="-21" width="42" height="42" rx="5" fill="#ffffff" stroke="#193644" stroke-width="1.6" />
+    <g id="moon">
+      <path d="M 2,-12 A 12,12 0 1 0 11,5 A 11,11 0 0 1 2,-12 Z" />
+    </g>
+    <g id="star">
+      <path d="M 0,-13 L 3.6,-4.4 L 13,-4 L 6,2.2 L 8,12 L 0,7 L -8,12 L -6,2.2 L -13,-4 L -3.6,-4.4 Z" />
+    </g>
+    <g id="sun">
+      <circle r="6.3" />
+      <path d="M 0,-13 v 3 M 0,13 v -3 M -13,0 h 3 M 13,0 h -3 M -9,-9 l 2,2 M 9,9 l -2,-2 M 9,-9 l -2,2 M -9,9 l 2,-2" />
+    </g>
+  </defs>
+  <rect width="288" height="142" fill="#ffffff" />
+  <text x="14" y="23" font-size="18" font-weight="700">Read across each row →</text>
+  <g id="top-row" transform="translate(0 56)" fill="none" stroke="#193644" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <g id="tile-1" transform="translate(40 0)"><use href="#tile" /><use href="#moon" /></g>
+    <g id="tile-2" transform="translate(92 0)"><use href="#tile" /><use href="#star" /></g>
+    <g id="tile-3" transform="translate(144 0)"><use href="#tile" /><use href="#sun" /></g>
+    <g id="tile-4" transform="translate(196 0)"><use href="#tile" /><use href="#star" /></g>
+    <g id="tile-5" transform="translate(248 0)"><use href="#tile" /><use href="#moon" /></g>
+  </g>
+  <g id="bottom-row" transform="translate(0 109)" fill="none" stroke="#193644" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <g id="tile-6" transform="translate(40 0)"><use href="#tile" /><use href="#sun" /></g>
+    <g id="tile-7" transform="translate(92 0)"><use href="#tile" /><use href="#star" /></g>
+    <g id="tile-8" transform="translate(144 0)"><use href="#tile" /><use href="#sun" /></g>
+    <g id="tile-9" transform="translate(196 0)"><use href="#tile" /><use href="#moon" /></g>
+    <g id="tile-10" transform="translate(248 0)"><use href="#tile" /><use href="#star" /></g>
+  </g>
+</svg>

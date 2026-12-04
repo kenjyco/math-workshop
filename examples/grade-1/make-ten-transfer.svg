@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="744" viewBox="0 0 288 496" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif" fill="#193644">
+  <title id="title">Two of the six outside counters fill the ten-frame</title>
+  <desc id="description">Before the move eight counters sit in the frame and six beside it. Follow the stripe and cross to the fourth and fifth cells of the bottom row. Ten are inside and four stay beside it. The return arrows point to the old places of the two marked counters and undo the move.</desc>
+  <rect width="288" height="496" fill="#ffffff" />
+  <defs>
+    <marker id="arrow" viewBox="0 0 7 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0,0 L 7,4 L 0,8 Z" fill="#193644" /></marker>
+  </defs>
+  <g id="before" transform="translate(0 0)">
+    <rect x="2" y="2" width="284" height="240" rx="8" fill="#f4f8f7" stroke="#90a5a8" />
+    <text x="14" y="26" text-anchor="start" font-size="18" font-weight="700">Before the move</text>
+    <text x="24" y="49" text-anchor="start" font-size="16" font-weight="700">8 in the frame</text>
+    <rect x="24" y="58" width="240" height="68" rx="3" fill="#ffffff" stroke="#193644" stroke-width="1.8" />
+    <path d="M 72,58 v 68 M 120,58 v 68 M 168,58 v 68 M 216,58 v 68 M 24,92 h 240" fill="none" stroke="#193644" stroke-width="1.5" />
+    <g id="before-inside-1" transform="translate(48 75)">
+      <circle cx="0" cy="0" r="12" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+    </g>
+    <g id="before-inside-2" transform="translate(96 75)">
+      <circle cx="0" cy="0" r="12" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+    </g>
+    <g id="before-inside-3" transform="translate(144 75)">
+      <circle cx="0" cy="0" r="12" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+    </g>
+    <g id="before-inside-4" transform="translate(192 75)">
+      <circle cx="0" cy="0" r="12" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+    </g>
+    <g id="before-inside-5" transform="translate(240 75)">
+      <circle cx="0" cy="0" r="12" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+    </g>
+    <g id="before-inside-6" transform="translate(48 109)">
+      <circle cx="0" cy="0" r="12" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+    </g>
+    <g id="before-inside-7" transform="translate(96 109)">
+      <circle cx="0" cy="0" r="12" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+    </g>
+    <g id="before-inside-8" transform="translate(144 109)">
+      <circle cx="0" cy="0" r="12" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+    </g>
+    <g id="before-stripe" transform="translate(33 200)">
+      <circle cx="0" cy="0" r="12" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+      <path d="M -6,5 L 6,-5" stroke="#193644" stroke-width="2.5" stroke-linecap="round" />
+    </g>
+    <g id="before-cross" transform="translate(77 200)">
+      <circle cx="0" cy="0" r="12" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+      <path d="M -5,-5 L 5,5 M -5,5 L 5,-5" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    </g>
+    <g id="before-beside-1" transform="translate(121 200)">
+      <circle cx="0" cy="0" r="12" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+    </g>
+    <g id="before-beside-2" transform="translate(165 200)">
+      <circle cx="0" cy="0" r="12" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+    </g>
+    <g id="before-beside-3" transform="translate(209 200)">
+      <circle cx="0" cy="0" r="12" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+    </g>
+    <g id="before-beside-4" transform="translate(253 200)">
+      <circle cx="0" cy="0" r="12" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+    </g>
+    <path d="M 33,185 C 33,150 192,172 192,114" fill="none" stroke="#193644" stroke-width="1.7" marker-end="url(#arrow)" />
+    <path d="M 77,185 C 77,150 240,172 240,114" fill="none" stroke="#193644" stroke-width="1.7" marker-end="url(#arrow)" />
+    <text x="24" y="230" text-anchor="start" font-size="16" font-weight="700">6 beside it</text>
+  </g>
+  <g id="after" transform="translate(0 252)">
+    <rect x="2" y="2" width="284" height="240" rx="8" fill="#f4f8f7" stroke="#90a5a8" />
+    <text x="14" y="26" text-anchor="start" font-size="18" font-weight="700">After the move</text>
+    <text x="24" y="49" text-anchor="start" font-size="16" font-weight="700">10 in the frame</text>
+    <rect x="24" y="58" width="240" height="68" rx="3" fill="#ffffff" stroke="#193644" stroke-width="1.8" />
+    <path d="M 72,58 v 68 M 120,58 v 68 M 168,58 v 68 M 216,58 v 68 M 24,92 h 240" fill="none" stroke="#193644" stroke-width="1.5" />
+    <g id="after-inside-1" transform="translate(48 75)">
+      <circle cx="0" cy="0" r="12" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+    </g>
+    <g id="after-inside-2" transform="translate(96 75)">
+      <circle cx="0" cy="0" r="12" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+    </g>
+    <g id="after-inside-3" transform="translate(144 75)">
+      <circle cx="0" cy="0" r="12" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+    </g>
+    <g id="after-inside-4" transform="translate(192 75)">
+      <circle cx="0" cy="0" r="12" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+    </g>
+    <g id="after-inside-5" transform="translate(240 75)">
+      <circle cx="0" cy="0" r="12" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+    </g>
+    <g id="after-inside-6" transform="translate(48 109)">
+      <circle cx="0" cy="0" r="12" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+    </g>
+    <g id="after-inside-7" transform="translate(96 109)">
+      <circle cx="0" cy="0" r="12" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+    </g>
+    <g id="after-inside-8" transform="translate(144 109)">
+      <circle cx="0" cy="0" r="12" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+    </g>
+    <g id="after-stripe" transform="translate(192 109)">
+      <circle cx="0" cy="0" r="12" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+      <path d="M -6,5 L 6,-5" stroke="#193644" stroke-width="2.5" stroke-linecap="round" />
+    </g>
+    <g id="after-cross" transform="translate(240 109)">
+      <circle cx="0" cy="0" r="12" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+      <path d="M -5,-5 L 5,5 M -5,5 L 5,-5" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    </g>
+    <g id="after-vacated-stripe" transform="translate(33 200)">
+      <circle cx="0" cy="0" r="12" fill="none" stroke="#193644" stroke-width="1.6" stroke-dasharray="3 3" />
+    </g>
+    <g id="after-vacated-cross" transform="translate(77 200)">
+      <circle cx="0" cy="0" r="12" fill="none" stroke="#193644" stroke-width="1.6" stroke-dasharray="3 3" />
+    </g>
+    <g id="after-beside-1" transform="translate(121 200)">
+      <circle cx="0" cy="0" r="12" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+    </g>
+    <g id="after-beside-2" transform="translate(165 200)">
+      <circle cx="0" cy="0" r="12" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+    </g>
+    <g id="after-beside-3" transform="translate(209 200)">
+      <circle cx="0" cy="0" r="12" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+    </g>
+    <g id="after-beside-4" transform="translate(253 200)">
+      <circle cx="0" cy="0" r="12" fill="#e2f0ec" stroke="#193644" stroke-width="1.6" />
+    </g>
+    <path d="M 192,123 C 192,172 33,150 33,185" fill="none" stroke="#193644" stroke-width="1.7" marker-end="url(#arrow)" />
+    <path d="M 240,123 C 240,172 77,150 77,185" fill="none" stroke="#193644" stroke-width="1.7" marker-end="url(#arrow)" />
+    <text x="24" y="230" text-anchor="start" font-size="16" font-weight="700">4 beside it</text>
+  </g>
+</svg>

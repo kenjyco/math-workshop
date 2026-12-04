@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="324" viewBox="0 0 288 216" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif" fill="#193644">
+  <title id="title">Eleven counters in two ten-frames</title>
+  <desc id="description">Keep the ten counters in the first frame. Move the extra counter from the dashed starting spot beside it to the upper-left space of an equal second frame. The second frame has one counter and nine open spaces.</desc>
+  <rect width="288" height="216" fill="#ffffff" />
+
+  <g id="first-frame">
+    <text x="20" y="20" font-size="17" font-weight="700">First frame</text>
+    <g fill="none" stroke="#193644" stroke-width="1.6">
+      <rect x="20" y="27" width="160" height="64" />
+      <path d="M52 27v64 M84 27v64 M116 27v64 M148 27v64 M20 59h160" />
+    </g>
+    <g fill="#e2f0ec" stroke="#193644" stroke-width="1.5">
+      <circle cx="36" cy="43" r="11" />
+      <circle cx="68" cy="43" r="11" />
+      <circle cx="100" cy="43" r="11" />
+      <circle cx="132" cy="43" r="11" />
+      <circle cx="164" cy="43" r="11" />
+      <circle cx="36" cy="75" r="11" />
+      <circle cx="68" cy="75" r="11" />
+      <circle cx="100" cy="75" r="11" />
+      <circle cx="132" cy="75" r="11" />
+      <circle cx="164" cy="75" r="11" />
+    </g>
+  </g>
+
+  <g id="transfer">
+    <text x="234" y="20" text-anchor="middle" font-size="16">Start here</text>
+    <circle cx="234" cy="43" r="11" fill="none" stroke="#193644" stroke-width="1.6" stroke-dasharray="3 3" />
+    <path d="M234 56v40q0 11-11 11H47q-11 0-11 11v28 m-5-6 5 6 5-6" fill="none" stroke="#193644" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  <g id="second-frame">
+    <text x="52" y="134" font-size="17" font-weight="700">Second frame</text>
+    <g fill="none" stroke="#193644" stroke-width="1.6">
+      <rect x="20" y="142" width="160" height="64" />
+      <path d="M52 142v64 M84 142v64 M116 142v64 M148 142v64 M20 174h160" />
+    </g>
+    <circle id="arriving-counter" cx="36" cy="158" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+  </g>
+</svg>

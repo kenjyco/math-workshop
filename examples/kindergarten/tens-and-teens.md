@@ -15,6 +15,14 @@ Kindergarten · Making ten and building teen numbers
 
 The full top row holds five and the bottom row holds two. Put one counter in each of the three empty spaces. Now there are two full rows of five. **Seven needs three more to make ten.** The missing partner is called a *complement to ten*.
 
+[![Five counters fill a five-frame and two sit beside it. The same seven counters fill the top row and the first two spaces below in a ten-frame, leaving three spaces open.](five-and-ten-spaces.svg)](five-and-ten-spaces.svg)
+
+A five-frame has one row of five. Counters A through E fill it, and F and G sit beside it. Move A through E into the top row of a ten-frame. Move F and G into the first two spaces below. The same seven counters leave three spaces open.
+
+[![Two rods hold ten beads each. On the top rod five plain beads and two striped beads sit at the left, and three striped beads wait at the right. The bottom rod has all ten beads parked at the right.](rack-for-seven.svg)](rack-for-seven.svg)
+
+A number rack, also called a *rekenrek*, has ten beads on each of two rods. Each rod has five plain beads followed by five striped beads. Slide five plain beads and then two striped beads left on the top rod to show the same five and two. Three beads still wait at the right. All ten beads on the bottom rod stay at the right.
+
 <!-- /lesson-part -->
 
 | Start | Top row | Bottom row | Fill the empty spaces |
@@ -36,6 +44,10 @@ Read down the frames. Each new counter fills one space, so the number still need
 <!-- lesson-part: full-frame -->
 
 **[K.NBT.A.1](https://www.thecorestandards.org/Math/Content/K/NBT/A/1/).** Once both rows of five are full, every new counter goes beside the frame. Put one beside it: ten ones inside and one outside make eleven. Take the outside counter away to see the full ten again. You can build each number from eleven through nineteen this way.
+
+[![A dashed starting spot and an arrow show the extra counter moving from beside the full first frame to the upper-left space of an equal second frame. The first frame holds ten counters and the second holds one, with nine spaces open.](two-frames-eleven.svg)](two-frames-eleven.svg)
+
+Bring in an empty ten-frame. Move the extra counter from the dashed starting spot into the first space of the second frame. Two ten-frames together make a *double ten-frame*. One full frame and one counter in the second still show eleven. Nine spaces in the second frame are open. Move the extra counter away and ten remain.
 
 <!-- /lesson-part -->
 
