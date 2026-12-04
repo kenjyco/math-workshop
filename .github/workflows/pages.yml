@@ -61,7 +61,7 @@ jobs:
               rows.append(f'{sha256(path.read_bytes()).hexdigest()}  {name}\n')
           digest = sha256(''.join(rows).encode('utf-8')).hexdigest()
           print(f'{len(rows)} files, manifest SHA-256 {digest}')
-          if len(rows) != 199 or digest != '9e85a1fb3bc74a654887aa5658f7eca78eb0835dfb453d83dc598f725331ecb0':
+          if len(rows) != 267 or digest != '126c4de9b79c4028931e9a1af9489ab6502c35b002131365195f44e395f20499':
               raise SystemExit('Site differs from reviewed course build')
 
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0

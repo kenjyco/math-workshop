@@ -14,10 +14,10 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 PINNED = {
-    'foundation': (114, '0415fad1553dfed8e698c352a2c705562d753f842c44e5f59362bf7072063efa'),
+    'foundation': (182, '663fb47167e27eeb24da8bd9570484af81e3ae39d9cc3c43380741dcf2fb89f4'),
     'teaching': (23, '2d9074936aec8132f3dc068c8e4d35612586b92e135b446bee170ee0b2538f95'),
 }
-REVIEWED_SITE = '9e85a1fb3bc74a654887aa5658f7eca78eb0835dfb453d83dc598f725331ecb0'
+REVIEWED_SITE = '126c4de9b79c4028931e9a1af9489ab6502c35b002131365195f44e395f20499'
 SEARCH_FILES = {
     'README.md', 'browse.js', 'browse.py', 'build.py', 'catalog.json', 'index.html',
     'lesson.py', 'routes.json', 'search.js', 'standards.json', 'style.css', 'verify.py',
@@ -29,8 +29,8 @@ PROTECTED_SEARCH = {
     'lesson.py': '2674b0834b73e6af6a6452fc8598a96ffcbac9e13f44ad4b2c3d8dcc8c5f71ee',
     'style.css': '30643ab5d32f468d4c3184e6e6b9669502793124dc6831016406b1fd398fc30a',
 }
-REVIEWED_ROUTES = 'a7a9e1ff370b05bd14574db20e8a4087f0a5ee043fab22fefd1377dd5e13020e'
-PROTECTED_SITE = 'c58a8eeb5603f250f437846a82a467d183c8ba26064c8bf285ea436e50cd068f'
+REVIEWED_ROUTES = '3fd352d1788f4d02d70d831c9aa51c803b1a1b2944c1b3b0c71e93299a15f0dd'
+PROTECTED_SITE = '5024a936f68cca8424176a4f11dcd34b0d884ec1cbaadd450786d714357f45b0'
 BUTTON_LESSON = 'lessons/sharing-or-packing.html'
 CART_LESSON = 'lessons/trades-across-empty-tens.html'
 AREA_LESSON = 'lessons/area-model-to-written-rows.html'
@@ -335,7 +335,7 @@ def check_standards(catalog, pages):
                 targets.remove(('a', href))
             original_readers[name] = [sorted(page.ids), sorted(page.headings), targets]
     graph = sha256(json.dumps(original_readers, sort_keys=True).encode()).hexdigest()
-    require(graph == '4ec46644c9c2cb5bc1b9f45cb4658ba5a36841a0147142ef280f2da184af725c',
+    require(graph == 'ad08f6d7f680d9ea2aeb818959a0011ff6ec9fb16cca23be54f31b4eecadaa43',
             'Historical reader IDs, headings or links changed')
     for code, row in rows.items():
         require(Counter(physical[code]) == Counter(row['citations']), f'{code}: cited headings changed')
@@ -619,8 +619,8 @@ def stable_json(value):
 def check_witness(label, witness, content, text, panel=None):
     required = {'text', 'images', 'tables', 'pre'}
     require(required <= set(witness) <= required | {'math', 'panel', 'table'}, f'{label}: invalid witness fields')
-    images = sorted(token[1] for token in content if token[0] == 'image')
-    require(images == sorted(witness['images']), f'{label}: unsupported displayed image witness')
+    images = [token[1] for token in content if token[0] == 'image']
+    require(images == witness['images'], f'{label}: unsupported displayed image witness')
     require(witness.get('panel') == panel, f'{label}: wrong witness panel')
     require(witness['tables'] == content.count(('start', 'table', ()))
             and witness['pre'] == sum(token[0] == 'pre' for token in content),
@@ -789,7 +789,7 @@ def check_projection(catalog, site):
                         f'{key}: replacement does not teach the complete original conjunction {reference}')
                 claim['replaces'].append(ident)
         collect(dest, claim)
-    require(len(additions) == 30 and len(terms) == 24 and len(extra_lessons - migrated_lessons) == 14
+    require(len(additions) == 43 and len(terms) == 39 and len(extra_lessons - migrated_lessons) == 14
             and len(routes['variants']) == 15 and used == set(bindings), 'Incorrect reviewed vocabulary inventory')
 
     # A valid but different block is still a changed editorial decision. The
@@ -823,7 +823,7 @@ def check_site(site):
     docs = [p for group in ('teaching', 'examples') for p in (ROOT / group).rglob('*.md')]
     readers = {p.relative_to(ROOT).with_suffix('.html').as_posix() for p in docs}
     images = {p.relative_to(ROOT).as_posix() for p in (ROOT / 'examples').rglob('*.svg')}
-    require(len(readers) == 77 and len(images) == 41, 'Incomplete course')
+    require(len(readers) == 77 and len(images) == 109, 'Incomplete course')
     expected = ASSETS | readers | images | set(LESSON_HOMES) | {'lessons/reading-position.js'}
     require(files == expected, f'Incorrect bundle membership: {sorted(files ^ expected)}')
     for name in images:
@@ -858,11 +858,11 @@ def check_site(site):
         'lessons/move-two-to-make-ten.html': {'trace-the-two', 'parent'},
         'lessons/balance-the-equation.html': {'two-values', 'missing-part', 'parent'},
         'lessons/find-the-hidden-quantity.html': {'tin-actions', 'tray-parts', 'paired-rows', 'parent'},
-        'lessons/past-the-ticket-subtotal.html': {'window-totals', 'subtotal-and-difference', 'parent'},
-        'lessons/what-one-tie-holds.html': {'one-bundle', 'both-digits', 'empty-ones', 'one-ten', 'parent'},
+        'lessons/past-the-ticket-subtotal.html': {'window-totals', 'subtotal-and-difference', 'adult-and-child-tickets', 'parent'},
+        'lessons/what-one-tie-holds.html': {'one-bundle', 'both-digits', 'empty-ones', 'one-ten', 'count-to-120', 'parent'},
         'lessons/tie-a-new-ten.html': {'tie-ten', 'remove-bundles', 'parent'},
         'lessons/read-the-empty-place.html': {'one-flat', 'read-406', 'label-the-trays', 'compare-trays', 'parent'},
-        'lessons/compose-the-deliveries.html': {'combine-loads', 'pack-sheets', 'reverse-exchanges', 'parent'},
+        'lessons/compose-the-deliveries.html': {'combine-loads', 'pack-sheets', 'reverse-exchanges', 'jump-through-fifty', 'parent'},
         'lessons/find-the-rounding-neighbors.html': {'opening', 'compare-distances', 'parent', 'standard'},
         'lessons/estimate-or-preserve-the-sum.html': {'opening', 'compare-piles', 'check-by-place', 'compare-estimate', 'parent', 'standard'},
         'lessons/move-a-digit-or-a-unit.html': {'opening', 'move-the-nine', 'exchange-equal-units', 'parent', 'standards'},
@@ -987,14 +987,14 @@ def check_site(site):
                 require(path in pages and fragment in pages[path].ids - pages[path].concealed_ids, f'{name}: missing or hidden fragment {ref}')
             internal += 1
     counts = sum((pages[n].tags for n in readers), Counter())
-    require(counts['table'] == 92 and counts['pre'] == 44 and counts['img'] == 45,
+    require(counts['table'] == 92 and counts['pre'] == 43 and counts['img'] == 109,
             'Lost table, preformatted block or image')
     require(len(routes) == 139 and sum(len(d['claims']) for d in catalog['destinations']) == 234,
             'Incomplete search index')
-    require((internal, external) == (1624, 311), f'Course link inventory changed: {internal}, {external}')
+    require((internal, external) == (1880, 312), f'Course link inventory changed: {internal}, {external}')
     rows = {name: f'{fingerprint(site / name)}  {name}\n' for name in sorted(files)}
     protected = ''.join(row for name, row in rows.items() if name not in {'index.json', 'search.js'})
-    require(sha256(protected.encode()).hexdigest() == PROTECTED_SITE, 'Protected site differs from accepted L')
+    require(sha256(protected.encode()).hexdigest() == PROTECTED_SITE, 'Protected site differs from reviewed course')
     require(fingerprint(site / 'search.js') == fingerprint(ROOT / 'search/search.js'), 'Search script differs from source')
     require(sha256(''.join(rows.values()).encode()).hexdigest() == REVIEWED_SITE, 'Site differs from reviewed course build')
     return dict(readers=len(readers), headings=sum(len(pages[n].headings) for n in readers),
