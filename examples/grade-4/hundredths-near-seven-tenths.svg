@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="267" viewBox="0 0 288 267" role="img" aria-labelledby="title desc">
+<title id="title">Two hundredth-steps from 0.68 to 0.70</title>
+<desc id="desc">The whole number line runs from zero to one. The 0.68 point is just to the left of 0.70. A magnified detail shows two equal intervals: 0.68 to 0.69, then 0.69 to 0.70.</desc>
+<rect x="0" y="0" width="288" height="267" fill="#fff"/>
+<text x="144" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">The same whole from 0 to 1</text>
+<g id="unit-interval">
+  <line x1="24" y1="80" x2="264" y2="80" stroke="#26343a" stroke-width="1.7"/>
+  <line x1="24.0" y1="75" x2="24.0" y2="85" stroke="#26343a" stroke-width="1.25"/>
+  <line x1="48.0" y1="75" x2="48.0" y2="85" stroke="#26343a" stroke-width="1.25"/>
+  <line x1="72.0" y1="75" x2="72.0" y2="85" stroke="#26343a" stroke-width="1.25"/>
+  <line x1="96.0" y1="75" x2="96.0" y2="85" stroke="#26343a" stroke-width="1.25"/>
+  <line x1="120.0" y1="75" x2="120.0" y2="85" stroke="#26343a" stroke-width="1.25"/>
+  <line x1="144.0" y1="75" x2="144.0" y2="85" stroke="#26343a" stroke-width="1.25"/>
+  <line x1="168.0" y1="75" x2="168.0" y2="85" stroke="#26343a" stroke-width="1.25"/>
+  <line x1="192.0" y1="75" x2="192.0" y2="85" stroke="#26343a" stroke-width="1.25"/>
+  <line x1="216.0" y1="75" x2="216.0" y2="85" stroke="#26343a" stroke-width="1.25"/>
+  <line x1="240.0" y1="75" x2="240.0" y2="85" stroke="#26343a" stroke-width="1.25"/>
+  <line x1="264.0" y1="75" x2="264.0" y2="85" stroke="#26343a" stroke-width="1.25"/>
+  <text x="24" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">0</text>
+  <text x="264" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">1</text>
+</g>
+<g id="whole-scale-compared-endpoints">
+  <circle id="whole-point-68" cx="187.2" cy="80" r="1.65" fill="#26343a"/>
+  <circle id="whole-point-70" cx="192.0" cy="80" r="1.65" fill="#26343a"/>
+  <path d="M 187.2 78 V 60 H 150 M 192.0 82 V 107 H 157" fill="none" stroke="#26343a" stroke-width="1.25"/>
+  <text x="145" y="66" text-anchor="end" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">0.68</text>
+  <text x="152" y="113" text-anchor="end" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">0.70</text>
+</g>
+<text x="144" y="151" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">Magnified detail</text>
+<g id="magnified-hundredths">
+  <line x1="48" y1="180" x2="240" y2="180" stroke="#26343a" stroke-width="1.7"/>
+  <circle id="detail-point-68" cx="48" cy="180" r="3.5" fill="#26343a"/>
+  <circle id="detail-point-69" cx="144" cy="180" r="3.5" fill="#26343a"/>
+  <circle id="detail-point-70" cx="240" cy="180" r="3.5" fill="#26343a"/>
+  <text x="48" y="206" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">0.68</text>
+  <text x="144" y="206" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">0.69</text>
+  <text x="240" y="206" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">0.70</text>
+  <path d="M 48 222 V 227 H 240 V 222" fill="none" stroke="#26343a" stroke-width="1.45"/>
+  <text x="144" y="252" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">2 hundredth-steps</text>
+</g>
+</svg>

@@ -64,6 +64,10 @@ In **0.07 = 7/100**, the zero after the decimal point holds the empty tenths pla
 
 On the same line from 0 to 1, start at zero for both amounts. Seven hundredth-steps stop before the first tenth. Seventy hundredth-steps reach the seventh tenth. So **0.07 < 0.7**. These are shares of the same whole. For physical amounts, such as lengths measured against different-sized references, first express them in terms of a common whole.
 
+[Open the full-size grids and number line](seven-cells-or-seven-rows.svg).
+
+![Equal ten-by-ten grids show seven shaded cells for 0.07 and seven complete shaded rows for 0.70. A shared line from 0 to 1 marks 0.07 near zero and shows 0.70 and 0.7 at the same point.](seven-cells-or-seven-rows.svg)
+
 <!-- /lesson-part -->
 
 <!-- lesson-part: compare-seventy-and-sixty-eight -->
@@ -77,6 +81,10 @@ On one line from 0 to 1, compare **0.70 and 0.68**. Read them both in hundredths
 0.70 names 70 hundredths. 0.68 names 68 hundredths. The point at 0.70 is two hundredth-steps farther from zero, so **0.70 > 0.68**.
 
 Reading the digit strings “7” and “68” as whole numbers would reverse the comparison of 0.7 and 0.68. Count hundredths of the same whole to compare the two decimal amounts.
+
+[Open the full-size hundredth-step comparison](hundredths-near-seven-tenths.svg).
+
+![The unit line locates 0.68 just left of 0.70. A magnified detail shows two equal hundredth-steps, from 0.68 to 0.69 and from 0.69 to 0.70.](hundredths-near-seven-tenths.svg)
 
 <!-- /lesson-part -->
 

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="203" viewBox="0 0 288 203" role="img" aria-labelledby="title desc">
+<title id="title">Compare with half a meter</title>
+<desc id="desc">Both strips run from zero to one meter. Three eighths ends to the left of the half-meter guide. Two thirds ends to its right.</desc>
+<rect x="0" y="0" width="288" height="203" fill="#fff"/>
+<text x="36" y="24" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">0</text>
+<text x="252" y="24" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">1 m</text>
+<text x="144" y="24" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">½ m</text>
+<text x="36" y="56" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">3/8 m</text>
+<g id="strip-eight-equal-parts">
+  <rect x="36" y="65" width="27" height="24" fill="#b3d4d5" stroke="#26343a" stroke-width="1.25"/>
+  <rect x="63" y="65" width="27" height="24" fill="#b3d4d5" stroke="#26343a" stroke-width="1.25"/>
+  <rect x="90" y="65" width="27" height="24" fill="#b3d4d5" stroke="#26343a" stroke-width="1.25"/>
+  <rect x="117" y="65" width="27" height="24" fill="#fff" stroke="#26343a" stroke-width="1.25"/>
+  <rect x="144" y="65" width="27" height="24" fill="#fff" stroke="#26343a" stroke-width="1.25"/>
+  <rect x="171" y="65" width="27" height="24" fill="#fff" stroke="#26343a" stroke-width="1.25"/>
+  <rect x="198" y="65" width="27" height="24" fill="#fff" stroke="#26343a" stroke-width="1.25"/>
+  <rect x="225" y="65" width="27" height="24" fill="#fff" stroke="#26343a" stroke-width="1.25"/>
+</g>
+<text x="36" y="119" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">2/3 m</text>
+<g id="strip-three-equal-parts">
+  <rect x="36" y="128" width="72" height="24" fill="#b3d4d5" stroke="#26343a" stroke-width="1.25"/>
+  <rect x="108" y="128" width="72" height="24" fill="#b3d4d5" stroke="#26343a" stroke-width="1.25"/>
+  <rect x="180" y="128" width="72" height="24" fill="#fff" stroke="#26343a" stroke-width="1.25"/>
+</g>
+<g id="half-meter-guide">
+  <line x1="144" y1="33" x2="144" y2="167" stroke="#26343a" stroke-width="1.8" stroke-dasharray="4 4"/>
+</g>
+<text x="144" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">3/8 &lt; 1/2 &lt; 2/3</text>
+</svg>

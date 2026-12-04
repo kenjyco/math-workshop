@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="415" viewBox="0 0 288 415" role="img" aria-labelledby="title desc">
+<title id="title">Remove and return seven fourths</title>
+<desc id="desc">The nine equal quarter-meter pieces are labeled A through I. Pieces A through G are cut off and set aside. H and I stay in place and measure half a meter together. Returning A through G restores the original 2¼ meters.</desc>
+<rect x="0" y="0" width="288" height="415" fill="#fff"/>
+<defs>
+  <pattern id="removed-piece-hatch" width="7" height="7" patternUnits="userSpaceOnUse">
+    <rect width="7" height="7" fill="#b3d4d5"/>
+    <path d="M -2 2 L 2 -2 M 0 7 L 7 0 M 5 9 L 9 5" stroke="#60898c" stroke-width="0.8"/>
+  </pattern>
+</defs>
+<text x="22" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">0</text>
+<text x="130" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">1 m</text>
+<text x="238" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">2 m</text>
+<line x1="22" y1="39" x2="265" y2="39" stroke="#26343a" stroke-width="1.25"/>
+<line x1="22" y1="33" x2="22" y2="45" stroke="#26343a" stroke-width="1.7"/>
+<line x1="130" y1="33" x2="130" y2="45" stroke="#26343a" stroke-width="1.7"/>
+<line x1="238" y1="33" x2="238" y2="45" stroke="#26343a" stroke-width="1.7"/>
+<line x1="265" y1="33" x2="265" y2="45" stroke="#26343a" stroke-width="1.7"/>
+<text x="22" y="72" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">Start with 2¼ m</text>
+<g id="uncut-tape">
+  <rect id="uncut-tape-quarter-A" x="22" y="84" width="27" height="29" fill="url(#removed-piece-hatch)" stroke="#26343a" stroke-width="1.25"/>
+  <text x="35.5" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">A</text>
+  <rect id="uncut-tape-quarter-B" x="49" y="84" width="27" height="29" fill="url(#removed-piece-hatch)" stroke="#26343a" stroke-width="1.25"/>
+  <text x="62.5" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">B</text>
+  <rect id="uncut-tape-quarter-C" x="76" y="84" width="27" height="29" fill="url(#removed-piece-hatch)" stroke="#26343a" stroke-width="1.25"/>
+  <text x="89.5" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">C</text>
+  <rect id="uncut-tape-quarter-D" x="103" y="84" width="27" height="29" fill="url(#removed-piece-hatch)" stroke="#26343a" stroke-width="1.25"/>
+  <text x="116.5" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">D</text>
+  <rect id="uncut-tape-quarter-E" x="130" y="84" width="27" height="29" fill="url(#removed-piece-hatch)" stroke="#26343a" stroke-width="1.25"/>
+  <text x="143.5" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">E</text>
+  <rect id="uncut-tape-quarter-F" x="157" y="84" width="27" height="29" fill="url(#removed-piece-hatch)" stroke="#26343a" stroke-width="1.25"/>
+  <text x="170.5" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">F</text>
+  <rect id="uncut-tape-quarter-G" x="184" y="84" width="27" height="29" fill="url(#removed-piece-hatch)" stroke="#26343a" stroke-width="1.25"/>
+  <text x="197.5" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">G</text>
+  <rect id="uncut-tape-quarter-H" x="211" y="84" width="27" height="29" fill="#b3d4d5" stroke="#26343a" stroke-width="1.25"/>
+  <text x="224.5" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">H</text>
+  <rect id="uncut-tape-quarter-I" x="238" y="84" width="27" height="29" fill="#b3d4d5" stroke="#26343a" stroke-width="1.25"/>
+  <text x="251.5" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">I</text>
+</g>
+<text x="22" y="148" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">Cut off seven fourths</text>
+<g id="cut-tape">
+  <rect id="cut-tape-vacant-quarter-A" x="22" y="164" width="27" height="29" fill="#fff" stroke="#26343a" stroke-width="1.25" stroke-dasharray="3 3"/>
+  <rect id="cut-tape-vacant-quarter-B" x="49" y="164" width="27" height="29" fill="#fff" stroke="#26343a" stroke-width="1.25" stroke-dasharray="3 3"/>
+  <rect id="cut-tape-vacant-quarter-C" x="76" y="164" width="27" height="29" fill="#fff" stroke="#26343a" stroke-width="1.25" stroke-dasharray="3 3"/>
+  <rect id="cut-tape-vacant-quarter-D" x="103" y="164" width="27" height="29" fill="#fff" stroke="#26343a" stroke-width="1.25" stroke-dasharray="3 3"/>
+  <rect id="cut-tape-vacant-quarter-E" x="130" y="164" width="27" height="29" fill="#fff" stroke="#26343a" stroke-width="1.25" stroke-dasharray="3 3"/>
+  <rect id="cut-tape-vacant-quarter-F" x="157" y="164" width="27" height="29" fill="#fff" stroke="#26343a" stroke-width="1.25" stroke-dasharray="3 3"/>
+  <rect id="cut-tape-vacant-quarter-G" x="184" y="164" width="27" height="29" fill="#fff" stroke="#26343a" stroke-width="1.25" stroke-dasharray="3 3"/>
+  <rect id="cut-tape-quarter-H" x="211" y="164" width="27" height="29" fill="#b3d4d5" stroke="#26343a" stroke-width="1.25"/>
+  <text x="224.5" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">H</text>
+  <rect id="cut-tape-quarter-I" x="238" y="164" width="27" height="29" fill="#b3d4d5" stroke="#26343a" stroke-width="1.25"/>
+  <text x="251.5" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">I</text>
+</g>
+<path d="M 211 196 V 201 H 265 V 196" fill="none" stroke="#26343a" stroke-width="1.45"/>
+<text x="238.0" y="225" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">½ m</text>
+<text x="22" y="257" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">Set those seven aside</text>
+<g id="removed-quarters">
+  <rect id="removed-quarters-quarter-A" x="22" y="269" width="27" height="29" fill="url(#removed-piece-hatch)" stroke="#26343a" stroke-width="1.25"/>
+  <text x="35.5" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">A</text>
+  <rect id="removed-quarters-quarter-B" x="49" y="269" width="27" height="29" fill="url(#removed-piece-hatch)" stroke="#26343a" stroke-width="1.25"/>
+  <text x="62.5" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">B</text>
+  <rect id="removed-quarters-quarter-C" x="76" y="269" width="27" height="29" fill="url(#removed-piece-hatch)" stroke="#26343a" stroke-width="1.25"/>
+  <text x="89.5" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">C</text>
+  <rect id="removed-quarters-quarter-D" x="103" y="269" width="27" height="29" fill="url(#removed-piece-hatch)" stroke="#26343a" stroke-width="1.25"/>
+  <text x="116.5" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">D</text>
+  <rect id="removed-quarters-quarter-E" x="130" y="269" width="27" height="29" fill="url(#removed-piece-hatch)" stroke="#26343a" stroke-width="1.25"/>
+  <text x="143.5" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">E</text>
+  <rect id="removed-quarters-quarter-F" x="157" y="269" width="27" height="29" fill="url(#removed-piece-hatch)" stroke="#26343a" stroke-width="1.25"/>
+  <text x="170.5" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">F</text>
+  <rect id="removed-quarters-quarter-G" x="184" y="269" width="27" height="29" fill="url(#removed-piece-hatch)" stroke="#26343a" stroke-width="1.25"/>
+  <text x="197.5" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">G</text>
+</g>
+<text x="22" y="333" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">Return the same seven</text>
+<g id="restored-tape">
+  <rect id="restored-tape-quarter-A" x="22" y="346" width="27" height="29" fill="url(#removed-piece-hatch)" stroke="#26343a" stroke-width="1.25"/>
+  <text x="35.5" y="367" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">A</text>
+  <rect id="restored-tape-quarter-B" x="49" y="346" width="27" height="29" fill="url(#removed-piece-hatch)" stroke="#26343a" stroke-width="1.25"/>
+  <text x="62.5" y="367" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">B</text>
+  <rect id="restored-tape-quarter-C" x="76" y="346" width="27" height="29" fill="url(#removed-piece-hatch)" stroke="#26343a" stroke-width="1.25"/>
+  <text x="89.5" y="367" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">C</text>
+  <rect id="restored-tape-quarter-D" x="103" y="346" width="27" height="29" fill="url(#removed-piece-hatch)" stroke="#26343a" stroke-width="1.25"/>
+  <text x="116.5" y="367" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">D</text>
+  <rect id="restored-tape-quarter-E" x="130" y="346" width="27" height="29" fill="url(#removed-piece-hatch)" stroke="#26343a" stroke-width="1.25"/>
+  <text x="143.5" y="367" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">E</text>
+  <rect id="restored-tape-quarter-F" x="157" y="346" width="27" height="29" fill="url(#removed-piece-hatch)" stroke="#26343a" stroke-width="1.25"/>
+  <text x="170.5" y="367" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">F</text>
+  <rect id="restored-tape-quarter-G" x="184" y="346" width="27" height="29" fill="url(#removed-piece-hatch)" stroke="#26343a" stroke-width="1.25"/>
+  <text x="197.5" y="367" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">G</text>
+  <rect id="restored-tape-quarter-H" x="211" y="346" width="27" height="29" fill="#b3d4d5" stroke="#26343a" stroke-width="1.25"/>
+  <text x="224.5" y="367" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">H</text>
+  <rect id="restored-tape-quarter-I" x="238" y="346" width="27" height="29" fill="#b3d4d5" stroke="#26343a" stroke-width="1.25"/>
+  <text x="251.5" y="367" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">I</text>
+</g>
+<text x="144" y="401" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">Back to 2¼ m</text>
+<line x1="22" y1="113" x2="22" y2="119" stroke="#26343a" stroke-width="1.7"/>
+<line x1="130" y1="113" x2="130" y2="119" stroke="#26343a" stroke-width="1.7"/>
+<line x1="238" y1="113" x2="238" y2="119" stroke="#26343a" stroke-width="1.7"/>
+<line x1="265" y1="113" x2="265" y2="119" stroke="#26343a" stroke-width="1.7"/>
+<line x1="22" y1="375" x2="22" y2="381" stroke="#26343a" stroke-width="1.7"/>
+<line x1="130" y1="375" x2="130" y2="381" stroke="#26343a" stroke-width="1.7"/>
+<line x1="238" y1="375" x2="238" y2="381" stroke="#26343a" stroke-width="1.7"/>
+<line x1="265" y1="375" x2="265" y2="381" stroke="#26343a" stroke-width="1.7"/>
+</svg>

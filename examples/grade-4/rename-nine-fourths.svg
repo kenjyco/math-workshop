@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="286" viewBox="0 0 288 286" role="img" aria-labelledby="title desc">
+<title id="title">Open one meter into four fourths</title>
+<desc id="desc">Two whole meters and one fourth-meter piece span nine equal quarters. Open the second meter into four quarters. One whole and five individual quarters reach the same old endpoint.</desc>
+<rect x="0" y="0" width="288" height="286" fill="#fff"/>
+<text x="22" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">0</text>
+<text x="130" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">1 m</text>
+<text x="238" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">2 m</text>
+<line x1="22" y1="39" x2="265" y2="39" stroke="#26343a" stroke-width="1.25"/>
+<line x1="22" y1="33" x2="22" y2="45" stroke="#26343a" stroke-width="1.7"/>
+<line x1="130" y1="33" x2="130" y2="45" stroke="#26343a" stroke-width="1.7"/>
+<line x1="238" y1="33" x2="238" y2="45" stroke="#26343a" stroke-width="1.7"/>
+<line x1="265" y1="33" x2="265" y2="45" stroke="#26343a" stroke-width="1.7"/>
+<text x="22" y="69" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">Start with 2¼ m</text>
+<g id="two-whole-meters-and-one-fourth">
+  <rect id="start-quarter-A" x="22" y="110" width="27" height="29" fill="#b3d4d5" stroke="#26343a" stroke-width="1"/>
+  <rect id="start-quarter-B" x="49" y="110" width="27" height="29" fill="#b3d4d5" stroke="#26343a" stroke-width="1"/>
+  <rect id="start-quarter-C" x="76" y="110" width="27" height="29" fill="#b3d4d5" stroke="#26343a" stroke-width="1"/>
+  <rect id="start-quarter-D" x="103" y="110" width="27" height="29" fill="#b3d4d5" stroke="#26343a" stroke-width="1"/>
+  <rect id="start-quarter-E" x="130" y="110" width="27" height="29" fill="#b3d4d5" stroke="#26343a" stroke-width="1"/>
+  <rect id="start-quarter-F" x="157" y="110" width="27" height="29" fill="#b3d4d5" stroke="#26343a" stroke-width="1"/>
+  <rect id="start-quarter-G" x="184" y="110" width="27" height="29" fill="#b3d4d5" stroke="#26343a" stroke-width="1"/>
+  <rect id="start-quarter-H" x="211" y="110" width="27" height="29" fill="#b3d4d5" stroke="#26343a" stroke-width="1"/>
+  <rect id="start-quarter-I" x="238" y="110" width="27" height="29" fill="#b3d4d5" stroke="#26343a" stroke-width="1"/>
+  <text x="76.0" y="96" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">1 m</text>
+  <path d="M 23 106 V 101 H 129 V 106" fill="none" stroke="#26343a" stroke-width="1.45"/>
+  <text x="184.0" y="96" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">1 m</text>
+  <path d="M 131 106 V 101 H 237 V 106" fill="none" stroke="#26343a" stroke-width="1.45"/>
+  <text x="251.5" y="96" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">¼ m</text>
+  <path d="M 239 106 V 101 H 264 V 106" fill="none" stroke="#26343a" stroke-width="1.45"/>
+</g>
+<text x="22" y="167" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">Open the second meter</text>
+<line x1="22" y1="139" x2="22" y2="145" stroke="#26343a" stroke-width="1.7"/>
+<line x1="130" y1="139" x2="130" y2="145" stroke="#26343a" stroke-width="1.7"/>
+<line x1="238" y1="139" x2="238" y2="145" stroke="#26343a" stroke-width="1.7"/>
+<line x1="22" y1="240" x2="22" y2="246" stroke="#26343a" stroke-width="1.7"/>
+<line x1="130" y1="240" x2="130" y2="246" stroke="#26343a" stroke-width="1.7"/>
+<line x1="238" y1="240" x2="238" y2="246" stroke="#26343a" stroke-width="1.7"/>
+<g id="one-whole-meter-and-five-fourths">
+  <rect id="renamed-quarter-A" x="22" y="211" width="27" height="29" fill="#b3d4d5" stroke="#26343a" stroke-width="1.25"/>
+  <rect id="renamed-quarter-B" x="49" y="211" width="27" height="29" fill="#b3d4d5" stroke="#26343a" stroke-width="1.25"/>
+  <rect id="renamed-quarter-C" x="76" y="211" width="27" height="29" fill="#b3d4d5" stroke="#26343a" stroke-width="1.25"/>
+  <rect id="renamed-quarter-D" x="103" y="211" width="27" height="29" fill="#b3d4d5" stroke="#26343a" stroke-width="1.25"/>
+  <rect id="renamed-quarter-E" x="130" y="211" width="27" height="29" fill="#b3d4d5" stroke="#26343a" stroke-width="1.25"/>
+  <rect id="renamed-quarter-F" x="157" y="211" width="27" height="29" fill="#b3d4d5" stroke="#26343a" stroke-width="1.25"/>
+  <rect id="renamed-quarter-G" x="184" y="211" width="27" height="29" fill="#b3d4d5" stroke="#26343a" stroke-width="1.25"/>
+  <rect id="renamed-quarter-H" x="211" y="211" width="27" height="29" fill="#b3d4d5" stroke="#26343a" stroke-width="1.25"/>
+  <rect id="renamed-quarter-I" x="238" y="211" width="27" height="29" fill="#b3d4d5" stroke="#26343a" stroke-width="1.25"/>
+  <text x="76.0" y="197" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">1 m</text>
+  <path d="M 23 207 V 202 H 129 V 207" fill="none" stroke="#26343a" stroke-width="1.45"/>
+  <text x="197.5" y="197" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">5 fourths</text>
+  <path d="M 133 207 V 202 H 154 V 207" fill="none" stroke="#26343a" stroke-width="1.45"/>
+  <path d="M 160 207 V 202 H 181 V 207" fill="none" stroke="#26343a" stroke-width="1.45"/>
+  <path d="M 187 207 V 202 H 208 V 207" fill="none" stroke="#26343a" stroke-width="1.45"/>
+  <path d="M 214 207 V 202 H 235 V 207" fill="none" stroke="#26343a" stroke-width="1.45"/>
+  <path d="M 241 207 V 202 H 262 V 207" fill="none" stroke="#26343a" stroke-width="1.45"/>
+</g>
+<g id="same-tape-endpoint">
+  <line x1="265" y1="109" x2="265" y2="249" stroke="#26343a" stroke-width="1.25" stroke-dasharray="4 4"/>
+  <text x="144" y="272" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">Still nine fourths of a meter</text>
+</g>
+</svg>

@@ -16,9 +16,9 @@ Grade 4 · Equivalent fractions and fraction arithmetic
 
 The fractional units used in this grade have denominators 2, 3, 4, 5, 6, 8, 10, 12 or 100. Each strip below is **one meter**, drawn from the same left edge to the same right edge. Read a fraction by counting shaded parts and then all equal parts in its strip.
 
-[Open the full-size meter strips](same-meter.svg).
+[Open the full-size equivalent meter strips](meter-equivalent-endpoints.svg).
 
-![Five one-meter strips align at both ends. Two thirds, four sixths and eight twelfths end together. Three eighths ends before the half-meter guide and two thirds ends beyond it.](same-meter.svg)
+![Three one-meter strips have thirds, sixths and twelfths across their full lengths. Two thirds, four sixths and eight twelfths end together at the same dashed guide.](meter-equivalent-endpoints.svg)
 
 The first pair already has the same shaded length. Split **each** third in two, including the unshaded third. Two shaded parts become four, and three total parts become six. Thus **2/3 = 4/6**. Generate another name by splitting every sixth in two: **4/6 = 8/12**. Removing the added cuts recovers the original shaded interval. In general, if each old part becomes the same positive whole-number count of smaller parts, both counts multiply by that count and the endpoints stay fixed.
 
@@ -29,6 +29,10 @@ The first pair already has the same shaded length. Split **each** third in two, 
 <!-- lesson-part: use-half-as-a-benchmark -->
 
 For **3/8 < 2/3**, use half a meter as a benchmark. Three eighths falls short of 4/8 = 1/2. Two thirds reaches 4/6, past 3/6 = 1/2. Check directly on the drawing without renaming either fraction: from the common left edge the 3/8 length stops well before the 2/3 length.
+
+[Open the full-size half-meter benchmark](meter-half-benchmark.svg).
+
+![From the same zero to one meter, three eighths ends before the halfway guide and two thirds ends beyond it.](meter-half-benchmark.svg)
 
 <!-- /lesson-part -->
 
@@ -41,6 +45,10 @@ Compare **3/4 meter** and **2/3 meter**. Use the same one-meter whole. On paper,
 <!-- lesson-part: check-the-twelfths -->
 
 For another comparison, **3/4 > 2/3**. Cut each quarter into three twelfths. Cut each third into four twelfths. Three quarters cover 9/12 and two thirds cover 8/12. The shaded part for 3/4 meter ends one twelfth of a meter beyond the shaded part for 2/3 meter. Each comparison uses the same one-meter whole. [Earlier equivalent locations](../grade-3/names-for-one-point.md)
+
+[Open the full-size comparison in twelfths](meter-twelfths-comparison.svg).
+
+![On two strips with the same zero and one-meter endpoint, three quarters reaches nine twelfths and two thirds reaches eight twelfths. Three quarters reaches one twelfth of a meter farther.](meter-twelfths-comparison.svg)
 
 <!-- /lesson-part -->
 
@@ -84,7 +92,17 @@ Take five eighth-meter pieces in a row. Split after the first: **5/8 = 1/8 + 4/8
 
 <!-- lesson-part: exchange-cut-and-restore -->
 
-**Cutting a length.** Cut 1 3/4 meters from a 2 1/4-meter tape. What remains? Exchange one whole meter for four fourths. The starting length becomes 1 whole and 5 fourths. The trade preserves all nine fourths: 2 × 4 + 1 = 1 × 4 + 5. Subtract by place: **2 1/4 − 1 3/4 = (1 + 5/4) − (1 + 3/4) = 2/4 meter**, or 1/2 meter. Removing one whole and three fourths leaves two fourth-meter pieces. Check by putting it back: 1 3/4 + 2/4 = 1 whole + 5/4 = 2 1/4 meters. The piece removed has seven fourths. Adding those seven to the two left over restores all nine fourths.
+**Cutting a length.** Cut 1 3/4 meters from a 2 1/4-meter tape. What remains? Exchange one whole meter for four fourths. The starting length becomes 1 whole and 5 fourths. The trade preserves all nine fourths: 2 × 4 + 1 = 1 × 4 + 5.
+
+[Open the full-size renaming diagram](rename-nine-fourths.svg).
+
+![Two whole meters and one fourth are shown as nine equal fourths grouped four, four and one. The second meter opens into four fourths, leaving one whole and five fourths with the same endpoint.](rename-nine-fourths.svg)
+
+Subtract by place: **2 1/4 − 1 3/4 = (1 + 5/4) − (1 + 3/4) = 2/4 meter**, or 1/2 meter. Removing one whole and three fourths leaves two fourth-meter pieces. Check by putting it back: 1 3/4 + 2/4 = 1 whole + 5/4 = 2 1/4 meters. The piece removed has seven fourths. Adding those seven to the two left over restores all nine fourths.
+
+[Open the full-size cut and return diagram](cut-and-return-fourths.svg).
+
+![Of nine equal quarters, A through G are removed and H and I remain, measuring half a meter. Return A through G to restore the original length of two and one quarter meters.](cut-and-return-fourths.svg)
 
 <!-- /lesson-part -->
 
