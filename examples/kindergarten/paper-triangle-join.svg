@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="272" height="350" viewBox="0 0 272 350" role="img" aria-labelledby="title desc">
+  <title id="title">Two paper triangles make a rectangle</title>
+  <desc id="desc">The loose triangles have separate A and C ends. Slide the lower piece to match A to A and C to C along the entire diagonal. Trace A, B, C, D and back to A around the rectangle. Slide the pieces apart again to reopen the gap.</desc>
+  <g fill="#24343b" font-size="16" font-family="sans-serif" text-anchor="middle">
+    <text x="136" y="21" font-weight="700">Pieces apart</text>
+    <text x="136" y="146" font-weight="700">Match both ends</text>
+    <text x="136" y="255" font-weight="700">Trace the outside</text>
+    <g id="apart">
+      <g stroke="#24343b" stroke-width="2" stroke-linejoin="round">
+        <polygon id="loose-abc" points="105,45 201,45 201,109" fill="#d8eae4"/>
+        <polygon id="loose-acd" points="71,59 167,123 71,123" fill="#fff"/>
+      </g>
+      <text x="97" y="43">A</text><text x="213" y="49">B</text>
+      <text x="213" y="115">C</text><text x="59" y="65">A</text>
+      <text x="178" y="132">C</text><text x="59" y="129">D</text>
+    </g>
+    <g id="together">
+      <polygon id="joined-abc" points="88,169 184,169 184,233" fill="#d8eae4"/>
+      <polygon id="joined-acd" points="88,169 184,233 88,233" fill="#fff"/>
+      <path id="joined-boundary" d="M88 169H184V233H88Z" fill="none" stroke="#24343b" stroke-width="2"/>
+      <line id="seam-ac" x1="88" y1="169" x2="184" y2="233" stroke="#24343b" stroke-width="2" stroke-dasharray="5 3"/>
+      <text x="77" y="171">A</text><text x="195" y="171">B</text>
+      <text x="195" y="238">C</text><text x="77" y="238">D</text>
+    </g>
+    <g id="outside">
+      <path id="exterior-abcd" d="M88 278H184V342H88Z" fill="none" stroke="#24343b" stroke-width="2.5"/>
+      <path d="M142 278l-9-4v8z M184 316l-4-9h8z M130 342l9-4v8z M88 304l-4 9h8z"/>
+      <text x="77" y="281">A</text><text x="195" y="281">B</text>
+      <text x="195" y="345">C</text><text x="77" y="345">D</text>
+    </g>
+  </g>
+</svg>

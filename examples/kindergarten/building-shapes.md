@@ -40,7 +40,11 @@ At each joint, two stick ends touch. If your finger has to jump a gap, move the 
 
 Place ABC with its square corner B at upper right. Bring ACD up to it, keeping its square corner D at lower left. Match the **entire sloping side AC** of one piece to AC of the other, A to A and C to C. The pieces lie on opposite sides of that line. Their edges meet along the seam. No gap remains, and each piece covers its own side of the card.
 
-The bottom row of the picture in the roof explanation shows the pieces apart and then joined.
+The picture shows the pieces apart and then joined.
+
+![Triangles ABC and ACD are first apart, then joined along all of AC. The final outline follows A, B, C, D and back to A.](paper-triangle-join.svg)
+
+[Open the full-size paper triangle join](paper-triangle-join.svg).
 
 <!-- /lesson-part -->
 

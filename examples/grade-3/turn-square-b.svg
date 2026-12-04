@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="364" height="568" viewBox="0 0 364 568" role="img" aria-labelledby="title desc">
+  <title id="title">The same square B before and after turning the grid</title>
+  <desc id="desc">The dot marks the same corner in both views. Before the turn, each side takes two steps across and two up or down on the grid. After the grid and all its marks turn 45 degrees, two sides are level. All four sides still match and each corner still fits a right angle.</desc>
+  <rect width="364" height="568" fill="white"/>
+  <defs>
+    <g id="marked-grid">
+      <polygon id="square-b" points="0,-60 60,0 0,60 -60,0" fill="#e0f0ee" stroke="#22353e" stroke-width="3.5" stroke-linejoin="round"/>
+      <g id="grid-lines" stroke="#69838b" stroke-width="1.3">
+        <line x1="-90" y1="-90" x2="-90" y2="90"/>
+        <line x1="-90" y1="-90" x2="90" y2="-90"/>
+        <line x1="-60" y1="-90" x2="-60" y2="90"/>
+        <line x1="-90" y1="-60" x2="90" y2="-60"/>
+        <line x1="-30" y1="-90" x2="-30" y2="90"/>
+        <line x1="-90" y1="-30" x2="90" y2="-30"/>
+        <line x1="0" y1="-90" x2="0" y2="90"/>
+        <line x1="-90" y1="0" x2="90" y2="0"/>
+        <line x1="30" y1="-90" x2="30" y2="90"/>
+        <line x1="-90" y1="30" x2="90" y2="30"/>
+        <line x1="60" y1="-90" x2="60" y2="90"/>
+        <line x1="-90" y1="60" x2="90" y2="60"/>
+        <line x1="90" y1="-90" x2="90" y2="90"/>
+        <line x1="-90" y1="90" x2="90" y2="90"/>
+      </g>
+      <g id="equal-side-marks" stroke="#22353e" stroke-width="3.1" stroke-linecap="round">
+        <line x1="25.757359" y1="-25.757359" x2="34.242641" y2="-34.242641"/>
+        <line x1="25.757359" y1="25.757359" x2="34.242641" y2="34.242641"/>
+        <line x1="-25.757359" y1="25.757359" x2="-34.242641" y2="34.242641"/>
+        <line x1="-25.757359" y1="-25.757359" x2="-34.242641" y2="-34.242641"/>
+      </g>
+      <g id="right-angle-marks" fill="none" stroke="#22353e" stroke-width="2.6" stroke-linejoin="round">
+        <polyline points="-9.899495,-50.100505 0,-40.20101 9.899495,-50.100505"/>
+        <polyline points="50.100505,-9.899495 40.20101,0 50.100505,9.899495"/>
+        <polyline points="9.899495,50.100505 0,40.20101 -9.899495,50.100505"/>
+        <polyline points="-50.100505,9.899495 -40.20101,0 -50.100505,-9.899495"/>
+      </g>
+      <circle id="starting-corner" cx="0" cy="-60" r="4.2" fill="#174e55"/>
+    </g>
+  </defs>
+  <g font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#22353e" text-anchor="middle">
+    <text x="182" y="29">B on the grid</text>
+    <text x="182" y="262">B after a 45° turn</text>
+  </g>
+  <use id="before-turn" href="#marked-grid" transform="translate(182 139)"/>
+  <use id="after-turn" href="#marked-grid" transform="translate(182 423) rotate(-45)"/>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="284" height="414" viewBox="0 0 284 414" role="img" aria-labelledby="title desc">
+  <title id="title">A cube net and two views of the folded cube</title>
+  <desc id="desc">Six equal squares form a net. Left, Front, Right and Back form a belt. Top is above Front and Bottom is below it. Five dashed edges show the folds. The first cube view shows Front, Right and Top. From the other side you can see Back, Left and Bottom. Sloping faces in the drawings are square on the cube.</desc>
+  <g font-family="sans-serif" font-size="16" text-anchor="middle" fill="#24343b">
+    <text x="142" y="19" font-weight="700">Net with five folds</text>
+    <g id="net">
+      <rect id="net-left" x="18" y="96" width="62" height="62" fill="#fff"/>
+      <rect id="net-front" x="80" y="96" width="62" height="62" fill="#d8eae4"/>
+      <rect id="net-right" x="142" y="96" width="62" height="62" fill="#fff"/>
+      <rect id="net-back" x="204" y="96" width="62" height="62" fill="#d8eae4"/>
+      <rect id="net-top" x="80" y="34" width="62" height="62" fill="#fff"/>
+      <rect id="net-bottom" x="80" y="158" width="62" height="62" fill="#fff"/>
+      <path id="net-outline" d="M18 96H80V34H142V96H266V158H142V220H80V158H18Z" fill="none" stroke="#24343b" stroke-width="2.4"/>
+      <g id="folds" stroke="#24343b" stroke-width="2" stroke-dasharray="5 3">
+        <line x1="80" y1="96" x2="80" y2="158"/>
+        <line x1="142" y1="96" x2="142" y2="158"/>
+        <line x1="204" y1="96" x2="204" y2="158"/>
+        <line x1="80" y1="96" x2="142" y2="96"/>
+        <line x1="80" y1="158" x2="142" y2="158"/>
+      </g>
+      <text x="49" y="132">Left</text><text x="111" y="132">Front</text>
+      <text x="173" y="132">Right</text><text x="235" y="132">Back</text>
+      <text x="111" y="70">Top</text><text x="111" y="194">Bottom</text>
+    </g>
+    <text x="142" y="251" font-weight="700">Folded cube from two sides</text>
+    <g id="folded-front-view">
+      <g stroke="#24343b" stroke-width="2.2" stroke-linejoin="round">
+        <polygon id="cube-front" points="14,308 90,308 90,384 14,384" fill="#d8eae4"/>
+        <polygon id="cube-top" points="14,308 90,308 133,274 57,274" fill="#fff"/>
+        <polygon id="cube-right" points="90,308 133,274 133,350 90,384" fill="#fff"/>
+      </g>
+      <text x="52" y="352">Front</text>
+      <text x="74" y="297">Top</text>
+      <text x="112" y="335">Right</text>
+    </g>
+    <g id="folded-back-view">
+      <g stroke="#24343b" stroke-width="2.2" stroke-linejoin="round">
+        <polygon id="cube-back" points="151,274 227,274 227,350 151,350" fill="#d8eae4"/>
+        <polygon id="cube-left" points="227,274 270,308 270,384 227,350" fill="#fff"/>
+        <polygon id="cube-bottom" points="151,350 227,350 270,384 194,384" fill="#fff"/>
+      </g>
+      <text x="189" y="318">Back</text>
+      <text x="249" y="335">Left</text>
+      <text x="211" y="373">Bottom</text>
+    </g>
+    <text x="142" y="408">All six faces are square.</text>
+  </g>
+</svg>

@@ -56,7 +56,7 @@ On the paper, trace one centimeter along the top and one centimeter down the sid
 
 <!-- lesson-part: read-the-stepped-floor -->
 
-Open the [two cuts of the stepped floor](tiles-and-floor.svg) and look at the bottom two drawings.
+Compare the two cuts of the stepped floor in the next section.
 
 Each tile in the floor plan is 1 foot on a side. Start with a room 4 feet wide and 3 feet deep. Join a 2-by-2-foot alcove on the right, aligned at the bottom. The two pieces meet along the lower two feet of the room's right edge. That seam is a line with no area.
 
@@ -68,6 +68,14 @@ Each tile in the floor plan is 1 foot on a side. Start with a room 4 feet wide a
 - **Cut straight across.** Separate the top row of four from the two full rows of six underneath. (1 × 4) + (2 × 6) = 4 + 12 = **16 square feet**.
 
 From the top left, the clockwise walk goes right 4, down 1, right 2, down 2, left 6, up 3 feet. The two tiles that would fill the upper-right notch lie outside the floor. Counting across the floor gives 4 + 6 + 6 = 16. The vertical seam runs two feet inside and the horizontal seam runs four feet inside in the other drawing. Neither adds a strip of tiles.
+
+[Open the full-size vertical cut](floor-vertical-cut.svg).
+
+![A two-foot vertical seam splits the stepped floor into a four-by-three room and a two-by-two alcove. The two pieces cover all sixteen foot squares.](floor-vertical-cut.svg)
+
+[Open the full-size horizontal cut](floor-horizontal-cut.svg).
+
+![A four-foot horizontal seam splits the same floor into a one-by-four top strip and a two-by-six lower rectangle. The two pieces cover the same sixteen foot squares.](floor-horizontal-cut.svg)
 
 <!-- /lesson-part -->
 

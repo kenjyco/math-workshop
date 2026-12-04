@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="272" height="184" viewBox="0 0 272 184" role="img" aria-labelledby="title desc">
+  <title id="title">Quarter-turns match the four fourths</title>
+  <desc id="desc">Two cuts cross at right angles through the center of a disk the same size as the first. A quarter-turn carries the shaded fourth to the next region. Keep turning to visit all four regions. The two pieces on the right fill one half.</desc>
+  <defs>
+    <marker id="turn-tip" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L8 4 0 8Z" fill="#24343b"/>
+    </marker>
+  </defs>
+  <g font-family="sans-serif" font-size="16" fill="#24343b">
+    <text x="90" y="21" font-weight="700" text-anchor="middle">Quarter-turns</text>
+    <circle id="rim" cx="90" cy="107" r="60" fill="#fff"/>
+    <path id="shaded-fourth" d="M90 107H30A60 60 0 0 1 90 47Z" fill="#d8eae4"/>
+    <g stroke="#24343b" stroke-width="2" fill="none">
+      <circle cx="90" cy="107" r="60" stroke-width="2.4"/>
+      <line id="vertical-cut" x1="90" y1="47" x2="90" y2="167"/>
+      <line id="horizontal-cut" x1="30" y1="107" x2="150" y2="107"/>
+      <path id="two-neighbors" d="M166 47h7v120h-7"/>
+    </g>
+    <text x="182" y="103">Two fourths</text>
+    <text x="182" y="123">fill a half.</text>
+    <circle id="center" cx="90" cy="107" r="3.5"/>
+    <g fill="none" stroke="#24343b" stroke-width="1.8" marker-end="url(#turn-tip)">
+      <path id="quarter-turn-1" d="M39.088312 56.088312A72 72 0 0 1 140.911688 56.088312"/>
+      <path id="quarter-turn-2" d="M39.088312 56.088312A72 72 0 0 1 140.911688 56.088312" transform="rotate(90 90 107)"/>
+      <path id="quarter-turn-3" d="M39.088312 56.088312A72 72 0 0 1 140.911688 56.088312" transform="rotate(180 90 107)"/>
+      <path id="quarter-turn-4" d="M39.088312 56.088312A72 72 0 0 1 140.911688 56.088312" transform="rotate(270 90 107)"/>
+    </g>
+  </g>
+</svg>

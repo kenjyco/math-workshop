@@ -16,11 +16,19 @@ Split a circle or rectangle into two or four parts of equal area.
 
 On the first disk, a straight cut runs from the top through the center to the bottom. It makes two **halves**. Give one piece a half-turn about the center. Its straight edge and curved edge fit the other piece exactly, so the areas match. Put the halves together along the cut. The two curved edges rebuild the entire rim and the two pieces fill the disk.
 
+![A vertical cut through the center makes two halves. A half-turn matches one half to the other.](disk-halves.svg)
+
+[Open the full-size disk halves](disk-halves.svg).
+
 <!-- /lesson-part -->
 
 <!-- lesson-part: rebuild-four-fourths -->
 
 Make the same top-to-bottom cut on the second disk. Then cut from left to right through the center so the two cuts meet at square corners. It splits each half into two matching pieces. Give one piece a quarter-turn at a time. In four positions it fills the four regions exactly once. Each region is **a fourth of the disk**, also called **a quarter of the disk**. Two neighboring fourths fit the original half. On this same whole, a quarter covers less area than a half.
+
+![Two cuts cross at the disk’s center and make four equal pieces. Turning the shaded piece a quarter-turn at a time matches each region. The two pieces on the right fill a half.](disk-fourths.svg)
+
+[Open the full-size disk fourths](disk-fourths.svg).
 
 <!-- /lesson-part -->
 
@@ -30,7 +38,7 @@ Before giving a piece a share name, point to its whole. One of two equal shares 
 
 <!-- /lesson-part -->
 
-**Parent bridge.** In the [disk and rectangle drawing](equal-shares.svg), point to the single shaded piece in the second disk. “A quarter of the disk” and “a fourth of the disk” name that very same share. Four copies fit around the center to rebuild the whole disk.
+**Parent bridge.** In the [disk fourths drawing](disk-fourths.svg), point to the single shaded piece. “A quarter of the disk” and “a fourth of the disk” name that very same share. Four copies fit around the center to rebuild the whole disk.
 
 ## Checking shares of a rectangle
 

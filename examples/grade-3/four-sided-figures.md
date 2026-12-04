@@ -20,6 +20,10 @@ Compare the sides. Each crosses a two-by-two grid square along its diagonal, so 
 
 Turn the page until one side is level. Now turn your paper corner to fit. The corner still lines up and the sides keep their lengths. B keeps all four names.
 
+[Open the full-size square rotation](turn-square-b.svg).
+
+![The square and its grid before and after a 45° turn. The same corner is marked with a dot. One equal-side mark remains on each side, and a right-angle mark still fits at each corner.](turn-square-b.svg)
+
 <!-- /lesson-part -->
 
 <!-- lesson-part: check-equal-sides-and-corners -->

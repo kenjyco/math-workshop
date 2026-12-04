@@ -18,6 +18,12 @@ A cube is a solid. Its flat surfaces are **faces**. You may see only some of its
 
 Imagine bending the row at its three shared edges until the two free ends meet. Four squares wrap around the cube. The square above the second closes the top and the one below it closes the bottom. Open it back out and count the four around the middle plus the two ends. All six faces are still there.
 
+Follow each label from the net to the folded cube. The second view shows the three faces hidden in the first. The sloping faces in the sketches are square on the cube.
+
+![The square belt reads Left, Front, Right and Back, with Top and Bottom attached to Front. The folded views together show all six of those faces.](cube-and-six-faces.svg)
+
+[Open the full-size cube and its net](cube-and-six-faces.svg).
+
 <!-- /lesson-part -->
 
 <!-- lesson-part: draw-two-polygon-outlines -->
@@ -75,6 +81,10 @@ If you are drawing the cuts, mark the middle line on the first four-by-two sheet
 <!-- lesson-part: fit-and-rebuild -->
 
 Slide one middle-cut rectangle onto the other. Their edges match. In the diagonal cut, turning one triangle halfway around the rectangle's center matches the other triangle. Each pair fits its original paper with the cut edges together, leaving no gap or overlap. Thus each piece covers half the area of its whole. The original sheets cover the same amount of paper, so a rectangular half and a triangular half also cover the same amount. Their outlines have different numbers of sides.
+
+![Two matching four-by-two sheets. Slide one square half across the first sheet or turn one triangular half halfway around the second sheet’s center. Each half covers four square units.](matching-sheet-halves.svg)
+
+[Open the full-size matching sheet halves](matching-sheet-halves.svg).
 
 <!-- /lesson-part -->
 

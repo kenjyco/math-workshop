@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="292" viewBox="0 0 380 292" role="img" aria-labelledby="title desc">
+  <title id="title">Cut straight across through the stepped floor</title>
+  <desc id="desc">The same stepped floor has rows of four, six and six one-foot squares. A four-foot horizontal seam separates the one-by-four top strip from the two-by-six rectangle below. Both pieces together cover sixteen square feet.</desc>
+  <rect width="380" height="292" fill="white"/>
+  <g id="foot-square-grid" stroke="#69838b" stroke-width="1.4">
+    <rect x="22" y="53" width="56" height="56" fill="#e0f0ee"/>
+    <rect x="78" y="53" width="56" height="56" fill="#e0f0ee"/>
+    <rect x="134" y="53" width="56" height="56" fill="#e0f0ee"/>
+    <rect x="190" y="53" width="56" height="56" fill="#e0f0ee"/>
+    <rect x="22" y="109" width="56" height="56" fill="white"/>
+    <rect x="78" y="109" width="56" height="56" fill="white"/>
+    <rect x="134" y="109" width="56" height="56" fill="white"/>
+    <rect x="190" y="109" width="56" height="56" fill="white"/>
+    <rect x="246" y="109" width="56" height="56" fill="white"/>
+    <rect x="302" y="109" width="56" height="56" fill="white"/>
+    <rect x="22" y="165" width="56" height="56" fill="white"/>
+    <rect x="78" y="165" width="56" height="56" fill="white"/>
+    <rect x="134" y="165" width="56" height="56" fill="white"/>
+    <rect x="190" y="165" width="56" height="56" fill="white"/>
+    <rect x="246" y="165" width="56" height="56" fill="white"/>
+    <rect x="302" y="165" width="56" height="56" fill="white"/>
+  </g>
+  <polygon id="outer-outline" points="22,53 246,53 246,109 358,109 358,221 22,221" fill="none" stroke="#22353e" stroke-width="3.1" stroke-linejoin="round"/>
+  <g id="interior-seam" stroke="#22353e" stroke-width="4.2" stroke-dasharray="9 4">
+    <line x1="22" y1="109" x2="246" y2="109"/>
+  </g>
+  <g font-family="Arial, sans-serif" fill="#22353e" text-anchor="middle">
+    <text x="190" y="30" font-size="24" font-weight="700">Cut straight across</text>
+    <text x="190" y="255" font-size="24" font-weight="700">1 × 4 + 2 × 6 = 16 ft²</text>
+    <text x="190" y="281" font-size="20">Each tile is 1 ft²</text>
+  </g>
+</svg>

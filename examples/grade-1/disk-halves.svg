@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="272" height="184" viewBox="0 0 272 184" role="img" aria-labelledby="title desc">
+  <title id="title">A half-turn matches the two halves</title>
+  <desc id="desc">A straight cut goes from top to bottom through the center. Turn the shaded half around the center to fill the other half exactly. The two curved edges rebuild the complete rim.</desc>
+  <defs>
+    <marker id="turn-tip" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L8 4 0 8Z" fill="#24343b"/>
+    </marker>
+  </defs>
+  <g font-family="sans-serif" font-size="16" fill="#24343b">
+    <text x="90" y="21" font-weight="700" text-anchor="middle">Half-turn</text>
+    <text x="175" y="103">Two halves</text>
+    <text x="175" y="123">fill the disk.</text>
+    <circle id="rim" cx="90" cy="107" r="60" fill="#fff"/>
+    <path id="left-half" d="M90 47A60 60 0 0 0 90 167Z" fill="#d8eae4"/>
+    <path id="right-half" d="M90 47A60 60 0 0 1 90 167Z" fill="#fff"/>
+    <circle cx="90" cy="107" r="60" fill="none" stroke="#24343b" stroke-width="2.4"/>
+    <line id="diameter" x1="90" y1="47" x2="90" y2="167" stroke="#24343b" stroke-width="2"/>
+    <circle id="center" cx="90" cy="107" r="3.5"/>
+    <path id="half-turn" d="M18 107A72 72 0 0 1 162 107" fill="none" stroke="#24343b" stroke-width="1.8" marker-end="url(#turn-tip)"/>
+  </g>
+</svg>
