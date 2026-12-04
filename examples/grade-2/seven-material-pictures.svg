@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="248" viewBox="0 0 288 248" role="img" aria-labelledby="title desc">
+<title id="title">Picture graph of strip materials</title>
+<desc id="desc">One strip symbol counts one strip. Paper has three, felt two, foil one and cork one. The strip labeled B is one of the felt symbols.</desc>
+<rect x="0" y="0" width="288" height="248" fill="#fff"/>
+<text x="18" y="28" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#26343a">Picture graph by material</text>
+<path id="one-strip-key-symbol" d="M 18 46 h 37 l 6 6 v 15 h -43 z" fill="#b3d4d5" stroke="#26343a" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="73" y="63" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="normal" fill="#26343a">= one strip</text>
+<line x1="18" y1="80" x2="270" y2="80" stroke="#c8d6d6" stroke-width="1.4" stroke-linecap="round"/>
+<g id="paper-pictures">
+  <text x="18" y="113" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">Paper</text>
+  <path id="paper-picture-1" d="M 100 96 h 37 l 6 6 v 15 h -43 z" fill="#b3d4d5" stroke="#26343a" stroke-width="1.4" stroke-linejoin="round"/>
+  <path id="paper-picture-2" d="M 155 96 h 37 l 6 6 v 15 h -43 z" fill="#b3d4d5" stroke="#26343a" stroke-width="1.4" stroke-linejoin="round"/>
+  <path id="paper-picture-3" d="M 210 96 h 37 l 6 6 v 15 h -43 z" fill="#b3d4d5" stroke="#26343a" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<g id="felt-pictures">
+  <text x="18" y="152" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">Felt</text>
+  <path id="strip-B-picture" d="M 100 135 h 37 l 6 6 v 15 h -43 z" fill="#b3d4d5" stroke="#26343a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="120" y="152" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#26343a">B</text>
+  <path id="felt-picture-2" d="M 155 135 h 37 l 6 6 v 15 h -43 z" fill="#b3d4d5" stroke="#26343a" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<g id="foil-pictures">
+  <text x="18" y="191" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">Foil</text>
+  <path id="foil-picture-1" d="M 100 174 h 37 l 6 6 v 15 h -43 z" fill="#b3d4d5" stroke="#26343a" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+<g id="cork-pictures">
+  <text x="18" y="230" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="normal" fill="#26343a">Cork</text>
+  <path id="cork-picture-1" d="M 100 213 h 37 l 6 6 v 15 h -43 z" fill="#b3d4d5" stroke="#26343a" stroke-width="1.4" stroke-linejoin="round"/>
+</g>
+</svg>

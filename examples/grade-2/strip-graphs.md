@@ -4,7 +4,7 @@ Grade 2 · Measurement plots and category graphs
 
 ## Measuring the sample strips
 
-**[2.MD.D.9](https://www.thecorestandards.org/Math/Content/2/MD/D/9/).** Seven sample strips have a length and a material. How long is each strip to the nearest whole centimeter? Follow one strip from its letter to its free end. Every strip starts at the ruler's zero. One centimeter spans 50 drawing units. Compare the free end with the two nearest whole marks and record the closer one.
+**[2.MD.D.9](https://www.thecorestandards.org/Math/Content/2/MD/D/9/).** Seven sample strips have a length and a material. How long is each strip to the nearest whole centimeter? Follow one strip from its letter to its free end. Every strip starts at the ruler's zero. Compare the free end with the two nearest whole marks and record the closer one.
 
 ![Seven strips A through G share a zero on a centimeter scale. Their ends are nearest the 4, 6, 6, 3, 7, 7 and 8 cm marks in order.](sample-strips.svg)
 
@@ -26,7 +26,19 @@ For B the end falls just short of 6 and for C just past 6. Both are closer to 6 
 
 **[2.MD.D.9](https://www.thecorestandards.org/Math/Content/2/MD/D/9/).** On the line plot, place one cross above the rounded length of each strip. Each step along the baseline is 1 cm. Keep 5 one full step after 4 and one full step before 6. An empty stack means no strip rounded to that length. When there is already a cross at a value, put the next one above it.
 
-![Line plot with one cross at 3, one at 4, none at 5, two at 6, two at 7 and one at 8 cm. Picture and single-unit bar graphs both show paper 3, felt 2, foil 1 and cork 1.](lengths-and-materials.svg)
+[Open the full-size line plot](seven-rounded-lengths.svg).
+
+![One cross per measured strip on equally spaced centimeter marks. Five centimeters has an empty stack. Strip B is one of two crosses at 6 centimeters.](seven-rounded-lengths.svg)
+
+Strip B measures 5.8 cm, so its cross is above 6 cm. B is felt, so it counts once in the felt group of each material graph.
+
+[Open the full-size picture graph](seven-material-pictures.svg).
+
+![One symbol counts one strip. The paper row has three symbols, felt has two, and foil and cork have one each. B labels one symbol in the felt row.](seven-material-pictures.svg)
+
+[Open the full-size bar graph](seven-material-bars.svg).
+
+![Four bars start at zero and measure the number of strips. Paper reaches three, felt two, foil one and cork one. B marks one unit of the felt bar.](seven-material-bars.svg)
 
 <!-- /lesson-part -->
 

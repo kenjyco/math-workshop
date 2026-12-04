@@ -27,6 +27,12 @@ Move each visit number into the column for its bird. Use each number once. Visit
 
 How many visits of each kind? Reading down gives **4 robin, 2 wren and 4 finch visits**. Robins and finches tie for the most. How many visits altogether? 4 + 2 + 4 = 6 + 4 = **10 visits**.
 
+Make one tally mark for each visit. Robin has four upright strokes, wren has two and finch has four. In a separate count of all visits, the first four strokes stand upright. The fifth stroke goes across them to make a group of five. Visits 6 through 10 make another group of five. The total shows the same visits counted together.
+
+[Open the full-size feeder tallies](tallies-for-the-feeder.svg).
+
+![Robin has four tallies, wren two and finch four. In a separate count of all visits, the fifth mark crosses four uprights. Visits 1 through 5 and visits 6 through 10 form two groups of five.](tallies-for-the-feeder.svg)
+
 Check the display in reverse. Its columns give four “robin” labels, two “wren” labels and four “finch” labels. Return each label to its numbered place. Reading positions 1 through 10 recovers the original list, with each visit used once.
 
 Now cover the numbers on the marks. You can still count each kind. Can you tell whether the first visit was a robin or a wren? Either could have come first. The numbers are what let us put the visits back in order.
