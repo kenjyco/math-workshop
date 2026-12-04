@@ -1,0 +1,474 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="807" viewBox="0 0 288 538" role="img" aria-labelledby="title desc">
+  <title id="title">84 divided by 4, path B</title>
+  <desc id="desc">Read from top to bottom. In each schematic state, one dot names one original item and the same four positions stay together in each box. Dashed boxes enclose available items. Solid boxes enclose items already removed and credited. An underline spans each row of newly credited groups. Start with zero groups credited and 84 items available. Remove 80 items and credit 20 groups. 20 groups are now credited and 4 items are still available. Remove 4 items and credit 1 group. 21 groups are now credited and 0 items are still available. Zero items remain, which is fewer than four, so the division is complete.</desc>
+  <rect width="288" height="538" fill="#fff"/>
+  <g font-family="Arial, sans-serif" font-size="14" fill="#19252c">
+    <text x="12" y="25" font-size="18" font-weight="700">Path B · 20 + 1 groups</text>
+    <text x="12" y="47">Schematic · 4 items per box</text>
+    <rect x="12" y="58" width="16" height="16" rx="2" fill="#fff" stroke="#19252c" stroke-dasharray="2 2"/>
+    <text x="34" y="71">Available items</text>
+    <rect x="149" y="58" width="16" height="16" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+    <text x="171" y="71">Credited groups</text>
+    <text x="12" y="93">Underline shows groups credited this step.</text>
+    <g id="after-0-groups" transform="translate(12 117)">
+      <text y="0" font-weight="700">Start</text>
+      <text y="21">0 groups credited · 84 items left</text>
+      <g id="state-0-group-1" class="available" transform="translate(0 34)">
+        <rect width="22" height="22" rx="2" fill="#fff" stroke="#19252c" stroke-dasharray="2 2"/>
+        <circle cx="7" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="7" cy="15" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="15" r="2.5" fill="#19252c"/>
+      </g>
+      <g id="state-0-group-2" class="available" transform="translate(27 34)">
+        <rect width="22" height="22" rx="2" fill="#fff" stroke="#19252c" stroke-dasharray="2 2"/>
+        <circle cx="7" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="7" cy="15" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="15" r="2.5" fill="#19252c"/>
+      </g>
+      <g id="state-0-group-3" class="available" transform="translate(54 34)">
+        <rect width="22" height="22" rx="2" fill="#fff" stroke="#19252c" stroke-dasharray="2 2"/>
+        <circle cx="7" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="7" cy="15" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="15" r="2.5" fill="#19252c"/>
+      </g>
+      <g id="state-0-group-4" class="available" transform="translate(81 34)">
+        <rect width="22" height="22" rx="2" fill="#fff" stroke="#19252c" stroke-dasharray="2 2"/>
+        <circle cx="7" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="7" cy="15" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="15" r="2.5" fill="#19252c"/>
+      </g>
+      <g id="state-0-group-5" class="available" transform="translate(108 34)">
+        <rect width="22" height="22" rx="2" fill="#fff" stroke="#19252c" stroke-dasharray="2 2"/>
+        <circle cx="7" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="7" cy="15" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="15" r="2.5" fill="#19252c"/>
+      </g>
+      <g id="state-0-group-6" class="available" transform="translate(135 34)">
+        <rect width="22" height="22" rx="2" fill="#fff" stroke="#19252c" stroke-dasharray="2 2"/>
+        <circle cx="7" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="7" cy="15" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="15" r="2.5" fill="#19252c"/>
+      </g>
+      <g id="state-0-group-7" class="available" transform="translate(162 34)">
+        <rect width="22" height="22" rx="2" fill="#fff" stroke="#19252c" stroke-dasharray="2 2"/>
+        <circle cx="7" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="7" cy="15" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="15" r="2.5" fill="#19252c"/>
+      </g>
+      <g id="state-0-group-8" class="available" transform="translate(189 34)">
+        <rect width="22" height="22" rx="2" fill="#fff" stroke="#19252c" stroke-dasharray="2 2"/>
+        <circle cx="7" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="7" cy="15" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="15" r="2.5" fill="#19252c"/>
+      </g>
+      <g id="state-0-group-9" class="available" transform="translate(216 34)">
+        <rect width="22" height="22" rx="2" fill="#fff" stroke="#19252c" stroke-dasharray="2 2"/>
+        <circle cx="7" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="7" cy="15" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="15" r="2.5" fill="#19252c"/>
+      </g>
+      <g id="state-0-group-10" class="available" transform="translate(243 34)">
+        <rect width="22" height="22" rx="2" fill="#fff" stroke="#19252c" stroke-dasharray="2 2"/>
+        <circle cx="7" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="7" cy="15" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="15" r="2.5" fill="#19252c"/>
+      </g>
+      <g id="state-0-group-11" class="available" transform="translate(0 63)">
+        <rect width="22" height="22" rx="2" fill="#fff" stroke="#19252c" stroke-dasharray="2 2"/>
+        <circle cx="7" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="7" cy="15" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="15" r="2.5" fill="#19252c"/>
+      </g>
+      <g id="state-0-group-12" class="available" transform="translate(27 63)">
+        <rect width="22" height="22" rx="2" fill="#fff" stroke="#19252c" stroke-dasharray="2 2"/>
+        <circle cx="7" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="7" cy="15" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="15" r="2.5" fill="#19252c"/>
+      </g>
+      <g id="state-0-group-13" class="available" transform="translate(54 63)">
+        <rect width="22" height="22" rx="2" fill="#fff" stroke="#19252c" stroke-dasharray="2 2"/>
+        <circle cx="7" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="7" cy="15" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="15" r="2.5" fill="#19252c"/>
+      </g>
+      <g id="state-0-group-14" class="available" transform="translate(81 63)">
+        <rect width="22" height="22" rx="2" fill="#fff" stroke="#19252c" stroke-dasharray="2 2"/>
+        <circle cx="7" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="7" cy="15" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="15" r="2.5" fill="#19252c"/>
+      </g>
+      <g id="state-0-group-15" class="available" transform="translate(108 63)">
+        <rect width="22" height="22" rx="2" fill="#fff" stroke="#19252c" stroke-dasharray="2 2"/>
+        <circle cx="7" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="7" cy="15" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="15" r="2.5" fill="#19252c"/>
+      </g>
+      <g id="state-0-group-16" class="available" transform="translate(135 63)">
+        <rect width="22" height="22" rx="2" fill="#fff" stroke="#19252c" stroke-dasharray="2 2"/>
+        <circle cx="7" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="7" cy="15" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="15" r="2.5" fill="#19252c"/>
+      </g>
+      <g id="state-0-group-17" class="available" transform="translate(162 63)">
+        <rect width="22" height="22" rx="2" fill="#fff" stroke="#19252c" stroke-dasharray="2 2"/>
+        <circle cx="7" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="7" cy="15" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="15" r="2.5" fill="#19252c"/>
+      </g>
+      <g id="state-0-group-18" class="available" transform="translate(189 63)">
+        <rect width="22" height="22" rx="2" fill="#fff" stroke="#19252c" stroke-dasharray="2 2"/>
+        <circle cx="7" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="7" cy="15" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="15" r="2.5" fill="#19252c"/>
+      </g>
+      <g id="state-0-group-19" class="available" transform="translate(216 63)">
+        <rect width="22" height="22" rx="2" fill="#fff" stroke="#19252c" stroke-dasharray="2 2"/>
+        <circle cx="7" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="7" cy="15" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="15" r="2.5" fill="#19252c"/>
+      </g>
+      <g id="state-0-group-20" class="available" transform="translate(243 63)">
+        <rect width="22" height="22" rx="2" fill="#fff" stroke="#19252c" stroke-dasharray="2 2"/>
+        <circle cx="7" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="7" cy="15" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="15" r="2.5" fill="#19252c"/>
+      </g>
+      <g id="state-0-group-21" class="available" transform="translate(0 92)">
+        <rect width="22" height="22" rx="2" fill="#fff" stroke="#19252c" stroke-dasharray="2 2"/>
+        <circle cx="7" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="7" cy="15" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="15" r="2.5" fill="#19252c"/>
+      </g>
+      <path d="M0 128H264" fill="none" stroke="#9aa8ab"/>
+    </g>
+    <g id="after-20-groups" transform="translate(12 268)">
+      <text y="0" font-weight="700">Remove 80 items → credit 20 groups</text>
+      <text y="21">20 groups credited · 4 items left</text>
+      <g id="state-20-group-1" class="credited" transform="translate(0 34)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-20-group-2" class="credited" transform="translate(27 34)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-20-group-3" class="credited" transform="translate(54 34)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-20-group-4" class="credited" transform="translate(81 34)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-20-group-5" class="credited" transform="translate(108 34)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-20-group-6" class="credited" transform="translate(135 34)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-20-group-7" class="credited" transform="translate(162 34)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-20-group-8" class="credited" transform="translate(189 34)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-20-group-9" class="credited" transform="translate(216 34)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-20-group-10" class="credited" transform="translate(243 34)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-20-group-11" class="credited" transform="translate(0 63)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-20-group-12" class="credited" transform="translate(27 63)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-20-group-13" class="credited" transform="translate(54 63)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-20-group-14" class="credited" transform="translate(81 63)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-20-group-15" class="credited" transform="translate(108 63)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-20-group-16" class="credited" transform="translate(135 63)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-20-group-17" class="credited" transform="translate(162 63)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-20-group-18" class="credited" transform="translate(189 63)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-20-group-19" class="credited" transform="translate(216 63)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-20-group-20" class="credited" transform="translate(243 63)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-20-group-21" class="available" transform="translate(0 92)">
+        <rect width="22" height="22" rx="2" fill="#fff" stroke="#19252c" stroke-dasharray="2 2"/>
+        <circle cx="7" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="7" r="2.5" fill="#19252c"/>
+        <circle cx="7" cy="15" r="2.5" fill="#19252c"/>
+        <circle cx="15" cy="15" r="2.5" fill="#19252c"/>
+      </g>
+      <path d="M0 60H265" fill="none" stroke="#19252c" stroke-width="2"/>
+      <path d="M0 89H265" fill="none" stroke="#19252c" stroke-width="2"/>
+      <text x="33" y="107">Enough for one more group</text>
+      <path d="M0 128H264" fill="none" stroke="#9aa8ab"/>
+    </g>
+    <g id="after-21-groups" transform="translate(12 419)">
+      <text y="0" font-weight="700">Remove 4 items → credit 1 group</text>
+      <text y="21">21 groups credited · 0 items left</text>
+      <g id="state-21-group-1" class="credited" transform="translate(0 34)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-21-group-2" class="credited" transform="translate(27 34)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-21-group-3" class="credited" transform="translate(54 34)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-21-group-4" class="credited" transform="translate(81 34)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-21-group-5" class="credited" transform="translate(108 34)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-21-group-6" class="credited" transform="translate(135 34)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-21-group-7" class="credited" transform="translate(162 34)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-21-group-8" class="credited" transform="translate(189 34)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-21-group-9" class="credited" transform="translate(216 34)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-21-group-10" class="credited" transform="translate(243 34)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-21-group-11" class="credited" transform="translate(0 63)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-21-group-12" class="credited" transform="translate(27 63)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-21-group-13" class="credited" transform="translate(54 63)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-21-group-14" class="credited" transform="translate(81 63)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-21-group-15" class="credited" transform="translate(108 63)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-21-group-16" class="credited" transform="translate(135 63)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-21-group-17" class="credited" transform="translate(162 63)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-21-group-18" class="credited" transform="translate(189 63)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-21-group-19" class="credited" transform="translate(216 63)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-21-group-20" class="credited" transform="translate(243 63)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <g id="state-21-group-21" class="credited" transform="translate(0 92)">
+        <rect width="22" height="22" rx="2" fill="#d8e8e9" stroke="#19252c"/>
+        <circle cx="7" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="7" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="7" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+        <circle cx="15" cy="15" r="2.5" fill="#fff" stroke="#19252c" stroke-width="1.1"/>
+      </g>
+      <path d="M0 118H22" fill="none" stroke="#19252c" stroke-width="2"/>
+      <text x="33" y="107">Fewer than 4 items left. Finished.</text>
+    </g>
+  </g>
+</svg>

@@ -32,6 +32,20 @@ Suppose you know Sol has 12 beads, three times as many as Inez, but Inez's count
 
 <!-- /lesson-part -->
 
+<!-- lesson-part: one-pair-two-conditions -->
+
+The large box has five times as many buttons as the small box. It also has 36 more buttons than the small box. How many buttons are in each box?
+
+![The small box matches the first of five equal bars for the large box. A bracket under the four remaining bars marks 36 extra buttons.](one-reference-four-extra.svg)
+
+[Open the full-size button-box bars.](one-reference-four-extra.svg)
+
+Start with the small box as one group. The large box holds five equal groups of that size. Match the small box to the first group in the large box. The four groups left over must hold the 36 extra buttons.
+
+Each group holds **36 ÷ 4 = 9 buttons**. That fixes the count in the small box. The large box holds **5 × 9 = 45 buttons**. Check both clues with the same pair. For the multiplicative comparison, 45 is five times 9. For the additive comparison, 45 − 9 = 36 more buttons.
+
+<!-- /lesson-part -->
+
 <!-- lesson-part: compare-a-new-pair -->
 
 Omar has 30 beads and Lila has 6 beads. Complete the sentence “Omar has ___ times as many beads as Lila.” Write an equation with the multiplier missing. Find the multiplier and check it by multiplication.

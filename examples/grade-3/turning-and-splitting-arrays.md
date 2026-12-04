@@ -17,6 +17,8 @@ Turn a tray a quarter turn clockwise. Its three rows of four become four rows of
 
 Label the dots across the original rows A B C D, E F G H and I J K L. After the turn, read across the new rows. The original columns become I E A, J F B, K G C and L H D. Each letter occurs once in both arrangements, so every original dot is still there.
 
+[![Every labeled counter turns with the tray. The first column A, E, I becomes the first row I, E, A. The marked top-left corner moves to the top right.](quarter-turn-twelve.svg)](quarter-turn-twelve.svg)
+
 4 + 4 + 4 and 3 + 3 + 3 + 3 both count **12 dots**. Before the turn, there are three rows with four dots in each. After the turn, there are four rows with three dots in each. The row count and the count in each row switch roles, so **3 × 4 = 4 × 3**. This is the commutative property of multiplication.
 
 <!-- /lesson-part -->
@@ -38,6 +40,8 @@ A wider tray has seven rows of eight. Slide a divider after the fifth column.
 ```
 
 Each of the seven rows has five dots to the left of the divider and three to the right. Every dot lies on exactly one side. The left region holds **7 × 5 = 35** dots and the right region holds **7 × 3 = 21** dots. Joining the regions restores the whole tray.
+
+[![In each of seven rows, five counters lie left of the divider and three lie right. The 35 and 21 counters on the two sides make 56 altogether.](seven-rows-split.svg)](seven-rows-split.svg)
 
 **7 × (5 + 3) = (7 × 5) + (7 × 3) = 35 + 21 = 56 dots.** Counting by eights through the seven original rows gives 8, 16, 24, 32, 40, 48, 56. Multiplying both parts of the split and adding their products is the distributive property.
 

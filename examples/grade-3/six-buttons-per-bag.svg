@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="245" viewBox="0 0 320 245" role="img" aria-labelledby="title desc" font-family="system-ui, sans-serif" fill="#193644">
+  <title id="title">Pack 24 buttons six to a bag</title>
+  <desc id="desc">A tape of 24 buttons is marked off in equal spans of six buttons. Each bracket identifies one bag. Four equal spans fill the tape, so four bags are filled.</desc>
+  <rect width="320" height="245" fill="white" />
+  <text x="16" y="28" font-size="21" font-weight="bold">Pack six buttons per bag</text>
+  <g id="whole" text-anchor="middle">
+    <text x="160" y="61" font-size="18" font-weight="bold">24 buttons in all</text>
+    <path d="M16 79 V70 H304 V79" fill="none" stroke="#193644" stroke-width="2" />
+  </g>
+  <!-- One button is 12 units of length, the same scale as the sharing tape. -->
+  <g id="packing-tape">
+    <rect x="16" y="89" width="288" height="38" fill="#d7e9e5" stroke="#193644" stroke-width="2" />
+    <path d="M88 89 V127 M160 89 V127 M232 89 V127" fill="none" stroke="#193644" stroke-width="2" />
+    <g font-size="18" font-weight="bold" text-anchor="middle">
+      <text x="52" y="114">6</text>
+      <text x="124" y="114">6</text>
+      <text x="196" y="114">6</text>
+      <text x="268" y="114">6</text>
+    </g>
+  </g>
+  <g id="bag-brackets" text-anchor="middle">
+    <path d="M17 136 V145 H87 V136 M89 136 V145 H159 V136 M161 136 V145 H231 V136 M233 136 V145 H303 V136" fill="none" stroke="#193644" stroke-width="2" />
+    <g font-size="16">
+      <text x="52" y="169">Bag 1</text>
+      <text x="124" y="169">Bag 2</text>
+      <text x="196" y="169">Bag 3</text>
+      <text x="268" y="169">Bag 4</text>
+    </g>
+  </g>
+  <text x="16" y="201" font-size="18">? bags of six buttons</text>
+  <text x="16" y="232" font-size="18" font-weight="bold">24 ÷ 6 = 4 bags</text>
+</svg>

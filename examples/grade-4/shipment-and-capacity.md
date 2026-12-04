@@ -23,6 +23,10 @@ Grade 4 · Remainders in multistep problems
 1. One pack holds **6 clips**. Four packs make one carton, so 4 × 6 = **24 clips per carton**.
 2. Five cartons make the shipment, so C = 5 × 24 = **120 clips in the shipment**.
 
+[![Five cartons enclose four packs each, with six clip marks per pack. The arrow leads from carton E to an enlarged view of the same carton.](packing-chain.svg)](packing-chain.svg)
+
+Count carton E once. The enlarged view shows the same four packs with six clips in each.
+
 “24 clips per carton” is a complete packing instruction. Counting all the clips takes five copies of that subtotal. The 30 cm describes a carton’s length and supplies no clip count.
 
 Check backward. Split 120 clips among five cartons to get 24 clips per carton. Split those 24 clips among four packs to recover 6 clips per pack. Rounding 24 to 20 gives about 100 clips for five cartons.

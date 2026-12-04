@@ -23,6 +23,10 @@ Each amount and total is within 20. [Additive situations, Table 1, p. 88](https:
 
 **[1.OA.A.1](https://www.thecorestandards.org/Math/Content/1/OA/A/1/).** The tray holds only round and square buttons. These are **parts** of one collection. They need not arrive or leave.
 
+[![One tray holds four round buttons and three square buttons, seven in all. A different count is hidden in each equation.](round-and-square-parts.svg)](round-and-square-parts.svg)
+
+Use the same tray for all three questions. Cover the count the question asks for and use the other two counts to find it.
+
 | Story | Requested quantity | Model, answer and check |
 |---|---|---|
 | Four are round and three are square. How many buttons are on the tray? | The whole tray. | `○○○○  ■■■` gives 4 + 3 = □. Count on 5, 6, 7. **7 buttons** in all. Removing either group leaves the other. |

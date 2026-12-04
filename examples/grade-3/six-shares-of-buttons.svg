@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="245" viewBox="0 0 320 245" role="img" aria-labelledby="title desc" font-family="system-ui, sans-serif" fill="#193644">
+  <title id="title">Share 24 buttons among six people</title>
+  <desc id="desc">A tape of 24 buttons is divided into six equal spans. Each numbered span belongs to one person. The question is how many buttons fit in one span. Each person gets four buttons.</desc>
+  <rect width="320" height="245" fill="white" />
+  <text x="16" y="28" font-size="21" font-weight="bold">Share among six people</text>
+  <g id="whole" text-anchor="middle">
+    <text x="160" y="61" font-size="18" font-weight="bold">24 buttons in all</text>
+    <path d="M16 79 V70 H304 V79" fill="none" stroke="#193644" stroke-width="2" />
+  </g>
+  <!-- One button is 12 units of length, the same scale as the packing tape. -->
+  <g id="sharing-tape">
+    <rect x="16" y="89" width="288" height="38" fill="#d7e9e5" stroke="#193644" stroke-width="2" />
+    <path d="M64 89 V127 M112 89 V127 M160 89 V127 M208 89 V127 M256 89 V127" fill="none" stroke="#193644" stroke-width="2" />
+    <g font-size="18" font-weight="bold" text-anchor="middle">
+      <text x="40" y="114">1</text>
+      <text x="88" y="114">2</text>
+      <text x="136" y="114">3</text>
+      <text x="184" y="114">4</text>
+      <text x="232" y="114">5</text>
+      <text x="280" y="114">6</text>
+    </g>
+  </g>
+  <g id="one-share">
+    <path d="M16 136 V145 H64 V136 M40 145 V157" fill="none" stroke="#193644" stroke-width="2" />
+    <text x="16" y="179" font-size="18">? buttons for one person</text>
+  </g>
+  <text x="16" y="205" font-size="16">Each number labels one person.</text>
+  <text x="16" y="232" font-size="18" font-weight="bold">24 ÷ 6 = 4 buttons per person</text>
+</svg>

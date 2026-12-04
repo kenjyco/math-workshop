@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="206" viewBox="0 0 288 206" role="img" aria-labelledby="title desc">
+  <title id="title">One group matches across the two button boxes</title>
+  <desc id="desc">The small box is one bar of unknown size. Five equal bars of that same size line up end to end for the large box. Both rows start on the same line. A bracket under the last four bars marks 36 extra buttons.</desc>
+  <rect width="288" height="206" fill="white"/>
+  <g font-family="Arial, sans-serif" font-size="15" fill="#19252c">
+    <text x="14" y="24">Small box · one group</text>
+    <text x="14" y="104">Large box · five equal groups</text>
+    <text x="170" y="189" text-anchor="middle" font-weight="bold">36 extra buttons</text>
+  </g>
+  <path d="M14 63V82 M66 63V82 M14 108V115 M66 108V115" fill="none" stroke="#445661" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <g stroke="#253641" stroke-width="2">
+    <rect x="14" y="34" width="52" height="29" fill="#d6e7e8"/>
+    <rect x="14" y="115" width="52" height="29" fill="#d6e7e8"/>
+    <rect x="66" y="115" width="52" height="29" fill="white"/>
+    <rect x="118" y="115" width="52" height="29" fill="white"/>
+    <rect x="170" y="115" width="52" height="29" fill="white"/>
+    <rect x="222" y="115" width="52" height="29" fill="white"/>
+    <path d="M66 150V160H274V150" fill="none"/>
+  </g>
+  <g fill="#19252c" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">
+    <text x="40" y="55">?</text>
+    <text x="40" y="136">?</text>
+    <text x="92" y="136">?</text>
+    <text x="144" y="136">?</text>
+    <text x="196" y="136">?</text>
+    <text x="248" y="136">?</text>
+  </g>
+</svg>

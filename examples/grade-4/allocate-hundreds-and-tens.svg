@@ -1,0 +1,537 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="1249.5" viewBox="0 0 288 833" role="img" aria-labelledby="title description">
+  <title id="title">Share 2,436 items. Give out the hundreds and write zero tens.</title>
+  <desc id="description">Read each panel from top to bottom. Start with two thousands, four hundreds, three tens and six ones. Trade thousands A and B for ten hundreds each, then include the four original hundreds. Give four hundreds to each named share. Zero hundreds remain. Three tens are available and six ones are waiting. Giving one ten to each share would require six tens. Each share gets zero tens, so write zero in the tens place of the quotient. The same three tens are still available. Distances between marks are schematic.</desc>
+  <rect width="288" height="833" fill="#fff"/>
+  <g fill="#24353a" font-family="Arial, Helvetica, sans-serif" font-size="14">
+    <text x="12" y="23" font-size="18" font-weight="700">Share 2,436 items six ways</text>
+    <text x="12" y="44">Schematic · double outlines show trades</text>
+    <g id="input">
+      <rect x="6" y="56" width="276" height="136" fill="#ffffff" stroke="#536b70" rx="6"/>
+      <text x="16" y="79" font-size="16" font-weight="700">1. Start with 2,436 items</text>
+      <text x="16" y="104">2 thousands</text>
+      <g data-place="thousand" data-unit="input-thousand-A">
+        <rect x="160" y="91" width="30" height="18" fill="#d4eae6" stroke="#24353a"/>
+        <text x="175.0" y="106" text-anchor="middle">A</text>
+      </g>
+      <g data-place="thousand" data-unit="input-thousand-B">
+        <rect x="197" y="91" width="30" height="18" fill="#d4eae6" stroke="#24353a"/>
+        <text x="212.0" y="106" text-anchor="middle">B</text>
+      </g>
+      <text x="16" y="129">4 hundreds</text>
+      <g data-place="hundred" data-unit="input-hundred-1">
+        <rect x="160" y="116" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+      </g>
+      <g data-place="hundred" data-unit="input-hundred-2">
+        <rect x="175" y="116" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+      </g>
+      <g data-place="hundred" data-unit="input-hundred-3">
+        <rect x="190" y="116" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+      </g>
+      <g data-place="hundred" data-unit="input-hundred-4">
+        <rect x="205" y="116" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+      </g>
+      <text x="16" y="154">3 tens</text>
+      <g data-place="ten" data-unit="input-ten-A">
+        <rect x="160" y="141" width="26" height="15" fill="#d4eae6" stroke="#24353a"/>
+        <text x="173.0" y="153" text-anchor="middle">A</text>
+      </g>
+      <g data-place="ten" data-unit="input-ten-B">
+        <rect x="193" y="141" width="26" height="15" fill="#d4eae6" stroke="#24353a"/>
+        <text x="206.0" y="153" text-anchor="middle">B</text>
+      </g>
+      <g data-place="ten" data-unit="input-ten-C">
+        <rect x="226" y="141" width="26" height="15" fill="#d4eae6" stroke="#24353a"/>
+        <text x="239.0" y="153" text-anchor="middle">C</text>
+      </g>
+      <text x="16" y="179">6 ones</text>
+      <g data-place="one" data-unit="input-one-1">
+        <rect x="160" y="166" width="9" height="9" fill="#d4eae6" stroke="#24353a"/>
+      </g>
+      <g data-place="one" data-unit="input-one-2">
+        <rect x="172" y="166" width="9" height="9" fill="#d4eae6" stroke="#24353a"/>
+      </g>
+      <g data-place="one" data-unit="input-one-3">
+        <rect x="184" y="166" width="9" height="9" fill="#d4eae6" stroke="#24353a"/>
+      </g>
+      <g data-place="one" data-unit="input-one-4">
+        <rect x="196" y="166" width="9" height="9" fill="#d4eae6" stroke="#24353a"/>
+      </g>
+      <g data-place="one" data-unit="input-one-5">
+        <rect x="208" y="166" width="9" height="9" fill="#d4eae6" stroke="#24353a"/>
+      </g>
+      <g data-place="one" data-unit="input-one-6">
+        <rect x="220" y="166" width="9" height="9" fill="#d4eae6" stroke="#24353a"/>
+      </g>
+    </g>
+    <g id="open-thousands">
+      <rect x="6" y="200" width="276" height="162" fill="#ffffff" stroke="#536b70" rx="6"/>
+      <text x="16" y="223" font-size="16" font-weight="700">2. Trade the 2 thousands</text>
+      <text x="16" y="244">20 traded + 4 original = 24 hundreds</text>
+      <rect x="16" y="253" width="82" height="55" fill="none" stroke="#536b70" rx="3"/>
+      <text x="57" y="270" text-anchor="middle">From A</text>
+      <g data-place="hundred" data-unit="thousand-A-hundred-1">
+        <rect x="21" y="275" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+        <rect x="23" y="277" width="8" height="8" fill="none" stroke="#24353a"/>
+      </g>
+      <g data-place="hundred" data-unit="thousand-A-hundred-2">
+        <rect x="36" y="275" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+        <rect x="38" y="277" width="8" height="8" fill="none" stroke="#24353a"/>
+      </g>
+      <g data-place="hundred" data-unit="thousand-A-hundred-3">
+        <rect x="51" y="275" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+        <rect x="53" y="277" width="8" height="8" fill="none" stroke="#24353a"/>
+      </g>
+      <g data-place="hundred" data-unit="thousand-A-hundred-4">
+        <rect x="66" y="275" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+        <rect x="68" y="277" width="8" height="8" fill="none" stroke="#24353a"/>
+      </g>
+      <g data-place="hundred" data-unit="thousand-A-hundred-5">
+        <rect x="81" y="275" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+        <rect x="83" y="277" width="8" height="8" fill="none" stroke="#24353a"/>
+      </g>
+      <g data-place="hundred" data-unit="thousand-A-hundred-6">
+        <rect x="21" y="290" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+        <rect x="23" y="292" width="8" height="8" fill="none" stroke="#24353a"/>
+      </g>
+      <g data-place="hundred" data-unit="thousand-A-hundred-7">
+        <rect x="36" y="290" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+        <rect x="38" y="292" width="8" height="8" fill="none" stroke="#24353a"/>
+      </g>
+      <g data-place="hundred" data-unit="thousand-A-hundred-8">
+        <rect x="51" y="290" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+        <rect x="53" y="292" width="8" height="8" fill="none" stroke="#24353a"/>
+      </g>
+      <g data-place="hundred" data-unit="thousand-A-hundred-9">
+        <rect x="66" y="290" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+        <rect x="68" y="292" width="8" height="8" fill="none" stroke="#24353a"/>
+      </g>
+      <g data-place="hundred" data-unit="thousand-A-hundred-10">
+        <rect x="81" y="290" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+        <rect x="83" y="292" width="8" height="8" fill="none" stroke="#24353a"/>
+      </g>
+      <rect x="102" y="253" width="82" height="55" fill="none" stroke="#536b70" rx="3"/>
+      <text x="143" y="270" text-anchor="middle">From B</text>
+      <g data-place="hundred" data-unit="thousand-B-hundred-1">
+        <rect x="107" y="275" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+        <rect x="109" y="277" width="8" height="8" fill="none" stroke="#24353a"/>
+      </g>
+      <g data-place="hundred" data-unit="thousand-B-hundred-2">
+        <rect x="122" y="275" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+        <rect x="124" y="277" width="8" height="8" fill="none" stroke="#24353a"/>
+      </g>
+      <g data-place="hundred" data-unit="thousand-B-hundred-3">
+        <rect x="137" y="275" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+        <rect x="139" y="277" width="8" height="8" fill="none" stroke="#24353a"/>
+      </g>
+      <g data-place="hundred" data-unit="thousand-B-hundred-4">
+        <rect x="152" y="275" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+        <rect x="154" y="277" width="8" height="8" fill="none" stroke="#24353a"/>
+      </g>
+      <g data-place="hundred" data-unit="thousand-B-hundred-5">
+        <rect x="167" y="275" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+        <rect x="169" y="277" width="8" height="8" fill="none" stroke="#24353a"/>
+      </g>
+      <g data-place="hundred" data-unit="thousand-B-hundred-6">
+        <rect x="107" y="290" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+        <rect x="109" y="292" width="8" height="8" fill="none" stroke="#24353a"/>
+      </g>
+      <g data-place="hundred" data-unit="thousand-B-hundred-7">
+        <rect x="122" y="290" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+        <rect x="124" y="292" width="8" height="8" fill="none" stroke="#24353a"/>
+      </g>
+      <g data-place="hundred" data-unit="thousand-B-hundred-8">
+        <rect x="137" y="290" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+        <rect x="139" y="292" width="8" height="8" fill="none" stroke="#24353a"/>
+      </g>
+      <g data-place="hundred" data-unit="thousand-B-hundred-9">
+        <rect x="152" y="290" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+        <rect x="154" y="292" width="8" height="8" fill="none" stroke="#24353a"/>
+      </g>
+      <g data-place="hundred" data-unit="thousand-B-hundred-10">
+        <rect x="167" y="290" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+        <rect x="169" y="292" width="8" height="8" fill="none" stroke="#24353a"/>
+      </g>
+      <rect x="188" y="253" width="82" height="55" fill="none" stroke="#536b70" rx="3"/>
+      <text x="229" y="270" text-anchor="middle">Original</text>
+      <g data-place="hundred" data-unit="input-hundred-1">
+        <rect x="202" y="282" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+      </g>
+      <g data-place="hundred" data-unit="input-hundred-2">
+        <rect x="217" y="282" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+      </g>
+      <g data-place="hundred" data-unit="input-hundred-3">
+        <rect x="232" y="282" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+      </g>
+      <g data-place="hundred" data-unit="input-hundred-4">
+        <rect x="247" y="282" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+      </g>
+      <text x="16" y="328">3 tens waiting</text>
+      <g data-place="ten" data-unit="input-ten-A">
+        <rect x="160" y="315" width="26" height="15" fill="#d4eae6" stroke="#24353a"/>
+        <text x="173.0" y="327" text-anchor="middle">A</text>
+      </g>
+      <g data-place="ten" data-unit="input-ten-B">
+        <rect x="193" y="315" width="26" height="15" fill="#d4eae6" stroke="#24353a"/>
+        <text x="206.0" y="327" text-anchor="middle">B</text>
+      </g>
+      <g data-place="ten" data-unit="input-ten-C">
+        <rect x="226" y="315" width="26" height="15" fill="#d4eae6" stroke="#24353a"/>
+        <text x="239.0" y="327" text-anchor="middle">C</text>
+      </g>
+      <text x="16" y="352">6 ones waiting</text>
+      <g data-place="one" data-unit="input-one-1">
+        <rect x="160" y="339" width="9" height="9" fill="#d4eae6" stroke="#24353a"/>
+      </g>
+      <g data-place="one" data-unit="input-one-2">
+        <rect x="172" y="339" width="9" height="9" fill="#d4eae6" stroke="#24353a"/>
+      </g>
+      <g data-place="one" data-unit="input-one-3">
+        <rect x="184" y="339" width="9" height="9" fill="#d4eae6" stroke="#24353a"/>
+      </g>
+      <g data-place="one" data-unit="input-one-4">
+        <rect x="196" y="339" width="9" height="9" fill="#d4eae6" stroke="#24353a"/>
+      </g>
+      <g data-place="one" data-unit="input-one-5">
+        <rect x="208" y="339" width="9" height="9" fill="#d4eae6" stroke="#24353a"/>
+      </g>
+      <g data-place="one" data-unit="input-one-6">
+        <rect x="220" y="339" width="9" height="9" fill="#d4eae6" stroke="#24353a"/>
+      </g>
+    </g>
+    <g id="allocate-hundreds">
+      <rect x="6" y="370" width="276" height="221" fill="#ffffff" stroke="#536b70" rx="6"/>
+      <text x="16" y="393" font-size="16" font-weight="700">3. Give each share 4 hundreds</text>
+      <text x="16" y="417">Quotient so far</text>
+      <text x="146" y="417" font-weight="700">H</text>
+      <rect x="160" y="401" width="21" height="21" fill="#f1f8f6" stroke="#536b70"/>
+      <text x="170.5" y="417" font-weight="700" text-anchor="middle">4</text>
+      <text x="190" y="417" font-weight="700">T</text>
+      <rect x="204" y="401" width="21" height="21" fill="#fff" stroke="#536b70"/>
+      <text x="234" y="417" font-weight="700">O</text>
+      <rect x="248" y="401" width="21" height="21" fill="#fff" stroke="#536b70"/>
+      <g data-share="1">
+        <rect x="16" y="429" width="82" height="44" fill="none" stroke="#536b70" rx="3"/>
+        <text x="57" y="445" text-anchor="middle">Share 1</text>
+        <g data-place="hundred" data-unit="thousand-A-hundred-1">
+          <rect x="21" y="454" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="23" y="456" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="thousand-A-hundred-2">
+          <rect x="35" y="454" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="37" y="456" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="thousand-A-hundred-3">
+          <rect x="49" y="454" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="51" y="456" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="thousand-A-hundred-4">
+          <rect x="63" y="454" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="65" y="456" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+      </g>
+      <g data-share="2">
+        <rect x="102" y="429" width="82" height="44" fill="none" stroke="#536b70" rx="3"/>
+        <text x="143" y="445" text-anchor="middle">Share 2</text>
+        <g data-place="hundred" data-unit="thousand-A-hundred-5">
+          <rect x="107" y="454" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="109" y="456" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="thousand-A-hundred-6">
+          <rect x="121" y="454" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="123" y="456" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="thousand-A-hundred-7">
+          <rect x="135" y="454" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="137" y="456" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="thousand-A-hundred-8">
+          <rect x="149" y="454" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="151" y="456" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+      </g>
+      <g data-share="3">
+        <rect x="188" y="429" width="82" height="44" fill="none" stroke="#536b70" rx="3"/>
+        <text x="229" y="445" text-anchor="middle">Share 3</text>
+        <g data-place="hundred" data-unit="thousand-A-hundred-9">
+          <rect x="193" y="454" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="195" y="456" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="thousand-A-hundred-10">
+          <rect x="207" y="454" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="209" y="456" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="thousand-B-hundred-1">
+          <rect x="221" y="454" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="223" y="456" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="thousand-B-hundred-2">
+          <rect x="235" y="454" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="237" y="456" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+      </g>
+      <g data-share="4">
+        <rect x="16" y="478" width="82" height="44" fill="none" stroke="#536b70" rx="3"/>
+        <text x="57" y="494" text-anchor="middle">Share 4</text>
+        <g data-place="hundred" data-unit="thousand-B-hundred-3">
+          <rect x="21" y="503" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="23" y="505" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="thousand-B-hundred-4">
+          <rect x="35" y="503" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="37" y="505" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="thousand-B-hundred-5">
+          <rect x="49" y="503" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="51" y="505" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="thousand-B-hundred-6">
+          <rect x="63" y="503" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="65" y="505" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+      </g>
+      <g data-share="5">
+        <rect x="102" y="478" width="82" height="44" fill="none" stroke="#536b70" rx="3"/>
+        <text x="143" y="494" text-anchor="middle">Share 5</text>
+        <g data-place="hundred" data-unit="thousand-B-hundred-7">
+          <rect x="107" y="503" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="109" y="505" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="thousand-B-hundred-8">
+          <rect x="121" y="503" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="123" y="505" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="thousand-B-hundred-9">
+          <rect x="135" y="503" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="137" y="505" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="thousand-B-hundred-10">
+          <rect x="149" y="503" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="151" y="505" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+      </g>
+      <g data-share="6">
+        <rect x="188" y="478" width="82" height="44" fill="none" stroke="#536b70" rx="3"/>
+        <text x="229" y="494" text-anchor="middle">Share 6</text>
+        <g data-place="hundred" data-unit="input-hundred-1">
+          <rect x="193" y="503" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="input-hundred-2">
+          <rect x="207" y="503" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="input-hundred-3">
+          <rect x="221" y="503" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="input-hundred-4">
+          <rect x="235" y="503" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+        </g>
+      </g>
+      <text x="16" y="541">0 hundreds remain.</text>
+      <text x="16" y="563">3 tens available</text>
+      <g data-place="ten" data-unit="input-ten-A">
+        <rect x="160" y="550" width="26" height="15" fill="#d4eae6" stroke="#24353a"/>
+        <text x="173.0" y="562" text-anchor="middle">A</text>
+      </g>
+      <g data-place="ten" data-unit="input-ten-B">
+        <rect x="193" y="550" width="26" height="15" fill="#d4eae6" stroke="#24353a"/>
+        <text x="206.0" y="562" text-anchor="middle">B</text>
+      </g>
+      <g data-place="ten" data-unit="input-ten-C">
+        <rect x="226" y="550" width="26" height="15" fill="#d4eae6" stroke="#24353a"/>
+        <text x="239.0" y="562" text-anchor="middle">C</text>
+      </g>
+      <text x="16" y="587">6 ones waiting</text>
+      <g data-place="one" data-unit="input-one-1">
+        <rect x="160" y="574" width="9" height="9" fill="#d4eae6" stroke="#24353a"/>
+      </g>
+      <g data-place="one" data-unit="input-one-2">
+        <rect x="172" y="574" width="9" height="9" fill="#d4eae6" stroke="#24353a"/>
+      </g>
+      <g data-place="one" data-unit="input-one-3">
+        <rect x="184" y="574" width="9" height="9" fill="#d4eae6" stroke="#24353a"/>
+      </g>
+      <g data-place="one" data-unit="input-one-4">
+        <rect x="196" y="574" width="9" height="9" fill="#d4eae6" stroke="#24353a"/>
+      </g>
+      <g data-place="one" data-unit="input-one-5">
+        <rect x="208" y="574" width="9" height="9" fill="#d4eae6" stroke="#24353a"/>
+      </g>
+      <g data-place="one" data-unit="input-one-6">
+        <rect x="220" y="574" width="9" height="9" fill="#d4eae6" stroke="#24353a"/>
+      </g>
+    </g>
+    <g id="write-zero-tens">
+      <rect x="6" y="599" width="276" height="228" fill="#ffffff" stroke="#536b70" rx="6"/>
+      <text x="16" y="622" font-size="16" font-weight="700">4. Give each share 0 tens</text>
+      <text x="16" y="643">One ten each would take six tens.</text>
+      <text x="16" y="668">Quotient so far</text>
+      <text x="146" y="668" font-weight="700">H</text>
+      <rect x="160" y="652" width="21" height="21" fill="#f1f8f6" stroke="#536b70"/>
+      <text x="170.5" y="668" font-weight="700" text-anchor="middle">4</text>
+      <text x="190" y="668" font-weight="700">T</text>
+      <rect x="204" y="652" width="21" height="21" fill="#f1f8f6" stroke="#536b70"/>
+      <text x="214.5" y="668" font-weight="700" text-anchor="middle">0</text>
+      <text x="234" y="668" font-weight="700">O</text>
+      <rect x="248" y="652" width="21" height="21" fill="#fff" stroke="#536b70"/>
+      <g data-share="1">
+        <rect x="16" y="680" width="82" height="44" fill="none" stroke="#536b70" rx="3"/>
+        <text x="57" y="696" text-anchor="middle">Share 1</text>
+        <g data-place="hundred" data-unit="thousand-A-hundred-1">
+          <rect x="21" y="705" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="23" y="707" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="thousand-A-hundred-2">
+          <rect x="35" y="705" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="37" y="707" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="thousand-A-hundred-3">
+          <rect x="49" y="705" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="51" y="707" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="thousand-A-hundred-4">
+          <rect x="63" y="705" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="65" y="707" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <rect x="78" y="702" width="15" height="18" fill="none" stroke="#536b70" stroke-dasharray="3 2"/>
+        <text x="85.5" y="716" text-anchor="middle">0</text>
+      </g>
+      <g data-share="2">
+        <rect x="102" y="680" width="82" height="44" fill="none" stroke="#536b70" rx="3"/>
+        <text x="143" y="696" text-anchor="middle">Share 2</text>
+        <g data-place="hundred" data-unit="thousand-A-hundred-5">
+          <rect x="107" y="705" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="109" y="707" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="thousand-A-hundred-6">
+          <rect x="121" y="705" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="123" y="707" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="thousand-A-hundred-7">
+          <rect x="135" y="705" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="137" y="707" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="thousand-A-hundred-8">
+          <rect x="149" y="705" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="151" y="707" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <rect x="164" y="702" width="15" height="18" fill="none" stroke="#536b70" stroke-dasharray="3 2"/>
+        <text x="171.5" y="716" text-anchor="middle">0</text>
+      </g>
+      <g data-share="3">
+        <rect x="188" y="680" width="82" height="44" fill="none" stroke="#536b70" rx="3"/>
+        <text x="229" y="696" text-anchor="middle">Share 3</text>
+        <g data-place="hundred" data-unit="thousand-A-hundred-9">
+          <rect x="193" y="705" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="195" y="707" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="thousand-A-hundred-10">
+          <rect x="207" y="705" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="209" y="707" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="thousand-B-hundred-1">
+          <rect x="221" y="705" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="223" y="707" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="thousand-B-hundred-2">
+          <rect x="235" y="705" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="237" y="707" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <rect x="250" y="702" width="15" height="18" fill="none" stroke="#536b70" stroke-dasharray="3 2"/>
+        <text x="257.5" y="716" text-anchor="middle">0</text>
+      </g>
+      <g data-share="4">
+        <rect x="16" y="729" width="82" height="44" fill="none" stroke="#536b70" rx="3"/>
+        <text x="57" y="745" text-anchor="middle">Share 4</text>
+        <g data-place="hundred" data-unit="thousand-B-hundred-3">
+          <rect x="21" y="754" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="23" y="756" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="thousand-B-hundred-4">
+          <rect x="35" y="754" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="37" y="756" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="thousand-B-hundred-5">
+          <rect x="49" y="754" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="51" y="756" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="thousand-B-hundred-6">
+          <rect x="63" y="754" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="65" y="756" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <rect x="78" y="751" width="15" height="18" fill="none" stroke="#536b70" stroke-dasharray="3 2"/>
+        <text x="85.5" y="765" text-anchor="middle">0</text>
+      </g>
+      <g data-share="5">
+        <rect x="102" y="729" width="82" height="44" fill="none" stroke="#536b70" rx="3"/>
+        <text x="143" y="745" text-anchor="middle">Share 5</text>
+        <g data-place="hundred" data-unit="thousand-B-hundred-7">
+          <rect x="107" y="754" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="109" y="756" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="thousand-B-hundred-8">
+          <rect x="121" y="754" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="123" y="756" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="thousand-B-hundred-9">
+          <rect x="135" y="754" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="137" y="756" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="thousand-B-hundred-10">
+          <rect x="149" y="754" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+          <rect x="151" y="756" width="8" height="8" fill="none" stroke="#24353a"/>
+        </g>
+        <rect x="164" y="751" width="15" height="18" fill="none" stroke="#536b70" stroke-dasharray="3 2"/>
+        <text x="171.5" y="765" text-anchor="middle">0</text>
+      </g>
+      <g data-share="6">
+        <rect x="188" y="729" width="82" height="44" fill="none" stroke="#536b70" rx="3"/>
+        <text x="229" y="745" text-anchor="middle">Share 6</text>
+        <g data-place="hundred" data-unit="input-hundred-1">
+          <rect x="193" y="754" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="input-hundred-2">
+          <rect x="207" y="754" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="input-hundred-3">
+          <rect x="221" y="754" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+        </g>
+        <g data-place="hundred" data-unit="input-hundred-4">
+          <rect x="235" y="754" width="12" height="12" fill="#d4eae6" stroke="#24353a"/>
+        </g>
+        <rect x="250" y="751" width="15" height="18" fill="none" stroke="#536b70" stroke-dasharray="3 2"/>
+        <text x="257.5" y="765" text-anchor="middle">0</text>
+      </g>
+      <text x="16" y="795">3 tens still available</text>
+      <g data-place="ten" data-unit="input-ten-A">
+        <rect x="160" y="782" width="26" height="15" fill="#d4eae6" stroke="#24353a"/>
+        <text x="173.0" y="794" text-anchor="middle">A</text>
+      </g>
+      <g data-place="ten" data-unit="input-ten-B">
+        <rect x="193" y="782" width="26" height="15" fill="#d4eae6" stroke="#24353a"/>
+        <text x="206.0" y="794" text-anchor="middle">B</text>
+      </g>
+      <g data-place="ten" data-unit="input-ten-C">
+        <rect x="226" y="782" width="26" height="15" fill="#d4eae6" stroke="#24353a"/>
+        <text x="239.0" y="794" text-anchor="middle">C</text>
+      </g>
+      <text x="16" y="819">6 ones still waiting</text>
+      <g data-place="one" data-unit="input-one-1">
+        <rect x="160" y="806" width="9" height="9" fill="#d4eae6" stroke="#24353a"/>
+      </g>
+      <g data-place="one" data-unit="input-one-2">
+        <rect x="172" y="806" width="9" height="9" fill="#d4eae6" stroke="#24353a"/>
+      </g>
+      <g data-place="one" data-unit="input-one-3">
+        <rect x="184" y="806" width="9" height="9" fill="#d4eae6" stroke="#24353a"/>
+      </g>
+      <g data-place="one" data-unit="input-one-4">
+        <rect x="196" y="806" width="9" height="9" fill="#d4eae6" stroke="#24353a"/>
+      </g>
+      <g data-place="one" data-unit="input-one-5">
+        <rect x="208" y="806" width="9" height="9" fill="#d4eae6" stroke="#24353a"/>
+      </g>
+      <g data-place="one" data-unit="input-one-6">
+        <rect x="220" y="806" width="9" height="9" fill="#d4eae6" stroke="#24353a"/>
+      </g>
+    </g>
+  </g>
+</svg>

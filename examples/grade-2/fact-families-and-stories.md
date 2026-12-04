@@ -47,6 +47,16 @@ Six loose tickets complete a third bundle with the four already on the tray, lea
 | Of 33 tickets, 9 are child tickets. How many are adult tickets? | □ + 9 = 33 | Set the nine aside. The other 24 are adult tickets. |
 | Of 33 tickets, 24 are adult tickets. How many are child tickets? | 24 + □ = 33 | The other 9 are child tickets. |
 
+<!-- lesson-part: two-ticket-categories -->
+
+One tray holds 24 adult tickets and 9 child tickets at the same time. The two parts of the tape meet at the dividing line. The whole tape counts 24 + 9 = 33 tickets. The two parts name kinds of tickets on the tray. In the window story, the parts of the first bar name sales at different times.
+
+[![A tape for 33 tickets in all is divided into 24 adult tickets and 9 child tickets.](two-kinds-of-tickets.svg)](two-kinds-of-tickets.svg)
+
+Read the tape backward. Cover the adult count. Of the 33 tickets in all, 9 are child tickets, so 33 − 9 = 24 adult tickets.
+
+<!-- /lesson-part -->
+
 **Both parts unknown.** Four tickets go into a left envelope and a right envelope. How many could go in each? Write 4 = □ + △. Move one from right to left each time. In left/right order the possible counts are (0, 4), (1, 3), (2, 2), (3, 1), (4, 0). Each rebuilds four and the left count takes every possible value.
 
 **Comparing two trays.** The upper tray has a matched part and an extra part. Lay out the lower tray directly beneath the matched part.
@@ -91,6 +101,10 @@ Other window     [same subtotal           ][extra]
 
 1. **How many did the first window sell?** Its subtotal is 24 + 9 = 33 tickets.
 2. **How many more did the other window sell?** Write 33 + □ = 40. The known sum 3 + 7 = 10 takes 33 up to 40. The other window sold **7 more tickets**.
+
+[![Both bars start at zero. The first window sells 24 tickets before lunch and 9 after, for 33. The other window sells 40 tickets, extending 7 past the first bar.](ticket-window-difference.svg)](ticket-window-difference.svg)
+
+The bars start together at zero and use the same length for one ticket. The first window's subtotal is the reference amount. The bracket runs from 33 to 40 on the other window's bar and measures the difference.
 
 Work backward. Remove seven from forty to recover thirty-three. Remove the afternoon nine from that subtotal to recover the morning twenty-four.
 

@@ -30,6 +30,10 @@ Share all 24 buttons equally among six people. Deal one button to each person p
 
 **Check.** 6 people × 4 buttons per person = 24 buttons.
 
+The tape splits the 24 buttons into six equal spans, one for each person. The length of one span shows 4 buttons per person.
+
+[![Six equal shares together contain 24 buttons. Each share belongs to one person and contains four buttons.](six-shares-of-buttons.svg)](six-shares-of-buttons.svg)
+
 <!-- /lesson-part -->
 
 <!-- lesson-part: pack-bags -->
@@ -37,6 +41,10 @@ Share all 24 buttons equally among six people. Deal one button to each person p
 Now pack those same buttons six to a bag. Close a bag at 6, 12, 18 and 24 buttons, as in the drawing. Here 24 ÷ 6 = 4 gives the **number of bags**.
 
 **Check.** 4 bags × 6 buttons per bag = 24 buttons.
+
+The second tape has the same total length. Mark off spans of 6 buttons until it is full. The four spans show how many bags you filled.
+
+[![Mark off six buttons at a time. Four equal groups of six fill the 24-button tape, so four bags are filled.](six-buttons-per-bag.svg)](six-buttons-per-bag.svg)
 
 <!-- /lesson-part -->
 

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="226" viewBox="0 0 288 226" role="img" aria-labelledby="title desc">
+  <title id="title">Four round and three square buttons on one tray</title>
+  <desc id="desc">A whole-tray bracket covers all seven buttons. Below the tray, separate brackets cover four round buttons and three square buttons. The three equations hide the whole, the round part, and the square part in turn.</desc>
+  <rect width="288" height="226" fill="#fff"/>
+
+  <g fill="none" stroke="#253641" stroke-width="2">
+    <path d="M18 38 V30 H270 V38"/>
+    <rect x="18" y="45" width="252" height="52" rx="7"/>
+    <path d="M160 46 V96" stroke-dasharray="4 4"/>
+    <path d="M29 105 V112 H154 V105 M165 105 V112 H257 V105"/>
+  </g>
+
+  <g fill="#d6e7e8" stroke="#253641" stroke-width="2">
+    <circle cx="42" cy="71" r="12"/>
+    <circle cx="75" cy="71" r="12"/>
+    <circle cx="108" cy="71" r="12"/>
+    <circle cx="141" cy="71" r="12"/>
+  </g>
+  <g fill="#fff" stroke="#253641" stroke-width="2">
+    <rect x="166" y="59" width="24" height="24" rx="2"/>
+    <rect x="199" y="59" width="24" height="24" rx="2"/>
+    <rect x="232" y="59" width="24" height="24" rx="2"/>
+  </g>
+  <path d="M38 71 h0 M46 71 h0 M71 71 h0 M79 71 h0 M104 71 h0 M112 71 h0 M137 71 h0 M145 71 h0
+           M174 71 h0 M182 71 h0 M207 71 h0 M215 71 h0 M240 71 h0 M248 71 h0"
+        stroke="#253641" stroke-width="4" stroke-linecap="round"/>
+
+  <g font-family="Arial, sans-serif" font-size="15" fill="#19252c">
+    <text x="144" y="22" text-anchor="middle" font-weight="bold">7 buttons in all</text>
+    <text x="92" y="133" text-anchor="middle">4 round</text>
+    <text x="211" y="133" text-anchor="middle">3 square</text>
+    <text x="26" y="166">Hide the whole</text>
+    <text x="26" y="190">Hide the round count</text>
+    <text x="26" y="214">Hide the square count</text>
+    <text x="193" y="166">4 + 3 = □</text>
+    <text x="193" y="190">□ + 3 = 7</text>
+    <text x="193" y="214">4 + □ = 7</text>
+  </g>
+</svg>

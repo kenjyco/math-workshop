@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="546" viewBox="0 0 288 364" role="img" aria-labelledby="title desc">
+  <title id="title">Clips in packs, cartons and a shipment</title>
+  <desc id="desc">The shipment encloses five cartons labeled A through E. Each carton encloses four rounded packs and each pack contains six clip marks. An arrow leads from carton E to a larger view of the same carton. There are 24 clips per carton and 120 clips in the shipment.</desc>
+  <defs>
+    <path id="clip" d="M2.9 2.3v2.8c0 1.6-2.2 1.6-2.2 0V1.8c0-1.8 3.5-1.8 3.5 0v3.4" fill="none" stroke="#24353a" stroke-width="1.05" stroke-linecap="round"/>
+    <g id="pack">
+      <rect width="30" height="19" fill="#d4eae6" stroke="#24353a" rx="3"/>
+      <use href="#clip" x="5" y="2"/>
+      <use href="#clip" x="13" y="2"/>
+      <use href="#clip" x="21" y="2"/>
+      <use href="#clip" x="5" y="10"/>
+      <use href="#clip" x="13" y="10"/>
+      <use href="#clip" x="21" y="10"/>
+    </g>
+    <g id="carton">
+      <rect width="74" height="66" fill="#fff" stroke="#24353a" stroke-width="1.5"/>
+      <use href="#pack" x="5" y="20"/>
+      <use href="#pack" x="39" y="20"/>
+      <use href="#pack" x="5" y="42"/>
+      <use href="#pack" x="39" y="42"/>
+    </g>
+  </defs>
+  <rect width="288" height="364" fill="#fff"/>
+  <g fill="#24353a" font-family="Arial, Helvetica, sans-serif" font-size="14">
+    <text x="12" y="23" font-size="18" font-weight="700">Shipment · 120 clips</text>
+    <g id="shipment">
+      <rect x="12" y="34" width="264" height="168" rx="6" fill="#fff" stroke="#24353a" stroke-width="2"/>
+      <g text-anchor="middle">
+        <use href="#carton" x="20" y="44"/>
+        <text x="57" y="60">A</text>
+        <use href="#carton" x="107" y="44"/>
+        <text x="144" y="60">B</text>
+        <use href="#carton" x="194" y="44"/>
+        <text x="231" y="60">C</text>
+        <use href="#carton" x="64" y="123"/>
+        <text x="101" y="139">D</text>
+        <use href="#carton" x="151" y="123"/>
+        <text x="188" y="139" font-weight="700">E</text>
+      </g>
+    </g>
+    <g id="carton-enlargement">
+      <path d="M188 189V230m-5-6 5 6 5-6" fill="none" stroke="#24353a" stroke-width="1.5"/>
+      <text x="16" y="227" font-size="16" font-weight="700">Enlarged carton E</text>
+      <use href="#carton" transform="translate(127 238) scale(1.65)"/>
+      <text x="188" y="260" text-anchor="middle" font-weight="700">E</text>
+      <text x="16" y="271">4 packs</text>
+      <text x="16" y="292">6 clips each</text>
+      <text x="16" y="320" font-size="16" font-weight="700">24 clips</text>
+    </g>
+  </g>
+</svg>

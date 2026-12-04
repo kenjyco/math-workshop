@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="273" viewBox="0 0 288 182" role="img" aria-labelledby="title desc">
+  <title id="title">Open area model for four copies of 2,036</title>
+  <desc id="desc">Three adjoining strips have a common height of four units. From left to right, their schematic widths are labeled 2,000, 30 and 6. Their areas are 8,000, 120 and 24 square units. The boundary after 2,000 marks the zero hundreds, which contribute no width and no area. The partial products sum to 8,144.</desc>
+  <rect width="288" height="182" fill="#fff"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#24353a">
+    <text x="12" y="23" font-size="18" font-weight="700">Four copies of 2,036</text>
+    <text x="136" y="48" text-anchor="middle">0 hundreds</text>
+    <path d="M136 54V86" stroke="#24353a" stroke-width="1.25"/>
+    <g text-anchor="middle">
+      <text x="88" y="77">2,000</text>
+      <text x="177" y="77">30</text>
+      <text x="246" y="77">6</text>
+      <g stroke="#24353a" stroke-width="1.5">
+        <rect id="thousands" x="40" y="86" width="96" height="62" fill="#d4eae6"/>
+        <rect id="tens" x="136" y="86" width="82" height="62" fill="#fff"/>
+        <rect id="ones" x="218" y="86" width="56" height="62" fill="#d4eae6"/>
+      </g>
+      <g font-size="16" font-weight="700">
+        <text x="88" y="123">8,000</text>
+        <text x="177" y="123">120</text>
+        <text x="246" y="123">24</text>
+      </g>
+    </g>
+    <path d="M32 86H25V148H32" fill="none" stroke="#24353a" stroke-width="1.25"/>
+    <text x="12" y="122" font-weight="700">4</text>
+    <text x="157" y="171" text-anchor="middle">Widths are schematic.</text>
+  </g>
+</svg>

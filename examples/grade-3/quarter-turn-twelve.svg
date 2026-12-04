@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320" height="548" viewBox="0 0 320 548" role="img" aria-labelledby="title desc" font-family="system-ui, sans-serif" fill="#193644">
+  <title id="title">The same twelve counters after a clockwise quarter turn</title>
+  <desc id="desc">The original rows read A B C D, E F G H, and I J K L. A clockwise quarter turn moves the marked top-left tray corner to the top right. The new rows read I E A, J F B, K G C, and L H D. Each of the twelve counters occurs once in either view.</desc>
+  <rect width="320" height="548" fill="white" />
+  <defs>
+    <circle id="counter" r="16" fill="#d7e9e5" stroke="#193644" stroke-width="2" />
+  </defs>
+  <g id="before-turn">
+    <text x="160" y="41" font-size="20" font-weight="bold" text-anchor="middle">Before · 3 rows of 4</text>
+    <rect x="64" y="63" width="192" height="144" rx="5" fill="white" stroke="#193644" stroke-width="2" />
+    <path id="corner-before" d="M70 83 V69 H84" fill="none" stroke="#193644" stroke-width="3" />
+    <g font-size="18" font-weight="bold" text-anchor="middle">
+      <g transform="translate(88 87)"><use xlink:href="#counter" /><text y="6">A</text></g>
+      <g transform="translate(136 87)"><use xlink:href="#counter" /><text y="6">B</text></g>
+      <g transform="translate(184 87)"><use xlink:href="#counter" /><text y="6">C</text></g>
+      <g transform="translate(232 87)"><use xlink:href="#counter" /><text y="6">D</text></g>
+      <g transform="translate(88 135)"><use xlink:href="#counter" /><text y="6">E</text></g>
+      <g transform="translate(136 135)"><use xlink:href="#counter" /><text y="6">F</text></g>
+      <g transform="translate(184 135)"><use xlink:href="#counter" /><text y="6">G</text></g>
+      <g transform="translate(232 135)"><use xlink:href="#counter" /><text y="6">H</text></g>
+      <g transform="translate(88 183)"><use xlink:href="#counter" /><text y="6">I</text></g>
+      <g transform="translate(136 183)"><use xlink:href="#counter" /><text y="6">J</text></g>
+      <g transform="translate(184 183)"><use xlink:href="#counter" /><text y="6">K</text></g>
+      <g transform="translate(232 183)"><use xlink:href="#counter" /><text y="6">L</text></g>
+    </g>
+  </g>
+  <g id="clockwise">
+    <path d="M40 233 A15 15 0 0 1 55 248 M49 243 L55 249 L61 243" fill="none" stroke="#193644" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="72" y="248" font-size="18">Clockwise quarter turn</text>
+  </g>
+  <g id="after-turn">
+    <text x="160" y="287" font-size="20" font-weight="bold" text-anchor="middle">After · 4 rows of 3</text>
+    <rect x="88" y="307" width="144" height="192" rx="5" fill="white" stroke="#193644" stroke-width="2" />
+    <path id="corner-after" d="M212 313 H226 V327" fill="none" stroke="#193644" stroke-width="3" />
+    <g font-size="18" font-weight="bold" text-anchor="middle">
+      <g transform="translate(112 331)"><use xlink:href="#counter" /><text y="6">I</text></g>
+      <g transform="translate(160 331)"><use xlink:href="#counter" /><text y="6">E</text></g>
+      <g transform="translate(208 331)"><use xlink:href="#counter" /><text y="6">A</text></g>
+      <g transform="translate(112 379)"><use xlink:href="#counter" /><text y="6">J</text></g>
+      <g transform="translate(160 379)"><use xlink:href="#counter" /><text y="6">F</text></g>
+      <g transform="translate(208 379)"><use xlink:href="#counter" /><text y="6">B</text></g>
+      <g transform="translate(112 427)"><use xlink:href="#counter" /><text y="6">K</text></g>
+      <g transform="translate(160 427)"><use xlink:href="#counter" /><text y="6">G</text></g>
+      <g transform="translate(208 427)"><use xlink:href="#counter" /><text y="6">C</text></g>
+      <g transform="translate(112 475)"><use xlink:href="#counter" /><text y="6">L</text></g>
+      <g transform="translate(160 475)"><use xlink:href="#counter" /><text y="6">H</text></g>
+      <g transform="translate(208 475)"><use xlink:href="#counter" /><text y="6">D</text></g>
+    </g>
+  </g>
+  <text x="160" y="530" font-size="18" font-weight="bold" text-anchor="middle">12 counters in both views</text>
+</svg>

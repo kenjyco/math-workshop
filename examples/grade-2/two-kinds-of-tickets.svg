@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="110" viewBox="0 0 288 110" role="img" aria-labelledby="title desc">
+  <title id="title">Two kinds of tickets on one tray</title>
+  <desc id="desc">One contiguous tape uses seven drawing units per ticket. The dividing line separates the longer part, 24 adult tickets, from the shorter part, 9 child tickets. A bracket spans the entire tape, 33 tickets.</desc>
+  <rect width="288" height="110" fill="#fff"/>
+  <g fill="none" stroke="#253641" stroke-width="2">
+    <path d="M18 38 V30 H249 V38"/>
+    <rect x="18" y="45" width="168" height="28" fill="#d6e7e8"/>
+    <rect x="186" y="45" width="63" height="28" fill="#fff"/>
+    <path d="M102 74 V84 M217.5 74 V84" stroke-width="1.5"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="15" fill="#19252c" text-anchor="middle">
+    <text x="133.5" y="22" font-weight="bold">33 tickets in all</text>
+    <text x="102" y="101">24 adult tickets</text>
+    <text x="217.5" y="101">9 child tickets</text>
+  </g>
+</svg>

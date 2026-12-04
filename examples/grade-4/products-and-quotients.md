@@ -42,6 +42,10 @@ Adding the rows gives **192 + 320 = 512**. Read down to check. The left column c
 
 A rectangle has length 2,036 units and width 4 units. Split the length as 2,000 + 0 + 30 + 6. The empty hundreds place contributes zero width. Its place stays visible in the equation. Each of the other three strips spans all four rows.
 
+[![Open area model with common height 4, labeled widths 2,000, 30 and 6, and areas 8,000, 120 and 24. Zero hundreds is marked at the first divider.](open-area-four-copies.svg)](open-area-four-copies.svg)
+
+The widths are schematic. Read the width labels to find the three partial products.
+
 ```text
   8000    4 × 2,000
      0    4 × 0 hundreds
@@ -127,7 +131,15 @@ Start each path at 84 items and zero groups. At every row, multiply the total gr
 
 Follow path A. Remove 40 items and credit 10 groups, leaving 44 items. Remove another 40 and credit 10 more, bringing the total to 20 groups with 4 items left. The last 4 items make one more group.
 
+![Two removals of forty items account for ten groups each. Four more items make the last group.](removals-by-tens.svg)
+
+[Open the full-size Path A group drawing](removals-by-tens.svg).
+
 Follow path B. Remove 80 items in one step and credit 20 groups with 4 items left. The last 4 items also make one more group on this path.
+
+![Twenty groups of four account for eighty items at once. The same four items remain to make group twenty-one.](removals-by-twenties.svg)
+
+[Open the full-size Path B group drawing](removals-by-twenties.svg).
 
 Both paths give **21 groups** and zero remaining. At 20 groups the check 4 × 20 + 4 = 84 already works, but there is still enough for a group of four. Division is finished when the dividend check works and the items left are fewer than the divisor.
 
@@ -226,9 +238,17 @@ The quotient is written above the dividend. Its 4 lines up with the dividend's h
 
 Start by exchanging 2 thousands for 20 hundreds and including the dividend's 4 hundreds. Share 24 hundreds among six. Each share gets 4 hundreds and zero hundreds remain.
 
+![Each share has four hundreds. There are no hundreds left. Three tens wait because six shares cannot each take a whole ten.](allocate-hundreds-and-tens.svg)
+
+[Open the full-size hundreds and tens drawing](allocate-hundreds-and-tens.svg).
+
 In the line marked 03, the first 0 is what remains from the hundreds subtraction. The 3 is the dividend's tens digit brought down. Giving even one ten to each share would use six tens. Write 0 in the tens place above the 3. Subtract 0 tens below, so all 3 tens are still available.
 
 Exchange those 3 tens for 30 ones, then bring in the last dividend digit, 6 ones. The line marked 36 counts all 36 ones. Share them among six, write 6 in the ones place above, and subtract 36 ones. The 0 at the bottom records zero ones left.
+
+![The three waiting tens open into thirty ones. Six original ones join them. Each of the six shares takes six ones.](exchange-three-waiting-tens.svg)
+
+[Open the full-size tens-to-ones drawing](exchange-three-waiting-tens.svg).
 
 <!-- /lesson-part -->
 
