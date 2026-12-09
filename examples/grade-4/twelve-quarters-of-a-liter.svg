@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="421" viewBox="0 0 288 421" role="img" aria-labelledby="title desc">
+  <title id="title">Transfer twelve quarter-liters into three full liters</title>
+  <desc id="desc">Four identical one-liter measures have four equal-volume sections each. In each measure the top quarter is empty and the three filled quarters carry the same source letter. Below, the same twelve lettered quarters fill three measures, four quarters per liter.</desc>
+  <rect width="288" height="421" fill="white"/>
+  <g font-family="Arial, sans-serif" font-size="17" fill="#19252c">
+    <text x="144" y="24" text-anchor="middle" font-weight="700">Four 1 L measures</text>
+    <text x="144" y="49" text-anchor="middle">Each holds 3/4 L of water</text>
+    <rect x="23" y="66" width="44" height="26" fill="white" stroke="#253641" stroke-width="1.5" />
+    <rect x="23" y="92" width="44" height="26" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="45" y="111" text-anchor="middle">A</text>
+    <rect x="23" y="118" width="44" height="26" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="45" y="137" text-anchor="middle">A</text>
+    <rect x="23" y="144" width="44" height="26" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="45" y="163" text-anchor="middle">A</text>
+    <rect x="89" y="66" width="44" height="26" fill="white" stroke="#253641" stroke-width="1.5" />
+    <rect x="89" y="92" width="44" height="26" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="111" y="111" text-anchor="middle">B</text>
+    <rect x="89" y="118" width="44" height="26" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="111" y="137" text-anchor="middle">B</text>
+    <rect x="89" y="144" width="44" height="26" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="111" y="163" text-anchor="middle">B</text>
+    <rect x="155" y="66" width="44" height="26" fill="white" stroke="#253641" stroke-width="1.5" />
+    <rect x="155" y="92" width="44" height="26" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="177" y="111" text-anchor="middle">C</text>
+    <rect x="155" y="118" width="44" height="26" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="177" y="137" text-anchor="middle">C</text>
+    <rect x="155" y="144" width="44" height="26" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="177" y="163" text-anchor="middle">C</text>
+    <rect x="221" y="66" width="44" height="26" fill="white" stroke="#253641" stroke-width="1.5" />
+    <rect x="221" y="92" width="44" height="26" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="243" y="111" text-anchor="middle">D</text>
+    <rect x="221" y="118" width="44" height="26" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="243" y="137" text-anchor="middle">D</text>
+    <rect x="221" y="144" width="44" height="26" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="243" y="163" text-anchor="middle">D</text>
+    <path d="M 144 184 v 20 m -5 -5 l 5 5 5 -5" fill="none" stroke="#253641" stroke-width="1.5" />
+    <text x="144" y="231" text-anchor="middle" font-weight="700">Transfer the same quarters</text>
+    <rect x="56" y="246" width="44" height="26" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="78" y="265" text-anchor="middle">B</text>
+    <rect x="56" y="272" width="44" height="26" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="78" y="291" text-anchor="middle">A</text>
+    <rect x="56" y="298" width="44" height="26" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="78" y="317" text-anchor="middle">A</text>
+    <rect x="56" y="324" width="44" height="26" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="78" y="343" text-anchor="middle">A</text>
+    <text x="78" y="374" text-anchor="middle">1 L</text>
+    <rect x="122" y="246" width="44" height="26" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="144" y="265" text-anchor="middle">C</text>
+    <rect x="122" y="272" width="44" height="26" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="144" y="291" text-anchor="middle">C</text>
+    <rect x="122" y="298" width="44" height="26" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="144" y="317" text-anchor="middle">B</text>
+    <rect x="122" y="324" width="44" height="26" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="144" y="343" text-anchor="middle">B</text>
+    <text x="144" y="374" text-anchor="middle">1 L</text>
+    <rect x="188" y="246" width="44" height="26" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="210" y="265" text-anchor="middle">D</text>
+    <rect x="188" y="272" width="44" height="26" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="210" y="291" text-anchor="middle">D</text>
+    <rect x="188" y="298" width="44" height="26" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="210" y="317" text-anchor="middle">D</text>
+    <rect x="188" y="324" width="44" height="26" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="210" y="343" text-anchor="middle">C</text>
+    <text x="210" y="374" text-anchor="middle">1 L</text>
+    <text x="144" y="404" text-anchor="middle" font-weight="700">12 quarters = 3 L</text>
+  </g>
+</svg>

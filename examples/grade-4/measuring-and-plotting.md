@@ -101,7 +101,13 @@ Five pounds contain five groups of 16 ounces. **5 × 16 = 80**, so the row reads
 
 <!-- lesson-part: build-the-foot-rows -->
 
-**Length in feet and inches.** Each foot contains 12 inches.
+**Length in feet and inches.** Each foot contains 12 inches. The enlarged strip shows the first foot of the five-foot guide below it. The paired labels at each marked endpoint name the same distance from zero.
+
+![An enlarged foot brackets twelve equal inch spaces. On the five-foot guide, the same first foot is shaded. The paired endpoints are 1 ft and 12 in, 2 ft and 24 in, and 5 ft and 60 in.](feet-and-inch-intervals.svg)
+
+[Open the full-size feet and inches guide](feet-and-inch-intervals.svg).
+
+Count twelve **spaces**, not the boundary marks, in the enlarged foot. Then find that first foot below and trace to the two-foot and five-foot endpoints. Read the two unit names at each endpoint in the table.
 
 | Feet | Inches |
 |---:|---:|
@@ -167,9 +173,21 @@ Use **1 hour = 60 minutes**. Write the calculation and label the answer in minut
 
 <!-- /lesson-part -->
 
-**Liquid volume.** Four bottles each hold 3/4 L. What volume do they hold together? Four copies of three quarter-liters give 12 quarter-liters, or **3 L**. Check by pouring the total equally back into four bottles: each receives three of the twelve equal quarters.
+**Liquid volume.** Four bottles each hold 3/4 L. What volume do they hold together? The model uses identical 1 L measures: each has four equal-volume sections, with water in the bottom three. Letters show where the water in each quarter-liter came from after it is poured into the measures below. The container outline may change; the volume transferred does not.
 
-**Mass.** A 2 kg sack of rice is divided equally into eight bags. How many grams per bag? 2 kg = 2,000 g. Divide 2,000 g by 8 bags to get **250 g per bag**. Recombine: four bags weigh 1,000 g and eight weigh 2,000 g.
+![Four one-liter measures each have three filled quarter-liter sections and one empty section. The same twelve lettered quarters fill three one-liter measures.](twelve-quarters-of-a-liter.svg)
+
+[Open the full-size quarter-liter transfer](twelve-quarters-of-a-liter.svg).
+
+Count the three filled quarters of each source, then find the same letters below. Four copies of three quarter-liters give 12 quarter-liters, or **3 L**. Check by pouring the total equally back into four bottles: each receives three of the twelve equal quarters.
+
+**Mass.** A 2 kg sack of rice is divided equally into eight bags. How many grams per bag? The two equal bars show 1,000 g each; each partition marks one bag's share of the rice. Here grams measure mass, not liquid volume in liters.
+
+![Two bars of 1,000 g are each split into four equal shares labeled 250 g per bag. Together all eight bags use the full 2,000 g.](two-kilograms-eight-bags.svg)
+
+[Open the full-size rice shares](two-kilograms-eight-bags.svg).
+
+Trace the four equal shares on each bar. Since 2 kg = 2,000 g, dividing 2,000 g by 8 bags gives **250 g per bag**. Recombine: four bags weigh 1,000 g and eight weigh 2,000 g.
 
 **Money.** A ticket costs $0.70 and a map costs $0.68. How much for both? Convert to cents so the units match. 70 + 68 = 138 cents = **$1.38**. Paying $1.38 and taking away the 70-cent ticket leaves 68 cents for the map.
 
@@ -203,7 +221,13 @@ Read the marks from the drawing: 3/8 once, 4/8 twice and 6/8 once. This reconstr
 
 <!-- lesson-part: join-the-two-half-yard-ribbons -->
 
-What is the combined length of the two ribbons at the tallest stack? The two marks supply two observations: 4/8 + 4/8 = 8/8 = **1 yard**. The two crosses at 4/8 each give one half-yard ribbon. Laying those two ribbons end to end puts eight eighths of a yard in one line.
+What is the combined length of the two ribbons at the tallest stack? The crosses labeled A and B are two observations at 4/8 yard. The stack’s height counts ribbons; each ribbon’s length comes from the tick beneath it. Below the plot, A and B meet end to end on the same yard scale.
+
+![The two crosses at four eighths of a yard are labeled A and B. Ribbon A spans the first four eighths of the yard below; ribbon B touches it at four eighths and spans the last four eighths.](join-two-half-yard-ribbons.svg)
+
+[Open the full-size drawing of the joined ribbons](join-two-half-yard-ribbons.svg).
+
+Find each cross and trace its matching ribbon. Count four eighths along A and four more along B, without counting the shared boundary as a length. **4/8 + 4/8 = 8/8 = 1 yard**.
 
 <!-- /lesson-part -->
 

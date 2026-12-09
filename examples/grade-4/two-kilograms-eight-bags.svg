@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="285" viewBox="0 0 288 285" role="img" aria-labelledby="title desc">
+  <title id="title">Eight equal bags from two kilograms</title>
+  <desc id="desc">Two equal one-thousand-gram bars are each split into four equal two-hundred-fifty-gram shares. All eight numbered bags together use two thousand grams.</desc>
+  <rect width="288" height="285" fill="white"/>
+  <g font-family="Arial, sans-serif" font-size="17" fill="#19252c">
+    <text x="144" y="26" text-anchor="middle" font-weight="700">1,000 g</text>
+    <path d="M 24 46 v -6 H 264 v 6" fill="none" stroke="#253641" stroke-width="1.5" />
+    <rect x="24" y="58" width="60" height="60" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="54" y="82" text-anchor="middle">Bag 1</text>
+    <text x="54" y="105" text-anchor="middle">250 g</text>
+    <rect x="84" y="58" width="60" height="60" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="114" y="82" text-anchor="middle">Bag 2</text>
+    <text x="114" y="105" text-anchor="middle">250 g</text>
+    <rect x="144" y="58" width="60" height="60" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="174" y="82" text-anchor="middle">Bag 3</text>
+    <text x="174" y="105" text-anchor="middle">250 g</text>
+    <rect x="204" y="58" width="60" height="60" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="234" y="82" text-anchor="middle">Bag 4</text>
+    <text x="234" y="105" text-anchor="middle">250 g</text>
+    <text x="144" y="142" text-anchor="middle" font-weight="700">1,000 g</text>
+    <path d="M 24 162 v -6 H 264 v 6" fill="none" stroke="#253641" stroke-width="1.5" />
+    <rect x="24" y="174" width="60" height="60" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="54" y="198" text-anchor="middle">Bag 5</text>
+    <text x="54" y="221" text-anchor="middle">250 g</text>
+    <rect x="84" y="174" width="60" height="60" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="114" y="198" text-anchor="middle">Bag 6</text>
+    <text x="114" y="221" text-anchor="middle">250 g</text>
+    <rect x="144" y="174" width="60" height="60" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="174" y="198" text-anchor="middle">Bag 7</text>
+    <text x="174" y="221" text-anchor="middle">250 g</text>
+    <rect x="204" y="174" width="60" height="60" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="234" y="198" text-anchor="middle">Bag 8</text>
+    <text x="234" y="221" text-anchor="middle">250 g</text>
+    <text x="144" y="267" text-anchor="middle" font-weight="700">Eight bags use all 2,000 g</text>
+  </g>
+</svg>

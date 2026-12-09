@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="297" viewBox="0 0 288 297" role="img" aria-labelledby="title desc">
+  <title id="title">Feet and inches name the same span</title>
+  <desc id="desc">The enlarged first foot is bracketed over twelve equal inch spaces. The first of five equal spans below is that same foot. Foot and inch counts align at zero, one foot and twelve inches, two feet and twenty-four inches, and five feet and sixty inches.</desc>
+  <rect width="288" height="297" fill="white"/>
+  <g font-family="Arial, sans-serif" font-size="17" fill="#19252c">
+    <text x="144" y="24" text-anchor="middle" font-weight="700">First foot enlarged</text>
+    <text x="144" y="52" text-anchor="middle">1 ft</text>
+    <path d="M 24 66 v -6 H 264 v 6" fill="none" stroke="#253641" stroke-width="1.5" />
+    <rect x="24" y="75" width="20" height="20" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <rect x="44" y="75" width="20" height="20" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <rect x="64" y="75" width="20" height="20" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <rect x="84" y="75" width="20" height="20" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <rect x="104" y="75" width="20" height="20" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <rect x="124" y="75" width="20" height="20" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <rect x="144" y="75" width="20" height="20" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <rect x="164" y="75" width="20" height="20" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <rect x="184" y="75" width="20" height="20" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <rect x="204" y="75" width="20" height="20" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <rect x="224" y="75" width="20" height="20" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <rect x="244" y="75" width="20" height="20" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <text x="24" y="119" text-anchor="start">0 in</text>
+    <text x="264" y="119" text-anchor="end">12 in</text>
+    <text x="144" y="148" text-anchor="middle">Each space is 1 in</text>
+    <text x="144" y="185" text-anchor="middle" font-weight="700">The same foot, then four more</text>
+    <rect x="24" y="207" width="48" height="20" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <rect x="72" y="207" width="48" height="20" fill="white" stroke="#253641" stroke-width="1.5" />
+    <rect x="120" y="207" width="48" height="20" fill="white" stroke="#253641" stroke-width="1.5" />
+    <rect x="168" y="207" width="48" height="20" fill="white" stroke="#253641" stroke-width="1.5" />
+    <rect x="216" y="207" width="48" height="20" fill="white" stroke="#253641" stroke-width="1.5" />
+    <path d="M 28 227 v -7 M 32 227 v -7 M 36 227 v -7 M 40 227 v -7 M 44 227 v -7 M 48 227 v -7 M 52 227 v -7 M 56 227 v -7 M 60 227 v -7 M 64 227 v -7 M 68 227 v -7 M 76 227 v -7 M 80 227 v -7 M 84 227 v -7 M 88 227 v -7 M 92 227 v -7 M 96 227 v -7 M 100 227 v -7 M 104 227 v -7 M 108 227 v -7 M 112 227 v -7 M 116 227 v -7 M 124 227 v -7 M 128 227 v -7 M 132 227 v -7 M 136 227 v -7 M 140 227 v -7 M 144 227 v -7 M 148 227 v -7 M 152 227 v -7 M 156 227 v -7 M 160 227 v -7 M 164 227 v -7 M 172 227 v -7 M 176 227 v -7 M 180 227 v -7 M 184 227 v -7 M 188 227 v -7 M 192 227 v -7 M 196 227 v -7 M 200 227 v -7 M 204 227 v -7 M 208 227 v -7 M 212 227 v -7 M 220 227 v -7 M 224 227 v -7 M 228 227 v -7 M 232 227 v -7 M 236 227 v -7 M 240 227 v -7 M 244 227 v -7 M 248 227 v -7 M 252 227 v -7 M 256 227 v -7 M 260 227 v -7" fill="none" stroke="#253641" stroke-width="1.5" />
+    <path d="M 24 227 v 10 M 72 227 v 10 M 120 227 v 10 M 264 227 v 10" fill="none" stroke="#253641" stroke-width="1.5" />
+    <text x="24" y="257" text-anchor="middle">0 ft</text>
+    <text x="24" y="280" text-anchor="middle">0 in</text>
+    <text x="72" y="257" text-anchor="middle">1 ft</text>
+    <text x="72" y="280" text-anchor="middle">12 in</text>
+    <text x="120" y="257" text-anchor="middle">2 ft</text>
+    <text x="120" y="280" text-anchor="middle">24 in</text>
+    <text x="264" y="257" text-anchor="middle">5 ft</text>
+    <text x="264" y="280" text-anchor="middle">60 in</text>
+  </g>
+</svg>

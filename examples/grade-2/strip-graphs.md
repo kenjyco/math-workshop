@@ -30,13 +30,17 @@ For B the end falls just short of 6 and for C just past 6. Both are closer to 6 
 
 ![One cross per measured strip on equally spaced centimeter marks. Five centimeters has an empty stack. Strip B is one of two crosses at 6 centimeters.](seven-rounded-lengths.svg)
 
-Strip B measures 5.8 cm, so its cross is above 6 cm. B is felt, so it counts once in the felt group of each material graph.
+Strip B measures 5.8 cm, so it supplies one of the two crosses at 6 cm.
 
 [Open the full-size picture graph](seven-material-pictures.svg).
+
+In the picture graph, one symbol stands for one strip. B is one of the two felt strips, so it gets one symbol in the felt row.
 
 ![One symbol counts one strip. The paper row has three symbols, felt has two, and foil and cork have one each. B labels one symbol in the felt row.](seven-material-pictures.svg)
 
 [Open the full-size bar graph](seven-material-bars.svg).
+
+In the bar graph, start at zero and count one unit of height per strip. B supplies one of the two units in the felt bar.
 
 ![Four bars start at zero and measure the number of strips. Paper reaches three, felt two, foil one and cork one. B marks one unit of the felt bar.](seven-material-bars.svg)
 

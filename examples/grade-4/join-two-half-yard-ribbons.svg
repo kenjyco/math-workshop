@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="326" viewBox="0 0 288 326" role="img" aria-labelledby="title desc">
+  <title id="title">Join the two ribbons at four eighths</title>
+  <desc id="desc">On the one-yard line plot in eighths, A and B label the two crosses at four eighths. Below, ribbon A occupies the first four eighths and ribbon B the next four eighths on the same scale. They touch at four eighths and end at one yard.</desc>
+  <rect width="288" height="326" fill="white"/>
+  <g font-family="Arial, sans-serif" font-size="17" fill="#19252c">
+    <text x="144" y="24" text-anchor="middle" font-weight="700">One cross per ribbon</text>
+    <path d="M 109 89 l 10 10 m -10 0 l 10 -10" fill="none" stroke="#253641" stroke-width="1.5" style="stroke-width:2.4"/>
+    <path d="M 139 89 l 10 10 m -10 0 l 10 -10" fill="none" stroke="#253641" stroke-width="1.5" style="stroke-width:2.4"/>
+    <text x="158" y="100" text-anchor="start">A</text>
+    <path d="M 139 61 l 10 10 m -10 0 l 10 -10" fill="none" stroke="#253641" stroke-width="1.5" style="stroke-width:2.4"/>
+    <text x="158" y="72" text-anchor="start">B</text>
+    <path d="M 199 89 l 10 10 m -10 0 l 10 -10" fill="none" stroke="#253641" stroke-width="1.5" style="stroke-width:2.4"/>
+    <path d="M 24 113 H 264" fill="none" stroke="#253641" stroke-width="1.5" />
+    <path d="M 24 108 v 10 M 54 108 v 10 M 84 108 v 10 M 114 108 v 10 M 144 108 v 10 M 174 108 v 10 M 204 108 v 10 M 234 108 v 10 M 264 108 v 10" fill="none" stroke="#253641" stroke-width="1.5" />
+    <text x="24" y="141" text-anchor="middle">0</text>
+    <text x="114" y="141" text-anchor="middle">3/8</text>
+    <text x="144" y="141" text-anchor="middle">4/8</text>
+    <text x="204" y="141" text-anchor="middle">6/8</text>
+    <text x="264" y="141" text-anchor="middle">1</text>
+    <text x="144" y="165" text-anchor="middle">Length in yards</text>
+    <text x="144" y="209" text-anchor="middle" font-weight="700">The same ribbons end to end</text>
+    <text x="84" y="237" text-anchor="middle">A · 4/8 yd</text>
+    <text x="204" y="237" text-anchor="middle">B · 4/8 yd</text>
+    <path d="M 24 251 v -6 H 144 v 6" fill="none" stroke="#253641" stroke-width="1.5" />
+    <path d="M 144 251 v -6 H 264 v 6" fill="none" stroke="#253641" stroke-width="1.5" />
+    <rect x="24" y="257" width="30" height="25" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <rect x="54" y="257" width="30" height="25" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <rect x="84" y="257" width="30" height="25" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <rect x="114" y="257" width="30" height="25" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <rect x="144" y="257" width="30" height="25" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <rect x="174" y="257" width="30" height="25" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <rect x="204" y="257" width="30" height="25" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <rect x="234" y="257" width="30" height="25" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <path d="M 144 253 V 287" fill="none" stroke="#253641" stroke-width="1.5" style="stroke-width:3"/>
+    <text x="24" y="308" text-anchor="start">0 yd</text>
+    <text x="144" y="308" text-anchor="middle">4/8 yd</text>
+    <text x="264" y="308" text-anchor="end">1 yd</text>
+  </g>
+</svg>

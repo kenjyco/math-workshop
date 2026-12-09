@@ -36,7 +36,7 @@ For example, D extends one whole inch and one more quarter. B and E end at the s
 
 Use a quarter-inch spacing to keep every measured length at its own position. Place one cross per strip. A second strip of the same length gets a cross directly above the first.
 
-Read the plot from left to right, one tick at a time. One cross gives one 1-inch strip. Two crosses give two at 1 1/4 inches. Two more give two at 1 1/2 inches. The 1 3/4-inch tick is empty. Two crosses at 2 inches finish the list. The frequencies 1 + 2 + 2 + 0 + 2 = 7 account for every observation.
+Find the [lower line plot on the full-size ruler drawing](strips-and-plot.svg). Read the plot from left to right, one tick at a time. One cross gives one 1-inch strip. Two crosses give two at 1 1/4 inches. Two more give two at 1 1/2 inches. The 1 3/4-inch tick is empty. Two crosses at 2 inches finish the list. The frequencies 1 + 2 + 2 + 0 + 2 = 7 account for every observation.
 
 Move one tick sideways to change the length by a quarter inch. Move up a stack to count strips that share its length. Keep the empty tick in its place so the scale stays even.
 

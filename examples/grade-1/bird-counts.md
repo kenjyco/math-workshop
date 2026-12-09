@@ -41,7 +41,16 @@ Now cover the numbers on the marks. You can still count each kind. Can you tell 
 
 <!-- lesson-part: pair-across -->
 
-Pair the first two robin marks with the two wren marks across their rows. The robin marks for visits 6 and 9 have no partners. That gives **two more robin visits than wren visits**, or **two fewer wren visits than robin visits**. Each finch mark has a robin partner, so the difference between those columns is zero.
+Match robin visit 1 with wren visit 2, then robin visit 4 with wren visit 7. Read each pair across its row.
+
+| Robin | Wren |
+|:---:|:---:|
+| ● 1 | ● 2 |
+| ● 4 | ● 7 |
+| ● 6 |   |
+| ● 9 |   |
+
+The robin marks for visits 6 and 9 have no partners. That gives **two more robin visits than wren visits**, or **two fewer wren visits than robin visits**. Each finch mark has a robin partner, so the difference between those columns is zero.
 
 <!-- /lesson-part -->
 
