@@ -4,7 +4,9 @@ Math Workshop is a source-first mathematics course for kindergarten through Grad
 
 - [Read the teaching course](teaching/README.md). Explore 22 chapters that connect mathematical questions with explanations, diagrams and worked checks. For a first question, try “Where should my finger stop?” as you count around a circle.
 - [Browse worked examples](examples/README.md). Choose your grade to find one of 53 worked records, with visual representations you can count, measure or compare.
-- [Find help with homework](search/README.md). Use the local static site to search for a classroom term, select a grade and open the exact section of a chapter or worked example.
+- [Find help with homework](search/README.md). The static site brings together 74 lessons with diagrams, worked examples and short practice you can try on paper or in your head before revealing an explanation. Search by classroom term and grade to open the relevant passage, or choose **Browse math** to explore by grade or topic.
+
+The lessons and practice are available now. The interactive activity experience described in the [North Star](NORTH_STAR.md) is future work.
 
 ## Run Homework Search locally
 
@@ -15,7 +17,7 @@ python3 search/build.py --out ../homework-site
 python3 -m http.server 8000 --bind 127.0.0.1 --directory ../homework-site
 ```
 
-Open <http://127.0.0.1:8000/>. Search for **place-value blocks** and choose **2** in the Grade menu. Under **Chapter sections**, open **Trade and return with tens and hundreds**. In “Trade and return,” follow **a hundred from ten rods** to see how ten rods of ten ones cover one flat.
+Open <http://127.0.0.1:8000/>. Search for **place-value blocks** and choose **2** in the **Grade** menu. Under **Lessons**, open **Why does 406 need a zero?** It lands at **Cover a flat with ten rods**, where the diagram shows why ten rods of ten ones make one hundred-flat. Choose **Jump to practice** to try **Build a tray with only flats**, then open **Check both empty places** to check your work.
 
 Stop the server with Ctrl+C. To use the same site again, run just the server command. The source file `search/index.html` is a template. The browser search uses the generated page and index together over HTTP. For commands to verify the site and compare fresh builds, see the [Homework Search guide](search/README.md).
 

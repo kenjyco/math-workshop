@@ -20,7 +20,9 @@
       "goal": "G59",
       "witness": {
         "text": "Find the intervals shared by two camera readingsApplied turn. A camera pans",
-        "images": [],
+        "images": [
+          "examples/grade-4/overlapping-camera-pans.svg"
+        ],
         "tables": 0,
         "pre": 0
       }
@@ -96,7 +98,9 @@
       "goal": "G25",
       "witness": {
         "text": "Pay the same 40¢ two ways2.MD.C.8. In this story, a stamp costs 40¢. A coin's",
-        "images": [],
+        "images": [
+          "examples/grade-2/two-forty-cent-payments.svg"
+        ],
         "tables": 1,
         "pre": 0
       }
@@ -121,7 +125,9 @@
       "goal": "G56",
       "witness": {
         "text": "Join the two ribbons from the tallest stackWhat is the combined length of the",
-        "images": [],
+        "images": [
+          "examples/grade-4/join-two-half-yard-ribbons.svg"
+        ],
         "tables": 0,
         "pre": 0
       }
@@ -298,7 +304,8 @@
         "math": [
           "six equal intervals",
           "seven marks",
-          "first jump from 0"
+          "first jump from 0",
+          "Open the full-size drawing and find that middle sixths line."
         ]
       }
     },
@@ -393,8 +400,11 @@
         "tables": 1,
         "pre": 0,
         "math": [
-          "Start each path at 84 items and zero groups",
-          "Rebuild 84"
+          "taking away 4 items credits one group. Ten such subtractions remove 40 items. Twenty remove 80.",
+          "4 × credited groups + items left = 84",
+          "Rebuild 84",
+          "4 × 21 + 0 = 84",
+          "Both paths give 21 groups and zero remaining."
         ]
       }
     },
@@ -421,7 +431,9 @@
       "goal": "G21",
       "witness": {
         "text": "Draw and trace the closed outlineAn attribute is a feature you can check. To",
-        "images": [],
+        "images": [
+          "examples/grade-2/back-to-the-first-vertex.svg"
+        ],
         "tables": 0,
         "pre": 0,
         "math": [
@@ -490,7 +502,9 @@
       "goal": "G09",
       "witness": {
         "text": "Tell the story before and after the change1.OA.A.1. Each story starts afresh.",
-        "images": [],
+        "images": [
+          "examples/grade-1/tin-start-change-result.svg"
+        ],
         "tables": 1,
         "pre": 0
       }
@@ -525,9 +539,11 @@
       "goal": "G30",
       "witness": {
         "text": "To round a whole number to the nearest ten, find the multiples of ten on",
-        "images": [],
+        "images": [
+          "examples/grade-3/nearest-ten-from-both-sides.svg"
+        ],
         "tables": 0,
-        "pre": 1
+        "pre": 0
       }
     },
     "finish-the-factor-pairs#factors-and-multiples": {
@@ -558,7 +574,9 @@
       "goal": "G44",
       "witness": {
         "text": "Show why the list stops at sixThe next smaller side to test would be 7. A",
-        "images": [],
+        "images": [
+          "examples/grade-4/stop-after-six.svg"
+        ],
         "tables": 0,
         "pre": 0
       }
@@ -596,7 +614,9 @@
       "goal": "G49",
       "witness": {
         "text": "Keep the number of pads fixedThe number of pads stays fixed at eight. Buying",
-        "images": [],
+        "images": [
+          "examples/grade-4/eight-pad-bills.svg"
+        ],
         "tables": 0,
         "pre": 0,
         "math": [
@@ -767,7 +787,9 @@
       "goal": "G41",
       "witness": {
         "text": "Move the 9 one place leftStart with 704,009, read as seven hundred four",
-        "images": [],
+        "images": [
+          "examples/grade-4/move-nine-or-open-ten.svg"
+        ],
         "tables": 0,
         "pre": 0
       }
@@ -894,7 +916,9 @@
       "goal": "G29",
       "witness": {
         "text": "Move one column in the multiplication tableIn the product table, use the row",
-        "images": [],
+        "images": [
+          "examples/grade-3/one-column-two-steps.svg"
+        ],
         "tables": 1,
         "pre": 0
       }
@@ -905,9 +929,11 @@
       "goal": "G20",
       "witness": {
         "text": "Find a partner for each counter2.OA.C.3. Lay out nineteen counters in two",
-        "images": [],
+        "images": [
+          "examples/grade-2/partner-for-nineteen.svg"
+        ],
         "tables": 0,
-        "pre": 1,
+        "pre": 0,
         "math": [
           "nineteen counters in two rows"
         ]
@@ -932,7 +958,9 @@
       "goal": "G45",
       "witness": {
         "text": "Follow the single counterMake as many pairs as you can from the starting",
-        "images": [],
+        "images": [
+          "examples/grade-4/new-pair-and-single.svg"
+        ],
         "tables": 0,
         "pre": 0
       }
@@ -943,7 +971,9 @@
       "goal": "G54",
       "witness": {
         "text": "Build the rows from one footLength in feet and inches. Each foot contains 12",
-        "images": [],
+        "images": [
+          "examples/grade-4/feet-and-inch-intervals.svg"
+        ],
         "tables": 1,
         "pre": 0
       }
@@ -969,7 +999,11 @@
           "examples/grade-2/two-empty-places.svg"
         ],
         "tables": 0,
-        "pre": 0
+        "pre": 0,
+        "math": [
+          "400 + 0 + 6",
+          "400 + 60 + 0"
+        ]
       }
     },
     "read-the-empty-place#one-flat": {
@@ -995,7 +1029,11 @@
           "examples/grade-3/bird-graphs.svg"
         ],
         "tables": 0,
-        "pre": 0
+        "pre": 0,
+        "math": [
+          "The picture key makes one dot worth two sightings.",
+          "Start at zero sightings on the bar graph. Each equal step in height adds two sightings."
+        ]
       }
     },
     "read-the-instrument-unit#read-the-jug": {
@@ -1059,7 +1097,11 @@
         "text": "Read the length once for each crossUse a quarter-inch spacing to keep every",
         "images": [],
         "tables": 0,
-        "pre": 0
+        "pre": 0,
+        "math": [
+          "Find the lower line plot on the full-size ruler drawing.",
+          "The 1 3/4-inch tick is empty."
+        ]
       }
     },
     "rename-to-compare#opening": {
@@ -1154,7 +1196,10 @@
         ],
         "tables": 0,
         "pre": 0,
-        "panel": "top"
+        "panel": "top",
+        "math": [
+          "6 people × 4 buttons per person = 24 buttons"
+        ]
       }
     },
     "sharing-or-packing#fill-bags": {
@@ -1169,7 +1214,10 @@
         ],
         "tables": 0,
         "pre": 0,
-        "panel": "bottom"
+        "panel": "bottom",
+        "math": [
+          "4 bags × 6 buttons per bag = 24 buttons"
+        ]
       }
     },
     "split-and-turn-an-array#split-the-tray": {
@@ -1238,7 +1286,9 @@
       "goal": "G49",
       "witness": {
         "text": "Check one more vehicleLet v be the fewest vehicles that can seat everyone.",
-        "images": [],
+        "images": [
+          "examples/grade-4/seat-the-last-passenger.svg"
+        ],
         "tables": 1,
         "pre": 0,
         "math": [
@@ -1307,6 +1357,53 @@
         "pre": 0
       }
     },
+    "join-complete-edges#trace-the-outside": {
+      "source": "examples/kindergarten/building-shapes.md#fit-the-paper-pieces-together",
+      "part": "outside-of-the-rectangle",
+      "goal": "G07",
+      "witness": {
+        "text": "four straight sides and four square corners",
+        "images": [],
+        "tables": 0,
+        "pre": 0,
+        "math": [
+          "A to B to C to D to A",
+          "Between A and C, there is paper on both sides of the seam."
+        ]
+      }
+    },
+    "rows-cells-and-crossings#inside-or-corner": {
+      "source": "examples/grade-2/pairs-and-arrays.md#squares-inside-the-rectangle",
+      "part": "interiors-and-crossings",
+      "goal": "G20",
+      "witness": {
+        "text": "The lines partition the whole rectangle into three rows of four square interiors",
+        "images": [],
+        "tables": 0,
+        "pre": 0,
+        "math": [
+          "4 + 4 + 4 = 12 squares",
+          "5 + 5 + 5 + 5 = 20 intersections"
+        ]
+      }
+    },
+    "walk-or-cover#opening": {
+      "source": "examples/grade-3/fences-and-coverings.md#one-trip-around-the-garden",
+      "part": "trace-the-fence",
+      "goal": "G33",
+      "witness": {
+        "text": "Walk right 4 m, down 3 m, left 4 m and up 3 m to the start.",
+        "images": [
+          "examples/grade-3/garden-beds.svg"
+        ],
+        "tables": 0,
+        "pre": 0,
+        "math": [
+          "14 m of fence",
+          "Count each square inside once for the covering."
+        ]
+      }
+    },
     "trace-the-face#trace-the-end": {
       "source": "examples/kindergarten/shapes.md#the-face-and-the-whole",
       "part": "trace-the-end",
@@ -1364,6 +1461,7 @@
         "pre": 0,
         "math": [
           "one strip per strip symbol",
+          "start every bar at zero and shade one unit of height for each strip",
           "3, 2, 1, 1 strips"
         ]
       }
@@ -1382,7 +1480,10 @@
         "tables": 0,
         "pre": 0,
         "math": [
-          "baseline is 1 cm"
+          "baseline is 1 cm",
+          "Strip B measures 5.8 cm, so it supplies one of the two crosses at 6 cm.",
+          "In the picture graph, one symbol stands for one strip. B is one of the two felt strips, so it gets one symbol in the felt row.",
+          "In the bar graph, start at zero and count one unit of height per strip. B supplies one of the two units in the felt bar."
         ]
       }
     },
@@ -1453,7 +1554,13 @@
           "examples/grade-4/exchange-three-waiting-tens.svg"
         ],
         "tables": 1,
-        "pre": 1
+        "pre": 1,
+        "math": [
+          "Take away one rod at a time and replace it with ten unit squares.",
+          "one rod in the Grade 2 block drawing",
+          "Give each person five of the traded ones and one of the original ones.",
+          "6 × 406 = 2,436"
+        ]
       }
     },
     "compose-the-deliveries#jump-through-fifty": {
@@ -1492,7 +1599,11 @@
           "examples/grade-2/two-kinds-of-tickets.svg"
         ],
         "tables": 0,
-        "pre": 0
+        "pre": 0,
+        "math": [
+          "24 + 9 = 33 tickets",
+          "33 − 9 = 24 adult tickets"
+        ]
       }
     }
   },
@@ -5782,7 +5893,7 @@
       "goal": "G26",
       "relation": "direct",
       "order": 316,
-      "reason": "The picture and bar panels each count strips by material. The following block explains what one bar unit records.",
+      "reason": "One picture symbol counts one strip in its material category.",
       "preview": "Count strips by material in the picture graph and the bar graph.",
       "terms": [
         "picture graphs"
@@ -5798,7 +5909,7 @@
       "goal": "G26",
       "relation": "direct",
       "order": 317,
-      "reason": "The picture and bar panels each count strips by material. The following block explains what one bar unit records.",
+      "reason": "From zero, each step on the bar graph counts one strip.",
       "preview": "Count strips by material in the picture graph and the bar graph.",
       "terms": [
         "bar graphs"
@@ -6078,8 +6189,8 @@
       "goal": "G27",
       "relation": "direct",
       "order": 338,
-      "reason": "A fixed total can be split by the number of shares or by the size of a bag.",
-      "preview": "Compare a share with a bag on two equal-group tapes.",
+      "reason": "Both tapes use 24 buttons. One answer counts buttons per person and the other counts filled bags.",
+      "preview": "Compare six shares of four buttons with four bags of six.",
       "terms": [
         "bar diagram",
         "equal group tape diagram"
@@ -6142,9 +6253,146 @@
       ],
       "worked": "examples/grade-4/bars-factors-and-patterns.md#g43--which-amount-is-the-reference",
       "target": "choose-the-reference#meet-both-conditions"
+    },
+    {
+      "key": "repeated-subtraction",
+      "goal": "G47",
+      "relation": "direct",
+      "order": 344,
+      "reason": "Subtracting four removes one group. The 40- and 80-item steps combine ten or twenty such subtractions.",
+      "preview": "Turn repeated subtraction into grouped steps for 84 ÷ 4.",
+      "terms": [
+        "repeated subtraction"
+      ],
+      "worked": "examples/grade-4/products-and-quotients.md#g47--count-groups-as-amounts-come-off",
+      "target": "credit-complete-groups#compare-two-paths"
+    },
+    {
+      "key": "regroup-to-share",
+      "goal": "G48",
+      "relation": "direct",
+      "order": 345,
+      "reason": "Three tens cannot give each share a ten. Trade them for 30 ones and add the 6 original ones.",
+      "preview": "Share 2,436 six ways and see why the quotient has zero tens.",
+      "terms": [
+        "regroup to share"
+      ],
+      "worked": "examples/grade-4/products-and-quotients.md#g48--which-zero-occupies-the-tens-place",
+      "target": "write-the-zero-quotient-place#read-the-aligned-places"
+    },
+    {
+      "key": "sharing-blocks",
+      "goal": "G48",
+      "relation": "related",
+      "order": 346,
+      "reason": "The schematic shows three waiting tens. Use the linked rod drawing to see how the rods trade for ten unit squares each.",
+      "preview": "Connect the tens-to-ones division drawing to base-ten blocks.",
+      "terms": [
+        "sharing blocks"
+      ],
+      "worked": "examples/grade-4/products-and-quotients.md#g48--which-zero-occupies-the-tens-place",
+      "target": "write-the-zero-quotient-place#read-the-aligned-places"
+    },
+    {
+      "key": "place-value-chart",
+      "goal": "G18",
+      "relation": "direct",
+      "order": 347,
+      "reason": "Both trays hold four flats. Six loose ones give 406. Six tens rods give 460.",
+      "preview": "Compare 406 and 460 in hundreds, tens and ones columns.",
+      "terms": [
+        "place value chart"
+      ],
+      "worked": "examples/grade-2/hundreds.md#reading-and-rebuilding-a-number",
+      "target": "read-the-empty-place#label-the-trays"
+    },
+    {
+      "key": "rectangle-turn-square",
+      "goal": "G34",
+      "relation": "direct",
+      "order": 348,
+      "reason": "Turn the square and fit a paper corner at each of its four right angles. It is still a rectangle and a rhombus.",
+      "preview": "Test what makes a rotated square a rectangle.",
+      "terms": [
+        "rectangle"
+      ],
+      "worked": "examples/grade-3/four-sided-figures.md#four-closed-outlines",
+      "target": "keep-every-shape-name#turn-square-b"
+    },
+    {
+      "key": "rectangle-trace-joined-card",
+      "goal": "G07",
+      "relation": "direct",
+      "order": 349,
+      "reason": "The outside has four square corners. The line AC is the seam inside, not an outside edge.",
+      "preview": "Trace the rectangle made by joining two paper triangles.",
+      "terms": [
+        "rectangle"
+      ],
+      "worked": "examples/kindergarten/building-shapes.md#fit-the-paper-pieces-together",
+      "target": "join-complete-edges#trace-the-outside",
+      "alongside": [
+        "join-complete-edges#join-complete-edges"
+      ]
+    },
+    {
+      "key": "rectangle-join-two-squares",
+      "goal": "G15",
+      "relation": "direct",
+      "order": 350,
+      "reason": "Fit the two squares along a full edge to make a rectangle two square-widths across and one high.",
+      "preview": "Join two squares and trace the larger rectangle.",
+      "terms": [
+        "rectangle"
+      ],
+      "worked": "examples/grade-1/triangles-and-composites.md#a-square-becomes-a-piece-of-a-rectangle",
+      "target": "use-a-shape-as-a-piece#build-a-square-and-a-rectangle"
+    },
+    {
+      "key": "rectangle-count-interiors",
+      "goal": "G20",
+      "relation": "direct",
+      "order": 351,
+      "reason": "Three rows of four give 12 square interiors. Crossings are where grid lines meet, not tiles.",
+      "preview": "Partition a rectangle into equal squares and distinguish interiors from crossings.",
+      "terms": [
+        "rectangle"
+      ],
+      "worked": "examples/grade-2/pairs-and-arrays.md#squares-inside-the-rectangle",
+      "target": "rows-cells-and-crossings#inside-or-corner",
+      "alongside": [
+        "rows-cells-and-crossings#turn-the-mat"
+      ]
+    },
+    {
+      "key": "rectangle-walk-or-cover",
+      "goal": "G33",
+      "relation": "direct",
+      "order": 352,
+      "reason": "Walk the four sides for the fence length. Count the enclosed square-meter tiles for the covering.",
+      "preview": "Walk or cover a 4 m by 3 m rectangular garden bed.",
+      "terms": [
+        "rectangle"
+      ],
+      "worked": "examples/grade-3/fences-and-coverings.md#one-trip-around-the-garden",
+      "target": "walk-or-cover#opening"
+    },
+    {
+      "key": "rectangle-recover-from-area",
+      "goal": "G57",
+      "relation": "direct",
+      "order": 353,
+      "reason": "Use the 24 m² area and 6 m length to find the width, then trace the four edges for the 20 m perimeter.",
+      "preview": "Recover a rectangular garden’s missing side from its area.",
+      "terms": [
+        "rectangle"
+      ],
+      "worked": "examples/grade-4/rectangle-measures.md#g57--recover-a-side-from-a-measure",
+      "target": "recover-a-garden-side#recover-from-area"
     }
   ],
   "variants": {
+    "part-whole bar": "part whole tape diagram",
     "bar model": "bar diagram",
     "tape diagram": "bar diagram",
     "strip diagram": "bar diagram",
@@ -6159,7 +6407,10 @@
     "four-part multiplication grid": "box method",
     "estimate the quotient": "estimate quotient",
     "rekenrek": "number rack",
-    "tally mark": "tally marks"
+    "tally mark": "tally marks",
+    "equal-group bar": "equal group tape diagram",
+    "bar chart": "bar graphs",
+    "pictograph": "picture graphs"
   },
   "pluralPairs": {
     "diagrams": "diagram",
@@ -6170,7 +6421,8 @@
     "tables": "table",
     "frames": "frame",
     "methods": "method",
-    "grids": "grid"
+    "grids": "grid",
+    "rectangles": "rectangle"
   },
   "ambiguity": {
     "grid": [
