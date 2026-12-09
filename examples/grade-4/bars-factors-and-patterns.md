@@ -99,7 +99,13 @@ Imagine making rectangles with exactly 36 unit squares. A **factor pair** gives 
 
 <!-- lesson-part: prove-the-search-is-finished -->
 
-The next smaller side to test would be 7. A rectangle with both sides at least 7 would need at least **7 × 7 = 49 unit squares**, more than 36. Every possible rectangle therefore has a smaller side from 1 through 6, and the table tests each one. Turning a rectangle swaps its sides but repeats the same factor pair. That leaves exactly **five pairs**.
+The next smaller side to test would be 7. A rectangle with both sides at least 7 would need at least **7 × 7 = 49 unit squares**, more than 36. In the last frame below, the 36 tiles fill one corner, and each crossed cell marks a tile we don't have.
+
+![Four rows of nine fill exactly. Five rows of seven leave one loose tile. Six rows of six fill exactly. The seven-by-seven frame has 36 tiles and 13 crossed vacancies.](stop-after-six.svg)
+
+[Open the full-size factor rectangles](stop-after-six.svg).
+
+Count the five full rows of seven and the loose tile. Then count the empty cells of the seven-by-seven frame to check why it can't be filled. Every possible rectangle therefore has a smaller side from 1 through 6, and the table tests each one. Turning a rectangle swaps its sides but repeats the same factor pair. That leaves exactly **five pairs**.
 
 <!-- /lesson-part -->
 
@@ -164,7 +170,13 @@ Each number in the pattern is a **term**. The rule tells you to add 3. A feature
 
 <!-- lesson-part: add-a-pair-and-a-single -->
 
-Make as many pairs as you can from the starting counters. Either every counter has a partner (even), or exactly one counter is left over (odd). Arrange the three new counters as **one pair and one single**. Keep the new pair together and look at what the new single can do.
+Make as many pairs as you can from the starting counters. Either every counter has a partner (even), or exactly one counter is left over (odd). The picture shows the three new counters as **one pair and one single** at each step. A ring marks a newcomer, and a rounded outline holds a complete pair.
+
+![Ten counters make five pairs. Three newcomers make six pairs and a single at 13. At 16, two newcomers form a pair and the third joins the old single, making eight pairs.](new-pair-and-single.svg)
+
+[Open the full-size pairs and leftovers](new-pair-and-single.svg).
+
+Count the complete pairs in each panel. Keep the new pair together and trace what the new single can do: first it remains alone, then on the next step it finds the old single.
 
 - Start with no leftover, as with 10 counters. The new single has no partner. Now there are six pairs and one single, making 13 counters.
 - Start with one leftover, as with 13 counters. The new single pairs with the old leftover. Now there are eight pairs and no single, making 16 counters.

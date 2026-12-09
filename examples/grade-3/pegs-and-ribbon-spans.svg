@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="528" viewBox="0 0 288 352" role="img" aria-labelledby="title desc" font-family="system-ui, sans-serif" fill="#193644">
+  <title id="title">Count pegs or measure ribbon pieces</title>
+  <desc id="desc">Three rows of five separate dots show 15 pegs. A continuous strip has six endpoint marks labeled 0, 6, 12, 18, 24 and 30 centimeters. Between those marks are five equal spaces, each one ribbon piece 6 centimeters long.</desc>
+  <rect width="288" height="352" fill="white"/>
+  <g id="pegboard">
+    <rect x="4" y="4" width="280" height="164" rx="4" fill="#f4f8f7" stroke="#8ca3a7" />
+    <text x="16" y="30" text-anchor="start" font-size="18" font-weight="700">Pegboard · count the pegs</text>
+    <circle cx="58" cy="55" r="7" fill="#dceee9" stroke="#193644" stroke-width="1.4" />
+    <circle cx="101" cy="55" r="7" fill="#dceee9" stroke="#193644" stroke-width="1.4" />
+    <circle cx="144" cy="55" r="7" fill="#dceee9" stroke="#193644" stroke-width="1.4" />
+    <circle cx="187" cy="55" r="7" fill="#dceee9" stroke="#193644" stroke-width="1.4" />
+    <circle cx="230" cy="55" r="7" fill="#dceee9" stroke="#193644" stroke-width="1.4" />
+    <circle cx="58" cy="85" r="7" fill="#dceee9" stroke="#193644" stroke-width="1.4" />
+    <circle cx="101" cy="85" r="7" fill="#dceee9" stroke="#193644" stroke-width="1.4" />
+    <circle cx="144" cy="85" r="7" fill="#dceee9" stroke="#193644" stroke-width="1.4" />
+    <circle cx="187" cy="85" r="7" fill="#dceee9" stroke="#193644" stroke-width="1.4" />
+    <circle cx="230" cy="85" r="7" fill="#dceee9" stroke="#193644" stroke-width="1.4" />
+    <circle cx="58" cy="115" r="7" fill="#dceee9" stroke="#193644" stroke-width="1.4" />
+    <circle cx="101" cy="115" r="7" fill="#dceee9" stroke="#193644" stroke-width="1.4" />
+    <circle cx="144" cy="115" r="7" fill="#dceee9" stroke="#193644" stroke-width="1.4" />
+    <circle cx="187" cy="115" r="7" fill="#dceee9" stroke="#193644" stroke-width="1.4" />
+    <circle cx="230" cy="115" r="7" fill="#dceee9" stroke="#193644" stroke-width="1.4" />
+    <text x="144" y="151" text-anchor="middle" font-size="16" font-weight="700">3 rows of 5 = 15 pegs</text>
+  </g>
+  <g id="ribbon">
+    <rect x="4" y="179" width="280" height="167" rx="4" fill="#f4f8f7" stroke="#8ca3a7" />
+    <text x="16" y="205" text-anchor="start" font-size="18" font-weight="700">Ribbon · count the spans</text>
+    <rect x="27" y="232" width="234" height="16" rx="4" fill="#dceee9" stroke="#193644" />
+    <path d="M27 225 V256" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M73.8 225 V256" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M120.6 225 V256" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M167.4 225 V256" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M214.2 225 V256" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M261 225 V256" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="27" y="279" text-anchor="middle" font-size="16" font-weight="700">0</text>
+    <text x="73.8" y="279" text-anchor="middle" font-size="16" font-weight="700">6</text>
+    <text x="120.6" y="279" text-anchor="middle" font-size="16" font-weight="700">12</text>
+    <text x="167.4" y="279" text-anchor="middle" font-size="16" font-weight="700">18</text>
+    <text x="214.2" y="279" text-anchor="middle" font-size="16" font-weight="700">24</text>
+    <text x="261" y="279" text-anchor="middle" font-size="16" font-weight="700">30</text>
+    <text x="144" y="303" text-anchor="middle" font-size="16">Scale in centimeters</text>
+    <text x="144" y="331" text-anchor="middle" font-size="16" font-weight="700">5 pieces, each 6 cm long</text>
+  </g>
+</svg>

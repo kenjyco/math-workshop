@@ -6,14 +6,13 @@ Grade 2 · Pairs, arrays and tiled rectangles
 
 <!-- lesson-part: pair-nineteen -->
 
-**[2.OA.C.3](https://www.thecorestandards.org/Math/Content/2/OA/C/3/).** Lay out nineteen counters in two rows, matching top to bottom. Each column with two counters is a **pair**. The last top counter has an empty space below it.
+**[2.OA.C.3](https://www.thecorestandards.org/Math/Content/2/OA/C/3/).** Lay out nineteen counters in two rows, matching top to bottom. Each column with two counters is a **pair**. The last top counter has an empty space below it. The ring marks counter #19, and the dashed circle is only a vacancy. In the second panel, the plus sign marks the new counter.
 
-```text
-Top    ● ● ● ● ● ● ● ● ● ●
-Bottom ● ● ● ● ● ● ● ● ●
-```
+![Ten counters in the top row line up with nine below. The ringed nineteenth is above a dashed empty space. The new twentieth counter fills that space, giving ten pairs and two rows of ten.](partner-for-nineteen.svg)
 
-Count nine pairs by twos to 18. The last top counter has no partner, so **19 is odd**.
+[Open the full-size pairing diagram](partner-for-nineteen.svg).
+
+In the top panel, count nine pairs by twos to 18. Touch the ringed counter, then its empty spot: the last top counter has no partner, so **19 is odd**. In the lower panel, trace the new pair from the ring to the plus sign.
 
 <!-- /lesson-part -->
 

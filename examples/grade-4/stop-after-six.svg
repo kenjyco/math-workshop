@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="1110" viewBox="0 0 288 740" role="img" aria-labelledby="title desc">
+  <title id="title">Why 36 tiles cannot make a larger factor pair</title>
+  <desc id="desc">All panels use the same unit squares. Four rows of nine fill exactly. Five rows of seven leave one tile loose. Six rows of six fill exactly. In the seven-by-seven frame, the same thirty-six tiles fill a six-by-six corner; thirteen outlined, crossed vacancies show the shortage.</desc>
+  <style>
+    text {font-family: Arial, sans-serif; font-size: 16px; fill: #273835}
+    .head {font-size: 18px; font-weight: 700}
+    .bold {font-weight: 700}
+    .line, .rule, .open, .tile {stroke: #273835; stroke-linejoin: round}
+    .line {fill: none; stroke-width: 1.5; stroke-linecap: round}
+    .rule {stroke-width: 1; fill: none}
+    .open {fill: #fff}
+    .tile {fill: #d9ece7}
+    .vacant {fill: #fff; stroke: #273835}
+  </style>
+  <rect width="288" height="740" fill="#fff"/>
+  <g id="four-rows">
+  <text x="16" y="25" text-anchor="start" class="head">4 rows of 9 fit</text>
+  <rect x="16" y="42" width="22" height="22" class="tile"/>
+  <rect x="38" y="42" width="22" height="22" class="tile"/>
+  <rect x="60" y="42" width="22" height="22" class="tile"/>
+  <rect x="82" y="42" width="22" height="22" class="tile"/>
+  <rect x="104" y="42" width="22" height="22" class="tile"/>
+  <rect x="126" y="42" width="22" height="22" class="tile"/>
+  <rect x="148" y="42" width="22" height="22" class="tile"/>
+  <rect x="170" y="42" width="22" height="22" class="tile"/>
+  <rect x="192" y="42" width="22" height="22" class="tile"/>
+  <rect x="16" y="64" width="22" height="22" class="tile"/>
+  <rect x="38" y="64" width="22" height="22" class="tile"/>
+  <rect x="60" y="64" width="22" height="22" class="tile"/>
+  <rect x="82" y="64" width="22" height="22" class="tile"/>
+  <rect x="104" y="64" width="22" height="22" class="tile"/>
+  <rect x="126" y="64" width="22" height="22" class="tile"/>
+  <rect x="148" y="64" width="22" height="22" class="tile"/>
+  <rect x="170" y="64" width="22" height="22" class="tile"/>
+  <rect x="192" y="64" width="22" height="22" class="tile"/>
+  <rect x="16" y="86" width="22" height="22" class="tile"/>
+  <rect x="38" y="86" width="22" height="22" class="tile"/>
+  <rect x="60" y="86" width="22" height="22" class="tile"/>
+  <rect x="82" y="86" width="22" height="22" class="tile"/>
+  <rect x="104" y="86" width="22" height="22" class="tile"/>
+  <rect x="126" y="86" width="22" height="22" class="tile"/>
+  <rect x="148" y="86" width="22" height="22" class="tile"/>
+  <rect x="170" y="86" width="22" height="22" class="tile"/>
+  <rect x="192" y="86" width="22" height="22" class="tile"/>
+  <rect x="16" y="108" width="22" height="22" class="tile"/>
+  <rect x="38" y="108" width="22" height="22" class="tile"/>
+  <rect x="60" y="108" width="22" height="22" class="tile"/>
+  <rect x="82" y="108" width="22" height="22" class="tile"/>
+  <rect x="104" y="108" width="22" height="22" class="tile"/>
+  <rect x="126" y="108" width="22" height="22" class="tile"/>
+  <rect x="148" y="108" width="22" height="22" class="tile"/>
+  <rect x="170" y="108" width="22" height="22" class="tile"/>
+  <rect x="192" y="108" width="22" height="22" class="tile"/>
+  </g>
+  <path d="M12 141H276" class="rule"/>
+  <g id="five-rows">
+  <text x="16" y="177" text-anchor="start" class="head">5 rows of 7 leave one</text>
+  <rect x="16" y="194" width="22" height="22" class="tile"/>
+  <rect x="38" y="194" width="22" height="22" class="tile"/>
+  <rect x="60" y="194" width="22" height="22" class="tile"/>
+  <rect x="82" y="194" width="22" height="22" class="tile"/>
+  <rect x="104" y="194" width="22" height="22" class="tile"/>
+  <rect x="126" y="194" width="22" height="22" class="tile"/>
+  <rect x="148" y="194" width="22" height="22" class="tile"/>
+  <rect x="16" y="216" width="22" height="22" class="tile"/>
+  <rect x="38" y="216" width="22" height="22" class="tile"/>
+  <rect x="60" y="216" width="22" height="22" class="tile"/>
+  <rect x="82" y="216" width="22" height="22" class="tile"/>
+  <rect x="104" y="216" width="22" height="22" class="tile"/>
+  <rect x="126" y="216" width="22" height="22" class="tile"/>
+  <rect x="148" y="216" width="22" height="22" class="tile"/>
+  <rect x="16" y="238" width="22" height="22" class="tile"/>
+  <rect x="38" y="238" width="22" height="22" class="tile"/>
+  <rect x="60" y="238" width="22" height="22" class="tile"/>
+  <rect x="82" y="238" width="22" height="22" class="tile"/>
+  <rect x="104" y="238" width="22" height="22" class="tile"/>
+  <rect x="126" y="238" width="22" height="22" class="tile"/>
+  <rect x="148" y="238" width="22" height="22" class="tile"/>
+  <rect x="16" y="260" width="22" height="22" class="tile"/>
+  <rect x="38" y="260" width="22" height="22" class="tile"/>
+  <rect x="60" y="260" width="22" height="22" class="tile"/>
+  <rect x="82" y="260" width="22" height="22" class="tile"/>
+  <rect x="104" y="260" width="22" height="22" class="tile"/>
+  <rect x="126" y="260" width="22" height="22" class="tile"/>
+  <rect x="148" y="260" width="22" height="22" class="tile"/>
+  <rect x="16" y="282" width="22" height="22" class="tile"/>
+  <rect x="38" y="282" width="22" height="22" class="tile"/>
+  <rect x="60" y="282" width="22" height="22" class="tile"/>
+  <rect x="82" y="282" width="22" height="22" class="tile"/>
+  <rect x="104" y="282" width="22" height="22" class="tile"/>
+  <rect x="126" y="282" width="22" height="22" class="tile"/>
+  <rect x="148" y="282" width="22" height="22" class="tile"/>
+  <rect x="206" y="234" width="22" height="22" class="tile" id="loose-tile"/>
+  <text x="188" y="276" text-anchor="start">1 loose</text>
+  </g>
+  <path d="M12 316H276" class="rule"/>
+  <g id="six-rows">
+  <text x="16" y="351" text-anchor="start" class="head">6 rows of 6 fit</text>
+  <rect x="16" y="368" width="22" height="22" class="tile"/>
+  <rect x="38" y="368" width="22" height="22" class="tile"/>
+  <rect x="60" y="368" width="22" height="22" class="tile"/>
+  <rect x="82" y="368" width="22" height="22" class="tile"/>
+  <rect x="104" y="368" width="22" height="22" class="tile"/>
+  <rect x="126" y="368" width="22" height="22" class="tile"/>
+  <rect x="16" y="390" width="22" height="22" class="tile"/>
+  <rect x="38" y="390" width="22" height="22" class="tile"/>
+  <rect x="60" y="390" width="22" height="22" class="tile"/>
+  <rect x="82" y="390" width="22" height="22" class="tile"/>
+  <rect x="104" y="390" width="22" height="22" class="tile"/>
+  <rect x="126" y="390" width="22" height="22" class="tile"/>
+  <rect x="16" y="412" width="22" height="22" class="tile"/>
+  <rect x="38" y="412" width="22" height="22" class="tile"/>
+  <rect x="60" y="412" width="22" height="22" class="tile"/>
+  <rect x="82" y="412" width="22" height="22" class="tile"/>
+  <rect x="104" y="412" width="22" height="22" class="tile"/>
+  <rect x="126" y="412" width="22" height="22" class="tile"/>
+  <rect x="16" y="434" width="22" height="22" class="tile"/>
+  <rect x="38" y="434" width="22" height="22" class="tile"/>
+  <rect x="60" y="434" width="22" height="22" class="tile"/>
+  <rect x="82" y="434" width="22" height="22" class="tile"/>
+  <rect x="104" y="434" width="22" height="22" class="tile"/>
+  <rect x="126" y="434" width="22" height="22" class="tile"/>
+  <rect x="16" y="456" width="22" height="22" class="tile"/>
+  <rect x="38" y="456" width="22" height="22" class="tile"/>
+  <rect x="60" y="456" width="22" height="22" class="tile"/>
+  <rect x="82" y="456" width="22" height="22" class="tile"/>
+  <rect x="104" y="456" width="22" height="22" class="tile"/>
+  <rect x="126" y="456" width="22" height="22" class="tile"/>
+  <rect x="16" y="478" width="22" height="22" class="tile"/>
+  <rect x="38" y="478" width="22" height="22" class="tile"/>
+  <rect x="60" y="478" width="22" height="22" class="tile"/>
+  <rect x="82" y="478" width="22" height="22" class="tile"/>
+  <rect x="104" y="478" width="22" height="22" class="tile"/>
+  <rect x="126" y="478" width="22" height="22" class="tile"/>
+  </g>
+  <path d="M12 512H276" class="rule"/>
+  <g id="seven-frame">
+  <text x="16" y="547" text-anchor="start" class="head">7 rows of 7 need 49</text>
+  <rect x="16" y="564" width="22" height="22" class="tile"/>
+  <rect x="38" y="564" width="22" height="22" class="tile"/>
+  <rect x="60" y="564" width="22" height="22" class="tile"/>
+  <rect x="82" y="564" width="22" height="22" class="tile"/>
+  <rect x="104" y="564" width="22" height="22" class="tile"/>
+  <rect x="126" y="564" width="22" height="22" class="tile"/>
+  <rect x="148" y="564" width="22" height="22" class="vacant"/>
+  <path d="M156 572l6 6m0 -6l-6 6" class="rule"/>
+  <rect x="16" y="586" width="22" height="22" class="tile"/>
+  <rect x="38" y="586" width="22" height="22" class="tile"/>
+  <rect x="60" y="586" width="22" height="22" class="tile"/>
+  <rect x="82" y="586" width="22" height="22" class="tile"/>
+  <rect x="104" y="586" width="22" height="22" class="tile"/>
+  <rect x="126" y="586" width="22" height="22" class="tile"/>
+  <rect x="148" y="586" width="22" height="22" class="vacant"/>
+  <path d="M156 594l6 6m0 -6l-6 6" class="rule"/>
+  <rect x="16" y="608" width="22" height="22" class="tile"/>
+  <rect x="38" y="608" width="22" height="22" class="tile"/>
+  <rect x="60" y="608" width="22" height="22" class="tile"/>
+  <rect x="82" y="608" width="22" height="22" class="tile"/>
+  <rect x="104" y="608" width="22" height="22" class="tile"/>
+  <rect x="126" y="608" width="22" height="22" class="tile"/>
+  <rect x="148" y="608" width="22" height="22" class="vacant"/>
+  <path d="M156 616l6 6m0 -6l-6 6" class="rule"/>
+  <rect x="16" y="630" width="22" height="22" class="tile"/>
+  <rect x="38" y="630" width="22" height="22" class="tile"/>
+  <rect x="60" y="630" width="22" height="22" class="tile"/>
+  <rect x="82" y="630" width="22" height="22" class="tile"/>
+  <rect x="104" y="630" width="22" height="22" class="tile"/>
+  <rect x="126" y="630" width="22" height="22" class="tile"/>
+  <rect x="148" y="630" width="22" height="22" class="vacant"/>
+  <path d="M156 638l6 6m0 -6l-6 6" class="rule"/>
+  <rect x="16" y="652" width="22" height="22" class="tile"/>
+  <rect x="38" y="652" width="22" height="22" class="tile"/>
+  <rect x="60" y="652" width="22" height="22" class="tile"/>
+  <rect x="82" y="652" width="22" height="22" class="tile"/>
+  <rect x="104" y="652" width="22" height="22" class="tile"/>
+  <rect x="126" y="652" width="22" height="22" class="tile"/>
+  <rect x="148" y="652" width="22" height="22" class="vacant"/>
+  <path d="M156 660l6 6m0 -6l-6 6" class="rule"/>
+  <rect x="16" y="674" width="22" height="22" class="tile"/>
+  <rect x="38" y="674" width="22" height="22" class="tile"/>
+  <rect x="60" y="674" width="22" height="22" class="tile"/>
+  <rect x="82" y="674" width="22" height="22" class="tile"/>
+  <rect x="104" y="674" width="22" height="22" class="tile"/>
+  <rect x="126" y="674" width="22" height="22" class="tile"/>
+  <rect x="148" y="674" width="22" height="22" class="vacant"/>
+  <path d="M156 682l6 6m0 -6l-6 6" class="rule"/>
+  <rect x="16" y="696" width="22" height="22" class="vacant"/>
+  <path d="M24 704l6 6m0 -6l-6 6" class="rule"/>
+  <rect x="38" y="696" width="22" height="22" class="vacant"/>
+  <path d="M46 704l6 6m0 -6l-6 6" class="rule"/>
+  <rect x="60" y="696" width="22" height="22" class="vacant"/>
+  <path d="M68 704l6 6m0 -6l-6 6" class="rule"/>
+  <rect x="82" y="696" width="22" height="22" class="vacant"/>
+  <path d="M90 704l6 6m0 -6l-6 6" class="rule"/>
+  <rect x="104" y="696" width="22" height="22" class="vacant"/>
+  <path d="M112 704l6 6m0 -6l-6 6" class="rule"/>
+  <rect x="126" y="696" width="22" height="22" class="vacant"/>
+  <path d="M134 704l6 6m0 -6l-6 6" class="rule"/>
+  <rect x="148" y="696" width="22" height="22" class="vacant"/>
+  <path d="M156 704l6 6m0 -6l-6 6" class="rule"/>
+  <text x="182" y="594" text-anchor="start">36 present</text>
+  <text x="182" y="643" text-anchor="start">13 vacant</text>
+  <text x="182" y="666" text-anchor="start">(× marks)</text>
+  </g>
+</svg>

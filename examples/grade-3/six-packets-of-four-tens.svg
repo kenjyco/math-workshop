@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="648" viewBox="0 0 288 432" role="img" aria-labelledby="title desc">
+  <title id="title">Six packets of four tens</title>
+  <desc id="desc">The top rod is an enlarged key with ten equal square cells, one cell per one. Six numbered packet outlines each enclose four ten-rods. The first five packets give twenty rods, or two hundreds. The last packet gives four more tens. All twenty-four rods are worth two hundred forty ones.</desc>
+  <style>
+    text {font-family: Arial, sans-serif; font-size: 16px; fill: #273835}
+    .heading {font-size: 18px; font-weight: 700}
+    .strong {font-weight: 700}
+    .line {fill: none; stroke: #273835; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round}
+    .dash {stroke-dasharray: 4 3}
+    .mark {fill: #d9ece7; stroke: #273835; stroke-width: 1.4}
+  </style>
+  <rect width="288" height="432" fill="#fff"/>
+  <text x="18" y="27" class="heading" text-anchor="start">One rod = 10 ones</text>
+<rect x="24" y="43" width="240" height="24" rx="0" class="mark"/>
+<path class="line" d="M48 43v24 M72 43v24 M96 43v24 M120 43v24 M144 43v24 M168 43v24 M192 43v24 M216 43v24 M240 43v24"/>
+<text x="144" y="95" class="" text-anchor="middle">Enlarged key · one cell = one</text>
+<g id="packet-1">
+    <rect x="12" y="116" width="144" height="38" rx="5" class="line"/>
+    <text x="28" y="141" class="strong" text-anchor="middle">1</text>
+    <g id="packet-1-rod-1">
+    <rect x="44" y="125" width="50" height="5" rx="0" class="mark"/>
+    <path class="line" d="M49 125v5 M54 125v5 M59 125v5 M64 125v5 M69 125v5 M74 125v5 M79 125v5 M84 125v5 M89 125v5"/>
+  </g>
+    <g id="packet-1-rod-2">
+    <rect x="100" y="125" width="50" height="5" rx="0" class="mark"/>
+    <path class="line" d="M105 125v5 M110 125v5 M115 125v5 M120 125v5 M125 125v5 M130 125v5 M135 125v5 M140 125v5 M145 125v5"/>
+  </g>
+    <g id="packet-1-rod-3">
+    <rect x="44" y="139" width="50" height="5" rx="0" class="mark"/>
+    <path class="line" d="M49 139v5 M54 139v5 M59 139v5 M64 139v5 M69 139v5 M74 139v5 M79 139v5 M84 139v5 M89 139v5"/>
+  </g>
+    <g id="packet-1-rod-4">
+    <rect x="100" y="139" width="50" height="5" rx="0" class="mark"/>
+    <path class="line" d="M105 139v5 M110 139v5 M115 139v5 M120 139v5 M125 139v5 M130 139v5 M135 139v5 M140 139v5 M145 139v5"/>
+  </g>
+  </g>
+<g id="packet-2">
+    <rect x="12" y="159" width="144" height="38" rx="5" class="line"/>
+    <text x="28" y="184" class="strong" text-anchor="middle">2</text>
+    <g id="packet-2-rod-1">
+    <rect x="44" y="168" width="50" height="5" rx="0" class="mark"/>
+    <path class="line" d="M49 168v5 M54 168v5 M59 168v5 M64 168v5 M69 168v5 M74 168v5 M79 168v5 M84 168v5 M89 168v5"/>
+  </g>
+    <g id="packet-2-rod-2">
+    <rect x="100" y="168" width="50" height="5" rx="0" class="mark"/>
+    <path class="line" d="M105 168v5 M110 168v5 M115 168v5 M120 168v5 M125 168v5 M130 168v5 M135 168v5 M140 168v5 M145 168v5"/>
+  </g>
+    <g id="packet-2-rod-3">
+    <rect x="44" y="182" width="50" height="5" rx="0" class="mark"/>
+    <path class="line" d="M49 182v5 M54 182v5 M59 182v5 M64 182v5 M69 182v5 M74 182v5 M79 182v5 M84 182v5 M89 182v5"/>
+  </g>
+    <g id="packet-2-rod-4">
+    <rect x="100" y="182" width="50" height="5" rx="0" class="mark"/>
+    <path class="line" d="M105 182v5 M110 182v5 M115 182v5 M120 182v5 M125 182v5 M130 182v5 M135 182v5 M140 182v5 M145 182v5"/>
+  </g>
+  </g>
+<g id="packet-3">
+    <rect x="12" y="202" width="144" height="38" rx="5" class="line"/>
+    <text x="28" y="227" class="strong" text-anchor="middle">3</text>
+    <g id="packet-3-rod-1">
+    <rect x="44" y="211" width="50" height="5" rx="0" class="mark"/>
+    <path class="line" d="M49 211v5 M54 211v5 M59 211v5 M64 211v5 M69 211v5 M74 211v5 M79 211v5 M84 211v5 M89 211v5"/>
+  </g>
+    <g id="packet-3-rod-2">
+    <rect x="100" y="211" width="50" height="5" rx="0" class="mark"/>
+    <path class="line" d="M105 211v5 M110 211v5 M115 211v5 M120 211v5 M125 211v5 M130 211v5 M135 211v5 M140 211v5 M145 211v5"/>
+  </g>
+    <g id="packet-3-rod-3">
+    <rect x="44" y="225" width="50" height="5" rx="0" class="mark"/>
+    <path class="line" d="M49 225v5 M54 225v5 M59 225v5 M64 225v5 M69 225v5 M74 225v5 M79 225v5 M84 225v5 M89 225v5"/>
+  </g>
+    <g id="packet-3-rod-4">
+    <rect x="100" y="225" width="50" height="5" rx="0" class="mark"/>
+    <path class="line" d="M105 225v5 M110 225v5 M115 225v5 M120 225v5 M125 225v5 M130 225v5 M135 225v5 M140 225v5 M145 225v5"/>
+  </g>
+  </g>
+<g id="packet-4">
+    <rect x="12" y="245" width="144" height="38" rx="5" class="line"/>
+    <text x="28" y="270" class="strong" text-anchor="middle">4</text>
+    <g id="packet-4-rod-1">
+    <rect x="44" y="254" width="50" height="5" rx="0" class="mark"/>
+    <path class="line" d="M49 254v5 M54 254v5 M59 254v5 M64 254v5 M69 254v5 M74 254v5 M79 254v5 M84 254v5 M89 254v5"/>
+  </g>
+    <g id="packet-4-rod-2">
+    <rect x="100" y="254" width="50" height="5" rx="0" class="mark"/>
+    <path class="line" d="M105 254v5 M110 254v5 M115 254v5 M120 254v5 M125 254v5 M130 254v5 M135 254v5 M140 254v5 M145 254v5"/>
+  </g>
+    <g id="packet-4-rod-3">
+    <rect x="44" y="268" width="50" height="5" rx="0" class="mark"/>
+    <path class="line" d="M49 268v5 M54 268v5 M59 268v5 M64 268v5 M69 268v5 M74 268v5 M79 268v5 M84 268v5 M89 268v5"/>
+  </g>
+    <g id="packet-4-rod-4">
+    <rect x="100" y="268" width="50" height="5" rx="0" class="mark"/>
+    <path class="line" d="M105 268v5 M110 268v5 M115 268v5 M120 268v5 M125 268v5 M130 268v5 M135 268v5 M140 268v5 M145 268v5"/>
+  </g>
+  </g>
+<g id="packet-5">
+    <rect x="12" y="288" width="144" height="38" rx="5" class="line"/>
+    <text x="28" y="313" class="strong" text-anchor="middle">5</text>
+    <g id="packet-5-rod-1">
+    <rect x="44" y="297" width="50" height="5" rx="0" class="mark"/>
+    <path class="line" d="M49 297v5 M54 297v5 M59 297v5 M64 297v5 M69 297v5 M74 297v5 M79 297v5 M84 297v5 M89 297v5"/>
+  </g>
+    <g id="packet-5-rod-2">
+    <rect x="100" y="297" width="50" height="5" rx="0" class="mark"/>
+    <path class="line" d="M105 297v5 M110 297v5 M115 297v5 M120 297v5 M125 297v5 M130 297v5 M135 297v5 M140 297v5 M145 297v5"/>
+  </g>
+    <g id="packet-5-rod-3">
+    <rect x="44" y="311" width="50" height="5" rx="0" class="mark"/>
+    <path class="line" d="M49 311v5 M54 311v5 M59 311v5 M64 311v5 M69 311v5 M74 311v5 M79 311v5 M84 311v5 M89 311v5"/>
+  </g>
+    <g id="packet-5-rod-4">
+    <rect x="100" y="311" width="50" height="5" rx="0" class="mark"/>
+    <path class="line" d="M105 311v5 M110 311v5 M115 311v5 M120 311v5 M125 311v5 M130 311v5 M135 311v5 M140 311v5 M145 311v5"/>
+  </g>
+  </g>
+<g id="packet-6">
+    <rect x="12" y="344" width="144" height="38" rx="5" class="line"/>
+    <text x="28" y="369" class="strong" text-anchor="middle">6</text>
+    <g id="packet-6-rod-1">
+    <rect x="44" y="353" width="50" height="5" rx="0" class="mark"/>
+    <path class="line" d="M49 353v5 M54 353v5 M59 353v5 M64 353v5 M69 353v5 M74 353v5 M79 353v5 M84 353v5 M89 353v5"/>
+  </g>
+    <g id="packet-6-rod-2">
+    <rect x="100" y="353" width="50" height="5" rx="0" class="mark"/>
+    <path class="line" d="M105 353v5 M110 353v5 M115 353v5 M120 353v5 M125 353v5 M130 353v5 M135 353v5 M140 353v5 M145 353v5"/>
+  </g>
+    <g id="packet-6-rod-3">
+    <rect x="44" y="367" width="50" height="5" rx="0" class="mark"/>
+    <path class="line" d="M49 367v5 M54 367v5 M59 367v5 M64 367v5 M69 367v5 M74 367v5 M79 367v5 M84 367v5 M89 367v5"/>
+  </g>
+    <g id="packet-6-rod-4">
+    <rect x="100" y="367" width="50" height="5" rx="0" class="mark"/>
+    <path class="line" d="M105 367v5 M110 367v5 M115 367v5 M120 367v5 M125 367v5 M130 367v5 M135 367v5 M140 367v5 M145 367v5"/>
+  </g>
+  </g>
+<path class="line" d="M164 116h8v210h-8 M164 344h8v38h-8"/>
+<text x="182" y="211" class="strong" text-anchor="start">20 rods</text>
+<text x="182" y="233" class="" text-anchor="start">= 2 hundreds</text>
+<text x="182" y="368" class="strong" text-anchor="start">4 more tens</text>
+<text x="144" y="415" class="strong" text-anchor="middle">2 hundreds + 4 tens = 240 ones</text>
+</svg>

@@ -34,7 +34,13 @@ In the product table, use the row heading as the size of a group and the column 
 | 3 | 0 | 3 | 6 | 9 | 12 |
 | 4 | 0 | 4 | 8 | 12 | 16 |
 
-In row 4, move from column 3 to column 4. Three groups of four give 12. Four groups of four give 16. The size of each group stays 4. Moving right one column adds a whole group of four, so the product rises by 4.
+The picture compares columns 3 and 4 of row 4 in both tables. Every counter is one. A dashed outline shows what column 4 adds: one counter above and a whole group of four below.
+
+![In column 3, four and three ones make seven; in column 4, four and four ones make eight. Three groups of four make twelve; four groups of four make sixteen. Each multiplication group encloses two pairs.](one-column-two-steps.svg)
+
+[Open the full-size table steps](one-column-two-steps.svg).
+
+Follow the fixed four in the addition panel and count the extra ones before and after the move. In the product panel, trace the new group and its two pairs. Three groups of four give 12. Four groups of four give 16. The size of each group stays 4, so the product rises by 4.
 
 <!-- /lesson-part -->
 
@@ -62,7 +68,13 @@ Four groups of four make 16. Moving right to column 5 adds one more group of fou
 
 <!-- lesson-part: count-the-tens-and-unbundle -->
 
-Now count groups of four tens. One packet holds four rods, each worth ten ones. Six packets give 6 × 4 = **24 rods**, each still worth one ten. Thus 6 × 40 ones = 24 tens = **240 ones**.
+Now count groups of four tens. One packet holds four rods, each worth ten ones. Six packets give 6 × 4 = **24 rods**, each still worth one ten. The enlarged key shows the ten ones in one rod; it is not an extra rod to count.
+
+![Six packet outlines hold four ten-rods each. An enlarged rod shows ten equal cells. A bracket groups the first twenty rods as two hundreds; the last packet gives four more tens, for two hundred forty ones.](six-packets-of-four-tens.svg)
+
+[Open the full-size packets of ten-rods](six-packets-of-four-tens.svg).
+
+Count the four rods in a packet, then follow the two brackets. The first twenty rods make two hundreds and four rods remain. Thus 6 × 40 ones = 24 tens = **240 ones**.
 
 Untie the 24 rods. There are ten ones from each rod, so 24 × 10 gives 240 ones. You can also count the packets in ones. The successive totals are 40, 80, 120, 160, 200 and 240.
 

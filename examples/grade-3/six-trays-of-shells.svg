@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="547.5" viewBox="0 0 288 365" role="img" aria-labelledby="title desc" font-family="system-ui, sans-serif" fill="#193644">
+  <title id="title">Complete six equal trays of shells</title>
+  <desc id="desc">Trays 1 through 6 each have five original shells, using 30. Each tray then receives two of the 12 remaining shells, marked with dark centers. All 42 shells are used: there are seven shells on each tray.</desc>
+  <rect width="288" height="365" fill="white"/>
+  <rect x="4" y="4" width="280" height="355" rx="4" fill="#f4f8f7" stroke="#8ca3a7" />
+  <text x="16" y="30" text-anchor="start" font-size="18" font-weight="700">Fill six equal trays</text>
+  <text x="121" y="60" text-anchor="middle" font-size="16" font-weight="700">Original</text>
+  <text x="230" y="60" text-anchor="middle" font-size="16" font-weight="700">Added</text>
+  <g id="tray-1">
+    <rect x="52" y="71" width="212" height="28" rx="4" fill="white" stroke="#193644" />
+    <text x="38" y="91" text-anchor="end" font-size="16" font-weight="700">1</text>
+    <path d="M193 75 v20" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
+    <path d="M63 89 Q59 82 65 79 Q70 74 75 79 Q81 82 77 89 Q70 94 63 89 Z" fill="#dceee9" stroke="#193644" stroke-width="1.4"/>
+    <path d="M67 82 l3 5 l3 -5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M88 89 Q84 82 90 79 Q95 74 100 79 Q106 82 102 89 Q95 94 88 89 Z" fill="#dceee9" stroke="#193644" stroke-width="1.4"/>
+    <path d="M92 82 l3 5 l3 -5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M113 89 Q109 82 115 79 Q120 74 125 79 Q131 82 127 89 Q120 94 113 89 Z" fill="#dceee9" stroke="#193644" stroke-width="1.4"/>
+    <path d="M117 82 l3 5 l3 -5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M138 89 Q134 82 140 79 Q145 74 150 79 Q156 82 152 89 Q145 94 138 89 Z" fill="#dceee9" stroke="#193644" stroke-width="1.4"/>
+    <path d="M142 82 l3 5 l3 -5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M163 89 Q159 82 165 79 Q170 74 175 79 Q181 82 177 89 Q170 94 163 89 Z" fill="#dceee9" stroke="#193644" stroke-width="1.4"/>
+    <path d="M167 82 l3 5 l3 -5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M209 89 Q205 82 211 79 Q216 74 221 79 Q227 82 223 89 Q216 94 209 89 Z" fill="white" stroke="#193644" stroke-width="1.4"/>
+    <circle cx="216" cy="85" r="2" fill="#193644" stroke="#193644" stroke-width="1.4" />
+    <path d="M236 89 Q232 82 238 79 Q243 74 248 79 Q254 82 250 89 Q243 94 236 89 Z" fill="white" stroke="#193644" stroke-width="1.4"/>
+    <circle cx="243" cy="85" r="2" fill="#193644" stroke="#193644" stroke-width="1.4" />
+  </g>
+  <g id="tray-2">
+    <rect x="52" y="108" width="212" height="28" rx="4" fill="white" stroke="#193644" />
+    <text x="38" y="128" text-anchor="end" font-size="16" font-weight="700">2</text>
+    <path d="M193 112 v20" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
+    <path d="M63 126 Q59 119 65 116 Q70 111 75 116 Q81 119 77 126 Q70 131 63 126 Z" fill="#dceee9" stroke="#193644" stroke-width="1.4"/>
+    <path d="M67 119 l3 5 l3 -5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M88 126 Q84 119 90 116 Q95 111 100 116 Q106 119 102 126 Q95 131 88 126 Z" fill="#dceee9" stroke="#193644" stroke-width="1.4"/>
+    <path d="M92 119 l3 5 l3 -5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M113 126 Q109 119 115 116 Q120 111 125 116 Q131 119 127 126 Q120 131 113 126 Z" fill="#dceee9" stroke="#193644" stroke-width="1.4"/>
+    <path d="M117 119 l3 5 l3 -5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M138 126 Q134 119 140 116 Q145 111 150 116 Q156 119 152 126 Q145 131 138 126 Z" fill="#dceee9" stroke="#193644" stroke-width="1.4"/>
+    <path d="M142 119 l3 5 l3 -5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M163 126 Q159 119 165 116 Q170 111 175 116 Q181 119 177 126 Q170 131 163 126 Z" fill="#dceee9" stroke="#193644" stroke-width="1.4"/>
+    <path d="M167 119 l3 5 l3 -5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M209 126 Q205 119 211 116 Q216 111 221 116 Q227 119 223 126 Q216 131 209 126 Z" fill="white" stroke="#193644" stroke-width="1.4"/>
+    <circle cx="216" cy="122" r="2" fill="#193644" stroke="#193644" stroke-width="1.4" />
+    <path d="M236 126 Q232 119 238 116 Q243 111 248 116 Q254 119 250 126 Q243 131 236 126 Z" fill="white" stroke="#193644" stroke-width="1.4"/>
+    <circle cx="243" cy="122" r="2" fill="#193644" stroke="#193644" stroke-width="1.4" />
+  </g>
+  <g id="tray-3">
+    <rect x="52" y="145" width="212" height="28" rx="4" fill="white" stroke="#193644" />
+    <text x="38" y="165" text-anchor="end" font-size="16" font-weight="700">3</text>
+    <path d="M193 149 v20" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
+    <path d="M63 163 Q59 156 65 153 Q70 148 75 153 Q81 156 77 163 Q70 168 63 163 Z" fill="#dceee9" stroke="#193644" stroke-width="1.4"/>
+    <path d="M67 156 l3 5 l3 -5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M88 163 Q84 156 90 153 Q95 148 100 153 Q106 156 102 163 Q95 168 88 163 Z" fill="#dceee9" stroke="#193644" stroke-width="1.4"/>
+    <path d="M92 156 l3 5 l3 -5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M113 163 Q109 156 115 153 Q120 148 125 153 Q131 156 127 163 Q120 168 113 163 Z" fill="#dceee9" stroke="#193644" stroke-width="1.4"/>
+    <path d="M117 156 l3 5 l3 -5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M138 163 Q134 156 140 153 Q145 148 150 153 Q156 156 152 163 Q145 168 138 163 Z" fill="#dceee9" stroke="#193644" stroke-width="1.4"/>
+    <path d="M142 156 l3 5 l3 -5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M163 163 Q159 156 165 153 Q170 148 175 153 Q181 156 177 163 Q170 168 163 163 Z" fill="#dceee9" stroke="#193644" stroke-width="1.4"/>
+    <path d="M167 156 l3 5 l3 -5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M209 163 Q205 156 211 153 Q216 148 221 153 Q227 156 223 163 Q216 168 209 163 Z" fill="white" stroke="#193644" stroke-width="1.4"/>
+    <circle cx="216" cy="159" r="2" fill="#193644" stroke="#193644" stroke-width="1.4" />
+    <path d="M236 163 Q232 156 238 153 Q243 148 248 153 Q254 156 250 163 Q243 168 236 163 Z" fill="white" stroke="#193644" stroke-width="1.4"/>
+    <circle cx="243" cy="159" r="2" fill="#193644" stroke="#193644" stroke-width="1.4" />
+  </g>
+  <g id="tray-4">
+    <rect x="52" y="182" width="212" height="28" rx="4" fill="white" stroke="#193644" />
+    <text x="38" y="202" text-anchor="end" font-size="16" font-weight="700">4</text>
+    <path d="M193 186 v20" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
+    <path d="M63 200 Q59 193 65 190 Q70 185 75 190 Q81 193 77 200 Q70 205 63 200 Z" fill="#dceee9" stroke="#193644" stroke-width="1.4"/>
+    <path d="M67 193 l3 5 l3 -5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M88 200 Q84 193 90 190 Q95 185 100 190 Q106 193 102 200 Q95 205 88 200 Z" fill="#dceee9" stroke="#193644" stroke-width="1.4"/>
+    <path d="M92 193 l3 5 l3 -5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M113 200 Q109 193 115 190 Q120 185 125 190 Q131 193 127 200 Q120 205 113 200 Z" fill="#dceee9" stroke="#193644" stroke-width="1.4"/>
+    <path d="M117 193 l3 5 l3 -5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M138 200 Q134 193 140 190 Q145 185 150 190 Q156 193 152 200 Q145 205 138 200 Z" fill="#dceee9" stroke="#193644" stroke-width="1.4"/>
+    <path d="M142 193 l3 5 l3 -5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M163 200 Q159 193 165 190 Q170 185 175 190 Q181 193 177 200 Q170 205 163 200 Z" fill="#dceee9" stroke="#193644" stroke-width="1.4"/>
+    <path d="M167 193 l3 5 l3 -5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M209 200 Q205 193 211 190 Q216 185 221 190 Q227 193 223 200 Q216 205 209 200 Z" fill="white" stroke="#193644" stroke-width="1.4"/>
+    <circle cx="216" cy="196" r="2" fill="#193644" stroke="#193644" stroke-width="1.4" />
+    <path d="M236 200 Q232 193 238 190 Q243 185 248 190 Q254 193 250 200 Q243 205 236 200 Z" fill="white" stroke="#193644" stroke-width="1.4"/>
+    <circle cx="243" cy="196" r="2" fill="#193644" stroke="#193644" stroke-width="1.4" />
+  </g>
+  <g id="tray-5">
+    <rect x="52" y="219" width="212" height="28" rx="4" fill="white" stroke="#193644" />
+    <text x="38" y="239" text-anchor="end" font-size="16" font-weight="700">5</text>
+    <path d="M193 223 v20" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
+    <path d="M63 237 Q59 230 65 227 Q70 222 75 227 Q81 230 77 237 Q70 242 63 237 Z" fill="#dceee9" stroke="#193644" stroke-width="1.4"/>
+    <path d="M67 230 l3 5 l3 -5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M88 237 Q84 230 90 227 Q95 222 100 227 Q106 230 102 237 Q95 242 88 237 Z" fill="#dceee9" stroke="#193644" stroke-width="1.4"/>
+    <path d="M92 230 l3 5 l3 -5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M113 237 Q109 230 115 227 Q120 222 125 227 Q131 230 127 237 Q120 242 113 237 Z" fill="#dceee9" stroke="#193644" stroke-width="1.4"/>
+    <path d="M117 230 l3 5 l3 -5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M138 237 Q134 230 140 227 Q145 222 150 227 Q156 230 152 237 Q145 242 138 237 Z" fill="#dceee9" stroke="#193644" stroke-width="1.4"/>
+    <path d="M142 230 l3 5 l3 -5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M163 237 Q159 230 165 227 Q170 222 175 227 Q181 230 177 237 Q170 242 163 237 Z" fill="#dceee9" stroke="#193644" stroke-width="1.4"/>
+    <path d="M167 230 l3 5 l3 -5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M209 237 Q205 230 211 227 Q216 222 221 227 Q227 230 223 237 Q216 242 209 237 Z" fill="white" stroke="#193644" stroke-width="1.4"/>
+    <circle cx="216" cy="233" r="2" fill="#193644" stroke="#193644" stroke-width="1.4" />
+    <path d="M236 237 Q232 230 238 227 Q243 222 248 227 Q254 230 250 237 Q243 242 236 237 Z" fill="white" stroke="#193644" stroke-width="1.4"/>
+    <circle cx="243" cy="233" r="2" fill="#193644" stroke="#193644" stroke-width="1.4" />
+  </g>
+  <g id="tray-6">
+    <rect x="52" y="256" width="212" height="28" rx="4" fill="white" stroke="#193644" />
+    <text x="38" y="276" text-anchor="end" font-size="16" font-weight="700">6</text>
+    <path d="M193 260 v20" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
+    <path d="M63 274 Q59 267 65 264 Q70 259 75 264 Q81 267 77 274 Q70 279 63 274 Z" fill="#dceee9" stroke="#193644" stroke-width="1.4"/>
+    <path d="M67 267 l3 5 l3 -5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M88 274 Q84 267 90 264 Q95 259 100 264 Q106 267 102 274 Q95 279 88 274 Z" fill="#dceee9" stroke="#193644" stroke-width="1.4"/>
+    <path d="M92 267 l3 5 l3 -5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M113 274 Q109 267 115 264 Q120 259 125 264 Q131 267 127 274 Q120 279 113 274 Z" fill="#dceee9" stroke="#193644" stroke-width="1.4"/>
+    <path d="M117 267 l3 5 l3 -5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M138 274 Q134 267 140 264 Q145 259 150 264 Q156 267 152 274 Q145 279 138 274 Z" fill="#dceee9" stroke="#193644" stroke-width="1.4"/>
+    <path d="M142 267 l3 5 l3 -5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M163 274 Q159 267 165 264 Q170 259 175 264 Q181 267 177 274 Q170 279 163 274 Z" fill="#dceee9" stroke="#193644" stroke-width="1.4"/>
+    <path d="M167 267 l3 5 l3 -5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M209 274 Q205 267 211 264 Q216 259 221 264 Q227 267 223 274 Q216 279 209 274 Z" fill="white" stroke="#193644" stroke-width="1.4"/>
+    <circle cx="216" cy="270" r="2" fill="#193644" stroke="#193644" stroke-width="1.4" />
+    <path d="M236 274 Q232 267 238 264 Q243 259 248 264 Q254 267 250 274 Q243 279 236 274 Z" fill="white" stroke="#193644" stroke-width="1.4"/>
+    <circle cx="243" cy="270" r="2" fill="#193644" stroke="#193644" stroke-width="1.4" />
+  </g>
+  <path d="M59 291 V296 H183 V291" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M203 291 V296 H256 V291" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="120" y="320" text-anchor="middle" font-size="16" font-weight="700">30 used</text>
+  <text x="231" y="320" text-anchor="middle" font-size="16" font-weight="700">12 shared</text>
+  <text x="144" y="346" text-anchor="middle" font-size="16" font-weight="700">7 shells on each tray</text>
+</svg>

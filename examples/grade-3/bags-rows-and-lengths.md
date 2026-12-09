@@ -58,14 +58,13 @@ If the packed tray has four bags and we have forgotten how many went into each, 
 
 ## Rows on a pegboard and pieces of ribbon
 
-```text
-Pegboard             Ribbon laid along a centimeter scale
-● ● ● ● ●            0     6     12    18    24    30
-● ● ● ● ●            |-----|-----|-----|-----|-----|
-● ● ● ● ●
-```
+The pegboard shows separate objects: each dot is one peg. On the centimeter scale, a tick marks an endpoint, not a ribbon piece. The piece lies between two neighboring ticks.
 
-Each peg occupies one position. Three rows of five give 3 × 5 = **15 pegs**. If only the total and the three rows are known, put one peg in each row five times. 3 × □ = 15 gives **5 pegs per row**. If each row holds five, □ × 5 = 15 gives **3 rows**, checked by 5 + 5 + 5 = 15.
+![The pegboard has three rows of five dots. The ribbon has six marks labeled 0, 6, 12, 18, 24 and 30 centimeters, enclosing five equal spans of 6 cm.](pegs-and-ribbon-spans.svg)
+
+[Open the full-size pegboard and ribbon comparison](pegs-and-ribbon-spans.svg).
+
+Touch each peg once, then trace each span of ribbon from one mark to the next. Each peg occupies one position. Three rows of five give 3 × 5 = **15 pegs**. If only the total and the three rows are known, put one peg in each row five times. 3 × □ = 15 gives **5 pegs per row**. If each row holds five, □ × 5 = 15 gives **3 rows**, checked by 5 + 5 + 5 = 15.
 
 On the ribbon, each space between consecutive labels is one 6 cm piece. Five pieces laid end to end give 5 × 6 = **30 cm**. Cut that length into five equal pieces and each measures 30 ÷ 5 = **6 cm**.
 
@@ -85,6 +84,12 @@ Count the spaces between marks at 0, 6, 12, 18, 24 and 30 cm. Each interval is 
 
 ## Six equal trays holding forty-two
 
-There are 42 shells on six equal trays. In 42 ÷ 6, **42 is the dividend**, the total being shared. The **divisor** is the six trays. Find the missing factor in 6 × □ = 42. Five shells on each tray use 30. Two more on each use 12. All 42 are placed, so 42 ÷ 6 = 7. The **quotient** counts **7 shells per tray**. Multiply back by counting seven lots of six to reach 6, 12, 18, 24, 30, 36, 42.
+There are 42 shells on six equal trays. In 42 ÷ 6, **42 is the dividend**, the total being shared. The **divisor** is the six trays. Find the missing factor in 6 × □ = 42. In the drawing, each outlined tray has its original shells on the left. The shells with dark centers on the right are the ones added.
+
+![Six numbered trays each show five original shells and two added shells. Brackets group the 30 used first and the 12 remaining shells shared out. Each tray ends with seven shells.](six-trays-of-shells.svg)
+
+[Open the full-size six-tray diagram](six-trays-of-shells.svg).
+
+Count five original shells on each tray: those use 30. Trace the two added shells on each tray: those use the remaining 12. All 42 are placed, so 42 ÷ 6 = 7. The **quotient** counts **7 shells per tray**. Multiply back by counting seven lots of six to reach 6, 12, 18, 24, 30, 36, 42.
 
 Standards · [3.OA.A.1](https://www.thecorestandards.org/Math/Content/3/OA/A/1/), [3.OA.A.2](https://www.thecorestandards.org/Math/Content/3/OA/A/2/), [3.OA.A.3](https://www.thecorestandards.org/Math/Content/3/OA/A/3/), [3.OA.A.4](https://www.thecorestandards.org/Math/Content/3/OA/A/4/), [3.OA.B.6](https://www.thecorestandards.org/Math/Content/3/OA/B/6/)

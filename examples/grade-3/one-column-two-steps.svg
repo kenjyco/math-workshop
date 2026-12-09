@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="639" viewBox="0 0 288 426" role="img" aria-labelledby="title desc">
+  <title id="title">One column right in two tables</title>
+  <desc id="desc">In addition the same four ones are joined by three, then four extra ones. The total rises from seven to eight. In multiplication three groups of four ones become four groups of four, raising the total from twelve to sixteen. A dashed outline marks what is new. Two pair outlines enclose the four counters in each multiplication group.</desc>
+  <style>
+    text {font-family: Arial, sans-serif; font-size: 16px; fill: #273835}
+    .heading {font-size: 18px; font-weight: 700}
+    .strong {font-weight: 700}
+    .line {fill: none; stroke: #273835; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round}
+    .dash {stroke-dasharray: 4 3}
+    .mark {fill: #d9ece7; stroke: #273835; stroke-width: 1.4}
+  </style>
+  <rect width="288" height="426" fill="#fff"/>
+  <text x="18" y="26" class="heading" text-anchor="start">Addition: one more one</text>
+<text x="52" y="53" class="" text-anchor="middle">Fixed four</text>
+<text x="155" y="53" class="" text-anchor="middle">Extra ones</text>
+<g id="addition-column-3">
+    <rect x="10" y="69" width="84" height="22" rx="4" class="line"/>
+    <circle cx="22" cy="80" r="5.5" class="mark"/>
+    <circle cx="42" cy="80" r="5.5" class="mark"/>
+    <circle cx="62" cy="80" r="5.5" class="mark"/>
+    <circle cx="82" cy="80" r="5.5" class="mark"/>
+    <circle cx="117" cy="80" r="5.5" class="mark"/>
+    <circle cx="139" cy="80" r="5.5" class="mark"/>
+    <circle cx="161" cy="80" r="5.5" class="mark"/>
+    <text x="272" y="85" class="" text-anchor="end">Col. 3: 7</text>
+  </g>
+<g id="addition-column-4">
+    <rect x="10" y="126" width="84" height="22" rx="4" class="line"/>
+    <circle cx="22" cy="137" r="5.5" class="mark"/>
+    <circle cx="42" cy="137" r="5.5" class="mark"/>
+    <circle cx="62" cy="137" r="5.5" class="mark"/>
+    <circle cx="82" cy="137" r="5.5" class="mark"/>
+    <circle cx="117" cy="137" r="5.5" class="mark"/>
+    <circle cx="139" cy="137" r="5.5" class="mark"/>
+    <circle cx="161" cy="137" r="5.5" class="mark"/>
+    <circle cx="183" cy="137" r="5.5" class="mark"/>
+    <rect x="172" y="126" width="22" height="22" rx="4" class="line dash"/>
+    <text x="272" y="142" class="" text-anchor="end">Col. 4: 8</text>
+  </g>
+<path class="line" d="M16 176H272"/>
+<text x="18" y="207" class="heading" text-anchor="start">Multiplication: one more four</text>
+<g id="product-column-3">
+    <text x="18" y="242" class="strong" text-anchor="start">Column 3: 12 ones</text>
+    <g id="col-3-group-1">
+    <rect x="12" y="254" width="58" height="57" rx="5" class="line"/>
+    <rect x="21" y="259" width="40" height="20" rx="9" class="line"/>
+    <circle cx="33" cy="269" r="4.8" class="mark"/>
+    <circle cx="49" cy="269" r="4.8" class="mark"/>
+    <rect x="21" y="286" width="40" height="20" rx="9" class="line"/>
+    <circle cx="33" cy="296" r="4.8" class="mark"/>
+    <circle cx="49" cy="296" r="4.8" class="mark"/>
+  </g>
+    <g id="col-3-group-2">
+    <rect x="79" y="254" width="58" height="57" rx="5" class="line"/>
+    <rect x="88" y="259" width="40" height="20" rx="9" class="line"/>
+    <circle cx="100" cy="269" r="4.8" class="mark"/>
+    <circle cx="116" cy="269" r="4.8" class="mark"/>
+    <rect x="88" y="286" width="40" height="20" rx="9" class="line"/>
+    <circle cx="100" cy="296" r="4.8" class="mark"/>
+    <circle cx="116" cy="296" r="4.8" class="mark"/>
+  </g>
+    <g id="col-3-group-3">
+    <rect x="146" y="254" width="58" height="57" rx="5" class="line"/>
+    <rect x="155" y="259" width="40" height="20" rx="9" class="line"/>
+    <circle cx="167" cy="269" r="4.8" class="mark"/>
+    <circle cx="183" cy="269" r="4.8" class="mark"/>
+    <rect x="155" y="286" width="40" height="20" rx="9" class="line"/>
+    <circle cx="167" cy="296" r="4.8" class="mark"/>
+    <circle cx="183" cy="296" r="4.8" class="mark"/>
+  </g>
+  </g>
+<g id="product-column-4">
+    <text x="18" y="343" class="strong" text-anchor="start">Column 4: 16 ones</text>
+    <g id="col-4-group-1">
+    <rect x="12" y="355" width="58" height="57" rx="5" class="line"/>
+    <rect x="21" y="360" width="40" height="20" rx="9" class="line"/>
+    <circle cx="33" cy="370" r="4.8" class="mark"/>
+    <circle cx="49" cy="370" r="4.8" class="mark"/>
+    <rect x="21" y="387" width="40" height="20" rx="9" class="line"/>
+    <circle cx="33" cy="397" r="4.8" class="mark"/>
+    <circle cx="49" cy="397" r="4.8" class="mark"/>
+  </g>
+    <g id="col-4-group-2">
+    <rect x="79" y="355" width="58" height="57" rx="5" class="line"/>
+    <rect x="88" y="360" width="40" height="20" rx="9" class="line"/>
+    <circle cx="100" cy="370" r="4.8" class="mark"/>
+    <circle cx="116" cy="370" r="4.8" class="mark"/>
+    <rect x="88" y="387" width="40" height="20" rx="9" class="line"/>
+    <circle cx="100" cy="397" r="4.8" class="mark"/>
+    <circle cx="116" cy="397" r="4.8" class="mark"/>
+  </g>
+    <g id="col-4-group-3">
+    <rect x="146" y="355" width="58" height="57" rx="5" class="line"/>
+    <rect x="155" y="360" width="40" height="20" rx="9" class="line"/>
+    <circle cx="167" cy="370" r="4.8" class="mark"/>
+    <circle cx="183" cy="370" r="4.8" class="mark"/>
+    <rect x="155" y="387" width="40" height="20" rx="9" class="line"/>
+    <circle cx="167" cy="397" r="4.8" class="mark"/>
+    <circle cx="183" cy="397" r="4.8" class="mark"/>
+  </g>
+    <g id="col-4-group-4">
+    <rect x="213" y="355" width="58" height="57" rx="5" class="line dash"/>
+    <rect x="222" y="360" width="40" height="20" rx="9" class="line"/>
+    <circle cx="234" cy="370" r="4.8" class="mark"/>
+    <circle cx="250" cy="370" r="4.8" class="mark"/>
+    <rect x="222" y="387" width="40" height="20" rx="9" class="line"/>
+    <circle cx="234" cy="397" r="4.8" class="mark"/>
+    <circle cx="250" cy="397" r="4.8" class="mark"/>
+  </g>
+  </g>
+</svg>

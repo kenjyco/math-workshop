@@ -23,7 +23,13 @@ Label the dots across the original rows A B C D, E F G H and I J K L. After the 
 
 <!-- /lesson-part -->
 
-Now pack two boxes with three sleeves in each and four counters in each sleeve. Counting sleeves first gives (2 × 3) × 4 = 6 × 4 = 24. Counting counters in one box first gives 2 × (3 × 4) = 2 × 12 = 24. Each count includes all the sleeves once.
+Now pack two boxes with three sleeves in each and four counters in each sleeve. The top view brackets all six sleeves together. The bottom view brackets one box at a time. The counters stay in the same numbered positions.
+
+![Two boxes each enclose three sleeves of four counters. The same counters, numbered 1 through 24, stay in place in both views. One long bracket spans six sleeves; two shorter brackets span twelve counters per box.](boxes-sleeves-and-counters.svg)
+
+[Open the full-size boxes, sleeves and counters](boxes-sleeves-and-counters.svg).
+
+Follow the long bracket to count six sleeves, then count four in a sleeve: (2 × 3) × 4 = 6 × 4 = 24. Follow one short bracket to count twelve counters in a box, then count both boxes: 2 × (3 × 4) = 2 × 12 = 24. Each count includes all the sleeves once.
 
 <!-- lesson-part: split-at-a-column -->
 
