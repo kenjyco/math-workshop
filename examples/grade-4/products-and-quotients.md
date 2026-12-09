@@ -14,9 +14,13 @@ Standards · [4.NBT.B.5](https://www.thecorestandards.org/Math/Content/4/NBT/B/5
 
 The two multiplication forms here are two digits by two digits and up to four digits by one digit. In the [four-region rectangle](../four-region-multiplication.md#area-model-for-23--14), each width meets each height exactly once. Across the columns 20 + 3 = 23, down the rows 10 + 4 = 14. Read across: 200 + 30 = 230 and 80 + 12 = 92.
 
+[Open the full-size four-region rectangle](../four-region-multiplication.svg).
+
+![The 23-by-14 rectangle shows 200 and 30 square units across the top and 80 and 12 across the bottom.](../four-region-multiplication.svg)
+
 <!-- lesson-part: column-check -->
 
-Read down the left column. Its two regions cover 200 + 80 = 280 square units. The narrower right column covers 30 + 12 = 42 square units. The cut changes which pieces you add first. Both columns together cover the whole rectangle, so **(200 + 80) + (30 + 12) = 280 + 42 = 322**.
+Read down the [left column](../four-region-multiplication.svg). Its two regions cover 200 + 80 = 280 square units. The narrower right column covers 30 + 12 = 42 square units. The cut changes which pieces you add first. Both columns together cover the whole rectangle, so **(200 + 80) + (30 + 12) = 280 + 42 = 322**.
 
 <!-- /lesson-part -->
 
@@ -119,7 +123,9 @@ Use dividends of up to four digits and positive one-digit divisors. For 84 ÷ 4,
 
 <!-- lesson-part: compare-two-removal-paths -->
 
-Start each path at 84 items and zero groups. At every row, multiply the total groups credited so far by 4 and add the items left. Each row must give back 84.
+Start each path at 84 items and zero groups. With **repeated subtraction**, taking away 4 items credits one group. Ten such subtractions remove 40 items. Twenty remove 80.
+
+Check each row using the total number of groups credited so far. The same relationship holds throughout: 4 × credited groups + items left = 84.
 
 | Path | Groups this step | Items removed | Groups so far | Items left | Rebuild 84 |
 |---|---:|---:|---:|---:|---|
@@ -244,11 +250,17 @@ Start by exchanging 2 thousands for 20 hundreds and including the dividend's 4 h
 
 In the line marked 03, the first 0 is what remains from the hundreds subtraction. The 3 is the dividend's tens digit brought down. Giving even one ten to each share would use six tens. Write 0 in the tens place above the 3. Subtract 0 tens below, so all 3 tens are still available.
 
-Exchange those 3 tens for 30 ones, then bring in the last dividend digit, 6 ones. The line marked 36 counts all 36 ones. Share them among six, write 6 in the ones place above, and subtract 36 ones. The 0 at the bottom records zero ones left.
+The drawing shows the same three waiting rods A, B and C in detail, not three extra rods. Each joined square in rod A becomes one of the separate, double-outlined A squares. The B and C rows show the same trade for those rods. The original ones have single outlines.
 
 ![The three waiting tens open into thirty ones. Six original ones join them. Each of the six shares takes six ones.](exchange-three-waiting-tens.svg)
 
 [Open the full-size tens-to-ones drawing](exchange-three-waiting-tens.svg).
+
+Count the ten joined squares in A, then follow the arrow and match them in order to the ten separated squares. Take away one rod at a time and replace it with ten unit squares. You can also count the ten squares in [one rod in the Grade 2 block drawing](../grade-2/hundreds.md#ten-rods-fit-on-one-flat). Three trades give 30 ones. Bring in the 6 original ones from the last dividend digit. The line marked 36 counts all 36 ones.
+
+Give each person five of the traded ones and one of the original ones. Write 6 in the ones place of the quotient and subtract all 36 ones. The 0 at the bottom shows that none are left.
+
+Each person now has 4 hundreds, 0 tens and 6 ones: 406. The six shares rebuild the starting amount: 6 × 406 = 2,436.
 
 <!-- /lesson-part -->
 
@@ -271,6 +283,14 @@ Share **1,205 items equally among 4 shares**. Set up a place-aligned division re
 Exchange 1 thousand for 10 hundreds. Include the 2 hundreds to make 12 hundreds. Shared four ways, each share gets 3 hundreds and zero hundreds remain.
 
 There are zero tens from the hundreds step and zero tens in 1,205. Each share gets 0 tens. Write 0 above the dividend's tens digit. The zero holds the tens place between the 3 hundreds and the ones digit. There are still zero tens to exchange. Include the 5 ones and give 1 one to each share, leaving 1 one.
+
+Each numbered row in the drawing is one share. A filled square counts one hundred in the hundreds column or one item in the ones column. The dashed tens boxes are empty; the fifth one sits outside the rows.
+
+![Four shares each hold three hundreds, zero tens and one one. A fifth one is set aside as the remainder.](four-shares-of-1205.svg)
+
+[Open the full-size four-share drawing](four-shares-of-1205.svg).
+
+Read across a share, then count the ones in all four rows and the one set aside. Which zero holds a place, and which mark tells you what is left?
 
 The quotient is **301 R1**. Check 4 × 301 + 1 = 1,204 + 1 = 1,205 and 0 ≤ 1 < 4. Writing 31 would move the 3 from hundreds to tens, and 4 × 31 + 1 gives only 125.
 

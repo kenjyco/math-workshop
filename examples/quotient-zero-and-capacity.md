@@ -41,6 +41,14 @@ Share the same amount among four equal groups to see the place values in the quo
 | Tens | 0 hundreds gives 0 tens. Add the dividend’s 0 tens. | 0 means 0 tens | 0 tens − 0 tens = 0 tens |
 | Ones | 0 tens gives 0 ones. Add the dividend’s 5 ones. | 1 means 1 one | 5 ones − 4 ones = 1 one |
 
+The four rows below show where the hundreds and ones go. The dashed tens column has no tens in any share, and the one set aside is outside the four rows.
+
+![Four rows show three hundreds, an empty tens box and one one per share. A fifth one is set aside.](grade-4/four-shares-of-1205.svg)
+
+[Open the full-size four-share drawing](grade-4/four-shares-of-1205.svg).
+
+Count the three hundred marks in each row to recover all twelve hundreds. Then count the ones in the four rows and the one left out.
+
 The long-division layout keeps the digits aligned with their places.
 
 ```text
@@ -73,6 +81,14 @@ So **1,205 ÷ 4 = 301 R1**. The quotient is 300 + 0 + 1. Multiplying back gives 
 Let `v` be the fewest vehicles that can seat everyone. Since 1,200 ÷ 4 = 300 and 1,205 is close to 1,200, expect about 300 vehicles.
 
 The division gives 301 full vehicles with one person still needing a seat. That person needs one more vehicle, so `v = 301 + 1 = 302`.
+
+The drawing counts the first 300 full vehicles as one subtotal. The last two vehicles show individual seats. A dot means a seat is occupied; an empty outline means it is free.
+
+![The first 300 vehicles seat 1,200 riders. Vehicle 301 seats four more for exactly 1,204; vehicle 302 seats rider 1,205 and has three seats free.](grade-4/seat-the-last-passenger.svg)
+
+[Open the full-size last-passenger drawing](grade-4/seat-the-last-passenger.svg).
+
+Count four occupied seats after the subtotal to reach 1,204. Move to the next vehicle for rider 1,205, then count its three free seats.
 
 | Vehicles | Passenger seats | Capacity check |
 | ---: | ---: | --- |

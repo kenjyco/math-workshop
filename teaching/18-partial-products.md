@@ -4,11 +4,13 @@
 
 ## Trace each row to its part of the rectangle
 
-In the Grade 4 [23-by-14 rectangle](../examples/four-region-multiplication.svg), put a finger on the short width, 3. Follow it down. It meets a height of 10 **and** a height of 4. It must contribute twice, once to each region it crosses. Do the same for the width 20. This *place-value partition* splits each side into its tens and ones. A *partial product* is the product for one pair of parts. In the [area model](../examples/four-region-multiplication.md#area-model-for-23--14), 200 and 30 cover the upper band. The lower band contains 80 and 12. Their shared edges occupy no area. Together those four regions cover the original rectangle once. Which two regions would you add for the 4 in 14? Which would you add for the 1?
+The Grade 4 23-by-14 rectangle splits each side into its tens and ones. This is a *place-value partition*.
 
 ![Widths 20 and 3 meet heights 10 and 4. The lower areas of 80 and 12 form the row of 92. The upper areas of 200 and 30 form the row of 230.](../examples/four-region-multiplication.svg)
 
-*Each band stretches across the full width of 23 units.*
+[Open the full-size 23-by-14 rectangle](../examples/four-region-multiplication.svg).
+
+Put a finger on the short width, 3. Follow it down. It meets a height of 10 **and** a height of 4, so it contributes to both regions. Do the same for the width 20. Each band stretches across the full width of 23 units. A *partial product* is the product for one pair of parts. In the [area model](../examples/four-region-multiplication.md#area-model-for-23--14), 200 and 30 cover the upper band. The lower band contains 80 and 12. Their shared edges occupy no area. Together those four regions cover the original rectangle once. Which two regions would you add for the 4 in 14? Which would you add for the 1?
 
 <!-- lesson-part: band-rows -->
 
@@ -22,7 +24,13 @@ Align the hundreds, tens and ones to add the bands: 92 + 230 = 322. To [reassemb
 
 ## Keep an empty place in view
 
-For [four copies of 2,036](../examples/grade-4/products-and-quotients.md#four-copies-of-2036), tell what the zero counts before calculating. There are no hundreds in each original copy. The other places contribute 8,000, 120 and 24, which together make 8,144. A hundred appears in the result because the tens combined to make one. Double 2,036 to get 4,072. Double again to check 8,144. The Grade 4 models here cover two digits by two digits or up to four digits by one.
+For [four copies of 2,036](../examples/grade-4/products-and-quotients.md#four-copies-of-2036), the area model uses a height of 4 and widths labeled by place value.
+
+![Three strips of height 4 have labeled widths 2,000, 30 and 6, and areas 8,000, 120 and 24. Zero hundreds is marked at the first divider, not as a strip.](../examples/grade-4/open-area-four-copies.svg)
+
+[Open the full-size four-copy model](../examples/grade-4/open-area-four-copies.svg).
+
+Read the width labels rather than measuring the drawing. What does the zero count? There are no hundreds in each original copy, so there is no hundreds strip. The other places contribute 8,000, 120 and 24, which together make 8,144. A hundred appears in the result because the tens combined to make one. Double 2,036 to get 4,072. Double again to check 8,144. The Grade 4 models here cover two digits by two digits or up to four digits by one.
 
 See the [Grade 4 multiplication standard in the worked record](../examples/grade-4/products-and-quotients.md#g46--reassemble-the-product).
 

@@ -42,7 +42,13 @@ Each of four beds gets 8 pea seeds and 3 bean seeds. **How many seeds go into al
 1. One bed gets 8 + 3 = **11 seeds**.
 2. Count beds in pairs. Two beds get 22, and another pair gets 22, giving **44 seeds altogether**.
 
-Write S = 4 × (8 + 3). The parentheses gather every seed for one bed before that count is repeated. Substitute 44 = 4 × 11. Rounding eleven to ten gives about 40 seeds. The extra seed for each bed accounts for the other four.
+Write S = 4 × (8 + 3). The parentheses gather every seed for one bed before that count is repeated. In the picture, circles are peas and rounded squares are beans. The smaller box in each bed holds ten seeds, and the ring marks one more bean.
+
+![Four identical beds each show eight round peas and three square beans. The inner box groups eight peas with two beans; one ringed bean sits outside that box but inside the same bed.](peas-and-beans-in-four-beds.svg)
+
+[Open the full-size four seed beds](peas-and-beans-in-four-beds.svg).
+
+Count both kinds of seeds inside one bed outline. Then find the ringed seed in each bed. Substitute 44 = 4 × 11. Rounding eleven to ten gives about 40 seeds. The extra seed for each bed accounts for the other four.
 
 <!-- /lesson-part -->
 

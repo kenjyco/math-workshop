@@ -43,7 +43,13 @@ Check backward. Split 120 clips among five cartons to get 24 clips per carton. S
 
 The number of pads stays fixed at eight. Buying eight at $9 each costs 8 × $9 = $72. Buying eight at $6 each costs 8 × $6 = $48. Let S be the dollars saved. Subtract the bills to find S = $72 − $48 = **$24 saved**.
 
-You can also subtract the prices first. The difference is $3 per pad, and eight copies of that difference give 8 × ($9 − $6) = $24. About $80 less about $50 suggests a saving near $30.
+In each numbered row, both bars start at the same point and use the same dollar scale. The hatched end of the $9 bar shows how much more that shop charges for one pad.
+
+![Eight rows pair one $9 bar with one $6 bar. Each $9 bar extends $3 beyond its partner, for $24 saved in all.](eight-pad-bills.svg)
+
+[Open the full-size eight-pad bills](eight-pad-bills.svg).
+
+Count the eight hatched ends, one per pad. You can also subtract the prices first. The difference is $3 per pad, and eight copies of that difference give 8 × ($9 − $6) = $24. About $80 less about $50 suggests a saving near $30.
 
 <!-- /lesson-part -->
 
@@ -94,6 +100,14 @@ Check the seats with 8 × 4 = 32 guests. Divide $56 among the 8 tables to recove
 <!-- /lesson-part -->
 
 **Transport.** For the [1,205 riders](../quotient-zero-and-capacity.md#find-the-vehicles-needed), let V count four-passenger vehicles needed. 301 full vehicles seat 1,204 riders, leaving one. V = 301 + 1 = **302 vehicles**. Test both capacities: 301 × 4 = 1,204 < 1,205 and 302 × 4 = 1,208 ≥ 1,205. About 300 vehicles fits 1,200 riders.
+
+The drawing rolls those first 300 full vehicles into one subtotal. A dot marks an occupied seat in each of the next two vehicles; an empty outline marks a free seat.
+
+![After the first 300 vehicles seat 1,200 riders, vehicle 301 seats four more. Vehicle 302 seats the last rider and has three free seats.](seat-the-last-passenger.svg)
+
+[Open the full-size last-passenger drawing](seat-the-last-passenger.svg).
+
+Start at 1,200 and count the four occupied seats in vehicle 301. Then find the one rider who needs vehicle 302.
 
 <!-- lesson-part: test-the-exact-seat-threshold -->
 

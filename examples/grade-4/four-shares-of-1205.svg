@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="538.5" viewBox="0 0 288 359" role="img" aria-labelledby="title desc">
+  <title id="title">Four equal shares of 1,205</title>
+  <desc id="desc">Each row is one share. Twelve hundred marks go into four shares, three per share. All four tens boxes are empty and labeled zero. Of the five one marks, each share gets one; the fifth is set aside. Each share has 301 items and one item remains. The spacing is schematic.</desc>
+  <rect width="288" height="359" fill="#fff"/>
+  <g fill="#24353a" font-family="Arial, Helvetica, sans-serif">
+    <text x="144" y="25" font-size="20" font-weight="700" text-anchor="middle">Share 1,205 four ways</text>
+    <rect x="8" y="38" width="272" height="228" fill="white" stroke="#536b70" rx="6"/>
+    <text x="144" y="62" font-size="18" font-weight="700" text-anchor="middle">12 hundreds · 0 tens · 5 ones</text>
+    <text x="37" y="93" font-size="18" font-weight="700" text-anchor="middle">Share</text>
+    <text x="106" y="93" font-size="18" font-weight="700" text-anchor="middle">Hundreds</text>
+    <text x="190" y="93" font-size="18" font-weight="700" text-anchor="middle">Tens</text>
+    <text x="245" y="93" font-size="18" font-weight="700" text-anchor="middle">Ones</text>
+    <g data-share="1">
+    <rect x="17" y="105" width="254" height="34" fill="none" stroke="#536b70" rx="3"/>
+    <text x="36" y="128" font-size="18" font-weight="700" text-anchor="middle">1</text>
+    <rect x="79" y="115" width="14" height="14" fill="#d4eae6" stroke="#24353a" data-place="hundred" data-unit="hundred-1"/>
+    <rect x="99" y="115" width="14" height="14" fill="#d4eae6" stroke="#24353a" data-place="hundred" data-unit="hundred-2"/>
+    <rect x="119" y="115" width="14" height="14" fill="#d4eae6" stroke="#24353a" data-place="hundred" data-unit="hundred-3"/>
+    <rect x="173" y="109" width="34" height="26" fill="white" stroke="#536b70" stroke-dasharray="3 2"/>
+    <text x="190" y="128" font-size="18" font-weight="700" text-anchor="middle">0</text>
+    <rect x="238" y="115" width="14" height="14" fill="#d4eae6" stroke="#24353a" data-place="one" data-unit="one-1"/>
+    </g>
+    <g data-share="2">
+    <rect x="17" y="144" width="254" height="34" fill="none" stroke="#536b70" rx="3"/>
+    <text x="36" y="167" font-size="18" font-weight="700" text-anchor="middle">2</text>
+    <rect x="79" y="154" width="14" height="14" fill="#d4eae6" stroke="#24353a" data-place="hundred" data-unit="hundred-4"/>
+    <rect x="99" y="154" width="14" height="14" fill="#d4eae6" stroke="#24353a" data-place="hundred" data-unit="hundred-5"/>
+    <rect x="119" y="154" width="14" height="14" fill="#d4eae6" stroke="#24353a" data-place="hundred" data-unit="hundred-6"/>
+    <rect x="173" y="148" width="34" height="26" fill="white" stroke="#536b70" stroke-dasharray="3 2"/>
+    <text x="190" y="167" font-size="18" font-weight="700" text-anchor="middle">0</text>
+    <rect x="238" y="154" width="14" height="14" fill="#d4eae6" stroke="#24353a" data-place="one" data-unit="one-2"/>
+    </g>
+    <g data-share="3">
+    <rect x="17" y="183" width="254" height="34" fill="none" stroke="#536b70" rx="3"/>
+    <text x="36" y="206" font-size="18" font-weight="700" text-anchor="middle">3</text>
+    <rect x="79" y="193" width="14" height="14" fill="#d4eae6" stroke="#24353a" data-place="hundred" data-unit="hundred-7"/>
+    <rect x="99" y="193" width="14" height="14" fill="#d4eae6" stroke="#24353a" data-place="hundred" data-unit="hundred-8"/>
+    <rect x="119" y="193" width="14" height="14" fill="#d4eae6" stroke="#24353a" data-place="hundred" data-unit="hundred-9"/>
+    <rect x="173" y="187" width="34" height="26" fill="white" stroke="#536b70" stroke-dasharray="3 2"/>
+    <text x="190" y="206" font-size="18" font-weight="700" text-anchor="middle">0</text>
+    <rect x="238" y="193" width="14" height="14" fill="#d4eae6" stroke="#24353a" data-place="one" data-unit="one-3"/>
+    </g>
+    <g data-share="4">
+    <rect x="17" y="222" width="254" height="34" fill="none" stroke="#536b70" rx="3"/>
+    <text x="36" y="245" font-size="18" font-weight="700" text-anchor="middle">4</text>
+    <rect x="79" y="232" width="14" height="14" fill="#d4eae6" stroke="#24353a" data-place="hundred" data-unit="hundred-10"/>
+    <rect x="99" y="232" width="14" height="14" fill="#d4eae6" stroke="#24353a" data-place="hundred" data-unit="hundred-11"/>
+    <rect x="119" y="232" width="14" height="14" fill="#d4eae6" stroke="#24353a" data-place="hundred" data-unit="hundred-12"/>
+    <rect x="173" y="226" width="34" height="26" fill="white" stroke="#536b70" stroke-dasharray="3 2"/>
+    <text x="190" y="245" font-size="18" font-weight="700" text-anchor="middle">0</text>
+    <rect x="238" y="232" width="14" height="14" fill="#d4eae6" stroke="#24353a" data-place="one" data-unit="one-4"/>
+    </g>
+    <rect x="8" y="276" width="272" height="75" fill="white" stroke="#536b70" rx="6"/>
+    <text x="20" y="303" font-size="18" font-weight="700" text-anchor="start">Set aside</text>
+    <rect x="238" y="289" width="14" height="14" fill="#d4eae6" stroke="#24353a" data-place="one" data-unit="one-5"/>
+    <text x="144" y="334" font-size="20" font-weight="700" text-anchor="middle">301 per share · 1 left</text>
+  </g>
+</svg>

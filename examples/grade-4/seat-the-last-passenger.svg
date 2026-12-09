@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="600" viewBox="0 0 288 400" role="img" aria-labelledby="title desc">
+  <title id="title">The last passenger needs another vehicle</title>
+  <desc id="desc">The first 300 full vehicles are shown as a subtotal of 1,200 occupied seats. Next, vehicle 301 shows four occupied seats, each with a dot. That seats 1,204 riders exactly. For 1,205 riders, vehicle 302 shows a dot for the last passenger and three empty, outlined seats.</desc>
+  <rect width="288" height="400" fill="#fff"/>
+  <g fill="#24353a" font-family="Arial, Helvetica, sans-serif">
+    <text x="144" y="25" font-size="20" font-weight="700" text-anchor="middle">Seat the last passenger</text>
+    <rect x="8" y="38" width="272" height="59" fill="white" stroke="#536b70" rx="6"/>
+    <text x="144" y="62" font-size="16" font-weight="700" text-anchor="middle">First 300 vehicles are full</text>
+    <text x="144" y="84" font-size="16" font-weight="400" text-anchor="middle">1,200 seats used</text>
+    <g data-vehicle="301">
+    <rect x="8" y="108" width="272" height="135" fill="white" stroke="#536b70" rx="6"/>
+    <text x="20" y="133" font-size="18" font-weight="700" text-anchor="start">Vehicle #301</text>
+    <g data-seat="1" data-occupied="true">
+    <rect x="44" y="147" width="38" height="32" fill="#d4eae6" stroke="#24353a" rx="4"/>
+    <circle cx="63" cy="163" r="7" fill="#24353a"/>
+    </g>
+    <g data-seat="2" data-occupied="true">
+    <rect x="98" y="147" width="38" height="32" fill="#d4eae6" stroke="#24353a" rx="4"/>
+    <circle cx="117" cy="163" r="7" fill="#24353a"/>
+    </g>
+    <g data-seat="3" data-occupied="true">
+    <rect x="152" y="147" width="38" height="32" fill="#d4eae6" stroke="#24353a" rx="4"/>
+    <circle cx="171" cy="163" r="7" fill="#24353a"/>
+    </g>
+    <g data-seat="4" data-occupied="true">
+    <rect x="206" y="147" width="38" height="32" fill="#d4eae6" stroke="#24353a" rx="4"/>
+    <circle cx="225" cy="163" r="7" fill="#24353a"/>
+    </g>
+    <text x="144" y="203" font-size="16" font-weight="400" text-anchor="middle">All 4 seats used</text>
+    <text x="144" y="229" font-size="18" font-weight="700" text-anchor="middle">1,204 riders fit exactly</text>
+    </g>
+    <g data-vehicle="302">
+    <rect x="8" y="257" width="272" height="135" fill="white" stroke="#536b70" rx="6"/>
+    <text x="20" y="282" font-size="18" font-weight="700" text-anchor="start">Vehicle #302</text>
+    <g data-seat="1" data-occupied="true">
+    <rect x="44" y="296" width="38" height="32" fill="#d4eae6" stroke="#24353a" rx="4"/>
+    <circle cx="63" cy="312" r="7" fill="#24353a"/>
+    </g>
+    <g data-seat="2" data-occupied="false">
+    <rect x="98" y="296" width="38" height="32" fill="white" stroke="#24353a" rx="4"/>
+    </g>
+    <g data-seat="3" data-occupied="false">
+    <rect x="152" y="296" width="38" height="32" fill="white" stroke="#24353a" rx="4"/>
+    </g>
+    <g data-seat="4" data-occupied="false">
+    <rect x="206" y="296" width="38" height="32" fill="white" stroke="#24353a" rx="4"/>
+    </g>
+    <text x="144" y="352" font-size="16" font-weight="400" text-anchor="middle">1 seat used · 3 free</text>
+    <text x="144" y="378" font-size="18" font-weight="700" text-anchor="middle">All 1,205 riders fit</text>
+    </g>
+  </g>
+</svg>

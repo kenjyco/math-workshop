@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="766.5" viewBox="0 0 288 511" role="img" aria-labelledby="title desc">
+  <title id="title">Compare the bills for the same eight pads</title>
+  <desc id="desc">Each of the eight numbered rows pairs a nine-dollar bar with a six-dollar bar for the same pad. Dollar lengths use a common scale and starting point. Every nine-dollar bar extends three dollars past the matching six-dollar bar. The eight hatched differences total 24 dollars, the difference between 72 dollars and 48 dollars.</desc>
+  <defs>
+    <pattern id="extra-dollars" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="5" height="5" fill="white"/>
+      <path d="M0 0v5" stroke="#536b70" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <rect width="288" height="511" fill="#fff"/>
+  <g fill="#24353a" font-family="Arial, Helvetica, sans-serif">
+    <text x="144" y="25" font-size="20" font-weight="700" text-anchor="middle">Two bills for eight pads</text>
+    <rect x="8" y="37" width="272" height="387" fill="white" stroke="#536b70" rx="6"/>
+    <text x="18" y="62" font-size="16" font-weight="700" text-anchor="start">Top bar: $9 · bottom bar: $6</text>
+    <text x="18" y="87" font-size="16" font-weight="400" text-anchor="start">Each row compares one pad.</text>
+    <g data-pad="1">
+    <rect x="17" y="97" width="254" height="36" fill="none" stroke="#536b70" rx="3"/>
+    <text x="30" y="121" font-size="16" font-weight="700" text-anchor="middle">1</text>
+    <rect x="85" y="102" width="135" height="11" fill="#d4eae6" stroke="#24353a" data-price="9"/>
+    <rect x="85" y="117" width="90" height="11" fill="#d4eae6" stroke="#24353a" data-price="6"/>
+    <rect x="175" y="102" width="45" height="11" fill="url(#extra-dollars)" stroke="#24353a" data-extra="3"/>
+    <text x="245" y="113" font-size="16" font-weight="700" text-anchor="middle">$3</text>
+    </g>
+    <g data-pad="2">
+    <rect x="17" y="137" width="254" height="36" fill="none" stroke="#536b70" rx="3"/>
+    <text x="30" y="161" font-size="16" font-weight="700" text-anchor="middle">2</text>
+    <rect x="85" y="142" width="135" height="11" fill="#d4eae6" stroke="#24353a" data-price="9"/>
+    <rect x="85" y="157" width="90" height="11" fill="#d4eae6" stroke="#24353a" data-price="6"/>
+    <rect x="175" y="142" width="45" height="11" fill="url(#extra-dollars)" stroke="#24353a" data-extra="3"/>
+    <text x="245" y="153" font-size="16" font-weight="700" text-anchor="middle">$3</text>
+    </g>
+    <g data-pad="3">
+    <rect x="17" y="177" width="254" height="36" fill="none" stroke="#536b70" rx="3"/>
+    <text x="30" y="201" font-size="16" font-weight="700" text-anchor="middle">3</text>
+    <rect x="85" y="182" width="135" height="11" fill="#d4eae6" stroke="#24353a" data-price="9"/>
+    <rect x="85" y="197" width="90" height="11" fill="#d4eae6" stroke="#24353a" data-price="6"/>
+    <rect x="175" y="182" width="45" height="11" fill="url(#extra-dollars)" stroke="#24353a" data-extra="3"/>
+    <text x="245" y="193" font-size="16" font-weight="700" text-anchor="middle">$3</text>
+    </g>
+    <g data-pad="4">
+    <rect x="17" y="217" width="254" height="36" fill="none" stroke="#536b70" rx="3"/>
+    <text x="30" y="241" font-size="16" font-weight="700" text-anchor="middle">4</text>
+    <rect x="85" y="222" width="135" height="11" fill="#d4eae6" stroke="#24353a" data-price="9"/>
+    <rect x="85" y="237" width="90" height="11" fill="#d4eae6" stroke="#24353a" data-price="6"/>
+    <rect x="175" y="222" width="45" height="11" fill="url(#extra-dollars)" stroke="#24353a" data-extra="3"/>
+    <text x="245" y="233" font-size="16" font-weight="700" text-anchor="middle">$3</text>
+    </g>
+    <g data-pad="5">
+    <rect x="17" y="257" width="254" height="36" fill="none" stroke="#536b70" rx="3"/>
+    <text x="30" y="281" font-size="16" font-weight="700" text-anchor="middle">5</text>
+    <rect x="85" y="262" width="135" height="11" fill="#d4eae6" stroke="#24353a" data-price="9"/>
+    <rect x="85" y="277" width="90" height="11" fill="#d4eae6" stroke="#24353a" data-price="6"/>
+    <rect x="175" y="262" width="45" height="11" fill="url(#extra-dollars)" stroke="#24353a" data-extra="3"/>
+    <text x="245" y="273" font-size="16" font-weight="700" text-anchor="middle">$3</text>
+    </g>
+    <g data-pad="6">
+    <rect x="17" y="297" width="254" height="36" fill="none" stroke="#536b70" rx="3"/>
+    <text x="30" y="321" font-size="16" font-weight="700" text-anchor="middle">6</text>
+    <rect x="85" y="302" width="135" height="11" fill="#d4eae6" stroke="#24353a" data-price="9"/>
+    <rect x="85" y="317" width="90" height="11" fill="#d4eae6" stroke="#24353a" data-price="6"/>
+    <rect x="175" y="302" width="45" height="11" fill="url(#extra-dollars)" stroke="#24353a" data-extra="3"/>
+    <text x="245" y="313" font-size="16" font-weight="700" text-anchor="middle">$3</text>
+    </g>
+    <g data-pad="7">
+    <rect x="17" y="337" width="254" height="36" fill="none" stroke="#536b70" rx="3"/>
+    <text x="30" y="361" font-size="16" font-weight="700" text-anchor="middle">7</text>
+    <rect x="85" y="342" width="135" height="11" fill="#d4eae6" stroke="#24353a" data-price="9"/>
+    <rect x="85" y="357" width="90" height="11" fill="#d4eae6" stroke="#24353a" data-price="6"/>
+    <rect x="175" y="342" width="45" height="11" fill="url(#extra-dollars)" stroke="#24353a" data-extra="3"/>
+    <text x="245" y="353" font-size="16" font-weight="700" text-anchor="middle">$3</text>
+    </g>
+    <g data-pad="8">
+    <rect x="17" y="377" width="254" height="36" fill="none" stroke="#536b70" rx="3"/>
+    <text x="30" y="401" font-size="16" font-weight="700" text-anchor="middle">8</text>
+    <rect x="85" y="382" width="135" height="11" fill="#d4eae6" stroke="#24353a" data-price="9"/>
+    <rect x="85" y="397" width="90" height="11" fill="#d4eae6" stroke="#24353a" data-price="6"/>
+    <rect x="175" y="382" width="45" height="11" fill="url(#extra-dollars)" stroke="#24353a" data-extra="3"/>
+    <text x="245" y="393" font-size="16" font-weight="700" text-anchor="middle">$3</text>
+    </g>
+    <rect x="8" y="433" width="272" height="70" fill="white" stroke="#536b70" rx="6"/>
+    <text x="144" y="459" font-size="16" font-weight="700" text-anchor="middle">8 differences of $3</text>
+    <text x="144" y="485" font-size="20" font-weight="700" text-anchor="middle">$72 − $48 = $24</text>
+  </g>
+</svg>
