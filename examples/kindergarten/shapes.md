@@ -31,7 +31,11 @@ Kindergarten · Shape names, positions and attributes
 
 <!-- lesson-part: shelf-positions -->
 
-**[K.G.A.1](https://www.thecorestandards.org/Math/Content/K/G/A/1/).** From the front of the shelf, the can stands **beside** the block, as the cylinder stands beside the cube in the drawing. The block is **next to** the can. Suppose the lid hangs directly over the can. The lid is **above the can** and the can is **below the lid**. Set the ball between you and the block. The ball is **in front of the block** and the block is **behind the ball** from your viewpoint. In each pair of sentences, switch the named objects and check what happens to the position word.
+**[K.G.A.1](https://www.thecorestandards.org/Math/Content/K/G/A/1/).** From the front of the shelf, the can stands **beside** the block, as the cylinder stands beside the cube in the drawing. The block is **next to** the can. Suppose the lid hangs directly over the can. The lid is **above the can** and the can is **below the lid**. Set the ball between you and the block. The ball is **in front of the block** and the block is **behind the ball** from your viewpoint. The front view shows the lid directly over the can. The view from above shows what comes first along your line of sight.
+
+[![The front view shows the lid above the can and the can below the lid. The view from above shows the viewer looking past the ball toward the block: the ball is in front of the block, and the block is behind the ball.](shelf-position-views.svg)](shelf-position-views.svg)
+
+Point to the lid and can, then trace from the viewer to the ball and block. In each pair of sentences, switch the named objects and check what happens to the position word.
 
 <!-- /lesson-part -->
 

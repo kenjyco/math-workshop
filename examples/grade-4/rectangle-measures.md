@@ -38,7 +38,13 @@ A different rectangular garden has a perimeter of **22 m** and a length of **7 m
 
 <!-- lesson-part: check-the-garden-perimeter -->
 
-Remove the two long sides: 22 − 2 × 7 = 8 m. Two equal widths share that 8 m, so each is **4 m**. Check by tracing 7 + 4 + 7 + 4 = 22 m.
+Remove the two long sides: 22 − 2 × 7 = 8 m. Two equal widths share that 8 m, so each is **4 m**. In the drawing, A, B, C and D name the same edges on the garden and on the straightened strip. The bottom strip groups the two long edges first.
+
+![The 7 m by 4 m outline straightens into a 22 m strip in walking order: 7, 4, 7, 4. Grouping the long sides sets aside 14 m and leaves 8 m split between the two equal widths.](straighten-the-garden-edging.svg)
+
+[Open the full-size garden edging](straighten-the-garden-edging.svg).
+
+Start at the dot and trace A, B, C and D on the outline. Match those edges to the strip and check 7 + 4 + 7 + 4 = 22 m. Then point to the two equal widths that share the remaining 8 m.
 
 <!-- /lesson-part -->
 

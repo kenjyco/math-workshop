@@ -144,9 +144,13 @@ The two parts share the sloping ray between them. That ray is only their boundar
 
 **Applied turn.** A camera pans 25° from its starting direction, then another 40° in the same direction. Let t be the total pan. The first pan ends where the second begins. t = 25° + 40° = **65°**. Reversing 40° from the end returns to 25°.
 
-On that same pan, the region from 0° to 40° and the region from 25° to 65° each measure 40°. Adding them would give 80°. The interval from 25° to 40° is included twice. Removing its 15° gives the actual span of 65°.
+On that same pan, the solid arc from 0° to 40° and the dashed arc from 25° to 65° each measure 40°. Both readings use the same vertex. The hatching marks just the directions from 25° to 40°, where the readings overlap. The arcs are at different distances from the vertex so both can be seen.
 
-The missing step is to count the overlap only once. Its measure is 40° − 25° = 15°, so **40° + 40° − 15° = 65°**.
+![Four rays from one vertex point at 0°, 25°, 40° and 65°. A solid arc marks 0° to 40° and a dashed arc marks 25° to 65°. Only the 15° sector between 25° and 40° is hatched.](overlapping-camera-pans.svg)
+
+[Open the full-size drawing of the overlapping camera pans](overlapping-camera-pans.svg).
+
+Trace the sequential turn from 0° to 25° and then to 65°. Next trace both arcs and notice that each crosses the hatched sector. Adding those readings would give 80° because the interval from 25° to 40° is included twice. The missing step is to count the overlap only once. Its measure is 40° − 25° = 15°, so **40° + 40° − 15° = 65°**.
 
 <!-- /lesson-part -->
 

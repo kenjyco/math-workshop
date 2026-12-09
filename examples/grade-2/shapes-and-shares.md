@@ -6,9 +6,15 @@ Grade 2 · Shapes and equal-area shares
 
 <!-- lesson-part: trace-one-side-at-a-time -->
 
-An **attribute** is a feature you can check. To draw a figure with three straight sides and three corners, mark two points along a line and a third point above the line. Draw a straight segment from the first point to the second, from the second to the third and from the third back to the first. Start at the first point and count each side as you trace along it. When you get back to the start, stop. The three sides make a **triangle**. An angle is formed where two sides meet.
+An **attribute** is a feature you can check. To draw a figure with three straight sides and three corners, mark two points along a line and a third point above the line. Draw a straight segment from the first point to the second, from the second to the third and from the third back to the first. The three sides make a **triangle**. An angle is formed where two sides meet.
 
-For four sides, mark four corners around the edge of the space you want to enclose. Join neighboring marks in order, going around the outside. Close the last side back to the first corner without crossing another side. Trace again. Four straight sides and four turns make a **quadrilateral**.
+For four sides, mark four corners around the edge of the space you want to enclose. Join neighboring marks in order, going around the outside. Close the last side back to the first corner without crossing another side. Four straight sides and four turns make a **quadrilateral**. In each sketch, the ring marks the first corner, each numeral names one side in order, and the arrow on the last side points back to the ring.
+
+![Three numbered sides join the triangle’s three marked points; four numbered sides join the quadrilateral’s four marked points without crossing. In each outline the last side returns to the ringed first point.](back-to-the-first-vertex.svg)
+
+[Open the full-size triangle and quadrilateral](back-to-the-first-vertex.svg).
+
+Start at the first point and count each side as you trace along it, in number order. When you get back to the start, stop. Trace again on the other outline. How many sides brought you back to the ring each time?
 
 <!-- /lesson-part -->
 

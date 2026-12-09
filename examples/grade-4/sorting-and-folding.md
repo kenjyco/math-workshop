@@ -88,7 +88,13 @@ Standards · [4.G.A.3](https://www.thecorestandards.org/Math/Content/4/G/A/3/)
 
 A reflection fixes the points on its axis. Each other point travels straight across, perpendicular to the axis, to the same distance on the other side. A symmetry axis maps the **entire figure** onto itself.
 
-Start with the [4-by-2 rectangle and its diagonal test](../rectangle-reflection.md#test-the-folds). Across the horizontal midline the top and bottom corners are each 1 unit from the fold. Across the vertical midline the left and right corners are each 2 units from it. Each edge lands on the segment joining its reflected endpoints, so both midlines work. The equal-area halves along diagonal AC each contain 4 square units. Yet reflecting B across AC lands outside the rectangle. To check the picture, use its drawing coordinates: B is (322, 80), the perpendicular foot is (274, 176), and the reflected point is (226, 272), below the bottom at 200. Each half of that trip moves 48 left and 96 down. A diagonal step of two right and one down turns a quarter turn to one left and two down. Equal areas alone do not make the boundaries coincide. The two long edges must map to long edges. Their midpoints must either stay fixed or swap, leaving just the two midlines as possible axes.
+Start with the [4-by-2 rectangle and its diagonal test](../rectangle-reflection.md#test-the-folds). For the diagonal test, trace the crease through A and C: both corners stay fixed, but B reflects below the bottom edge.
+
+[Open the full-size rectangle fold drawing](../rectangle-reflection.svg).
+
+![The 4-by-2 rectangle matches across both midlines. On diagonal AC, A and C stay fixed, but B reflects to a point below the rectangle.](../rectangle-reflection.svg)
+
+Across the horizontal midline the top and bottom corners are each 1 unit from the fold. Across the vertical midline the left and right corners are each 2 units from it. Each edge lands on the segment joining its reflected endpoints, so both midlines work. The equal-area halves along diagonal AC each contain 4 square units. Yet reflecting B across AC lands outside the rectangle. To check the picture, use its drawing coordinates: B is (322, 80), the perpendicular foot is (274, 176), and the reflected point is (226, 272), below the bottom at 200. Each half of that trip moves 48 left and 96 down. A diagonal step of two right and one down turns a quarter turn to one left and two down. Equal areas alone do not make the boundaries coincide. The two long edges must map to long edges. Their midpoints must either stay fixed or swap, leaving just the two midlines as possible axes.
 
 <!-- lesson-part: draw-and-test-two-folds -->
 

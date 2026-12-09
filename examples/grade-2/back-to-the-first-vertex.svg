@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="526.5" viewBox="0 0 288 351" role="img" aria-labelledby="title desc" font-family="system-ui, sans-serif" fill="#193644">
+  <title id="title">Trace closed outlines back to the first vertex</title>
+  <desc id="desc">Start at the ringed lower-left point. Follow the triangle’s sides 1, 2 and 3, then the quadrilateral’s sides 1, 2, 3 and 4. In each drawing the last side ends at the same starting point, and no sides cross.</desc>
+  <rect width="288" height="351" fill="white"/>
+  <g id="triangle">
+    <rect x="4" y="4" width="280" height="166" rx="4" fill="#f4f8f7" stroke="#8ca3a7" />
+    <text x="16" y="29" text-anchor="start" font-size="18" font-weight="700">Triangle · 3 sides</text>
+    <text x="16" y="148" text-anchor="start" font-size="16" font-weight="700">Start / finish</text>
+    <path d="M129 117 L234 117 L181 54 Z" fill="none" stroke="#193644" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <circle cx="129" cy="117" r="4" fill="#193644" stroke="#193644" stroke-width="1.4" />
+    <circle cx="234" cy="117" r="4" fill="#193644" stroke="#193644" stroke-width="1.4" />
+    <circle cx="181" cy="54" r="4" fill="#193644" stroke="#193644" stroke-width="1.4" />
+    <circle cx="129" cy="117" r="8" fill="none" stroke="#193644" stroke-width="1.4" />
+    <path d="M129 126 V142 H116" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="181" y="136" text-anchor="middle" font-size="16" font-weight="700">1</text>
+    <text x="223" y="79" text-anchor="middle" font-size="16" font-weight="700">2</text>
+    <text x="141" y="79" text-anchor="middle" font-size="16" font-weight="700">3</text>
+    <path d="M154.41 79.93 L152.40 88.65 L160.58 85.03" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="quadrilateral">
+    <rect x="4" y="179" width="280" height="166" rx="4" fill="#f4f8f7" stroke="#8ca3a7" />
+    <text x="16" y="204" text-anchor="start" font-size="18" font-weight="700">Quadrilateral · 4 sides</text>
+    <text x="16" y="323" text-anchor="start" font-size="16" font-weight="700">Start / finish</text>
+    <path d="M129 292 L233 292 L220 229 L135 229 Z" fill="none" stroke="#193644" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <circle cx="129" cy="292" r="4" fill="#193644" stroke="#193644" stroke-width="1.4" />
+    <circle cx="233" cy="292" r="4" fill="#193644" stroke="#193644" stroke-width="1.4" />
+    <circle cx="220" cy="229" r="4" fill="#193644" stroke="#193644" stroke-width="1.4" />
+    <circle cx="135" cy="229" r="4" fill="#193644" stroke="#193644" stroke-width="1.4" />
+    <circle cx="129" cy="292" r="8" fill="none" stroke="#193644" stroke-width="1.4" />
+    <path d="M129 301 V317 H116" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="181" y="311" text-anchor="middle" font-size="16" font-weight="700">1</text>
+    <text x="247" y="266" text-anchor="middle" font-size="16" font-weight="700">2</text>
+    <text x="177" y="223" text-anchor="middle" font-size="16" font-weight="700">3</text>
+    <text x="113" y="263" text-anchor="middle" font-size="16" font-weight="700">4</text>
+    <path d="M128.48 255.31 L131.70 263.65 L136.44 256.07" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

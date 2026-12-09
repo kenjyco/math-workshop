@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="657" viewBox="0 0 288 438" role="img" aria-labelledby="title desc">
+  <title id="title">Test the narrow tip of outline C</title>
+  <desc id="desc">On a square grid the left, top, right, and bottom vertices of C are joined in order. Every side runs three steps horizontally and one vertically, so the four sides have equal length. An enlarged view aligns a dashed ninety-degree paper corner with the right tip of C. There is a visible gap: C is narrower than a right angle.</desc>
+  <style>
+    text {font-family: Arial, sans-serif; font-size: 16px; fill: #273835}
+    .heading {font-size: 18px; font-weight: 700}
+    .strong {font-weight: 700}
+    .line {fill: none; stroke: #273835; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round}
+    .dash {stroke-dasharray: 4 3}
+    .mark {fill: #d9ece7; stroke: #273835; stroke-width: 1.4}
+  </style>
+  <rect width="288" height="438" fill="#fff"/>
+  <text x="18" y="26" class="heading" text-anchor="start">C · four matching slants</text>
+<text x="18" y="52" class="" text-anchor="start">Each side: 3 across, 1 up or down.</text>
+<g id="square-grid">
+    <path d="M48 72V200 M80 72V200 M112 72V200 M144 72V200 M176 72V200 M208 72V200 M240 72V200 M48 72H240 M48 104H240 M48 136H240 M48 168H240 M48 200H240" stroke="#aab8be" fill="none"/>
+  </g>
+<polygon id="outline-c" points="48,136 144,104 240,136 144,168" fill="none" stroke="#273835" stroke-width="2.5" stroke-linejoin="round"/>
+<path class="line dash" d="M48 136V104H144"/>
+<circle cx="48" cy="136" r="3.2" class="mark"/>
+<circle cx="144" cy="104" r="3.2" class="mark"/>
+<circle cx="240" cy="136" r="3.2" class="mark"/>
+<circle cx="144" cy="168" r="3.2" class="mark"/>
+<path class="line" d="M18 212H270"/>
+<text x="18" y="238" class="heading" text-anchor="start">Right tip · enlarged</text>
+<text x="18" y="264" class="" text-anchor="start">Dashed: paper corner (90°)</text>
+<polygon points="174,278 246,350 174,422" fill="#d9ece7"/>
+<path class="line dash" d="M174 278L246 350 174 422"/>
+<path id="c-tip-zoom" d="M36 280L246 350 36 420" fill="none" stroke="#273835" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="176" y="322" class="" text-anchor="start">Gap</text>
+<path class="line" d="M212 324L220 333"/>
+<circle cx="246" cy="350" r="3.2" class="mark"/>
+</svg>

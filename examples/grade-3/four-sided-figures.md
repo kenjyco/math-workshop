@@ -28,7 +28,15 @@ Turn the page until one side is level. Now turn your paper corner to fit. The co
 
 <!-- lesson-part: check-equal-sides-and-corners -->
 
-Draw outline C on square grid paper. From its left tip, draw three steps right and one up. Draw three steps right and one down to reach the right tip. Then draw three steps left and one down, and three steps left and one up to return to the start. Each side crosses a grid rectangle three steps wide and one step tall. The slants have the same length. At the right tip the two sides fit inside a paper square corner with room left over. C is a rhombus. Being a square also takes four right angles.
+Draw outline C on square grid paper. From its left tip, draw three steps right and one up. Draw three steps right and one down to reach the right tip. Then draw three steps left and one down, and three steps left and one up to return to the start.
+
+The upper panel shows how one side crosses a grid rectangle. In the enlarged view, the dashed paper corner and the two solid sides share the same right tip.
+
+![Outline C has four matching slants on a square grid, each three steps across and one up or down. At its enlarged right tip, the two solid sides lie inside the dashed right-angle guide, leaving a gap.](outline-c-paper-corner.svg)
+
+[Open the full-size outline and corner guide](outline-c-paper-corner.svg).
+
+Each side crosses a grid rectangle three steps wide and one step tall. The slants have the same length. Trace the two solid sides at the enlarged right tip, then trace the dashed paper corner. The two sides fit inside the paper square corner with room left over. C is a rhombus. Being a square also takes four right angles.
 
 <!-- /lesson-part -->
 

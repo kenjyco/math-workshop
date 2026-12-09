@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="603" viewBox="0 0 288 402" role="img" aria-labelledby="title desc">
+  <title id="title">Split the edging left after the two long sides</title>
+  <desc id="desc">The 7 m by 4 m rectangle has sides A, B, C and D in walking order. A straight 22 m strip keeps that order: 7, 4, 7 and 4 meters. Reorder the same four lengths so the two long sides account for 14 meters. The 8 meters remaining are divided equally into two widths of 4 meters.</desc>
+  <style>
+    text {font-family: Arial, sans-serif; font-size: 17px; fill: #273835}
+    .head {font-size: 18px; font-weight: 700}
+    .bold {font-weight: 700}
+    .line, .rule, .open, .tile {stroke: #273835; stroke-linejoin: round}
+    .line {fill: none; stroke-width: 1.5; stroke-linecap: round}
+    .rule {stroke-width: 1; fill: none}
+    .open {fill: #fff}
+    .tile {fill: #d9ece7}
+    .edge {fill: none; stroke: #273835; stroke-width: 2.5}
+  </style>
+  <rect width="288" height="402" fill="#fff"/>
+  <g id="garden-outline">
+  <text x="12" y="26" text-anchor="start" class="head">The four garden edges</text>
+  <rect x="102" y="62" width="84" height="48" class="edge"/>
+  <circle cx="102" cy="62" r="3" class="tile"/>
+  <text x="144" y="54" text-anchor="middle">A: 7 m</text>
+  <text x="195" y="92" text-anchor="start">B: 4 m</text>
+  <text x="144" y="134" text-anchor="middle">C: 7 m</text>
+  <text x="93" y="92" text-anchor="end">D: 4 m</text>
+  </g>
+  <path d="M12 148H276" class="rule"/>
+  <g id="straightened-edges">
+  <text x="12" y="174" text-anchor="start" class="head">Straighten the 22 m walk</text>
+  <rect x="12" y="185" width="84" height="25" class="tile"/>
+  <text x="54" y="203" text-anchor="middle" class="bold">A</text>
+  <text x="54" y="232" text-anchor="middle">7 m</text>
+  <rect x="96" y="185" width="48" height="25" class="open"/>
+  <text x="120" y="203" text-anchor="middle" class="bold">B</text>
+  <text x="120" y="232" text-anchor="middle">4 m</text>
+  <rect x="144" y="185" width="84" height="25" class="tile"/>
+  <text x="186" y="203" text-anchor="middle" class="bold">C</text>
+  <text x="186" y="232" text-anchor="middle">7 m</text>
+  <rect x="228" y="185" width="48" height="25" class="open"/>
+  <text x="252" y="203" text-anchor="middle" class="bold">D</text>
+  <text x="252" y="232" text-anchor="middle">4 m</text>
+  </g>
+  <path d="M12 249H276" class="rule"/>
+  <g id="grouped-edges">
+  <text x="12" y="275" text-anchor="start" class="head">Put the two long sides first</text>
+  <rect x="12" y="288" width="84" height="25" class="tile"/>
+  <text x="54" y="306" text-anchor="middle" class="bold">A</text>
+  <rect x="96" y="288" width="84" height="25" class="tile"/>
+  <text x="138" y="306" text-anchor="middle" class="bold">C</text>
+  <rect x="180" y="288" width="48" height="25" class="open"/>
+  <text x="204" y="306" text-anchor="middle" class="bold">B</text>
+  <rect x="228" y="288" width="48" height="25" class="open"/>
+  <text x="252" y="306" text-anchor="middle" class="bold">D</text>
+  <path d="M12 320v7h168v-7m0 7h96v-7" class="line"/>
+  <text x="96" y="350" text-anchor="middle">14 m for lengths</text>
+  <text x="228" y="350" text-anchor="middle">8 m left</text>
+  <text x="144" y="384" text-anchor="middle" class="bold">8 m ÷ 2 = 4 m per width</text>
+  </g>
+</svg>
