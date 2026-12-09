@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="132" viewBox="0 0 288 132" role="img" aria-labelledby="title desc">
+  <title id="title">Compare six buttons with four</title>
+  <desc id="desc">Jo has six buttons in the top row. Sam has four in the bottom row, directly below Jo’s first four. A line connects each of the four pairs. The bracket above Jo’s last two buttons labels just those two as extra.</desc>
+  <rect width="288" height="132" fill="#fff"/>
+
+  <!-- The six columns are spaced 36 units apart; only the first four have partners. -->
+  <g fill="none" stroke="#253641" stroke-width="2">
+    <path d="M69 70 V94 M105 70 V94 M141 70 V94 M177 70 V94" stroke-dasharray="3 3"/>
+    <path d="M198 38 V30 H264 V38"/>
+  </g>
+
+  <g fill="#d6e7e8" stroke="#253641" stroke-width="2">
+    <circle cx="69" cy="59" r="11"/>
+    <circle cx="105" cy="59" r="11"/>
+    <circle cx="141" cy="59" r="11"/>
+    <circle cx="177" cy="59" r="11"/>
+    <circle cx="213" cy="59" r="11"/>
+    <circle cx="249" cy="59" r="11"/>
+    <circle cx="69" cy="105" r="11"/>
+    <circle cx="105" cy="105" r="11"/>
+    <circle cx="141" cy="105" r="11"/>
+    <circle cx="177" cy="105" r="11"/>
+  </g>
+  <path d="M66 59 h0 M72 59 h0 M102 59 h0 M108 59 h0 M138 59 h0 M144 59 h0
+           M174 59 h0 M180 59 h0 M210 59 h0 M216 59 h0 M246 59 h0 M252 59 h0
+           M66 105 h0 M72 105 h0 M102 105 h0 M108 105 h0 M138 105 h0 M144 105 h0
+           M174 105 h0 M180 105 h0"
+        stroke="#253641" stroke-width="3" stroke-linecap="round"/>
+
+  <g font-family="Arial, sans-serif" font-size="16" fill="#19252c" font-weight="bold">
+    <text x="14" y="65">Jo</text>
+    <text x="14" y="111">Sam</text>
+    <text x="231" y="22" text-anchor="middle">2 extra</text>
+  </g>
+</svg>

@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="664" viewBox="0 0 288 664" role="img" aria-labelledby="title description" font-family="Arial, sans-serif" fill="#193644">
+  <title id="title">Follow ten buttons from the dish to the cloth</title>
+  <desc id="description">At first six buttons A through F are in the dish and four, G through J, wait to join. All ten are then in the dish and none are on the cloth. H, I and J move onto the cloth, leaving seven in the dish. A through G then join those three on the cloth. The dish is empty and all ten are on the cloth.</desc>
+  <rect width="288" height="664" fill="#ffffff" />
+  <g id="start">
+    <text x="12" y="23" font-size="19" text-anchor="start" font-weight="700">1. Get ready to join</text>
+    <text x="14" y="49" font-size="17" text-anchor="start" font-weight="700">Dish: 6</text>
+    <rect x="8" y="56" width="272" height="37" rx="7" fill="#ffffff" stroke="#193644" stroke-width="1.5" />
+    <g id="start-dish-button-A">
+      <circle cx="22" cy="74" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="22" y="79.5" font-size="16" text-anchor="middle" font-weight="700">A</text>
+    </g>
+    <g id="start-dish-button-B">
+      <circle cx="49" cy="74" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="49" y="79.5" font-size="16" text-anchor="middle" font-weight="700">B</text>
+    </g>
+    <g id="start-dish-button-C">
+      <circle cx="76" cy="74" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="76" y="79.5" font-size="16" text-anchor="middle" font-weight="700">C</text>
+    </g>
+    <g id="start-dish-button-D">
+      <circle cx="103" cy="74" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="103" y="79.5" font-size="16" text-anchor="middle" font-weight="700">D</text>
+    </g>
+    <g id="start-dish-button-E">
+      <circle cx="130" cy="74" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="130" y="79.5" font-size="16" text-anchor="middle" font-weight="700">E</text>
+    </g>
+    <g id="start-dish-button-F">
+      <circle cx="157" cy="74" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="157" y="79.5" font-size="16" text-anchor="middle" font-weight="700">F</text>
+    </g>
+    <text x="14" y="113" font-size="17" text-anchor="start" font-weight="700">Waiting to join: 4</text>
+    <rect x="8" y="120" width="272" height="37" rx="7" fill="#ffffff" stroke="#193644" stroke-width="1.5" />
+    <g id="start-other-button-G">
+      <circle cx="184" cy="138" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="184" y="143.5" font-size="16" text-anchor="middle" font-weight="700">G</text>
+    </g>
+    <g id="start-other-button-H">
+      <circle cx="211" cy="138" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="211" y="143.5" font-size="16" text-anchor="middle" font-weight="700">H</text>
+    </g>
+    <g id="start-other-button-I">
+      <circle cx="238" cy="138" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="238" y="143.5" font-size="16" text-anchor="middle" font-weight="700">I</text>
+    </g>
+    <g id="start-other-button-J">
+      <circle cx="265" cy="138" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="265" y="143.5" font-size="16" text-anchor="middle" font-weight="700">J</text>
+    </g>
+  </g>
+  <g id="join">
+    <text x="12" y="190" font-size="19" text-anchor="start" font-weight="700">2. Slide four into the dish</text>
+    <text x="14" y="216" font-size="17" text-anchor="start" font-weight="700">Dish: 10</text>
+    <rect x="8" y="223" width="272" height="37" rx="7" fill="#ffffff" stroke="#193644" stroke-width="1.5" />
+    <g id="join-dish-button-A">
+      <circle cx="22" cy="241" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="22" y="246.5" font-size="16" text-anchor="middle" font-weight="700">A</text>
+    </g>
+    <g id="join-dish-button-B">
+      <circle cx="49" cy="241" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="49" y="246.5" font-size="16" text-anchor="middle" font-weight="700">B</text>
+    </g>
+    <g id="join-dish-button-C">
+      <circle cx="76" cy="241" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="76" y="246.5" font-size="16" text-anchor="middle" font-weight="700">C</text>
+    </g>
+    <g id="join-dish-button-D">
+      <circle cx="103" cy="241" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="103" y="246.5" font-size="16" text-anchor="middle" font-weight="700">D</text>
+    </g>
+    <g id="join-dish-button-E">
+      <circle cx="130" cy="241" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="130" y="246.5" font-size="16" text-anchor="middle" font-weight="700">E</text>
+    </g>
+    <g id="join-dish-button-F">
+      <circle cx="157" cy="241" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="157" y="246.5" font-size="16" text-anchor="middle" font-weight="700">F</text>
+    </g>
+    <g id="join-dish-button-G">
+      <circle cx="184" cy="241" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="184" y="246.5" font-size="16" text-anchor="middle" font-weight="700">G</text>
+    </g>
+    <g id="join-dish-button-H">
+      <circle cx="211" cy="241" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="211" y="246.5" font-size="16" text-anchor="middle" font-weight="700">H</text>
+    </g>
+    <g id="join-dish-button-I">
+      <circle cx="238" cy="241" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="238" y="246.5" font-size="16" text-anchor="middle" font-weight="700">I</text>
+    </g>
+    <g id="join-dish-button-J">
+      <circle cx="265" cy="241" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="265" y="246.5" font-size="16" text-anchor="middle" font-weight="700">J</text>
+    </g>
+    <text x="14" y="280" font-size="17" text-anchor="start" font-weight="700">Cloth: 0</text>
+    <rect x="8" y="287" width="272" height="37" rx="7" fill="#ffffff" stroke="#193644" stroke-width="1.5" />
+  </g>
+  <g id="separate">
+    <text x="12" y="357" font-size="19" text-anchor="start" font-weight="700">3. Slide three onto the cloth</text>
+    <text x="14" y="383" font-size="17" text-anchor="start" font-weight="700">Dish: 7</text>
+    <rect x="8" y="390" width="272" height="37" rx="7" fill="#ffffff" stroke="#193644" stroke-width="1.5" />
+    <g id="separate-dish-button-A">
+      <circle cx="22" cy="408" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="22" y="413.5" font-size="16" text-anchor="middle" font-weight="700">A</text>
+    </g>
+    <g id="separate-dish-button-B">
+      <circle cx="49" cy="408" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="49" y="413.5" font-size="16" text-anchor="middle" font-weight="700">B</text>
+    </g>
+    <g id="separate-dish-button-C">
+      <circle cx="76" cy="408" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="76" y="413.5" font-size="16" text-anchor="middle" font-weight="700">C</text>
+    </g>
+    <g id="separate-dish-button-D">
+      <circle cx="103" cy="408" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="103" y="413.5" font-size="16" text-anchor="middle" font-weight="700">D</text>
+    </g>
+    <g id="separate-dish-button-E">
+      <circle cx="130" cy="408" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="130" y="413.5" font-size="16" text-anchor="middle" font-weight="700">E</text>
+    </g>
+    <g id="separate-dish-button-F">
+      <circle cx="157" cy="408" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="157" y="413.5" font-size="16" text-anchor="middle" font-weight="700">F</text>
+    </g>
+    <g id="separate-dish-button-G">
+      <circle cx="184" cy="408" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="184" y="413.5" font-size="16" text-anchor="middle" font-weight="700">G</text>
+    </g>
+    <text x="14" y="447" font-size="17" text-anchor="start" font-weight="700">Cloth: 3</text>
+    <rect x="8" y="454" width="272" height="37" rx="7" fill="#ffffff" stroke="#193644" stroke-width="1.5" />
+    <g id="separate-other-button-H">
+      <circle cx="211" cy="472" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="211" y="477.5" font-size="16" text-anchor="middle" font-weight="700">H</text>
+    </g>
+    <g id="separate-other-button-I">
+      <circle cx="238" cy="472" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="238" y="477.5" font-size="16" text-anchor="middle" font-weight="700">I</text>
+    </g>
+    <g id="separate-other-button-J">
+      <circle cx="265" cy="472" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="265" y="477.5" font-size="16" text-anchor="middle" font-weight="700">J</text>
+    </g>
+  </g>
+  <g id="empty">
+    <text x="12" y="524" font-size="19" text-anchor="start" font-weight="700">4. Tip out the last seven</text>
+    <text x="14" y="550" font-size="17" text-anchor="start" font-weight="700">Dish: 0</text>
+    <rect x="8" y="557" width="272" height="37" rx="7" fill="#ffffff" stroke="#193644" stroke-width="1.5" />
+    <text x="14" y="614" font-size="17" text-anchor="start" font-weight="700">Cloth: 10</text>
+    <rect x="8" y="621" width="272" height="37" rx="7" fill="#ffffff" stroke="#193644" stroke-width="1.5" />
+    <g id="empty-other-button-A">
+      <circle cx="22" cy="639" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="22" y="644.5" font-size="16" text-anchor="middle" font-weight="700">A</text>
+    </g>
+    <g id="empty-other-button-B">
+      <circle cx="49" cy="639" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="49" y="644.5" font-size="16" text-anchor="middle" font-weight="700">B</text>
+    </g>
+    <g id="empty-other-button-C">
+      <circle cx="76" cy="639" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="76" y="644.5" font-size="16" text-anchor="middle" font-weight="700">C</text>
+    </g>
+    <g id="empty-other-button-D">
+      <circle cx="103" cy="639" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="103" y="644.5" font-size="16" text-anchor="middle" font-weight="700">D</text>
+    </g>
+    <g id="empty-other-button-E">
+      <circle cx="130" cy="639" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="130" y="644.5" font-size="16" text-anchor="middle" font-weight="700">E</text>
+    </g>
+    <g id="empty-other-button-F">
+      <circle cx="157" cy="639" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="157" y="644.5" font-size="16" text-anchor="middle" font-weight="700">F</text>
+    </g>
+    <g id="empty-other-button-G">
+      <circle cx="184" cy="639" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="184" y="644.5" font-size="16" text-anchor="middle" font-weight="700">G</text>
+    </g>
+    <g id="empty-other-button-H">
+      <circle cx="211" cy="639" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="211" y="644.5" font-size="16" text-anchor="middle" font-weight="700">H</text>
+    </g>
+    <g id="empty-other-button-I">
+      <circle cx="238" cy="639" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="238" y="644.5" font-size="16" text-anchor="middle" font-weight="700">I</text>
+    </g>
+    <g id="empty-other-button-J">
+      <circle cx="265" cy="639" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="265" y="644.5" font-size="16" text-anchor="middle" font-weight="700">J</text>
+    </g>
+  </g>
+</svg>

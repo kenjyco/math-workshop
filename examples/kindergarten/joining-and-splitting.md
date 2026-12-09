@@ -16,25 +16,15 @@ Count from seven up to ten: eight, nine, ten. Those three counts stand for the t
 
 <!-- /lesson-part -->
 
-Six buttons are in a dish. Slide four more in. How many buttons are in the dish now? Say “six,” then count the arrivals, “seven, eight, nine, ten.” Addition records the joining. **6 + 4 = 10 buttons in the dish.** In the drawing each dot is one button.
+Six buttons are in a dish. Four more wait to join. The same letter marks each button as it changes places. After the join, every button is either in the dish or on the cloth.
 
-```text
-Before       ●●●●●●
-Arriving     ●●●●
-After        ●●●●●● ●●●●
-```
+[![Six labeled buttons start in the dish, and four wait to join. Then all ten are in the dish. H, I and J move to the cloth, leaving seven in the dish. Those seven move too, leaving the dish empty and all ten on the cloth.](dish-and-cloth-buttons.svg)](dish-and-cloth-buttons.svg)
 
-Now lift three buttons from that dish onto a cloth. How many remain in the dish? Cross one mark for each button moved. Each × below stands for a button now on the cloth.
+Say “six,” then count the four arrivals in the dish: “seven, eight, nine, ten.” Addition records the joining. **6 + 4 = 10 buttons in the dish.**
 
-```text
-Before       ●●●●●● ●●●●
-Move three   ●●●●●● ●×××
-After        ●●●●●● ●
-```
+Follow H, I and J onto the cloth. Count the seven still in the dish: **10 − 3 = 7 buttons in the dish.** Check the story backward. Seven in the dish and three on the cloth account for all ten.
 
-Seven dots remain. **10 − 3 = 7 buttons in the dish.** Check the story backward. Seven in the dish and three on the cloth account for all ten.
-
-Finally, tip all seven remaining buttons onto the cloth. The last seven leave the dish empty. **7 − 7 = 0 buttons in the dish.** On the cloth the first three and the last seven now make ten. Each answer counts buttons in the place the question names.
+Finally, trace the remaining seven shifting to the cloth. Point to the empty dish: **7 − 7 = 0 buttons in the dish.** Count the first three and the last seven on the cloth to check that all ten are there. Each answer counts buttons in the place the question names.
 
 ## One whole and two parts
 

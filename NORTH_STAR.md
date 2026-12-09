@@ -53,3 +53,9 @@ The later interface should follow the actual Kenjyco Visual Identity Kit v2.1 wh
 ## Success scenario
 
 A learner opens a multiplication activity, asks why a step works, explores place value or another foundation, peeks at a related future idea, and returns to the unfinished problem with all work intact. A parent can understand the same example through familiar methods. Every step rests on accurate mathematics and the learner remains free to choose where to go.
+
+## Illustrations in worked explanations
+
+Make illustrations an integral part of how the mathematics is explained in every grade. When a learner needs to trace an edge, compare two lengths or follow a trade, place the drawing beside that step. Identify what to look at, what one mark or interval represents, and which feature supports the conclusion. For example, when a ten is exchanged, show the ten equal ones that replace it so the learner can check that the quantity stays fixed.
+
+Keep units and reference wholes visible across views. Present the corresponding equation or table as selectable text, describe the relationship for readers using the text equivalent, and provide a full-size view. When an illustration gives away an independent problem, introduce it with the worked feedback after the attempt.

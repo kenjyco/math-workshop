@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="426" viewBox="0 0 288 426" role="img" aria-labelledby="title description" font-family="Arial, sans-serif" fill="#193644">
+  <title id="title">Make two tens from eight, five and seven pocket buttons</title>
+  <desc id="description">The first row contains eight, the second contains five marked A through E, and the third contains seven. Move A and B to the first row. Move C, D and E to the third row. Each new row holds ten. The middle row is now empty, and the two tens account for all twenty buttons.</desc>
+  <rect width="288" height="426" fill="#ffffff" />
+  <g id="first-pocket">
+    <text x="14" y="25" font-size="18" text-anchor="start" font-weight="700">First pocket: 8</text>
+    <circle cx="22" cy="50" r="8.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M19.5 50h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="49" cy="50" r="8.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M46.5 50h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="76" cy="50" r="8.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M73.5 50h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="103" cy="50" r="8.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M100.5 50h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="130" cy="50" r="8.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M127.5 50h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="157" cy="50" r="8.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M154.5 50h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="184" cy="50" r="8.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M181.5 50h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="211" cy="50" r="8.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M208.5 50h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+  </g>
+  <g id="second-pocket">
+    <text x="14" y="91" font-size="18" text-anchor="start" font-weight="700">Second pocket: 5</text>
+    <g id="source-A">
+      <circle cx="43" cy="116" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="43" y="121.5" font-size="16" text-anchor="middle" font-weight="700">A</text>
+    </g>
+    <g id="source-B">
+      <circle cx="73" cy="116" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="73" y="121.5" font-size="16" text-anchor="middle" font-weight="700">B</text>
+    </g>
+    <g id="source-C">
+      <circle cx="119" cy="116" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="119" y="121.5" font-size="16" text-anchor="middle" font-weight="700">C</text>
+    </g>
+    <g id="source-D">
+      <circle cx="149" cy="116" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="149" y="121.5" font-size="16" text-anchor="middle" font-weight="700">D</text>
+    </g>
+    <g id="source-E">
+      <circle cx="179" cy="116" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="179" y="121.5" font-size="16" text-anchor="middle" font-weight="700">E</text>
+    </g>
+  </g>
+  <g id="third-pocket">
+    <text x="14" y="157" font-size="18" text-anchor="start" font-weight="700">Third pocket: 7</text>
+    <circle cx="22" cy="182" r="8.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M19.5 182h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="49" cy="182" r="8.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M46.5 182h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="76" cy="182" r="8.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M73.5 182h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="103" cy="182" r="8.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M100.5 182h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="130" cy="182" r="8.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M127.5 182h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="157" cy="182" r="8.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M154.5 182h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="184" cy="182" r="8.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M181.5 182h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+  </g>
+  <path d="M14 210H274" fill="none" stroke="#193644" stroke-width="1" stroke-opacity="0.5" />
+  <g id="first-ten">
+    <text x="14" y="237" font-size="18" text-anchor="start" font-weight="700">A and B join the first 8</text>
+    <circle cx="22" cy="260" r="8.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M19.5 260h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="49" cy="260" r="8.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M46.5 260h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="76" cy="260" r="8.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M73.5 260h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="103" cy="260" r="8.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M100.5 260h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="130" cy="260" r="8.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M127.5 260h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="157" cy="260" r="8.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M154.5 260h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="184" cy="260" r="8.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M181.5 260h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="211" cy="260" r="8.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M208.5 260h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <g id="first-A">
+      <circle cx="238" cy="260" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="238" y="265.5" font-size="16" text-anchor="middle" font-weight="700">A</text>
+    </g>
+    <g id="first-B">
+      <circle cx="265" cy="260" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="265" y="265.5" font-size="16" text-anchor="middle" font-weight="700">B</text>
+    </g>
+  </g>
+  <g id="second-ten">
+    <text x="14" y="307" font-size="18" text-anchor="start" font-weight="700">C, D and E join the third 7</text>
+    <circle cx="22" cy="330" r="8.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M19.5 330h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="49" cy="330" r="8.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M46.5 330h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="76" cy="330" r="8.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M73.5 330h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="103" cy="330" r="8.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M100.5 330h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="130" cy="330" r="8.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M127.5 330h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="157" cy="330" r="8.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M154.5 330h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="184" cy="330" r="8.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M181.5 330h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <g id="third-C">
+      <circle cx="211" cy="330" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="211" y="335.5" font-size="16" text-anchor="middle" font-weight="700">C</text>
+    </g>
+    <g id="third-D">
+      <circle cx="238" cy="330" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="238" y="335.5" font-size="16" text-anchor="middle" font-weight="700">D</text>
+    </g>
+    <g id="third-E">
+      <circle cx="265" cy="330" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="265" y="335.5" font-size="16" text-anchor="middle" font-weight="700">E</text>
+    </g>
+  </g>
+  <text x="14" y="372" font-size="17" text-anchor="start">None left in the middle row</text>
+  <text x="14" y="401" font-size="18" text-anchor="start" font-weight="700">10 + 10 = 20 buttons</text>
+</svg>

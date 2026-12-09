@@ -59,13 +59,11 @@ There are sixteen loose counters. Draw two rows of five spaces for your frame. F
 
 <!-- lesson-part: sixteen-check -->
 
-```text
-● ● ● ● ●      ● ● ●
-● ● ● ● ●      ● ● ●
-  full frame    extra ones
-```
+The frame holds ten individual ones, with a counter in every cell. The two short rows outside the frame show extra counters, not empty spaces.
 
-The frame holds ten individual ones. The two short rows beside it hold six more. Taking sixteen apart gives **16 = 10 + 6**. To build sixteen again, keep the ten visible and count on through 11, 12, 13, 14, 15, 16, touching one extra at each word.
+[![All ten cells of a two-by-five frame are occupied. Two rows of three loose counters outside the frame make six extra ones.](sixteen-with-six-extras.svg)](sixteen-with-six-extras.svg)
+
+Touch the two full rows of five, then count the two short rows of three. Taking sixteen apart gives **16 = 10 + 6**. To build sixteen again, keep the ten visible and count on through 11, 12, 13, 14, 15, 16, touching one extra at each word.
 
 <!-- /lesson-part -->
 

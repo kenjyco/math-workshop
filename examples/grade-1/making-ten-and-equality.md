@@ -52,14 +52,11 @@ One space is empty. Take one of the five outside counters and put it there. Four
 
 ## Counting moves and finding a missing part
 
-**[1.OA.C.5](https://www.thecorestandards.org/Math/Content/1/OA/C/5/) · [1.OA.B.4](https://www.thecorestandards.org/Math/Content/1/OA/B/4/) · [1.OA.C.6](https://www.thecorestandards.org/Math/Content/1/OA/C/6/).** Begin with eight. How many steps reach thirteen? Each arrow is **one move**. The starting number is already on the path.
+**[1.OA.C.5](https://www.thecorestandards.org/Math/Content/1/OA/C/5/) · [1.OA.B.4](https://www.thecorestandards.org/Math/Content/1/OA/B/4/) · [1.OA.C.6](https://www.thecorestandards.org/Math/Content/1/OA/C/6/).** Begin with eight. How many steps reach thirteen? Each arrow is **one move**. The starting number is already on the path. Both sets of arrows use the same six positions: above the line the moves go right, and below it they go left.
 
-```text
-Start 8 → 9 → 10 → 11 → 12 → 13     five moves forward
-Start 13 → 12 → 11 → 10 → 9 → 8     five moves back
-```
+[![One number line has the positions 8 through 13. Five unit arcs above it go right from 8 to 13; five below it go left from 13 to 8.](five-moves-on-one-axis.svg)](five-moves-on-one-axis.svg)
 
-So 8 + 5 = 13 and 13 − 5 = 8. Now ask **13 − 8 = □**. Think of the eight as a known part of thirteen. The missing addend in **8 + □ = 13** is five, as the five forward moves show. Replacing the box gives 8 + 5 = 13 and **13 − 8 = 5**. Check by removing all eight in two steps. Take three to reach ten, then take the remaining five. Since 3 + 5 = 8, the calculation is 13 − 8 = (13 − 3) − 5 = 10 − 5 = 5.
+Trace the arrows to count five moves each way: 8 + 5 = 13 and 13 − 5 = 8. Now ask **13 − 8 = □**. Think of the eight as a known part of thirteen. The missing addend in **8 + □ = 13** is five, as the five forward moves show. Since eight and five make thirteen, taking away the eight leaves five: **13 − 8 = 5**. Check by removing all eight in two steps. Take three to reach ten, then take the remaining five. Since 3 + 5 = 8, the calculation is 13 − 8 = (13 − 3) − 5 = 10 − 5 = 5.
 
 ## Facts within ten
 

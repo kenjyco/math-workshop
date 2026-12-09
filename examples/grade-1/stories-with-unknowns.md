@@ -6,7 +6,11 @@ Each amount and total is within 20. [Additive situations, Table 1, p. 88](https:
 
 ## Buttons going into or coming out of a tin
 
-**[1.OA.A.1](https://www.thecorestandards.org/Math/Content/1/OA/A/1/).** Each story starts afresh. Read the question first and name the amount it asks for. Then uncover the equation at the right. Each dot in these little drawings stands for one button.
+**[1.OA.A.1](https://www.thecorestandards.org/Math/Content/1/OA/A/1/).** Each story starts afresh. In the tin picture, A, B and C mark the three arrivals. When the action runs backward, those same three come back out.
+
+[![Six original buttons start in the tin. Three marked A, B and C arrive, making nine inside. To reverse the move, the same three come back out and the original six stay in.](tin-start-change-result.svg)](tin-start-change-result.svg)
+
+Follow the three marked buttons in and back out. For each row of the table, name the amount the question asks for before uncovering the equation at the right. Each dot in the table stands for one button.
 
 | Story | What does the box count? | Equation, work and check |
 |---|---|---|
@@ -51,7 +55,11 @@ Every row accounts for four buttons. The round count takes each possible value f
 
 <!-- lesson-part: compare-rows -->
 
-**[1.OA.A.1](https://www.thecorestandards.org/Math/Content/1/OA/A/1/).** Pair one of May's buttons with one of Teo's. The **difference** counts the buttons left without a partner. These stories use the same two collections with different information given. Both children keep all their buttons. A whole row counts one child’s collection. The extra stretch of the longer row counts how many more that child has.
+**[1.OA.A.1](https://www.thecorestandards.org/Math/Content/1/OA/A/1/).** Jo has six buttons and Sam has four. Line up the rows so each of Sam’s buttons has one of Jo’s buttons directly above it. The first four columns make four pairs. Only Jo’s last two buttons have no partner.
+
+[![Jo’s row of six is above Sam’s row of four. Lines mark the four pairs. A bracket marks only Jo’s two unpaired buttons.](six-and-four-button-rows.svg)](six-and-four-button-rows.svg)
+
+Six counts Jo’s whole collection. Two counts only the extra buttons: 6 − 4 = 2. That extra amount is the **difference**. Cover just those two buttons in Jo’s row. The four still showing match Sam’s whole row: 6 − 2 = 4. Both children keep all their buttons.
 
 <!-- /lesson-part -->
 
@@ -63,7 +71,11 @@ Draw one row for May’s eight buttons and another for Teo’s five. Match them.
 
 <!-- lesson-part: row-check -->
 
-Five pairs use all of Teo’s buttons. Three of May’s have no partner: 8 − 5 = 3 more buttons for May. With Teo’s row covered, set aside the three extra from May’s eight: 8 − 3 = 5 buttons for Teo. Uncover the row and match again: 5 + 3 = 8.
+The lines match five of May’s buttons with all five of Teo’s. The bracket marks only the extras in May’s row.
+
+[![May’s eight are lined up above Teo’s five. Lines connect the first five pairs. A bracket spans only May’s three extra buttons.](eight-and-five-button-rows.svg)](eight-and-five-button-rows.svg)
+
+Trace the five pairs, then count the three in the bracket: 8 − 5 = 3 more buttons for May. With Teo’s row covered, set aside the three extra from May’s eight: 8 − 3 = 5 buttons for Teo. Uncover the row and match again: 5 + 3 = 8.
 
 <!-- /lesson-part -->
 
@@ -74,12 +86,6 @@ Five pairs use all of Teo’s buttons. Three of May’s have no partner: 8 − 5
 | May has eight, three more than Teo. How many does Teo have? | Teo's smaller collection. | □ + 3 = 8. Remove the three extra from eight. **Teo has 5.** 5 + 3 = 8. |
 
 The wording can change while the button rows stay the same. “Teo has five and May has three more than Teo” gives 5 + 3 = 8 for May. “May has eight and Teo has three fewer than May” gives 8 − 3 = 5 for Teo. In both versions the name after “how many does ___ have?” tells us which whole row to report.
-
-```text
-           paired      unmatched
-May        ● ● ● ● ●   ● ● ●
-Teo        ● ● ● ● ●
-```
 
 **Parent bridge.** Run a finger down each matched column. The three marks extending beyond Teo's row measure the difference, 8 − 5 = 3. That calculation answers “how many more?” In the last story, writing “3 buttons” would repeat the given difference. Counting the five matched columns answers the question about Teo's collection.
 
@@ -93,10 +99,8 @@ Ask your child to point to the whole row when the question asks how many a child
 
 **[1.OA.A.2](https://www.thecorestandards.org/Math/Content/1/OA/A/2/).** Jo empties three pockets onto a mat. The first holds eight buttons, the second five, and the third seven. How many land on the mat? The unknown is the **total across all three pockets**.
 
-```text
-First    ●●●● ●●●●
-Second   ●●●●●
-Third    ●●●● ●●●
-```
+Write 8 + 5 + 7 = □. The letters name the five buttons from the second pocket. In the regrouped rows, A and B go with the first pocket’s eight; C, D and E go with the third pocket’s seven.
 
-Write 8 + 5 + 7 = □. Take two from the second row to join the first eight. That leaves three in the second row. Those three and the seven in the third make another ten. **10 + 10 = 20 buttons on the mat.** Check in pocket order without moving any buttons. Eight and five make thirteen. Seven more take thirteen to twenty. Each pocket contributes once.
+[![The starting rows contain 8, 5 and 7 buttons. Of the five in the middle, A and B move to the first row and C, D and E move to the third. The middle row is emptied and the two new rows each hold ten.](three-pockets-two-tens.svg)](three-pockets-two-tens.svg)
+
+Trace A and B to the first ten and C, D and E to the second ten. No button from the middle row is left over or counted twice. **10 + 10 = 20 buttons on the mat.** Check in pocket order without moving any buttons. Eight and five make thirteen. Seven more take thirteen to twenty. Each pocket contributes once.

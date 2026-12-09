@@ -96,7 +96,11 @@ For example, on the mat labeled 13, five buttons and five more get us to ten. To
 | Button touched | A | B | C | D | E | F | G |
 | After spreading and reordering | G | C | F | A | E | B | D |
 
-Each word gets one button and each button gets one word. The last word, **seven**, gives the size of the whole collection. This is its *cardinality*. Check the second route by finding A, B, C, D, E, F and G in it once each.
+Each word gets one button and each button gets one word. The last word, **seven**, gives the size of the whole collection. This is its *cardinality*. The guides join each of A–G to the same letter in the spread row. Only the last row contains a new button, H.
+
+[![The compact row A, B, C, D, E, F, G connects letter by letter to the spread row G, C, F, A, E, B, D. A is ringed and moves from first to fourth. The last row keeps the same spread positions and adds only H.](seven-buttons-then-h.svg)](seven-buttons-then-h.svg)
+
+Check the second route by finding A, B, C, D, E, F and G in it once each. Follow A from first to fourth. Then touch the seven in the last row before giving H its own word.
 
 **Parent bridge.** Seven buttons spread across a table can take up more room than seven close together. You can give each spread-out button its old place back. Every place will have its button.
 

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="180" viewBox="0 0 288 180" role="img" aria-labelledby="title description" font-family="Arial, sans-serif" fill="#193644">
+  <title id="title">Five unit jumps between eight and thirteen</title>
+  <desc id="description">One evenly spaced number line marks the six positions 8, 9, 10, 11, 12 and 13. Five equal jumps above it point to the right: eight plus five equals thirteen. Five equal jumps below point left: thirteen minus five equals eight.</desc>
+  <rect width="288" height="180" fill="#ffffff" />
+  <text x="144" y="27" font-size="18" text-anchor="middle" font-weight="700">Forward: 8 + 5 = 13</text>
+  <g id="forward-arcs">
+    <g id="forward-1">
+      <path d="M24 72 Q48 37 72 72 m-7 -3 7 3 -1 -7" fill="none" stroke="#193644" stroke-width="1.6" />
+    </g>
+    <g id="forward-2">
+      <path d="M72 72 Q96 37 120 72 m-7 -3 7 3 -1 -7" fill="none" stroke="#193644" stroke-width="1.6" />
+    </g>
+    <g id="forward-3">
+      <path d="M120 72 Q144 37 168 72 m-7 -3 7 3 -1 -7" fill="none" stroke="#193644" stroke-width="1.6" />
+    </g>
+    <g id="forward-4">
+      <path d="M168 72 Q192 37 216 72 m-7 -3 7 3 -1 -7" fill="none" stroke="#193644" stroke-width="1.6" />
+    </g>
+    <g id="forward-5">
+      <path d="M216 72 Q240 37 264 72 m-7 -3 7 3 -1 -7" fill="none" stroke="#193644" stroke-width="1.6" />
+    </g>
+  </g>
+  <g id="shared-axis">
+    <path d="M15 80H273" fill="none" stroke="#193644" stroke-width="1.6" />
+    <path d="M24 74v12" fill="none" stroke="#193644" stroke-width="1.6" />
+    <path d="M72 74v12" fill="none" stroke="#193644" stroke-width="1.6" />
+    <path d="M120 74v12" fill="none" stroke="#193644" stroke-width="1.6" />
+    <path d="M168 74v12" fill="none" stroke="#193644" stroke-width="1.6" />
+    <path d="M216 74v12" fill="none" stroke="#193644" stroke-width="1.6" />
+    <path d="M264 74v12" fill="none" stroke="#193644" stroke-width="1.6" />
+    <text x="24" y="103" font-size="17" text-anchor="middle" font-weight="700">8</text>
+    <text x="72" y="103" font-size="17" text-anchor="middle" font-weight="700">9</text>
+    <text x="120" y="103" font-size="17" text-anchor="middle" font-weight="700">10</text>
+    <text x="168" y="103" font-size="17" text-anchor="middle" font-weight="700">11</text>
+    <text x="216" y="103" font-size="17" text-anchor="middle" font-weight="700">12</text>
+    <text x="264" y="103" font-size="17" text-anchor="middle" font-weight="700">13</text>
+  </g>
+  <g id="backward-arcs">
+    <g id="back-5">
+      <path d="M72 112 Q48 147 24 112 m7 3 -7 -3 1 7" fill="none" stroke="#193644" stroke-width="1.6" />
+    </g>
+    <g id="back-4">
+      <path d="M120 112 Q96 147 72 112 m7 3 -7 -3 1 7" fill="none" stroke="#193644" stroke-width="1.6" />
+    </g>
+    <g id="back-3">
+      <path d="M168 112 Q144 147 120 112 m7 3 -7 -3 1 7" fill="none" stroke="#193644" stroke-width="1.6" />
+    </g>
+    <g id="back-2">
+      <path d="M216 112 Q192 147 168 112 m7 3 -7 -3 1 7" fill="none" stroke="#193644" stroke-width="1.6" />
+    </g>
+    <g id="back-1">
+      <path d="M264 112 Q240 147 216 112 m7 3 -7 -3 1 7" fill="none" stroke="#193644" stroke-width="1.6" />
+    </g>
+  </g>
+  <text x="144" y="163" font-size="18" text-anchor="middle" font-weight="700">Back: 13 − 5 = 8</text>
+</svg>

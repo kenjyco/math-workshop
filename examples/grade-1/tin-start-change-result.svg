@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="373" viewBox="0 0 288 373" role="img" aria-labelledby="title description" font-family="Arial, sans-serif" fill="#193644">
+  <title id="title">Six buttons in the tin, three more in, then three back out</title>
+  <desc id="description">The start shows six original buttons inside the tin. Next A, B and C arrive from outside. The result shows all nine inside. In reverse only those same three marked buttons come back out; the original six stay inside.</desc>
+  <rect width="288" height="373" fill="#ffffff" />
+  <g id="start">
+    <text x="14" y="25" font-size="18" text-anchor="start" font-weight="700">Start: 6 in the tin</text>
+    <rect x="8" y="36" width="272" height="39" rx="7" fill="#ffffff" stroke="#193644" stroke-width="1.5" />
+    <circle cx="24" cy="56" r="9.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M21.5 56h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="54" cy="56" r="9.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M51.5 56h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="84" cy="56" r="9.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M81.5 56h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="114" cy="56" r="9.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M111.5 56h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="144" cy="56" r="9.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M141.5 56h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="174" cy="56" r="9.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M171.5 56h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+  </g>
+  <g id="arrivals">
+    <text x="14" y="106" font-size="18" text-anchor="start" font-weight="700">Change: 3 arrive</text>
+    <g id="arriving-button-A">
+      <circle cx="204" cy="131" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="204" y="136.5" font-size="16" text-anchor="middle" font-weight="700">A</text>
+    </g>
+    <g id="arriving-button-B">
+      <circle cx="234" cy="131" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="234" y="136.5" font-size="16" text-anchor="middle" font-weight="700">B</text>
+    </g>
+    <g id="arriving-button-C">
+      <circle cx="264" cy="131" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="264" y="136.5" font-size="16" text-anchor="middle" font-weight="700">C</text>
+    </g>
+    <path d="M204 146v17 m-4 -5 4 5 4 -5" fill="none" stroke="#193644" stroke-width="1.6" />
+    <path d="M234 146v17 m-4 -5 4 5 4 -5" fill="none" stroke="#193644" stroke-width="1.6" />
+    <path d="M264 146v17 m-4 -5 4 5 4 -5" fill="none" stroke="#193644" stroke-width="1.6" />
+  </g>
+  <g id="result">
+    <text x="14" y="193" font-size="18" text-anchor="start" font-weight="700">Result: 9 in the tin</text>
+    <rect x="8" y="204" width="272" height="39" rx="7" fill="#ffffff" stroke="#193644" stroke-width="1.5" />
+    <circle cx="24" cy="224" r="9.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M21.5 224h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="54" cy="224" r="9.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M51.5 224h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="84" cy="224" r="9.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M81.5 224h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="114" cy="224" r="9.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M111.5 224h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="144" cy="224" r="9.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M141.5 224h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="174" cy="224" r="9.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M171.5 224h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <g id="added-button-A">
+      <circle cx="204" cy="224" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="204" y="229.5" font-size="16" text-anchor="middle" font-weight="700">A</text>
+    </g>
+    <g id="added-button-B">
+      <circle cx="234" cy="224" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="234" y="229.5" font-size="16" text-anchor="middle" font-weight="700">B</text>
+    </g>
+    <g id="added-button-C">
+      <circle cx="264" cy="224" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="264" y="229.5" font-size="16" text-anchor="middle" font-weight="700">C</text>
+    </g>
+  </g>
+  <g id="reverse">
+    <text x="14" y="281" font-size="18" text-anchor="start" font-weight="700">Reverse: 3 come back out</text>
+    <text x="14" y="305" font-size="17" text-anchor="start">6 stay in the tin</text>
+    <text x="199" y="305" font-size="17" text-anchor="start">3 outside</text>
+    <rect x="8" y="320" width="182" height="39" rx="7" fill="#ffffff" stroke="#193644" stroke-width="1.5" />
+    <circle cx="24" cy="340" r="9.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M21.5 340h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="54" cy="340" r="9.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M51.5 340h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="84" cy="340" r="9.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M81.5 340h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="114" cy="340" r="9.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M111.5 340h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="144" cy="340" r="9.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M141.5 340h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="174" cy="340" r="9.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M171.5 340h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <g id="removed-button-A">
+      <circle cx="204" cy="340" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="204" y="345.5" font-size="16" text-anchor="middle" font-weight="700">A</text>
+    </g>
+    <g id="removed-button-B">
+      <circle cx="234" cy="340" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="234" y="345.5" font-size="16" text-anchor="middle" font-weight="700">B</text>
+    </g>
+    <g id="removed-button-C">
+      <circle cx="264" cy="340" r="10.5" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+      <text x="264" y="345.5" font-size="16" text-anchor="middle" font-weight="700">C</text>
+    </g>
+  </g>
+</svg>

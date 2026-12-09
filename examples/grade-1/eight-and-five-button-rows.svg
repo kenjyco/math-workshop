@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="187" viewBox="0 0 288 187" role="img" aria-labelledby="title description" font-family="Arial, sans-serif" fill="#193644">
+  <title id="title">Compare May’s eight buttons with Teo’s five</title>
+  <desc id="description">May has eight buttons in the top row. Teo has five in the bottom row. Five dashed connectors match the first five columns. The bracket above the last three buttons of May’s row spans only the extras.</desc>
+  <rect width="288" height="187" fill="#ffffff" />
+  <text x="14" y="28" font-size="18" text-anchor="start" font-weight="700">May: 8</text>
+  <text x="229" y="28" font-size="18" text-anchor="middle" font-weight="700">3 extra</text>
+  <path d="M178 54v-13H276v13" fill="none" stroke="#193644" stroke-width="1.6" />
+  <g id="pair-guides">
+    <path d="M25 82v33" fill="none" stroke="#193644" stroke-width="1.6" stroke-dasharray="3 3" />
+    <path d="M59 82v33" fill="none" stroke="#193644" stroke-width="1.6" stroke-dasharray="3 3" />
+    <path d="M93 82v33" fill="none" stroke="#193644" stroke-width="1.6" stroke-dasharray="3 3" />
+    <path d="M127 82v33" fill="none" stroke="#193644" stroke-width="1.6" stroke-dasharray="3 3" />
+    <path d="M161 82v33" fill="none" stroke="#193644" stroke-width="1.6" stroke-dasharray="3 3" />
+  </g>
+  <g id="may-eight">
+    <circle cx="25" cy="70" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M22.5 70h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="59" cy="70" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M56.5 70h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="93" cy="70" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M90.5 70h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="127" cy="70" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M124.5 70h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="161" cy="70" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M158.5 70h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="195" cy="70" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M192.5 70h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="229" cy="70" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M226.5 70h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="263" cy="70" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M260.5 70h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+  </g>
+  <g id="teo-five">
+    <circle cx="25" cy="127" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M22.5 127h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="59" cy="127" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M56.5 127h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="93" cy="127" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M90.5 127h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="127" cy="127" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M124.5 127h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="161" cy="127" r="11" fill="#e2f0ec" stroke="#193644" stroke-width="1.5" />
+    <path d="M158.5 127h0.1 m4.9 0h0.1" fill="none" stroke="#193644" stroke-width="2.3" stroke-linecap="round" />
+  </g>
+  <text x="14" y="166" font-size="18" text-anchor="start" font-weight="700">Teo: 5</text>
+</svg>
