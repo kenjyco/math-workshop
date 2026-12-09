@@ -13,7 +13,13 @@ Grade 2 · Money and purchase stories
 | One quarter, one dime, one nickel | 25 + 10 + 5 = 40 | 40¢ |
 | Four dimes | 10 + 10 + 10 + 10 = 40 | 40¢ |
 
-Both pay exactly. The second collection has one more coin. Check the exchange directly. Three of the dimes can be traded for a quarter and a nickel because both sides give 30¢. The fourth dime completes each 40¢ collection. A dime is smaller across than a nickel but is worth twice as much. Adding the denominations determines how much the coins will buy.
+Both pay exactly. The left column of the drawing shows the dime common to both payments. The brackets show which coins are exchanged. The sizes of the drawn coins do not show their values.
+
+![Both rows have the same 10¢ dime on the left. On the right, a bracket groups the 25¢ quarter and 5¢ nickel in one row; another groups three 10¢ dimes in the other. Each bracket holds 30¢ and each row totals 40¢.](two-forty-cent-payments.svg)
+
+[Open the full-size coin comparison](two-forty-cent-payments.svg).
+
+Cover the common dime in both rows, then add the coin values under each bracket. Three dimes can be traded for a quarter and a nickel because both sides give 30¢. Uncovering the dime completes each 40¢ collection. The second collection has one more coin. A real dime is smaller across than a nickel but is worth twice as much. Adding the denominations determines how much the coins will buy.
 
 <!-- /lesson-part -->
 
@@ -27,7 +33,13 @@ Both pay exactly. The second collection has one more coin. Check the exchange di
 
 <!-- lesson-part: count-up-to-one-dollar -->
 
-**[2.MD.C.8](https://www.thecorestandards.org/Math/Content/2/MD/C/8/).** A postcard costs 42¢ and its stamp costs 40¢. What is the total, and how much change comes back from a $1 bill? Add the prices, 42¢ + 40¢ = **82¢ in all**. A one-dollar bill is worth 100¢. Count up from the price. Three pennies reach 85¢, a nickel reaches 90¢ and a dime reaches 100¢. The **change** is the amount returned, 3¢ + 5¢ + 10¢ = **18¢**.
+**[2.MD.C.8](https://www.thecorestandards.org/Math/Content/2/MD/C/8/).** A postcard costs 42¢ and its stamp costs 40¢. What is the total, and how much change comes back from a $1 bill? Add the prices, 42¢ + 40¢ = **82¢ in all**. A one-dollar bill is worth 100¢. The scale starts at the price, and the space between neighboring ticks is one cent. Each jump shows the value of one coin returned.
+
+![Equal one-cent spaces run from 82¢ to $1.00. Three 1¢ jumps reach 85¢, then 5¢ reaches 90¢ and 10¢ reaches $1.00. The full bracket spans 18¢ in change.](eighteen-cents-to-a-dollar.svg)
+
+[Open the full-size count-up scale](eighteen-cents-to-a-dollar.svg).
+
+Count up from the price. Follow three penny jumps to 85¢, a nickel jump to 90¢ and a dime jump to 100¢. The **change** is the amount returned, 3¢ + 5¢ + 10¢ = **18¢**.
 
 <!-- /lesson-part -->
 

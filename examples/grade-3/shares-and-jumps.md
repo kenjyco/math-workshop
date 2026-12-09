@@ -12,13 +12,15 @@ One piece covers **one third**, written **1/3**, of the sheet. One third is the 
 
 ## Six spaces between seven marks
 
-On the middle line the distance from 0 to 1 is one whole unit. Divide that distance into six equal intervals. Counting both ends gives **seven marks**. The first jump from 0 ends at **1/6**. The next two equal jumps end at 2/6 and **3/6**. The third endpoint is a number halfway between 0 and 1 because three jumps have been taken and three of the same length remain.
+On the middle line the distance from 0 to 1 is one whole unit. [Open the full-size drawing and find that middle sixths line](shares-and-jumps.svg).
+
+Divide that distance into six equal intervals. Counting both ends gives **seven marks**. The first jump from 0 ends at **1/6**. The next two equal jumps end at 2/6 and **3/6**. The third endpoint is a number halfway between 0 and 1 because three jumps have been taken and three of the same length remain.
 
 ## A fifth quarter jump
 
 <!-- lesson-part: fifth-landing -->
 
-Keep the same distance from 0 to 1 on the bottom line. Divide it into four equal intervals. Starting at zero, the successive landings are 1/4, 2/4, 3/4, 4/4 and **5/4**. The fourth jump reaches one whole. The fifth ends one quarter beyond it. Cover the last label. The distance from zero is still one full unit and one of its four equal parts, enough to recover 5/4. Move back one quarter from there and your finger lands on 4/4, or one whole.
+On the [bottom quarters line in the full-size drawing](shares-and-jumps.svg), keep the same distance from 0 to 1. Divide it into four equal intervals. Starting at zero, the successive landings are 1/4, 2/4, 3/4, 4/4 and **5/4**. The fourth jump reaches one whole. The fifth ends one quarter beyond it. Cover the last label. The distance from zero is still one full unit and one of its four equal parts, enough to recover 5/4. Move back one quarter from there and your finger lands on 4/4, or one whole.
 
 <!-- /lesson-part -->
 

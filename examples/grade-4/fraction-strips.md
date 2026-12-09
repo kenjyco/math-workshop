@@ -70,7 +70,13 @@ For another comparison, **3/4 > 2/3**. Cut each quarter into three twelfths. Cut
 
 <!-- lesson-part: five-equal-fourths -->
 
-Keep one meter as the whole. Each fourth-meter piece has the same length, even as the pieces extend beyond one meter. Lay five end to end: 1/4 + 1/4 + 1/4 + 1/4 + 1/4 = **5/4 meter**, or 1 1/4 meters. Four pieces fill a meter and one remains.
+Keep one meter as the whole. The upper strip measures distance in fourths of a meter.
+
+[Open the full-size drawing and find the upper fourths strip](copies-of-a-length.svg).
+
+![In the upper strip, four equal fourth-meter pieces reach one meter and a fifth piece reaches one and one fourth meters.](copies-of-a-length.svg)
+
+Find the fifth fourth-meter piece just past the one-meter mark. It is the same length as the first four. Lay five end to end: 1/4 + 1/4 + 1/4 + 1/4 + 1/4 = **5/4 meter**, or 1 1/4 meters. Four pieces fill a meter and one remains.
 
 <!-- /lesson-part -->
 
@@ -78,7 +84,13 @@ Keep one meter as the whole. Each fourth-meter piece has the same length, even a
 
 <!-- lesson-part: move-the-cut -->
 
-Take five eighth-meter pieces in a row. Split after the first: **5/8 = 1/8 + 4/8**. Slide the split one piece to the right: **5/8 = 2/8 + 3/8**. Reading in eighths, both 1 + 4 and 2 + 3 count five pieces.
+The two guides show the same five eighth-meter pieces in a row. The heavy line marks the cut; the filled length ends at the same point in both rows.
+
+![Two one-meter guides each have eight equal intervals, with five filled. The cut separates one from four above and two from three below.](move-the-eighths-cut.svg)
+
+[Open the full-size drawing of the two cuts](move-the-eighths-cut.svg).
+
+Trace the top row from zero: **5/8 = 1/8 + 4/8**. Trace the bottom row, where the cut moves one piece right: **5/8 = 2/8 + 3/8**. Reading in eighths, both 1 + 4 and 2 + 3 count five pieces. Read the bottom row from the filled end back to zero: three eighths meet two eighths at the cut with no gap or overlap.
 
 <!-- /lesson-part -->
 
@@ -147,6 +159,8 @@ Five copies of one quarter-meter give **5 × (1/4) = 5/4** meters, or **1 1/4 me
 <!-- /lesson-part -->
 
 ### Cord for three people
+
+The [lower strip](copies-of-a-length.svg) shows cord measured in fifths. Each adjacent pair belongs to one person.
 
 <!-- lesson-part: read-three-pairs -->
 

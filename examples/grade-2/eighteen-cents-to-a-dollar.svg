@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="301.5" viewBox="0 0 288 201" role="img" aria-labelledby="title desc" font-family="system-ui, sans-serif" fill="#193644">
+  <title id="title">Count from 82 cents to a dollar</title>
+  <desc id="desc">Each interval on the scale is one cent. Three one-cent jumps go from 82 to 83, 84 and 85 cents. The next jump adds 5 cents to reach 90 cents. The last adds 10 cents to reach 100 cents, or $1.00. The bracket from 82 to 100 spans 18 cents of change.</desc>
+  <rect width="288" height="201" fill="white"/>
+  <rect x="4" y="4" width="280" height="191" rx="4" fill="#f4f8f7" stroke="#8ca3a7" />
+  <text x="16" y="29" text-anchor="start" font-size="18" font-weight="700">Count up from 82¢</text>
+  <text x="18" y="57" text-anchor="start" font-size="16">Three +1¢ moves</text>
+  <path d="M27 73 V67 H66 V73" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M27 114 H261" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M27 114 v10" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M40 114 v5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M53 114 v5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M66 114 v10" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M79 114 v5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M92 114 v5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M105 114 v5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M118 114 v5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M131 114 v10" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M144 114 v5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M157 114 v5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M170 114 v5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M183 114 v5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M196 114 v5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M209 114 v5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M222 114 v5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M235 114 v5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M248 114 v5" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M261 114 v10" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M27 109 C30.25 93 36.75 93 40 109 M34 105 L40 109 L39 102" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M40 109 C43.25 93 49.75 93 53 109 M47 105 L53 109 L52 102" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M53 109 C56.25 93 62.75 93 66 109 M60 105 L66 109 L65 102" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M66 109 C82.25 72 114.75 72 131 109 M125 105 L131 109 L130 102" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M131 109 C163.5 53 228.5 53 261 109 M255 105 L261 109 L260 102" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="99" y="75" text-anchor="middle" font-size="16" font-weight="700">+5¢</text>
+  <text x="196" y="59" text-anchor="middle" font-size="16" font-weight="700">+10¢</text>
+  <text x="27" y="145" text-anchor="middle" font-size="16" font-weight="700">82¢</text>
+  <text x="66" y="145" text-anchor="middle" font-size="16" font-weight="700">85¢</text>
+  <text x="131" y="145" text-anchor="middle" font-size="16" font-weight="700">90¢</text>
+  <text x="261" y="145" text-anchor="middle" font-size="16" font-weight="700">$1.00</text>
+  <path d="M27 158 V163 H261 V158" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="144" y="186" text-anchor="middle" font-size="16" font-weight="700">18¢ change</text>
+</svg>

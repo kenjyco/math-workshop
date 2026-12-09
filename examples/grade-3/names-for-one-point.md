@@ -40,7 +40,13 @@ Use strips of the same length for both fractions in a comparison. If the parts h
 
 <!-- lesson-part: compare-the-two-ribbons -->
 
-What if the wholes differ? The bottom drawing shows a 6 cm ribbon and a 4 cm ribbon. The shaded half of the first is 3 cm because 3 + 3 = 6. The shaded half of the second is 2 cm because 2 + 2 = 4. The longer shaded piece can make its fraction look larger. Each ribbon still has exactly half its own length shaded. Compare lengths in centimeters or use the same whole to compare fraction sizes.
+What if the wholes differ? Look at the bottom ribbon panel below. The wholes are a 6 cm ribbon and a 4 cm ribbon.
+
+[Open the full-size figure and find the ribbon panel](fraction-strips.svg).
+
+![The bottom panel shows half of a 6 cm ribbon shaded for 3 cm and half of a 4 cm ribbon shaded for 2 cm.](fraction-strips.svg)
+
+The shaded half of the first is 3 cm because 3 + 3 = 6. The shaded half of the second is 2 cm because 2 + 2 = 4. The longer shaded piece can make its fraction look larger. Each ribbon still has exactly half its own length shaded. Compare lengths in centimeters or use the same whole to compare fraction sizes.
 
 <!-- /lesson-part -->
 

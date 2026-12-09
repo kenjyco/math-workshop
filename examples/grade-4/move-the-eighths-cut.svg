@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="249" viewBox="0 0 288 249" role="img" aria-labelledby="title desc">
+  <title id="title">Two cuts in the same five eighths</title>
+  <desc id="desc">Both meter guides have eight equal intervals, with the first five filled. The heavy cut separates one eighth from four above and two eighths from three below. Both filled strips end at five eighths of a meter.</desc>
+  <rect width="288" height="249" fill="white"/>
+  <g font-family="Arial, sans-serif" font-size="17" fill="#19252c">
+    <text x="32" y="21" text-anchor="start" font-weight="700">Cut after 1 eighth</text>
+    <rect x="32" y="64" width="28" height="24" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <rect x="60" y="64" width="28" height="24" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <rect x="88" y="64" width="28" height="24" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <rect x="116" y="64" width="28" height="24" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <rect x="144" y="64" width="28" height="24" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <rect x="172" y="64" width="28" height="24" fill="white" stroke="#253641" stroke-width="1.5" />
+    <rect x="200" y="64" width="28" height="24" fill="white" stroke="#253641" stroke-width="1.5" />
+    <rect x="228" y="64" width="28" height="24" fill="white" stroke="#253641" stroke-width="1.5" />
+    <path d="M 60 58 V 95" fill="none" stroke="#253641" stroke-width="1.5" style="stroke-width:3.5"/>
+    <text x="46" y="52" text-anchor="middle">1/8</text>
+    <text x="116" y="52" text-anchor="middle">4/8</text>
+    <text x="32" y="113" text-anchor="middle">0 m</text>
+    <text x="172" y="113" text-anchor="middle">5/8 m</text>
+    <text x="256" y="113" text-anchor="middle">1 m</text>
+    <text x="32" y="141" text-anchor="start" font-weight="700">Cut after 2 eighths</text>
+    <rect x="32" y="184" width="28" height="24" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <rect x="60" y="184" width="28" height="24" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <rect x="88" y="184" width="28" height="24" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <rect x="116" y="184" width="28" height="24" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <rect x="144" y="184" width="28" height="24" fill="#c3dce0" stroke="#253641" stroke-width="1.5" />
+    <rect x="172" y="184" width="28" height="24" fill="white" stroke="#253641" stroke-width="1.5" />
+    <rect x="200" y="184" width="28" height="24" fill="white" stroke="#253641" stroke-width="1.5" />
+    <rect x="228" y="184" width="28" height="24" fill="white" stroke="#253641" stroke-width="1.5" />
+    <path d="M 88 178 V 215" fill="none" stroke="#253641" stroke-width="1.5" style="stroke-width:3.5"/>
+    <text x="60" y="172" text-anchor="middle">2/8</text>
+    <text x="130" y="172" text-anchor="middle">3/8</text>
+    <text x="32" y="233" text-anchor="middle">0 m</text>
+    <text x="172" y="233" text-anchor="middle">5/8 m</text>
+    <text x="256" y="233" text-anchor="middle">1 m</text>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="600" viewBox="0 0 288 400" role="img" aria-labelledby="title desc" font-family="system-ui, sans-serif" fill="#193644">
+  <title id="title">Two ways to pay forty cents</title>
+  <desc id="desc">The left column holds the same ten-cent dime in each payment. To the right, a quarter and nickel give 30 cents, and three dimes also give 30 cents. Each entire row pays 40 cents. Coin outlines are schematic; read their values, not their sizes.</desc>
+  <rect width="288" height="400" fill="white"/>
+  <g id="quarter-and-nickel">
+    <rect x="4" y="4" width="280" height="190" rx="4" fill="#f4f8f7" stroke="#8ca3a7" />
+    <text x="16" y="29" text-anchor="start" font-size="18" font-weight="700">Quarter, dime and nickel</text>
+    <text x="59" y="56" text-anchor="middle" font-size="16">Same dime</text>
+    <path d="M105 44 V140" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="59" cy="85" r="19" fill="#dceee9" stroke="#193644" stroke-width="1.4" />
+    <text x="59" y="91" text-anchor="middle" font-size="16" font-weight="700">10¢</text>
+    <circle cx="152" cy="85" r="19" fill="#dceee9" stroke="#193644" stroke-width="1.4" />
+    <text x="152" y="91" text-anchor="middle" font-size="16" font-weight="700">25¢</text>
+    <circle cx="229" cy="85" r="19" fill="#dceee9" stroke="#193644" stroke-width="1.4" />
+    <text x="229" y="91" text-anchor="middle" font-size="16" font-weight="700">5¢</text>
+    <path d="M116 110 V115 H260 V110" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="188" y="140" text-anchor="middle" font-size="16" font-weight="700">30¢ to trade</text>
+    <path d="M31 155 V160 H260 V155" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="144" y="182" text-anchor="middle" font-size="16" font-weight="700">40¢ total</text>
+  </g>
+  <g id="three-dimes">
+    <rect x="4" y="204" width="280" height="190" rx="4" fill="#f4f8f7" stroke="#8ca3a7" />
+    <text x="16" y="229" text-anchor="start" font-size="18" font-weight="700">Four dimes</text>
+    <text x="59" y="256" text-anchor="middle" font-size="16">Same dime</text>
+    <path d="M105 244 V340" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="59" cy="285" r="19" fill="#dceee9" stroke="#193644" stroke-width="1.4" />
+    <text x="59" y="291" text-anchor="middle" font-size="16" font-weight="700">10¢</text>
+    <circle cx="137" cy="285" r="19" fill="#dceee9" stroke="#193644" stroke-width="1.4" />
+    <text x="137" y="291" text-anchor="middle" font-size="16" font-weight="700">10¢</text>
+    <circle cx="188" cy="285" r="19" fill="#dceee9" stroke="#193644" stroke-width="1.4" />
+    <text x="188" y="291" text-anchor="middle" font-size="16" font-weight="700">10¢</text>
+    <circle cx="239" cy="285" r="19" fill="#dceee9" stroke="#193644" stroke-width="1.4" />
+    <text x="239" y="291" text-anchor="middle" font-size="16" font-weight="700">10¢</text>
+    <path d="M116 310 V315 H260 V310" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="188" y="340" text-anchor="middle" font-size="16" font-weight="700">30¢ to trade</text>
+    <path d="M31 355 V360 H260 V355" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="144" y="382" text-anchor="middle" font-size="16" font-weight="700">40¢ total</text>
+  </g>
+</svg>
