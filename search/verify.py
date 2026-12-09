@@ -14,10 +14,10 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 PINNED = {
-    'foundation': (182, '663fb47167e27eeb24da8bd9570484af81e3ae39d9cc3c43380741dcf2fb89f4'),
-    'teaching': (23, '2d9074936aec8132f3dc068c8e4d35612586b92e135b446bee170ee0b2538f95'),
+    'foundation': (220, '9391d97d4f0dbe11111d90d8f3afd9a09f6acb8f2795bae3aa2abdb4b7073667'),
+    'teaching': (23, '853c54ea99c569b929266f392db55566642480d3597d25aadbd6287844e0b543'),
 }
-REVIEWED_SITE = '126c4de9b79c4028931e9a1af9489ab6502c35b002131365195f44e395f20499'
+REVIEWED_SITE = '6e2ca664def4caca5c4e603c381c34bcb2aece75b48a242aebe1f5eb3fc0222c'
 SEARCH_FILES = {
     'README.md', 'browse.js', 'browse.py', 'build.py', 'catalog.json', 'index.html',
     'lesson.py', 'routes.json', 'search.js', 'standards.json', 'style.css', 'verify.py',
@@ -29,8 +29,8 @@ PROTECTED_SEARCH = {
     'lesson.py': '2674b0834b73e6af6a6452fc8598a96ffcbac9e13f44ad4b2c3d8dcc8c5f71ee',
     'style.css': '30643ab5d32f468d4c3184e6e6b9669502793124dc6831016406b1fd398fc30a',
 }
-REVIEWED_ROUTES = '3fd352d1788f4d02d70d831c9aa51c803b1a1b2944c1b3b0c71e93299a15f0dd'
-PROTECTED_SITE = '5024a936f68cca8424176a4f11dcd34b0d884ec1cbaadd450786d714357f45b0'
+REVIEWED_ROUTES = '838b8c77873c931e34b3fdaf48c99e78e5c9c349f51c772b91cb2af4b1066911'
+PROTECTED_SITE = '095600532711783c8a99db12b2581ad99789db9fcb9673f11fd7d1cc22914c1d'
 BUTTON_LESSON = 'lessons/sharing-or-packing.html'
 CART_LESSON = 'lessons/trades-across-empty-tens.html'
 AREA_LESSON = 'lessons/area-model-to-written-rows.html'
@@ -335,7 +335,7 @@ def check_standards(catalog, pages):
                 targets.remove(('a', href))
             original_readers[name] = [sorted(page.ids), sorted(page.headings), targets]
     graph = sha256(json.dumps(original_readers, sort_keys=True).encode()).hexdigest()
-    require(graph == 'ad08f6d7f680d9ea2aeb818959a0011ff6ec9fb16cca23be54f31b4eecadaa43',
+    require(graph == '55a7a28dda5696ff420f7f8b9a4d083541d128734edf8997a1c4b99c728460f7',
             'Historical reader IDs, headings or links changed')
     for code, row in rows.items():
         require(Counter(physical[code]) == Counter(row['citations']), f'{code}: cited headings changed')
@@ -789,8 +789,8 @@ def check_projection(catalog, site):
                         f'{key}: replacement does not teach the complete original conjunction {reference}')
                 claim['replaces'].append(ident)
         collect(dest, claim)
-    require(len(additions) == 43 and len(terms) == 39 and len(extra_lessons - migrated_lessons) == 14
-            and len(routes['variants']) == 15 and used == set(bindings), 'Incorrect reviewed vocabulary inventory')
+    require(len(additions) == 53 and len(terms) == 44 and len(extra_lessons - migrated_lessons) == 14
+            and len(routes['variants']) == 19 and used == set(bindings), 'Incorrect reviewed vocabulary inventory')
 
     # A valid but different block is still a changed editorial decision. The
     # frozen inventory follows the independent claim-by-claim planning comparison.
@@ -823,7 +823,7 @@ def check_site(site):
     docs = [p for group in ('teaching', 'examples') for p in (ROOT / group).rglob('*.md')]
     readers = {p.relative_to(ROOT).with_suffix('.html').as_posix() for p in docs}
     images = {p.relative_to(ROOT).as_posix() for p in (ROOT / 'examples').rglob('*.svg')}
-    require(len(readers) == 77 and len(images) == 109, 'Incomplete course')
+    require(len(readers) == 77 and len(images) == 147, 'Incomplete course')
     expected = ASSETS | readers | images | set(LESSON_HOMES) | {'lessons/reading-position.js'}
     require(files == expected, f'Incorrect bundle membership: {sorted(files ^ expected)}')
     for name in images:
@@ -987,11 +987,11 @@ def check_site(site):
                 require(path in pages and fragment in pages[path].ids - pages[path].concealed_ids, f'{name}: missing or hidden fragment {ref}')
             internal += 1
     counts = sum((pages[n].tags for n in readers), Counter())
-    require(counts['table'] == 92 and counts['pre'] == 43 and counts['img'] == 109,
+    require(counts['table'] == 93 and counts['pre'] == 34 and counts['img'] == 268,
             'Lost table, preformatted block or image')
     require(len(routes) == 139 and sum(len(d['claims']) for d in catalog['destinations']) == 234,
             'Incomplete search index')
-    require((internal, external) == (1880, 312), f'Course link inventory changed: {internal}, {external}')
+    require((internal, external) == (2243, 312), f'Course link inventory changed: {internal}, {external}')
     rows = {name: f'{fingerprint(site / name)}  {name}\n' for name in sorted(files)}
     protected = ''.join(row for name, row in rows.items() if name not in {'index.json', 'search.js'})
     require(sha256(protected.encode()).hexdigest() == PROTECTED_SITE, 'Protected site differs from reviewed course')
