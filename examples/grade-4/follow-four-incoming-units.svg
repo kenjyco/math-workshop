@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="958.5" viewBox="0 0 288 639" role="img" aria-labelledby="title desc">
+  <title id="title">Four exchanges in 59,986 plus 78</title>
+  <desc id="desc">From ones through thousands, one group of ten in each place becomes one unit of the next place. Four ones, six tens, zero hundreds, and zero thousands stay. The final ten-thousands column holds six units. Reading the kept digits by place gives 60,064.</desc>
+  <style>
+    text {font-family: Arial, sans-serif; font-size: 17px; fill: #273835}
+    .head {font-size: 18px; font-weight: 700}
+    .bold {font-weight: 700}
+    .line, .rule, .open, .tile {stroke: #273835; stroke-linejoin: round}
+    .line {fill: none; stroke-width: 1.5; stroke-linecap: round}
+    .rule {stroke-width: 1; fill: none}
+    .open {fill: #fff}
+    .tile {fill: #d9ece7}
+    .incoming {fill: #fff; stroke: #273835; stroke-width: 1.5}
+    .frame {fill: none; stroke: #273835; stroke-width: 1.5; stroke-dasharray: 3 2}
+  </style>
+  <rect width="288" height="639" fill="#fff"/>
+  <g id="ones">
+  <text x="12" y="25" text-anchor="start" class="head">1. Ones</text>
+  <text x="12" y="49" text-anchor="start">6 + 8 = 14 ones</text>
+  <rect x="18" y="61" width="13" height="14" class="tile"/>
+  <rect x="31" y="61" width="13" height="14" class="tile"/>
+  <rect x="44" y="61" width="13" height="14" class="tile"/>
+  <rect x="57" y="61" width="13" height="14" class="tile"/>
+  <rect x="70" y="61" width="13" height="14" class="tile"/>
+  <rect x="83" y="61" width="13" height="14" class="tile"/>
+  <rect x="96" y="61" width="13" height="14" class="tile"/>
+  <rect x="109" y="61" width="13" height="14" class="tile"/>
+  <rect x="122" y="61" width="13" height="14" class="tile"/>
+  <rect x="135" y="61" width="13" height="14" class="tile"/>
+  <rect x="14" y="57" width="138" height="22" class="frame" rx="2"/>
+  <rect x="168" y="61" width="13" height="14" class="tile"/>
+  <rect x="184" y="61" width="13" height="14" class="tile"/>
+  <rect x="200" y="61" width="13" height="14" class="tile"/>
+  <rect x="216" y="61" width="13" height="14" class="tile"/>
+  <text x="14" y="101" text-anchor="start">Pass 1 ten</text>
+  <text x="266" y="101" text-anchor="end" class="bold">Keep 4</text>
+  <path d="M19 105V117M15 113L19 117L23 113" class="line"/>
+  </g>
+  <g id="tens">
+  <text x="12" y="144" text-anchor="start" class="head">2. Tens</text>
+  <text x="12" y="168" text-anchor="start">8 + 7 + 1 = 16 tens</text>
+  <rect x="18" y="180" width="13" height="14" class="tile"/>
+  <rect x="31" y="180" width="13" height="14" class="tile"/>
+  <rect x="44" y="180" width="13" height="14" class="tile"/>
+  <rect x="57" y="180" width="13" height="14" class="tile"/>
+  <rect x="70" y="180" width="13" height="14" class="tile"/>
+  <rect x="83" y="180" width="13" height="14" class="tile"/>
+  <rect x="96" y="180" width="13" height="14" class="tile"/>
+  <rect x="109" y="180" width="13" height="14" class="tile"/>
+  <rect x="122" y="180" width="13" height="14" class="tile"/>
+  <rect x="135" y="180" width="13" height="14" class="tile"/>
+  <rect x="14" y="176" width="138" height="22" class="frame" rx="2"/>
+  <rect x="168" y="180" width="13" height="14" class="tile"/>
+  <rect x="184" y="180" width="13" height="14" class="tile"/>
+  <rect x="200" y="180" width="13" height="14" class="tile"/>
+  <rect x="216" y="180" width="13" height="14" class="tile"/>
+  <rect x="232" y="180" width="13" height="14" class="tile"/>
+  <rect x="248" y="180" width="13" height="14" class="tile"/>
+  <circle cx="254.5" cy="187" r="3" class="incoming"/>
+  <text x="14" y="220" text-anchor="start">Pass 1 hundred</text>
+  <text x="266" y="220" text-anchor="end" class="bold">Keep 6</text>
+  <path d="M19 224V236M15 232L19 236L23 232" class="line"/>
+  </g>
+  <g id="hundreds">
+  <text x="12" y="263" text-anchor="start" class="head">3. Hundreds</text>
+  <text x="12" y="287" text-anchor="start">9 + 1 = 10 hundreds</text>
+  <rect x="18" y="299" width="13" height="14" class="tile"/>
+  <rect x="31" y="299" width="13" height="14" class="tile"/>
+  <rect x="44" y="299" width="13" height="14" class="tile"/>
+  <rect x="57" y="299" width="13" height="14" class="tile"/>
+  <rect x="70" y="299" width="13" height="14" class="tile"/>
+  <rect x="83" y="299" width="13" height="14" class="tile"/>
+  <rect x="96" y="299" width="13" height="14" class="tile"/>
+  <rect x="109" y="299" width="13" height="14" class="tile"/>
+  <rect x="122" y="299" width="13" height="14" class="tile"/>
+  <rect x="135" y="299" width="13" height="14" class="tile"/>
+  <rect x="14" y="295" width="138" height="22" class="frame" rx="2"/>
+  <circle cx="141.5" cy="306" r="3" class="incoming"/>
+  <text x="14" y="339" text-anchor="start">Pass 1 thousand</text>
+  <text x="266" y="339" text-anchor="end" class="bold">Keep 0</text>
+  <path d="M19 343V355M15 351L19 355L23 351" class="line"/>
+  </g>
+  <g id="thousands">
+  <text x="12" y="382" text-anchor="start" class="head">4. Thousands</text>
+  <text x="12" y="406" text-anchor="start">9 + 1 = 10 thousands</text>
+  <rect x="18" y="418" width="13" height="14" class="tile"/>
+  <rect x="31" y="418" width="13" height="14" class="tile"/>
+  <rect x="44" y="418" width="13" height="14" class="tile"/>
+  <rect x="57" y="418" width="13" height="14" class="tile"/>
+  <rect x="70" y="418" width="13" height="14" class="tile"/>
+  <rect x="83" y="418" width="13" height="14" class="tile"/>
+  <rect x="96" y="418" width="13" height="14" class="tile"/>
+  <rect x="109" y="418" width="13" height="14" class="tile"/>
+  <rect x="122" y="418" width="13" height="14" class="tile"/>
+  <rect x="135" y="418" width="13" height="14" class="tile"/>
+  <rect x="14" y="414" width="138" height="22" class="frame" rx="2"/>
+  <circle cx="141.5" cy="425" r="3" class="incoming"/>
+  <text x="14" y="458" text-anchor="start">Pass 1 ten-thousand</text>
+  <text x="266" y="458" text-anchor="end" class="bold">Keep 0</text>
+  <path d="M19 462V474M15 470L19 474L23 470" class="line"/>
+  </g>
+  <g id="ten-thousands">
+  <text x="12" y="501" text-anchor="start" class="head">5. Ten-thousands</text>
+  <text x="12" y="525" text-anchor="start">5 + 1 = 6 ten-thousands</text>
+  <rect x="18" y="537" width="15" height="14" class="tile"/>
+  <rect x="38" y="537" width="15" height="14" class="tile"/>
+  <rect x="58" y="537" width="15" height="14" class="tile"/>
+  <rect x="78" y="537" width="15" height="14" class="tile"/>
+  <rect x="98" y="537" width="15" height="14" class="tile"/>
+  <rect x="118" y="537" width="15" height="14" class="tile"/>
+  <circle cx="125.5" cy="544" r="3" class="incoming"/>
+  <text x="166" y="550" text-anchor="start" class="bold">Keep 6</text>
+  </g>
+  <path d="M12 570H276" class="rule"/>
+  <text x="144" y="594" text-anchor="middle">Ring = one unit received</text>
+  <text x="144" y="623" text-anchor="middle" class="head">Read the kept digits: 60,064</text>
+</svg>

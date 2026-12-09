@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="1009.5" viewBox="0 0 288 673" role="img" aria-labelledby="title desc">
+  <title id="title">Move envelopes for an exact count; round for an estimate</title>
+  <desc id="desc">Three strips of equal length show 368 and 257, then 370 and 255, then 400 and 225. Move 2 and then 30 envelopes from pile 2 to pile 1; the total stays 625. An enlarged boundary detail separates the two transfers. The separate estimate strip uses the same scale as the three exact strips: both original counts are rounded up to 370 and 260, and the endpoint is 630.</desc>
+  <style>
+    text {font-family: Arial, sans-serif; font-size: 16px; fill: #273835}
+    .heading {font-size: 18px; font-weight: 700}
+    .strong {font-weight: 700}
+    .line {fill: none; stroke: #273835; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round}
+    .dash {stroke-dasharray: 4 3}
+    .mark {fill: #d9ece7; stroke: #273835; stroke-width: 1.4}
+  </style>
+  <rect width="288" height="673" fill="#fff"/>
+  <text x="18" y="25" class="heading" text-anchor="start">Exact count: move envelopes</text>
+<g id="piles-start">
+    <text x="18" y="56" class="strong" text-anchor="start">Start</text>
+    <text x="26" y="81" class="" text-anchor="start">Pile 1: 368</text>
+    <text x="260" y="81" class="" text-anchor="end">Pile 2: 257</text>
+    <rect x="18" y="90" width="147.2" height="20" rx="0" class="mark"/>
+    <rect x="165.2" y="90" width="102.8" height="20" rx="0" class="line"/>
+  </g>
+<g id="piles-after-2">
+    <text x="18" y="131" class="strong" text-anchor="start">After moving 2 ←</text>
+    <text x="26" y="156" class="" text-anchor="start">Pile 1: 370</text>
+    <text x="260" y="156" class="" text-anchor="end">Pile 2: 255</text>
+    <rect x="18" y="165" width="148" height="20" rx="0" class="mark"/>
+    <rect x="166" y="165" width="102" height="20" rx="0" class="line"/>
+  </g>
+<g id="piles-after-30">
+    <text x="18" y="206" class="strong" text-anchor="start">After moving 30 more ←</text>
+    <text x="26" y="231" class="" text-anchor="start">Pile 1: 400</text>
+    <text x="260" y="231" class="" text-anchor="end">Pile 2: 225</text>
+    <rect x="18" y="240" width="160" height="20" rx="0" class="mark"/>
+    <rect x="178" y="240" width="90" height="20" rx="0" class="line"/>
+  </g>
+<path class="line" d="M18 268v6H268v-6"/>
+<text x="143" y="297" class="strong" text-anchor="middle">625 envelopes exactly</text>
+<path class="line" d="M18 317H270"/>
+<text x="18" y="345" class="heading" text-anchor="start">Boundary detail · enlarged</text>
+<text x="18" y="371" class="" text-anchor="start">Both transfers go to pile 1.</text>
+<rect x="42" y="425" width="12" height="26" rx="0" class="mark"/>
+<rect x="54" y="425" width="180" height="26" rx="0" class="mark"/>
+<path class="line" d="M42 425v-16h-17 M54 451v9h16 M234 425v-16"/>
+<text x="23" y="401" class="" text-anchor="start">368</text>
+<text x="74" y="466" class="" text-anchor="start">370</text>
+<text x="234" y="401" class="" text-anchor="middle">400</text>
+<path class="line" d="M48 452v37h10"/>
+<text x="65" y="495" class="" text-anchor="start">2 envelopes</text>
+<text x="144" y="443" class="" text-anchor="middle">30 envelopes</text>
+<path class="line" d="M18 510H270"/>
+<text x="18" y="537" class="heading" text-anchor="start">Estimate: nearest ten</text>
+<g id="rounded-counts">
+    <text x="18" y="565" class="strong" text-anchor="start">Same scale · no transfer</text>
+    <text x="26" y="590" class="" text-anchor="start">Pile 1: 370</text>
+    <text x="262" y="590" class="" text-anchor="end">Pile 2: 260</text>
+    <rect x="18" y="599" width="148" height="20" rx="0" class="mark"/>
+    <rect x="166" y="599" width="104" height="20" rx="0" class="line"/>
+  </g>
+<path class="line" d="M18 628v6H270v-6"/>
+<text x="144" y="656" class="strong" text-anchor="middle">About 630 envelopes</text>
+</svg>

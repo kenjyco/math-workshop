@@ -22,7 +22,13 @@ Follow the letters A through J. Ten single sticks make one bundle, and untying i
 
 ## Reading both digits of 42
 
-**[1.NBT.B.2](https://www.thecorestandards.org/Math/Content/1/NBT/B/2/).** A tray holds `T T T T   i i`. How should we label it? Count the bundles by tens to 10, 20, 30, 40. Touch the loose ones to count 41, 42. Write **42**, read *forty-two*. The left digit counts four tens and the right digit counts two ones. To check, rebuild from the label. Four piles of ten and a pair give 10 + 10 + 10 + 10 + 2 = 42. Untying one bundle gives three tens and twelve loose sticks, still 30 + 12 = 42.
+**[1.NBT.B.2](https://www.thecorestandards.org/Math/Content/1/NBT/B/2/).** A tray holds `T T T T   i i`. How should we label it? The top panel lines up the digits of **42** with bundles and loose sticks. The dashed outline follows the fourth bundle into the lower panel, where its ten sticks are loose.
+
+![Four bundles line up with 4 tens and two singles with 2 ones. The outlined fourth bundle opens into two rows of five singles below the original two. Three bundles and twelve loose sticks still make 42.](read-forty-two.svg)
+
+[Open the full-size tray of 42 sticks](read-forty-two.svg).
+
+Count the bundles by tens to 10, 20, 30, 40. Touch the loose ones to count 41, 42. Write **42**, read *forty-two*. The left digit counts four tens and the right digit counts two ones: 10 + 10 + 10 + 10 + 2 = 42. In the lower panel, find the original two singles, then count the ten from the opened tie. The grouping changes, but 30 + 12 = 42.
 
 ## Keeping one ten in every teen
 

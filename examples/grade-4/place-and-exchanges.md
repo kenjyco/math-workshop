@@ -24,7 +24,13 @@ Read 770 as *seven hundred seventy*. In expanded form it is 700 + 70. Each hundr
 
 Start with **704,009**, read as *seven hundred four thousand nine*. Keep the other digits fixed and move the written 9 one place left, from ones into the empty tens place. The ones place now needs a zero. The new numeral is **704,090**, read as *seven hundred four thousand ninety*.
 
-The higher places still contribute 700,000 and 4,000. The last contribution went from 9 ones to 9 tens, or 90 ones. The total grew by **90 − 9 = 81**. Move the digit back to ones and its contribution drops by 81. Check that 704,090 − 81 = 704,009.
+The top panel lines up the two numerals by place. The arrow shows the written 9 moving, not a bundle being opened. In the separate bottom panel, each square is one physical unit, whether joined to the rod or loose.
+
+![Six aligned place columns show 704,009 above 704,090. Only the nine moves, from ones to tens, increasing the value by 81. Below, one ten opens into ten loose unit squares without changing the amount.](move-nine-or-open-ten.svg)
+
+[Open the full-size digit move and material trade](move-nine-or-open-ten.svg).
+
+Trace the 9 from ones to tens, then count the unit squares before and after the bundle opens. The higher places still contribute 700,000 and 4,000. The last contribution went from 9 ones to 9 tens, or 90 ones. The total grew by **90 − 9 = 81**. Move the digit back to ones and its contribution drops by 81. Check that 704,090 − 81 = 704,009.
 
 <!-- /lesson-part -->
 
@@ -181,6 +187,14 @@ Add 59,986 and 78. Align ones under ones. Work from the right, writing the digit
 -------
   60064
 ```
+
+Each small block counts one unit of the named place. The dashed frame groups ten units for exchange, and the ring in the next panel marks the one unit received.
+
+![Four exchanges pass a ten, a hundred, a thousand, and a ten-thousand to the next place. The kept counts from right to left are four ones, six tens, zero hundreds, zero thousands, and six ten-thousands: 60,064.](follow-four-incoming-units.svg)
+
+[Open the full-size addition exchanges](follow-four-incoming-units.svg).
+
+Follow each group of ten to the next panel's ring. Count what the exchange leaves in each place, then read the kept digits from the largest place to the smallest.
 
 - Ones: 6 + 8 = 14 ones. Write 4 ones and pass 1 ten.
 - Tens: 8 + 7 + 1 = 16 tens. Write 6 tens and pass 1 hundred.

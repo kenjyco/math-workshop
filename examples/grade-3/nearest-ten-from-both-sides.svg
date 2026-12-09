@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="765" viewBox="0 0 288 510" role="img" aria-labelledby="title desc">
+  <title id="title">The walks to 90 and 100</title>
+  <desc id="desc">Eleven equally spaced marks from 90 to 100 give ten one-unit intervals. From 94 the distances to 90 and 100 are four and six; from 95 they are five and five; from 96 they are six and four. Only when the distances tie do we choose the greater ten by convention.</desc>
+  <style>
+    text {font-family: Arial, sans-serif; font-size: 16px; fill: #273835}
+    .heading {font-size: 18px; font-weight: 700}
+    .strong {font-weight: 700}
+    .line {fill: none; stroke: #273835; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round}
+    .dash {stroke-dasharray: 4 3}
+    .mark {fill: #d9ece7; stroke: #273835; stroke-width: 1.4}
+  </style>
+  <rect width="288" height="510" fill="#fff"/>
+  <text x="18" y="26" class="heading" text-anchor="start">Neighboring tens: 90 and 100</text>
+<text x="18" y="52" class="" text-anchor="start">Each gap is one step.</text>
+<path class="line" d="M24 94H264 M24 87V101 M48 90V98 M72 90V98 M96 90V98 M120 87V101 M144 87V101 M168 87V101 M192 90V98 M216 90V98 M240 90V98 M264 87V101"/>
+<circle cx="120" cy="94" r="4.4" class="mark"/>
+<circle cx="144" cy="94" r="4.4" class="mark"/>
+<circle cx="168" cy="94" r="4.4" class="mark"/>
+<text x="24" y="124" class="" text-anchor="middle">90</text>
+<text x="264" y="124" class="" text-anchor="middle">100</text>
+<text x="120" y="124" class="" text-anchor="middle">94</text>
+<text x="144" y="80" class="" text-anchor="middle">95</text>
+<text x="168" y="124" class="" text-anchor="middle">96</text>
+<g id="distances-from-94">
+    <text x="18" y="153" class="strong" text-anchor="start">Start at 94</text>
+    <path class="line" d="M24 197v-6H120v6 M120 197v-6H264v6"/>
+    <text x="72" y="182" class="" text-anchor="middle">4 steps</text>
+    <text x="192" y="182" class="" text-anchor="middle">6 steps</text>
+    <path class="line" d="M24 210H264 M24 203V217 M48 206V214 M72 206V214 M96 206V214 M120 203V217 M144 203V217 M168 203V217 M192 206V214 M216 206V214 M240 206V214 M264 203V217"/>
+    <circle cx="120" cy="210" r="4.4" class="mark"/>
+    <text x="24" y="239" class="" text-anchor="middle">90</text>
+    <text x="120" y="239" class="" text-anchor="middle">94</text>
+    <text x="264" y="239" class="" text-anchor="middle">100</text>
+  </g>
+<g id="distances-from-95">
+    <text x="18" y="267" class="strong" text-anchor="start">Start at 95 · midpoint</text>
+    <path class="line" d="M24 311v-6H144v6 M144 311v-6H264v6"/>
+    <text x="84" y="296" class="" text-anchor="middle">5 steps</text>
+    <text x="204" y="296" class="" text-anchor="middle">5 steps</text>
+    <path class="line" d="M24 324H264 M24 317V331 M48 320V328 M72 320V328 M96 320V328 M120 317V331 M144 317V331 M168 317V331 M192 320V328 M216 320V328 M240 320V328 M264 317V331"/>
+    <circle cx="144" cy="324" r="4.4" class="mark"/>
+    <text x="24" y="353" class="" text-anchor="middle">90</text>
+    <text x="144" y="353" class="" text-anchor="middle">95</text>
+    <text x="264" y="353" class="" text-anchor="middle">100</text>
+  </g>
+<g id="distances-from-96">
+    <text x="18" y="381" class="strong" text-anchor="start">Start at 96</text>
+    <path class="line" d="M24 425v-6H168v6 M168 425v-6H264v6"/>
+    <text x="96" y="410" class="" text-anchor="middle">6 steps</text>
+    <text x="216" y="410" class="" text-anchor="middle">4 steps</text>
+    <path class="line" d="M24 438H264 M24 431V445 M48 434V442 M72 434V442 M96 434V442 M120 431V445 M144 431V445 M168 431V445 M192 434V442 M216 434V442 M240 434V442 M264 431V445"/>
+    <circle cx="168" cy="438" r="4.4" class="mark"/>
+    <text x="24" y="467" class="" text-anchor="middle">90</text>
+    <text x="168" y="467" class="" text-anchor="middle">96</text>
+    <text x="264" y="467" class="" text-anchor="middle">100</text>
+  </g>
+<text x="18" y="493" class="" text-anchor="start">Tie only: choose the greater ten.</text>
+</svg>

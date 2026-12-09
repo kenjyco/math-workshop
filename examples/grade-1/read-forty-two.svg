@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="528" viewBox="0 0 288 352" role="img" aria-labelledby="title desc" font-family="system-ui, sans-serif" fill="#193644">
+  <title id="title">Read both digits of 42</title>
+  <desc id="desc">Four ties of ten sticks line up with 4 tens and two loose sticks line up with 2 ones. The dashed fourth tie opens into two rows of five sticks below the original two singles. Three tens and twelve ones still make 42 sticks.</desc>
+  <rect width="288" height="352" fill="white"/>
+  <g id="read-the-digits">
+    <rect x="4" y="4" width="280" height="139" rx="4" fill="#f4f8f7" stroke="#8ca3a7" />
+    <text x="16" y="29" text-anchor="start" font-size="18" font-weight="700">Read 42 on the tray</text>
+    <text x="96" y="61" text-anchor="middle" font-size="16" font-weight="700">4 tens</text>
+    <text x="226" y="61" text-anchor="middle" font-size="16" font-weight="700">2 ones</text>
+    <path d="M187 52 V128" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <g id="tied-1">
+      <path d="M17.5 89 v26 M20.5 89 v26 M23.5 89 v26 M26.5 89 v26 M29.5 89 v26 M32.5 89 v26 M35.5 89 v26 M38.5 89 v26 M41.5 89 v26 M44.5 89 v26" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      <rect x="14" y="99" width="34" height="6" rx="4" fill="#dceee9" stroke="#193644" />
+    </g>
+    <g id="tied-2">
+      <path d="M59.5 89 v26 M62.5 89 v26 M65.5 89 v26 M68.5 89 v26 M71.5 89 v26 M74.5 89 v26 M77.5 89 v26 M80.5 89 v26 M83.5 89 v26 M86.5 89 v26" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      <rect x="56" y="99" width="34" height="6" rx="4" fill="#dceee9" stroke="#193644" />
+    </g>
+    <g id="tied-3">
+      <path d="M101.5 89 v26 M104.5 89 v26 M107.5 89 v26 M110.5 89 v26 M113.5 89 v26 M116.5 89 v26 M119.5 89 v26 M122.5 89 v26 M125.5 89 v26 M128.5 89 v26" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      <rect x="98" y="99" width="34" height="6" rx="4" fill="#dceee9" stroke="#193644" />
+    </g>
+    <g id="tied-4">
+      <path d="M143.5 89 v26 M146.5 89 v26 M149.5 89 v26 M152.5 89 v26 M155.5 89 v26 M158.5 89 v26 M161.5 89 v26 M164.5 89 v26 M167.5 89 v26 M170.5 89 v26" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      <rect x="140" y="99" width="34" height="6" rx="4" fill="#dceee9" stroke="#193644" />
+    </g>
+    <path d="M217 89 v26" fill="none" stroke="#193644" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <path d="M235 89 v26" fill="none" stroke="#193644" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <rect x="138" y="81" width="38" height="42" rx="4" fill="none" stroke="#193644" stroke-dasharray="4 3"/>
+  </g>
+  <g id="open-fourth-tie">
+    <rect x="4" y="154" width="280" height="192" rx="4" fill="#f4f8f7" stroke="#8ca3a7" />
+    <text x="16" y="180" text-anchor="start" font-size="18" font-weight="700">Open just the fourth tie</text>
+    <text x="96" y="212" text-anchor="middle" font-size="16" font-weight="700">3 tens</text>
+    <text x="226" y="212" text-anchor="middle" font-size="16" font-weight="700">12 ones</text>
+    <path d="M187 203 V317" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <g id="still-tied-1">
+      <path d="M17.5 258 v26 M20.5 258 v26 M23.5 258 v26 M26.5 258 v26 M29.5 258 v26 M32.5 258 v26 M35.5 258 v26 M38.5 258 v26 M41.5 258 v26 M44.5 258 v26" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      <rect x="14" y="268" width="34" height="6" rx="4" fill="#dceee9" stroke="#193644" />
+    </g>
+    <g id="still-tied-2">
+      <path d="M59.5 258 v26 M62.5 258 v26 M65.5 258 v26 M68.5 258 v26 M71.5 258 v26 M74.5 258 v26 M77.5 258 v26 M80.5 258 v26 M83.5 258 v26 M86.5 258 v26" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      <rect x="56" y="268" width="34" height="6" rx="4" fill="#dceee9" stroke="#193644" />
+    </g>
+    <g id="still-tied-3">
+      <path d="M101.5 258 v26 M104.5 258 v26 M107.5 258 v26 M110.5 258 v26 M113.5 258 v26 M116.5 258 v26 M119.5 258 v26 M122.5 258 v26 M125.5 258 v26 M128.5 258 v26" fill="none" stroke="#193644" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      <rect x="98" y="268" width="34" height="6" rx="4" fill="#dceee9" stroke="#193644" />
+    </g>
+    <path d="M217 222 v26" fill="none" stroke="#193644" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <path d="M235 222 v26" fill="none" stroke="#193644" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <rect x="193" y="252" width="76" height="66" rx="4" fill="none" stroke="#193644" stroke-dasharray="4 3"/>
+    <path d="M201 256 v26" fill="none" stroke="#193644" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <path d="M216 256 v26" fill="none" stroke="#193644" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <path d="M231 256 v26" fill="none" stroke="#193644" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <path d="M246 256 v26" fill="none" stroke="#193644" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <path d="M261 256 v26" fill="none" stroke="#193644" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <path d="M201 286 v26" fill="none" stroke="#193644" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <path d="M216 286 v26" fill="none" stroke="#193644" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <path d="M231 286 v26" fill="none" stroke="#193644" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <path d="M246 286 v26" fill="none" stroke="#193644" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <path d="M261 286 v26" fill="none" stroke="#193644" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <text x="144" y="338" text-anchor="middle" font-size="16" font-weight="700">30 + 12 = 42 sticks</text>
+  </g>
+</svg>

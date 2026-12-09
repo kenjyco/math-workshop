@@ -6,14 +6,13 @@ Grade 3 · Rounding and place-value arithmetic
 
 <!-- lesson-part: rounding-opening -->
 
-To round a whole number to the nearest ten, find the multiples of ten on either side. For 94, 95 and 96, the neighboring tens are 90 and 100. Which end is closer to each number?
+To round a whole number to the nearest ten, find the multiples of ten on either side. For 94, 95 and 96, the neighboring tens are 90 and 100. Each gap between marks is one step of size one. The three lower lines use the same scale and pair the distances from each marked start.
 
-```text
-90        95        100
-|─┬─┬─┬─┬─|─┬─┬─┬─┬─|
-```
+![Equal one-step intervals join 90 to 100. From 94 the walks are four steps to 90 and six to 100; from 95 they are five each; from 96 they are six and four. At the tie, choose the greater ten.](nearest-ten-from-both-sides.svg)
 
-Each gap between marks is one step of size one. The mark just left of 95 is 94. The mark just right of 95 is 96.
+[Open the full-size walks to 90 and 100](nearest-ten-from-both-sides.svg).
+
+Find 94 just left of 95 and 96 just right of it. Put a finger on one of the marked starts and follow the gaps to both ends. Which end is closer, or do the two walks tie?
 
 <!-- /lesson-part -->
 
@@ -27,7 +26,7 @@ Count the steps to each end. The two distances add to ten because together they 
 | 95 | 5 | 5 | 100 |
 | 96 | 6 | 4 | 100 |
 
-At 95 the distances tie. We call that point the **midpoint**. For whole-number rounding, choose the greater multiple when the distances tie. The shorter walk from 96 also takes you to 100, the next hundred.
+At 95 the distances tie. We call that point the **midpoint**. For whole-number rounding, choose the greater multiple when the distances tie. The shorter walk from 96 also takes you to 100, the greater of these neighboring tens.
 
 If you start at 90, you already stand on a multiple of ten. The distance to 90 is zero, so rounding to the nearest ten leaves it at 90.
 
@@ -83,7 +82,13 @@ Move 2 envelopes from the second pile to the first. Now the piles hold 370 and 2
 | Move 2 | 370 | 255 |
 | Move 30 more | 400 | 225 |
 
-The second pile lost exactly the 32 envelopes that the first gained. The new piles give the same exact count, **400 + 225 = 625 envelopes**. Move 32 back to verify that 400 − 32 = 368 and 225 + 32 = 257. An equal change in opposite directions is called **compensation**.
+The top three strips show the actual envelopes at the same scale. The boundary detail enlarges just the two transfers. The bottom strip uses the original counts rounded to the nearest ten, not envelopes moved between piles.
+
+![Three equally long strips show 368 and 257, then 370 and 255, then 400 and 225. The boundary moves by two and then thirty envelopes from the second pile to the first, but the total stays 625. The separate estimate strip shows 370 and 260, totaling about 630.](move-envelopes-or-round.svg)
+
+[Open the full-size transfers and estimate](move-envelopes-or-round.svg).
+
+Trace the boundary across the three exact counts. For each move, check that the second pile loses what the first gains. Then compare the endpoints for the exact count and the estimate. The second pile lost exactly the 32 envelopes that the first gained. The new piles give the same exact count, **400 + 225 = 625 envelopes**. Move 32 back to verify that 400 − 32 = 368 and 225 + 32 = 257. An equal change in opposite directions is called **compensation**.
 
 <!-- /lesson-part -->
 

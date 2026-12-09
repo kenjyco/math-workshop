@@ -4,15 +4,13 @@ Grade 2 · Place-value exchanges
 
 ## Trading a ten in fifty-two
 
-**[2.NBT.B.5](https://www.thecorestandards.org/Math/Content/2/NBT/B/5/).** A tray holds 52 sticks. How many remain after 38 are removed? A bar stands for ten, a dot for one. Read each line as a picture of the sticks still on the tray.
+**[2.NBT.B.5](https://www.thecorestandards.org/Math/Content/2/NBT/B/5/).** A tray holds 52 sticks. How many remain after 38 are removed? Each bar stands for ten sticks and each dot for one. The dashed outline first marks the ten to open. In the middle panel, two dashed outlines mark what to remove *after* the trade.
 
-```text
-Start          |||||    ••
-Untie one      ||||     ••••• ••••• ••
-Remove 38      |        ••••
-```
+![Five tens and two ones become four tens and twelve ones, still 52. Dashed outlines mark three tens and eight ones to remove. One ten and four ones remain.](open-a-ten-in-fifty-two.svg)
 
-Five tens and two ones are **50 + 2 = 52**. Untying one bundle gives **40 + 12 = 52**. Lift out three tens and eight ones. Four tens less three tens leaves one ten. Twelve ones less eight ones leaves four ones. **52 − 38 = 14 sticks.**
+[Open the full-size trade and subtraction](open-a-ten-in-fifty-two.svg).
+
+Find the original pair of loose sticks and count the ten newly loose sticks just below them. Untying the bundle changes the grouping but not the total: **50 + 2 = 40 + 12 = 52**. Count out the three tens and eight ones inside the dashed outlines. Four tens less three tens leaves one ten. Twelve ones less eight ones leaves four ones. **52 − 38 = 14 sticks.**
 
 <!-- lesson-part: column-marks -->
 

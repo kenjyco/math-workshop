@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="561" viewBox="0 0 288 374" role="img" aria-labelledby="title desc">
+  <title id="title">Moving a digit and opening a ten are different</title>
+  <desc id="desc">Two rows align 704,009 and 704,090 by place. Only the written nine moves, from ones to tens, changing its value from nine to ninety. Below, a rod of ten equal unit cells opens into ten separate unit squares, so the material amount stays the same.</desc>
+  <style>
+    text {font-family: Arial, sans-serif; font-size: 16px; fill: #273835}
+    .head {font-size: 18px; font-weight: 700}
+    .bold {font-weight: 700}
+    .line, .rule, .open, .tile {stroke: #273835; stroke-linejoin: round}
+    .line {fill: none; stroke-width: 1.5; stroke-linecap: round}
+    .rule {stroke-width: 1; fill: none}
+    .open {fill: #fff}
+    .tile {fill: #d9ece7}
+  </style>
+  <rect width="288" height="374" fill="#fff"/>
+  <g id="written-nine">
+  <text x="12" y="26" text-anchor="start" class="head">Move the written 9</text>
+  <rect x="8" y="40" width="272" height="111" class="open"/>
+  <rect x="250" y="72" width="29" height="25" class="tile"/>
+  <rect x="220" y="124" width="28" height="26" class="tile"/>
+  <text x="42.5" y="60" text-anchor="middle">100,000</text>
+  <text x="42.5" y="90" text-anchor="middle">7</text>
+  <text x="42.5" y="143" text-anchor="middle">7</text>
+  <text x="105.0" y="60" text-anchor="middle">10,000</text>
+  <text x="105.0" y="90" text-anchor="middle">0</text>
+  <text x="105.0" y="143" text-anchor="middle">0</text>
+  <text x="157.0" y="60" text-anchor="middle">1,000</text>
+  <text x="157.0" y="90" text-anchor="middle">4</text>
+  <text x="157.0" y="143" text-anchor="middle">4</text>
+  <text x="200.0" y="60" text-anchor="middle">100</text>
+  <text x="200.0" y="90" text-anchor="middle">0</text>
+  <text x="200.0" y="143" text-anchor="middle">0</text>
+  <text x="234.0" y="60" text-anchor="middle">10</text>
+  <text x="234.0" y="90" text-anchor="middle">0</text>
+  <text x="234.0" y="143" text-anchor="middle" class="bold">9</text>
+  <text x="264.5" y="60" text-anchor="middle">1</text>
+  <text x="264.5" y="90" text-anchor="middle" class="bold">9</text>
+  <text x="264.5" y="143" text-anchor="middle">0</text>
+  <path d="M77 40V151" class="rule"/>
+  <path d="M133 40V151" class="rule"/>
+  <path d="M181 40V151" class="rule"/>
+  <path d="M219 40V151" class="rule"/>
+  <path d="M249 40V151" class="rule"/>
+  <path d="M8 69H280" class="rule"/>
+  <path d="M265 101L235 119M244 118L235 119L240 112" class="line"/>
+  <text x="144" y="179" text-anchor="middle">The 9 now counts tens</text>
+  <text x="144" y="202" text-anchor="middle" class="bold">90 − 9 = 81 more ones</text>
+  </g>
+  <path d="M12 220H276" class="rule"/>
+  <g id="open-one-ten">
+  <text x="12" y="247" text-anchor="start" class="head">Open a bundle of ten</text>
+  <text x="144" y="274" text-anchor="middle">1 ten</text>
+  <rect x="64" y="284" width="16" height="16" class="tile" data-bundled-unit="1"/>
+  <rect x="80" y="284" width="16" height="16" class="tile" data-bundled-unit="2"/>
+  <rect x="96" y="284" width="16" height="16" class="tile" data-bundled-unit="3"/>
+  <rect x="112" y="284" width="16" height="16" class="tile" data-bundled-unit="4"/>
+  <rect x="128" y="284" width="16" height="16" class="tile" data-bundled-unit="5"/>
+  <rect x="144" y="284" width="16" height="16" class="tile" data-bundled-unit="6"/>
+  <rect x="160" y="284" width="16" height="16" class="tile" data-bundled-unit="7"/>
+  <rect x="176" y="284" width="16" height="16" class="tile" data-bundled-unit="8"/>
+  <rect x="192" y="284" width="16" height="16" class="tile" data-bundled-unit="9"/>
+  <rect x="208" y="284" width="16" height="16" class="tile" data-bundled-unit="10"/>
+  <path d="M144 305V320M140 316L144 320L148 316" class="line"/>
+  <rect x="26" y="328" width="16" height="16" class="tile" data-loose-unit="1"/>
+  <rect x="50" y="328" width="16" height="16" class="tile" data-loose-unit="2"/>
+  <rect x="74" y="328" width="16" height="16" class="tile" data-loose-unit="3"/>
+  <rect x="98" y="328" width="16" height="16" class="tile" data-loose-unit="4"/>
+  <rect x="122" y="328" width="16" height="16" class="tile" data-loose-unit="5"/>
+  <rect x="146" y="328" width="16" height="16" class="tile" data-loose-unit="6"/>
+  <rect x="170" y="328" width="16" height="16" class="tile" data-loose-unit="7"/>
+  <rect x="194" y="328" width="16" height="16" class="tile" data-loose-unit="8"/>
+  <rect x="218" y="328" width="16" height="16" class="tile" data-loose-unit="9"/>
+  <rect x="242" y="328" width="16" height="16" class="tile" data-loose-unit="10"/>
+  <text x="144" y="365" text-anchor="middle" class="bold">10 ones · same amount</text>
+  </g>
+</svg>
