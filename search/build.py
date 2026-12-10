@@ -690,7 +690,16 @@ def render(out):
 <main class="reader">{html}</main></body></html>
 ''', encoding='utf-8')
         require(Page(page).headings == headings[src], f'{src}: HTML heading identifiers changed')
-    shutil.copyfile(ROOT / 'lessons/reading-position.js', out / 'lessons/reading-position.js')
+    for asset in ('reading-position.js', 'representations.js'):
+        shutil.copyfile(ROOT / 'lessons' / asset, out / 'lessons' / asset)
+    families = {key.split('/')[0] for lesson in lessons for block in lesson['blocks']
+                for key in block.get('representation', '').split() if '/' in key}
+    if families:
+        folder = out / 'lessons/representations'
+        folder.mkdir()
+        for family in sorted(families):
+            name = family + '.js'
+            shutil.copyfile(ROOT / 'lessons/representations' / name, folder / name)
     for asset in ('index.html', 'style.css', 'search.js', 'browse.js'):
         shutil.copyfile(SEARCH / asset, out / asset)
     catalog['projection'] = compile_routes(out, catalog, lessons, grades, evidence, sections)

@@ -15,11 +15,11 @@
       {"id": "opening", "source": "question"},
       {"id": "two-stories", "source": "buttons", "part": "two-stories"},
       {
-        "id": "deal-to-six", "title": "Deal to six people", "source": "buttons", "part": "deal-rounds",
+        "id": "deal-to-six", "representation": "groups/route-six-button-batches-deal-to-six", "title": "Deal to six people", "source": "buttons", "part": "deal-rounds",
         "panel": {"view": "top", "image": "share-or-pack-buttons.svg", "alt": "Six people each have four buttons. One ring at each place marks the first round."}
       },
       {
-        "id": "fill-bags", "title": "Fill bags six at a time", "source": "buttons", "part": "pack-bags",
+        "id": "fill-bags", "representation": "groups/route-six-button-batches-fill-bags", "title": "Fill bags six at a time", "source": "buttons", "part": "pack-bags",
         "panel": {"view": "bottom", "fullSize": true, "image": "share-or-pack-buttons.svg", "alt": "Each of four bags encloses two rows of three buttons. The running button counts are 6, 12, 18 and 24."}
       },
       {"id": "compare", "title": "Four of what?", "source": "chapter", "part": "four-of-what"},
@@ -48,8 +48,8 @@
     },
     "blocks": [
       {"id": "opening", "source": "chapter", "part": "cart-question"},
-      {"id": "exchanges", "title": "Which units can you exchange?", "source": "cart", "part": "cart-picture"},
-      {"id": "subtract", "title": "What stays on the cart?", "source": "cart", "part": "cart-steps"},
+      {"id": "exchanges", "representation": "exchanges/place-unit-exchange-exchanges", "title": "Which units can you exchange?", "source": "cart", "part": "cart-picture"},
+      {"id": "subtract", "representation": "exchanges/subtract-and-restore-units-subtract", "title": "What stays on the cart?", "source": "cart", "part": "cart-steps"},
       {"id": "check", "title": "Add the sheets back", "source": "cart", "part": "cart-check"},
       {
         "id": "practice", "title": "Try it · 403 − 126", "source": "cart", "part": "second-cart-question",
@@ -79,7 +79,7 @@
     },
     "blocks": [
       {"id": "opening", "source": "area", "part": "split-the-sides"},
-      {"id": "rectangle", "title": "Find the two bands", "source": "area", "part": "region-picture"},
+      {"id": "rectangle", "representation": "products/two-axis-product-region-tally products/product-one-extra-row", "title": "Find the two bands", "source": "area", "part": "region-picture"},
       {"id": "written-rows", "title": "Read one band at a time", "source": "chapter", "part": "band-rows"},
       {"id": "add-the-rows", "title": "Add the rows by place", "source": "stack", "part": "aligned-sum"},
       {"id": "column-check", "title": "What if you add down the columns?", "source": "reassemble", "part": "column-check"},
@@ -116,7 +116,7 @@
         "part": "find-the-ring"
       },
       {
-        "id": "marked-start",
+        "id": "marked-start", "representation": "counting/count-object-route counting/rearrange-and-recount",
         "title": "Find the ring around the top counter",
         "source": "layouts",
         "part": "layout-picture"
@@ -163,7 +163,7 @@
     },
     "blocks": [
       {
-        "id": "common-start",
+        "id": "common-start", "representation": "length/align-length-starts-common-start",
         "title": "Find the three ends from the same start",
         "source": "strip",
         "part": "common-start"
@@ -174,7 +174,7 @@
         "part": "find-the-guides"
       },
       {
-        "id": "five-widths",
+        "id": "five-widths", "representation": "length/tile-run-gaps-and-overlaps",
         "title": "Trace the strip from guide to guide",
         "source": "tiles",
         "part": "read-the-tile-runs"
@@ -226,12 +226,12 @@
         "part": "find-both-scales"
       },
       {
-        "id": "shared-ends",
+        "id": "shared-ends", "representation": "length/subdivide-the-same-span-shared-ends",
         "title": "Read the same strip on two scales",
         "source": "scales"
       },
       {
-        "id": "shifted-start",
+        "id": "shifted-start", "representation": "length/translate-ruler-spans",
         "title": "Count the spaces from the two mark",
         "source": "shifted",
         "part": "shifted-lengths"
@@ -283,13 +283,13 @@
         "part": "where-to-touch"
       },
       {
-        "id": "turn-the-mat",
+        "id": "turn-the-mat", "representation": "array-views/grade-two-turn",
         "title": "Touch each counter in a row",
         "source": "arrays",
         "part": "turned-arrays"
       },
       {
-        "id": "inside-or-corner",
+        "id": "inside-or-corner", "representation": "rectangles/count-grid-locations",
         "title": "Where does your fingertip land?",
         "source": "grid",
         "part": "interiors-and-crossings"
@@ -345,12 +345,12 @@
         "part": "edge-and-interior"
       },
       {
-        "id": "cover-the-paper",
+        "id": "cover-the-paper", "representation": "rectangles/tile-a-rectangular-region",
         "title": "Find the paper grid at the top",
         "source": "surface"
       },
       {
-        "id": "split-after-one-column",
+        "id": "split-after-one-column", "representation": "array-views/partition-tiled-paper",
         "title": "Count the squares on each side of the split",
         "source": "product",
         "part": "split-the-paper"
@@ -401,7 +401,7 @@
     },
     "blocks": [
       {
-        "id": "whole-sheet",
+        "id": "whole-sheet", "representation": "fraction-lines/sheet-thirds-reassembly",
         "title": "Rebuild the whole sheet",
         "source": "sheet"
       },
@@ -412,12 +412,12 @@
         "part": "start-at-zero"
       },
       {
-        "id": "six-spaces",
+        "id": "six-spaces", "representation": "fraction-lines/fixed-unit-jump-track-six-spaces",
         "title": "Count the spaces between marks",
         "source": "sixths"
       },
       {
-        "id": "past-one",
+        "id": "past-one", "representation": "fraction-lines/fixed-unit-jump-track-past-one",
         "title": "Take one more quarter jump",
         "source": "quarters",
         "part": "fifth-landing"
@@ -464,7 +464,7 @@
     },
     "blocks": [
       {
-        "id": "number-path",
+        "id": "number-path", "representation": "counting/ten-column-count-path-number-path",
         "source": "path",
         "part": "rows-of-ten",
         "title": "Follow one cell for each count"
@@ -512,7 +512,7 @@
     },
     "blocks": [
       {
-        "id": "spoons-and-cups",
+        "id": "spoons-and-cups", "representation": "counting/match-two-collections-spoons-and-cups",
         "source": "pairs",
         "part": "pair-the-objects",
         "title": "Give each cup one spoon"
@@ -523,7 +523,7 @@
         "part": "rematch"
       },
       {
-        "id": "numeral-cards",
+        "id": "numeral-cards", "representation": "counting/compare-card-order",
         "source": "cards",
         "title": "Compare the numbers on two cards"
       },
@@ -572,6 +572,7 @@
         "id": "seven-on-the-mat",
         "source": "split",
         "part": "seven-splits",
+        "representation": "seven-splits",
         "title": "Follow the same button across and back"
       },
       {
@@ -616,13 +617,13 @@
     },
     "blocks": [
       {
-        "id": "empty-spaces",
+        "id": "empty-spaces", "representation": "additive/ten-frame-placement-empty-spaces additive/number-rack-prefix",
         "source": "fill",
         "part": "seven-in-frame",
         "title": "Count the empty spaces"
       },
       {
-        "id": "beyond-ten",
+        "id": "beyond-ten", "representation": "additive/ten-frame-placement-beyond-ten",
         "source": "extra",
         "part": "full-frame",
         "title": "Count the ones outside"
@@ -668,7 +669,7 @@
     },
     "blocks": [
       {
-        "id": "trace-the-two",
+        "id": "trace-the-two", "representation": "additive/ten-frame-placement-trace-the-two",
         "source": "mat",
         "part": "move-the-bs",
         "title": "Follow the two lettered counters"
@@ -716,13 +717,13 @@
     },
     "blocks": [
       {
-        "id": "two-values",
+        "id": "two-values", "representation": "additive/compare-equation-values",
         "source": "equal",
         "part": "compare-values",
         "title": "Cover one side at a time"
       },
       {
-        "id": "missing-part",
+        "id": "missing-part", "representation": "number-lines/unit-interval-walk-missing-part",
         "source": "steps",
         "title": "Use a missing addend to check subtraction"
       },
@@ -769,18 +770,18 @@
     },
     "blocks": [
       {
-        "id": "tin-actions",
+        "id": "tin-actions", "representation": "additive/start-change-result",
         "source": "tin",
         "title": "Tell the story before and after the change"
       },
       {
-        "id": "tray-parts",
+        "id": "tray-parts", "representation": "additive/mask-part-whole-tray-parts",
         "source": "tray",
         "part": "parts-together",
         "title": "Find the parts that are here together"
       },
       {
-        "id": "paired-rows",
+        "id": "paired-rows", "representation": "counting/match-two-collections-paired-rows",
         "source": "rows",
         "part": "compare-rows",
         "title": "Compare two children’s collections"
@@ -833,13 +834,13 @@
         "title": "Match sales at the two windows"
       },
       {
-        "id": "subtotal-and-difference",
+        "id": "subtotal-and-difference", "representation": "additive/subtotal-to-gap",
         "source": "windows",
         "part": "subtotal-and-gap",
         "title": "Carry the subtotal into the comparison"
       },
       {
-        "id": "adult-and-child-tickets",
+        "id": "adult-and-child-tickets", "representation": "additive/mask-part-whole-adult-and-child-tickets",
         "source": "tray",
         "part": "two-ticket-categories",
         "title": "Count the two kinds of tickets"
@@ -894,29 +895,29 @@
     },
     "blocks": [
       {
-        "id": "one-bundle",
+        "id": "one-bundle", "representation": "exchanges/place-unit-exchange-one-bundle",
         "source": "tie",
         "title": "Pick up ten sticks with one tie"
       },
       {
-        "id": "both-digits",
+        "id": "both-digits", "representation": "exchanges/place-unit-exchange-both-digits",
         "source": "digits",
         "title": "Read a tray of forty-two"
       },
       {
-        "id": "empty-ones",
+        "id": "empty-ones", "representation": "place-value/add-and-remove-place-units-empty-ones",
         "source": "exact",
         "title": "Take away the loose sticks",
         "part": "only-bundles"
       },
       {
-        "id": "one-ten",
+        "id": "one-ten", "representation": "place-value/add-and-remove-place-units-one-ten",
         "source": "teens",
         "title": "Keep one bundle tied",
         "part": "one-ten-in-teens"
       },
       {
-        "id": "count-to-120",
+        "id": "count-to-120", "representation": "counting/ten-column-count-path-count-to-120",
         "source": "counting",
         "title": "Count from 97 to 120",
         "part": "cross-a-hundred"
@@ -968,13 +969,13 @@
     },
     "blocks": [
       {
-        "id": "tie-ten",
+        "id": "tie-ten", "representation": "exchanges/place-unit-exchange-tie-ten",
         "source": "trays",
         "title": "Find ten ones to tie",
         "part": "new-bundle"
       },
       {
-        "id": "remove-bundles",
+        "id": "remove-bundles", "representation": "place-value/add-and-remove-place-units-remove-bundles",
         "source": "whole",
         "title": "What if a bundle leaves the tray?",
         "part": "taking-ten-away"
@@ -1028,7 +1029,7 @@
     },
     "blocks": [
       {
-        "id": "one-flat",
+        "id": "one-flat", "representation": "hundred-flat/rods-to-hundred-flat",
         "source": "flat",
         "title": "Cover a flat with ten rods"
       },
@@ -1039,13 +1040,13 @@
         "part": "tray-of-406"
       },
       {
-        "id": "label-the-trays",
+        "id": "label-the-trays", "representation": "place-value/rebuild-place-label",
         "source": "labels",
         "title": "Build the two labels",
         "part": "two-labels"
       },
       {
-        "id": "compare-trays",
+        "id": "compare-trays", "representation": "place-value/compare-by-place",
         "source": "compare",
         "title": "Match the hundreds first",
         "part": "compare-the-sixes"
@@ -1097,13 +1098,13 @@
     },
     "blocks": [
       {
-        "id": "combine-loads",
+        "id": "combine-loads", "representation": "place-value/collect-place-partial-sums-combine-loads",
         "source": "sheets",
         "title": "Put the two loads on one tray",
         "part": "incoming-sheets"
       },
       {
-        "id": "pack-sheets",
+        "id": "pack-sheets", "representation": "exchanges/place-unit-exchange-pack-sheets",
         "source": "sheets",
         "title": "Make a ten, then a hundred",
         "part": "pack-in-order"
@@ -1115,7 +1116,7 @@
         "part": "open-again"
       },
       {
-        "id": "jump-through-fifty",
+        "id": "jump-through-fifty", "representation": "number-lines/open-number-jumps",
         "source": "sticks",
         "title": "Jump through fifty and back",
         "part": "jump-through-fifty"
@@ -1175,7 +1176,7 @@
         "part": "rounding-opening"
       },
       {
-        "id": "compare-distances",
+        "id": "compare-distances", "representation": "number-lines/nearest-multiple-line",
         "source": "midpoint",
         "part": "tens-distances",
         "title": "Which walk is shorter?"
@@ -1240,19 +1241,19 @@
         "part": "delivery-question"
       },
       {
-        "id": "compare-piles",
+        "id": "compare-piles", "representation": "number-lines/integer-compensation-strip",
         "source": "delivery",
         "part": "move-thirty-two",
         "title": "Move envelopes between piles"
       },
       {
-        "id": "check-by-place",
+        "id": "check-by-place", "representation": "place-value/collect-place-partial-sums-check-by-place",
         "source": "delivery",
         "part": "delivery-partial-sums",
         "title": "Check by adding matching places"
       },
       {
-        "id": "compare-estimate",
+        "id": "compare-estimate", "representation": "number-lines/round-two-original-counts",
         "source": "delivery",
         "part": "round-the-deliveries",
         "title": "What changes when you round?"
@@ -1308,19 +1309,19 @@
     },
     "blocks": [
       {
-        "id": "opening",
+        "id": "opening", "representation": "exchanges/place-unit-exchange-opening",
         "source": "places",
         "part": "compare-the-sevens",
         "title": "What is each 7 worth in 770?"
       },
       {
-        "id": "move-the-nine",
+        "id": "move-the-nine", "representation": "place-value/move-written-digit",
         "source": "places",
         "part": "shift-the-nine",
         "title": "Move the 9 one place left"
       },
       {
-        "id": "exchange-equal-units",
+        "id": "exchange-equal-units", "representation": "exchanges/place-unit-exchange-exchange-equal-units",
         "source": "places",
         "part": "open-one-ten",
         "title": "What if you open a bundle?"
@@ -1382,7 +1383,7 @@
     },
     "blocks": [
       {
-        "id": "trace-the-end",
+        "id": "trace-the-end", "representation": "shapes/trace-a-solid-face",
         "source": "face",
         "part": "trace-the-end",
         "title": "Trace the face and feel the whole can"
@@ -1393,13 +1394,13 @@
         "part": "shelf-drawing"
       },
       {
-        "id": "turn-and-compare",
+        "id": "turn-and-compare", "representation": "shapes/turn-and-resize-plane-shapes",
         "source": "turn",
         "part": "same-shapes-after-a-turn",
         "title": "Check what stays the same"
       },
       {
-        "id": "shelf-positions",
+        "id": "shelf-positions", "representation": "shapes/shelf-reference-positions",
         "source": "position",
         "part": "shelf-positions",
         "title": "Tell where an object is"
@@ -1462,7 +1463,7 @@
         }
       },
       {
-        "id": "join-complete-edges",
+        "id": "join-complete-edges", "representation": "shapes/join-triangle-edges",
         "source": "triangles",
         "part": "match-both-ends",
         "title": "Match the whole sloping edge"
@@ -1515,7 +1516,7 @@
         "part": "square-setup"
       },
       {
-        "id": "build-a-square-and-a-rectangle",
+        "id": "build-a-square-and-a-rectangle", "representation": "shapes/compose-a-shape-then-reuse-it",
         "source": "square",
         "part": "build-and-reuse-square",
         "title": "Build a square and use it again"
@@ -1577,19 +1578,19 @@
         "part": "point-to-the-disk"
       },
       {
-        "id": "two-halves",
+        "id": "two-halves", "representation": "fraction-shapes/rotate-disk-share-two-halves",
         "source": "disks",
         "part": "rebuild-two-halves",
         "title": "Rebuild the disk with two halves"
       },
       {
-        "id": "four-fourths",
+        "id": "four-fourths", "representation": "fraction-shapes/rotate-disk-share-four-fourths",
         "source": "disks",
         "part": "rebuild-four-fourths",
         "title": "Rebuild the disk with four fourths"
       },
       {
-        "id": "identify-the-whole",
+        "id": "identify-the-whole", "representation": "fraction-shapes/disk-reference-size",
         "source": "disks",
         "part": "say-which-whole",
         "title": "Point to the whole before naming a share"
@@ -1642,7 +1643,7 @@
         "title": "Cut the same whole two ways"
       },
       {
-        "id": "fit-the-pieces",
+        "id": "fit-the-pieces", "representation": "fraction-shapes/same-area-two-cuts",
         "source": "sheets",
         "part": "fit-and-rebuild",
         "title": "Put each sheet back together"
@@ -1698,13 +1699,13 @@
     },
     "blocks": [
       {
-        "id": "opening",
+        "id": "opening", "representation": "shapes/close-and-trace-polygon",
         "source": "figures",
         "part": "trace-one-side-at-a-time",
         "title": "Draw and trace the closed outline"
       },
       {
-        "id": "cube-net",
+        "id": "cube-net", "representation": "shapes/fold-six-square-faces",
         "source": "figures",
         "part": "fold-and-reopen",
         "title": "Fold all six faces, then open them out"
@@ -1765,13 +1766,13 @@
         "title": "Which properties give a figure its names?"
       },
       {
-        "id": "turn-square-b",
+        "id": "turn-square-b", "representation": "shapes/rotate-and-test-a-rigid-outline-turn-square-b",
         "source": "outlines",
         "part": "turn-the-square",
         "title": "Draw, test and turn square B"
       },
       {
-        "id": "check-outline-c",
+        "id": "check-outline-c", "representation": "shapes/rotate-and-test-a-rigid-outline-check-outline-c",
         "source": "outlines",
         "part": "check-equal-sides-and-corners",
         "title": "Test the long, low outline C"
@@ -1826,7 +1827,7 @@
     },
     "blocks": [
       {
-        "id": "pair-nineteen",
+        "id": "pair-nineteen", "representation": "groups/pair-for-parity",
         "source": "pairing",
         "part": "pair-nineteen",
         "title": "Find a partner for each counter"
@@ -1883,16 +1884,18 @@
         "id": "turn-the-tray",
         "source": "arrays",
         "part": "follow-the-turn",
+        "representation": "follow-the-turn groups/nested-bracket-association",
         "title": "Follow the dots through a quarter turn"
       },
       {
         "id": "split-the-tray",
         "source": "arrays",
         "part": "split-at-a-column",
+        "representation": "split-at-a-column",
         "title": "Count both parts of every row"
       },
       {
-        "id": "find-an-array-side",
+        "id": "find-an-array-side", "representation": "groups/inverse-array-side",
         "source": "inverse",
         "part": "recover-an-array-side",
         "title": "Use the total to find a missing factor"
@@ -1959,19 +1962,19 @@
         "part": "one-more-in-the-sum"
       },
       {
-        "id": "multiplication-step",
+        "id": "multiplication-step", "representation": "groups/coupled-table-step",
         "title": "Move one column in the multiplication table",
         "source": "tables",
         "part": "one-more-group-in-the-product"
       },
       {
-        "id": "pair-each-four",
+        "id": "pair-each-four", "representation": "groups/pairs-from-fours",
         "title": "Find a partner for every counter",
         "source": "tables",
         "part": "pair-each-four"
       },
       {
-        "id": "groups-of-tens",
+        "id": "groups-of-tens", "representation": "exchanges/packet-tens-exchange",
         "title": "Use the same grouping with tens",
         "source": "tens",
         "part": "count-the-tens-and-unbundle"
@@ -2030,19 +2033,19 @@
     },
     "blocks": [
       {
-        "id": "opening",
+        "id": "opening", "representation": "comparison/copy-versus-add-reference",
         "source": "comparison",
         "part": "compare-copies-and-singles",
         "title": "Read copies and single beads"
       },
       {
-        "id": "recover-the-reference",
+        "id": "recover-the-reference", "representation": "comparison/equal-copy-reference-recovery",
         "source": "comparison",
         "part": "recover-beads-per-copy",
         "title": "Find the beads in one copy"
       },
       {
-        "id": "meet-both-conditions",
+        "id": "meet-both-conditions", "representation": "comparison/match-reference-and-divide-excess",
         "source": "comparison",
         "part": "one-pair-two-conditions",
         "title": "Use both clues about the button boxes"
@@ -2103,13 +2106,13 @@
         "title": "Test the smaller side in order"
       },
       {
-        "id": "stopping-point",
+        "id": "stopping-point", "representation": "groups/factor-search-tile-fit",
         "source": "factors",
         "part": "prove-the-search-is-finished",
         "title": "Show why the list stops at six"
       },
       {
-        "id": "factors-and-multiples",
+        "id": "factors-and-multiples", "representation": "groups/stride-to-target-multiple",
         "source": "factors",
         "part": "factors-make-multiples",
         "title": "Read factors, multiples and classifications"
@@ -2170,7 +2173,7 @@
         "title": "Follow the rule in both directions"
       },
       {
-        "id": "pair-and-single",
+        "id": "pair-and-single", "representation": "groups/add-three-pair-parity",
         "source": "pattern",
         "part": "add-a-pair-and-a-single",
         "title": "Follow the single counter"
@@ -2222,12 +2225,12 @@
     },
     "blocks": [
       {
-        "id": "opening",
+        "id": "opening", "representation": "data/sort-observation-to-category-opening data/tally-bundles-of-five",
         "title": "Follow one visit into a column",
         "source": "visits"
       },
       {
-        "id": "match-across",
+        "id": "match-across", "representation": "data/match-two-category-counts",
         "title": "Which marks have partners?",
         "source": "match",
         "part": "pair-across"
@@ -2275,18 +2278,18 @@
     },
     "blocks": [
       {
-        "id": "opening",
+        "id": "opening", "representation": "data/round-a-measured-endpoint",
         "title": "Where does each strip end?",
         "source": "measure"
       },
       {
-        "id": "plot-lengths",
+        "id": "plot-lengths", "representation": "data/place-one-observation-on-a-line-plot-lengths",
         "title": "What does one cross record?",
         "source": "lengths",
         "part": "stack-the-measurements"
       },
       {
-        "id": "graph-materials",
+        "id": "graph-materials", "representation": "data/sort-observation-to-category-graph-materials",
         "title": "What does one bar unit record?",
         "source": "materials",
         "part": "sort-by-material"
@@ -2353,13 +2356,13 @@
         "source": "record"
       },
       {
-        "id": "read-the-scales",
+        "id": "read-the-scales", "representation": "data/group-sightings-by-graph-key",
         "title": "How much is one dot or step worth?",
         "source": "scales",
         "part": "decode-the-two-scales"
       },
       {
-        "id": "compare-heights",
+        "id": "compare-heights", "representation": "data/measure-a-scaled-bar-gap",
         "title": "How far apart are the finch and jay bars?",
         "source": "compare",
         "part": "compare-finch-and-jay"
@@ -2424,19 +2427,19 @@
         "part": "two-attributes"
       },
       {
-        "id": "align-spines",
+        "id": "align-spines", "representation": "length/align-length-starts-align-spines",
         "title": "Compare the spines from the same start",
         "source": "books",
         "part": "align-the-spines"
       },
       {
-        "id": "swap-pans",
+        "id": "swap-pans", "representation": "instruments/compare-equal-arm-pans-swap-pans",
         "title": "Weigh the books and switch the pans",
         "source": "books",
         "part": "swap-the-books"
       },
       {
-        "id": "equal-weight",
+        "id": "equal-weight", "representation": "instruments/compare-equal-arm-pans-equal-weight",
         "title": "What does a level balance show?",
         "source": "strips",
         "part": "equal-weight"
@@ -2487,19 +2490,19 @@
         "part": "benchmarks-and-units"
       },
       {
-        "id": "page-edge",
+        "id": "page-edge", "representation": "length/place-a-graduated-tool",
         "title": "Measure a page edge with a ruler",
         "source": "tools",
         "part": "ruler-at-the-page-edge"
       },
       {
-        "id": "shelf-edge",
+        "id": "shelf-edge", "representation": "length/iterate-a-graduated-stick-shelf-edge",
         "title": "Move a yardstick along a shelf",
         "source": "tools",
         "part": "yardstick-along-the-shelf"
       },
       {
-        "id": "room-length",
+        "id": "room-length", "representation": "length/iterate-a-graduated-stick-room-length",
         "title": "Measure across a room with a meter stick",
         "source": "tools",
         "part": "meter-stick-across-the-room"
@@ -2550,12 +2553,12 @@
     },
     "blocks": [
       {
-        "id": "opening",
+        "id": "opening", "representation": "number-lines/join-measured-strips",
         "title": "Join the pieces at the seam",
         "source": "binding"
       },
       {
-        "id": "follow-the-arrows",
+        "id": "follow-the-arrows", "representation": "number-lines/unit-interval-walk-follow-the-arrows",
         "title": "Where are you, and how far did you move?",
         "source": "line",
         "part": "follow-both-arrows"
@@ -2606,7 +2609,7 @@
     },
     "blocks": [
       {
-        "id": "opening",
+        "id": "opening", "representation": "instruments/coupled-clock-hands-opening",
         "source": "faces",
         "part": "follow-the-two-hands",
         "title": "Follow both hands from 3:00 to 3:30"
@@ -2653,7 +2656,7 @@
     },
     "blocks": [
       {
-        "id": "opening",
+        "id": "opening", "representation": "instruments/coupled-clock-hands-opening-five-minute-readings",
         "source": "faces",
         "title": "Count five minutes between clock numbers"
       },
@@ -2705,12 +2708,12 @@
     },
     "blocks": [
       {
-        "id": "opening",
+        "id": "opening", "representation": "instruments/coupled-clock-hands-opening-minutes-across-the-hour",
         "source": "faces",
         "title": "Read the marks between clock numbers"
       },
       {
-        "id": "split-at-four",
+        "id": "split-at-four", "representation": "instruments/trace-duration-across-an-hour",
         "source": "elapsed",
         "part": "split-at-four",
         "title": "Count the minutes on each side of four"
@@ -2776,13 +2779,13 @@
     },
     "blocks": [
       {
-        "id": "opening",
+        "id": "opening", "representation": "decimal-money/trade-coins-at-fixed-value",
         "title": "Pay the same 40¢ two ways",
         "source": "stamp",
         "part": "compare-stamp-payments"
       },
       {
-        "id": "count-up",
+        "id": "count-up", "representation": "decimal-money/count-coins-to-a-dollar",
         "title": "Count up from the price to a dollar",
         "source": "purchase",
         "part": "count-up-to-one-dollar"
@@ -2839,7 +2842,7 @@
         "part": "read-the-stepped-floor"
       },
       {
-        "id": "two-cuts",
+        "id": "two-cuts", "representation": "rectangles/partition-a-stepped-floor",
         "title": "Count the same floor two ways",
         "source": "floor",
         "part": "compare-the-two-cuts"
@@ -2891,19 +2894,19 @@
     },
     "blocks": [
       {
-        "id": "opening",
+        "id": "opening", "representation": "rectangles/walk-a-rectangle-boundary",
         "title": "Walk once around a garden bed",
         "source": "walk",
         "part": "trace-the-fence"
       },
       {
-        "id": "missing-side",
+        "id": "missing-side", "representation": "rectangles/complete-a-fixed-fence-walk",
         "title": "Find the length that closes the walk",
         "source": "walk",
         "part": "close-the-boundary"
       },
       {
-        "id": "equal-fences",
+        "id": "equal-fences", "representation": "rectangles/resize-at-fixed-perimeter",
         "title": "Compare beds with equal fence lengths",
         "source": "beds",
         "part": "compare-the-fences"
@@ -2954,13 +2957,13 @@
     },
     "blocks": [
       {
-        "id": "opening",
+        "id": "opening", "representation": "rectangles/share-edging-between-two-widths",
         "title": "Count square units and outside lengths",
         "source": "garden",
         "part": "rows-and-outside-sides"
       },
       {
-        "id": "recover-from-area",
+        "id": "recover-from-area", "representation": "rectangles/assemble-rows-from-fixed-area",
         "title": "Find how many rows fit",
         "source": "garden",
         "part": "use-the-garden-area"
@@ -3021,13 +3024,13 @@
         "part": "open-the-next-place"
       },
       {
-        "id": "exchange-ledger",
+        "id": "exchange-ledger", "representation": "exchanges/place-unit-exchange-exchange-ledger",
         "title": "Track what each column receives and passes on",
         "source": "exchange",
         "part": "track-the-five-places"
       },
       {
-        "id": "subtract-and-restore",
+        "id": "subtract-and-restore", "representation": "exchanges/subtract-and-restore-units-subtract-and-restore",
         "title": "Subtract by place and add back",
         "source": "exchange",
         "part": "subtract-and-restore"
@@ -3079,7 +3082,7 @@
     },
     "blocks": [
       {
-        "id": "opening",
+        "id": "opening", "representation": "products/four-copies-place-value",
         "title": "Multiply each place by four",
         "source": "product",
         "part": "split-four-copies"
@@ -3138,25 +3141,25 @@
     },
     "blocks": [
       {
-        "id": "opening",
+        "id": "opening", "representation": "fraction-lines/refine-fraction-strip-opening",
         "title": "Split each third in two",
         "source": "strips",
         "part": "keep-the-point"
       },
       {
-        "id": "whole-numbers",
+        "id": "whole-numbers", "representation": "fraction-lines/fixed-unit-jump-track-whole-numbers",
         "title": "Count jumps that fill a whole",
         "source": "jumps",
         "part": "count-to-a-whole"
       },
       {
-        "id": "same-whole",
+        "id": "same-whole", "representation": "fraction-lines/same-whole-two-step-counts",
         "title": "Compare lengths on the same whole",
         "source": "compare",
         "part": "compare-on-the-same-whole"
       },
       {
-        "id": "different-wholes",
+        "id": "different-wholes", "representation": "fraction-lines/compare-fixed-fraction-of-changing-ribbon",
         "title": "Compare halves of two ribbons",
         "source": "compare",
         "part": "compare-the-two-ribbons"
@@ -3212,13 +3215,13 @@
     },
     "blocks": [
       {
-        "id": "opening",
+        "id": "opening", "representation": "fraction-lines/refine-fraction-strip-opening-rename-to-compare",
         "title": "Rename without moving the endpoint",
         "source": "strips",
         "part": "subdivide-the-same-meter"
       },
       {
-        "id": "benchmark",
+        "id": "benchmark", "representation": "fraction-lines/compare-to-half-meter",
         "title": "Compare both lengths with half a meter",
         "source": "compare",
         "part": "use-half-as-a-benchmark"
@@ -3271,7 +3274,7 @@
     },
     "blocks": [
       {
-        "id": "opening",
+        "id": "opening", "representation": "fraction-lines/fixed-unit-jump-track-opening",
         "title": "Count equal lengths beyond a whole",
         "source": "unit",
         "part": "five-equal-fourths"
@@ -3280,16 +3283,17 @@
         "id": "two-cuts",
         "title": "Move the cut within five eighths",
         "source": "cuts",
-        "part": "move-the-cut"
+        "part": "move-the-cut",
+        "representation": "move-the-cut"
       },
       {
-        "id": "join-eighths",
+        "id": "join-eighths", "representation": "fraction-lines/dock-two-eighth-strips",
         "title": "Join two lengths and separate them again",
         "source": "lengths",
         "part": "join-and-separate-eighths"
       },
       {
-        "id": "exchange-and-cut",
+        "id": "exchange-and-cut", "representation": "fraction-lines/open-meter-cut-restore",
         "title": "Open one meter before cutting",
         "source": "lengths",
         "part": "exchange-cut-and-restore"
@@ -3351,7 +3355,7 @@
         "part": "read-five-fourths"
       },
       {
-        "id": "three-pairs",
+        "id": "three-pairs", "representation": "fraction-lines/repeat-two-fifths-pair",
         "title": "Count the fifths in three pairs",
         "source": "cord",
         "part": "read-three-pairs"
@@ -3403,7 +3407,7 @@
     },
     "blocks": [
       {
-        "id": "opening",
+        "id": "opening", "representation": "decimal-money/compose-tenths-hundredths-grid",
         "title": "Count tenths and hundredths on the same grid",
         "source": "grid",
         "part": "count-grid-cells"
@@ -3461,7 +3465,7 @@
     },
     "blocks": [
       {
-        "id": "opening",
+        "id": "opening", "representation": "decimal-money/compare-decimal-digit-units",
         "title": "Count what the seven names",
         "source": "places",
         "part": "compare-the-sevens"
@@ -3519,19 +3523,19 @@
         "part": "identify-the-attribute"
       },
       {
-        "id": "weigh-the-packet-and-sack",
+        "id": "weigh-the-packet-and-sack", "representation": "instruments/compare-equal-arm-pans-weigh-the-packet-and-sack instruments/read-a-zeroed-platform-scale",
         "title": "Compare masses and read the scale",
         "source": "instruments",
         "part": "balance-and-scale-readings"
       },
       {
-        "id": "read-the-jug",
+        "id": "read-the-jug", "representation": "instruments/read-at-meniscus-eye-level",
         "title": "Read the water surface in liters",
         "source": "instruments",
         "part": "read-the-water-level"
       },
       {
-        "id": "same-unit-stories",
+        "id": "same-unit-stories", "representation": "instruments/join-and-remove-mass-packets instruments/pour-and-return-a-measured-part",
         "title": "Keep the unit through the calculation",
         "source": "stories",
         "part": "join-masses-and-pour-out-water"
@@ -3588,13 +3592,13 @@
         "part": "name-the-same-quantity"
       },
       {
-        "id": "kilometer-rows",
+        "id": "kilometer-rows", "representation": "length/build-and-regroup-conversion-rows-kilometer-rows",
         "title": "Build the rows from one kilometer",
         "source": "worked",
         "part": "build-the-kilometer-rows"
       },
       {
-        "id": "foot-rows",
+        "id": "foot-rows", "representation": "length/build-and-regroup-conversion-rows-foot-rows",
         "title": "Build the rows from one foot",
         "source": "worked",
         "part": "build-the-foot-rows"
@@ -3655,7 +3659,7 @@
         "part": "read-the-trip-question"
       },
       {
-        "id": "convert-the-legs",
+        "id": "convert-the-legs", "representation": "length/join-converted-trip-intervals",
         "title": "Convert each leg and check the total",
         "source": "worked",
         "part": "convert-and-check-the-two-legs"
@@ -3715,13 +3719,13 @@
     },
     "blocks": [
       {
-        "id": "opening",
+        "id": "opening", "representation": "length/subdivide-the-same-span-opening",
         "title": "Read each strip from the ruler’s zero",
         "source": "rulers",
         "part": "measure-seven-strips"
       },
       {
-        "id": "read-the-line-plot",
+        "id": "read-the-line-plot", "representation": "data/place-one-observation-on-a-line-read-the-line-plot",
         "title": "Read the length once for each cross",
         "source": "plot",
         "part": "recover-every-observation"
@@ -3776,13 +3780,13 @@
     },
     "blocks": [
       {
-        "id": "opening",
+        "id": "opening", "representation": "data/place-one-observation-on-a-line-opening",
         "title": "Read one ribbon length for each cross",
         "source": "worked",
         "part": "read-one-length-per-cross"
       },
       {
-        "id": "combine-the-half-yard-ribbons",
+        "id": "combine-the-half-yard-ribbons", "representation": "data/join-ribbons-from-selected-marks",
         "title": "Join the two ribbons from the tallest stack",
         "source": "worked",
         "part": "join-the-two-half-yard-ribbons"
@@ -3842,7 +3846,7 @@
         "part": "count-removed-items-and-groups"
       },
       {
-        "id": "compare-two-paths",
+        "id": "compare-two-paths", "representation": "division/partial-quotient-group-ledger",
         "title": "Remove the items in two different ways",
         "source": "worked",
         "part": "compare-two-removal-paths"
@@ -3898,7 +3902,7 @@
         "part": "bound-the-quotient"
       },
       {
-        "id": "read-the-aligned-places",
+        "id": "read-the-aligned-places", "representation": "division/place-quotient-share-and-trade",
         "title": "Follow the hundreds, tens and ones",
         "source": "worked",
         "part": "follow-the-aligned-places"
@@ -3967,13 +3971,13 @@
         "part": "name-the-remaining-stamps"
       },
       {
-        "id": "track-the-stamp-subtotal",
+        "id": "track-the-stamp-subtotal", "representation": "comparison/stamp-transfer-to-envelope",
         "title": "Count stamps used, then stamps left",
         "source": "stamps",
         "part": "use-twelve-and-restore-thirty"
       },
       {
-        "id": "seeds-in-four-beds",
+        "id": "seeds-in-four-beds", "representation": "comparison/seed-bed-repeat-both",
         "title": "Gather both kinds of seeds for one bed",
         "source": "seeds",
         "part": "count-both-seeds-in-each-bed"
@@ -4034,7 +4038,7 @@
         "part": "name-the-shipment-total"
       },
       {
-        "id": "packs-cartons-and-shipment",
+        "id": "packs-cartons-and-shipment", "representation": "comparison/shipment-unit-chain",
         "title": "Follow the clips through packs and cartons",
         "source": "worked",
         "part": "follow-and-reverse-the-packing-chain"
@@ -4095,7 +4099,7 @@
         "part": "ask-what-stays-fixed"
       },
       {
-        "id": "compare-eight-pad-bills",
+        "id": "compare-eight-pad-bills", "representation": "comparison/fixed-count-price-bars",
         "title": "Keep the number of pads fixed",
         "source": "worked",
         "part": "compare-bills-for-eight-pads"
@@ -4159,7 +4163,7 @@
         "part": "compare-two-vehicle-capacities"
       },
       {
-        "id": "exact-seat-threshold",
+        "id": "exact-seat-threshold", "representation": "division/seat-capacity-threshold",
         "title": "See what changes when one rider cancels",
         "source": "jars",
         "part": "test-the-exact-seat-threshold"
@@ -4211,19 +4215,19 @@
     },
     "blocks": [
       {
-        "id": "opening",
+        "id": "opening", "representation": "angles/points-endpoints-and-continuation",
         "title": "Find endpoints and continuing directions",
         "source": "lines",
         "part": "find-endpoints-and-continuation"
       },
       {
-        "id": "right-trapezoid",
+        "id": "right-trapezoid", "representation": "angles/extend-and-compare-side-directions-right-trapezoid",
         "title": "Read the corners of a trapezoid",
         "source": "lines",
         "part": "inspect-the-right-trapezoid"
       },
       {
-        "id": "degree-intervals",
+        "id": "degree-intervals", "representation": "angles/change-radius-not-the-turn",
         "title": "Count the degrees in a quarter turn",
         "source": "degrees",
         "part": "count-intervals-around-the-vertex"
@@ -4279,13 +4283,13 @@
     },
     "blocks": [
       {
-        "id": "opening",
+        "id": "opening", "representation": "angles/dock-and-read-a-two-scale-protractor-opening",
         "title": "Measure from the rightward zero",
         "source": "worked",
         "part": "measure-from-the-starting-ray"
       },
       {
-        "id": "construct-and-check",
+        "id": "construct-and-check", "representation": "angles/dock-and-read-a-two-scale-protractor-construct-and-check",
         "title": "Build a turn from the left and measure it back",
         "source": "worked",
         "part": "construct-from-the-left-zero"
@@ -4340,13 +4344,13 @@
     },
     "blocks": [
       {
-        "id": "opening",
+        "id": "opening", "representation": "angles/split-a-fixed-angle-into-adjacent-parts",
         "title": "Count each part of a right angle once",
         "source": "worked",
         "part": "put-the-right-angle-back-together"
       },
       {
-        "id": "overlapping-camera-pans",
+        "id": "overlapping-camera-pans", "representation": "angles/sweep-overlapping-angle-readings",
         "title": "Find the intervals shared by two camera readings",
         "source": "worked",
         "part": "count-the-camera-pan-intervals"
@@ -4406,13 +4410,13 @@
         "title": "Line up a paper corner"
       },
       {
-        "id": "triangle-a",
+        "id": "triangle-a", "representation": "shapes/rotate-and-test-a-rigid-outline-triangle-a",
         "source": "figures",
         "part": "turn-one-side-a-quarter-turn",
         "title": "Find an exact quarter turn in triangle A"
       },
       {
-        "id": "near-miss-and-rectangle",
+        "id": "near-miss-and-rectangle", "representation": "shapes/move-the-near-miss-endpoint angles/extend-and-compare-side-directions-near-miss-and-rectangle",
         "source": "figures",
         "part": "test-the-near-miss-and-rectangle",
         "title": "Test the near miss and the rectangle"
@@ -4484,13 +4488,13 @@
         "title": "See three folds on the rectangle"
       },
       {
-        "id": "rectangle-midlines",
+        "id": "rectangle-midlines", "representation": "angles/reflect-a-boundary-across-a-crease-rectangle-midlines",
         "source": "folds",
         "part": "match-the-two-midlines",
         "title": "Match the rectangle across its midlines"
       },
       {
-        "id": "rectangle-diagonal",
+        "id": "rectangle-diagonal", "representation": "angles/reflect-a-boundary-across-a-crease-rectangle-diagonal angles/half-turn-the-diagonal-half",
         "source": "folds",
         "part": "trace-the-diagonal-miss",
         "title": "Follow the corner past the bottom edge"

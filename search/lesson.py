@@ -1,15 +1,33 @@
 """Bind the ordered lesson manifest to Pandoc blocks from their original documents."""
 from collections import defaultdict
 from html import escape
-from pathlib import PurePosixPath
+from pathlib import Path, PurePosixPath
 import posixpath
 import re
 
-from verify import require
+from verify import read_json, require
 
 
 ID = r'[a-z0-9]+(?:-[a-z0-9]+)*'
 PART = re.compile(r'<!-- (?:lesson-part: (' + ID + r')|/lesson-part) -->')
+
+
+# Independently pin the lesson, worked source section, optional part, and exploration keys.
+# Whole sections and named parts are both valid worked destinations.
+def representation_sources():
+    bindings = {}
+    rows = read_json(Path(__file__).resolve().parents[1] / 'lessons/representation-sources.json')
+    for lesson, block, source, part, keys in rows:
+        location = (lesson, block)
+        require(location not in bindings, f'{lesson}#{block}: duplicate representation source')
+        names = keys.split(' ')
+        require(len(names) == len(set(names)) and all(re.fullmatch(f'{ID}(?:/{ID})?', name) for name in names),
+                f'{lesson}#{block}: invalid representation keys')
+        bindings[location] = (source, part, keys)
+    return bindings
+
+
+REPRESENTATIONS = representation_sources()
 
 
 def nodes(item):
@@ -75,6 +93,11 @@ def bind_blocks(slug, blocks, sources, sections):
             ids.add(ident)
             require(block['source'] in sources, f'{slug}#{ident}: unknown source {block["source"]}')
             ref = sources[block['source']]
+            expected = REPRESENTATIONS.get((slug, ident))
+            if expected or 'representation' in item:
+                require(expected and item is block and 'feedback' not in block and 'summary' not in block
+                        and (ref, item.get('part'), item.get('representation')) == expected,
+                        f'{slug}#{ident}: invalid worked representation binding')
             src, heading = ref.split('#')
             key = (heading, item.get('part'))
             body = sections[src].get(key)
@@ -85,6 +108,8 @@ def bind_blocks(slug, blocks, sources, sections):
             selected.update(bound)
             if key[1] is None and 'summary' not in item:
                 local[ref] = ident
+    required = {ident for lesson, ident in REPRESENTATIONS if lesson == slug}
+    require(required <= ids, f'{slug}: missing worked representation passage')
     return local
 
 
@@ -122,7 +147,8 @@ def lesson_block(block, sources, sections, render):
                   + render(src, sections[src][heading, feedback['part']]) + '</details>')
         style = 'practice'
     tag = 'section' if title else 'div'
-    return f'<{tag} class="{style}" id="{ident}">{title}{prose}</{tag}>'
+    marker = f' data-representation="{block["representation"]}"' if 'representation' in block else ''
+    return f'<{tag} class="{style}" id="{ident}"{marker}>{title}{prose}</{tag}>'
 
 
 def render_lessons(out, lessons, sections, evidence, links, render_blocks, navigation):
@@ -160,6 +186,7 @@ def render_lessons(out, lessons, sections, evidence, links, render_blocks, navig
                            for r in lesson['reading'])
         body.append('<section><h2>Keep reading</h2><ul>' + readings + '</ul></section>')
         title = escape(lesson['title'])
+        script = '<script src="representations.js"></script>' if any('representation' in b for b in lesson['blocks']) else ''
         content = '\n'.join(body)
         path = out / page
         path.parent.mkdir(parents=True, exist_ok=True)
@@ -168,7 +195,7 @@ def render_lessons(out, lessons, sections, evidence, links, render_blocks, navig
 <title>{title} · Math Workshop</title><link rel="stylesheet" href="../style.css"></head>
 <body class="lesson"><header class="reader-nav">{navigation(page, '..')}</header>
 <main class="reader"><header><a href="{escape(chapter_link)}">{escape(lesson["chapter"])}</a><h1>{title}</h1>{jump}</header>
-{content}</main><script src="reading-position.js"></script></body></html>
+{content}</main><script src="reading-position.js"></script>{script}</body></html>
 ''', encoding='utf-8')
         href = posixpath.relpath(page, posixpath.dirname(home_key[0]))
         entries[home_key].append(f'<p><a href="{href}">Read the lesson · {title}</a></p>')
