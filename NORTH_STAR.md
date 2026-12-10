@@ -59,3 +59,9 @@ A learner opens a multiplication activity, asks why a step works, explores place
 Make illustrations an integral part of how the mathematics is explained in every grade. When a learner needs to trace an edge, compare two lengths or follow a trade, place the drawing beside that step. Identify what to look at, what one mark or interval represents, and which feature supports the conclusion. For example, when a ten is exchanged, show the ten equal ones that replace it so the learner can check that the quantity stays fixed.
 
 Keep units and reference wholes visible across views. Present the corresponding equation or table as selectable text, describe the relationship for readers using the text equivalent, and provide a full-size view. When an illustration gives away an independent problem, introduce it with the worked feedback after the attempt.
+
+## Interactive worked explanations
+
+Start with the mathematical question a learner can answer by looking at the drawing. For a known sequence, name the next action by what it does. When the learner opens one hundred, show its ten tens and keep their combined value in view. For an exploration, let the learner choose a quantity or arrangement and see the consequences. When movement carries meaning, let the learner move the measured point, clock hand, counter or partition itself. Give each movement an equivalent named touch and keyboard action.
+
+Keep the unit, reference whole and corresponding equation visible. Follow the same objects through a change. Show which choices are selected, when another step becomes available, and what a learner’s conjecture would mean. Make a step reversible where that helps explain it. Rapid input, Reset and reduced motion should all leave the drawing and the numerical record in agreement. A learner should be able to open a worked passage, predict a change, make it and explain what stayed the same. Use this standard as each new grade is added.

@@ -6,7 +6,7 @@ Math Workshop is a source-first mathematics course for kindergarten through Grad
 - [Browse worked examples](examples/README.md). Choose your grade to find one of 53 worked records, with visual representations you can count, measure or compare.
 - [Find help with homework](search/README.md). The static site brings together 74 lessons with diagrams, worked examples and short practice you can try on paper or in your head before revealing an explanation. Search by classroom term and grade to open the relevant passage, or choose **Browse math** to explore by grade or topic.
 
-The lessons and practice are available now. The interactive activity experience described in the [North Star](NORTH_STAR.md) is future work.
+Worked passages include optional **Try** controls. Predict what will change. Step through an explanation, choose a quantity or arrangement, or move an object in the drawing. Use the diagram and equation to check your prediction. Each drag has a tap or keyboard alternative. The original diagrams and independent practice are also available with scripts disabled.
 
 ## Run Homework Search locally
 
@@ -17,7 +17,7 @@ python3 search/build.py --out ../homework-site
 python3 -m http.server 8000 --bind 127.0.0.1 --directory ../homework-site
 ```
 
-Open <http://127.0.0.1:8000/>. Search for **place-value blocks** and choose **2** in the **Grade** menu. Under **Lessons**, open **Why does 406 need a zero?** It lands at **Cover a flat with ten rods**, where the diagram shows why ten rods of ten ones make one hundred-flat. Choose **Jump to practice** to try **Build a tray with only flats**, then open **Check both empty places** to check your work.
+Open <http://127.0.0.1:8000/>. Search for **place-value blocks** and choose **2** in the **Grade** menu. Under **Lessons**, open **Why does 406 need a zero?** It lands at **Cover a flat with ten rods**, where the diagram shows why ten rods of ten ones make one hundred-flat. Select **Try: Make one hundred-flat** and choose **Join the ten rods**. Follow the striped rod into the top row. Choose **Jump to practice** to try **Build a tray with only flats**, then open **Check both empty places** to check your work.
 
 Stop the server with Ctrl+C. To use the same site again, run just the server command. The source file `search/index.html` is a template. The browser search uses the generated page and index together over HTTP. For commands to verify the site and compare fresh builds, see the [Homework Search guide](search/README.md).
 
