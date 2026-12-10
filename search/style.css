@@ -191,3 +191,192 @@ form.suggestion-only { align-items: start; }
 .browse-lessons li { border-left: 3px solid var(--green); padding: .3rem .8rem; margin: .75rem 0; }
 .browse-lessons a { font-size: 1.12rem; font-weight: 700; }
 .browse-references ul { padding-left: 1.15rem; list-style: disc; }
+
+/* Optional, in-passage manipulatives. Keep native scrolling outside the grips. */
+.representation { grid-column: 1 / -1; margin-block: 1rem; }
+.representation [hidden] { display: none; }
+.representation button { min-width: 48px; min-height: 48px; }
+.representation-panel {
+  margin-top: .75rem;
+  padding: clamp(.5rem, 2vw, 1rem);
+  border: 1px solid var(--boundary);
+  border-radius: .6rem;
+  background: var(--surface);
+}
+.representation .representation-title { margin: 0 0 .5rem; }
+.representation .representation-instruction { margin: 0 0 .85rem; }
+.representation .representation-current { margin: .75rem 0 .15rem; }
+.representation .representation-equation { margin: 0 0 .75rem; font-weight: 700; }
+.representation .representation-preview {
+  margin: .65rem 0 0;
+  padding-inline-start: .5rem;
+  border-inline-start: 3px dashed var(--action);
+  color: var(--action-ink);
+  font-weight: 650;
+}
+.representation-panel.is-previewing .representation-scene { outline: 2px dashed var(--action); outline-offset: 3px; }
+.representation .representation-committed-label { margin: .6rem 0 0; color: var(--muted); font-weight: 700; }
+.representation .representation-committed-label:not([hidden]) + .representation-current { margin-top: 0; }
+.representation-actions { display: flex; flex-wrap: wrap; gap: .65rem; }
+/* A mode stays selected while the learner acts on the drawing below it. */
+.representation-scene > .representation-actions[role="group"] {
+  margin-block: .35rem .75rem;
+  align-items: center;
+}
+.representation .representation-actions button[aria-pressed="false"]:enabled {
+  background: var(--surface);
+  color: var(--action-ink);
+}
+.representation .representation-actions button[aria-pressed="true"]::before {
+  content: "✓ ";
+  content: "✓ " / "";
+}
+[data-representation-key="shapes/close-and-trace-polygon"] .representation-panel > .representation-actions button:enabled:not(:first-child) {
+  background: var(--surface);
+  color: var(--action-ink);
+}
+.representation .representation-grip { touch-action: none; user-select: none; cursor: grab; }
+.representation .representation-grip.is-held { cursor: grabbing; outline: 3px dashed var(--action); outline-offset: 2px; }
+.representation-mats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .6rem;
+  max-width: 32rem;
+  background: var(--rule);
+  border-radius: .45rem;
+}
+.representation-mat {
+  min-height: 9rem;
+  padding: .45rem;
+  border: 2px solid var(--boundary);
+  border-radius: .45rem;
+  background: var(--surface);
+  text-align: center;
+}
+.representation-mat.is-destination { border-style: dashed; border-color: var(--action); background: var(--soft); }
+.representation-counters { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; margin-top: .5rem; }
+.representation .representation-counter {
+  position: relative;
+  flex: none;
+  width: max(48px, 2em);
+  height: max(48px, 2em);
+  padding: 0;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  color: var(--ink);
+  background: var(--soft);
+  font-weight: 700;
+}
+.representation .representation-counter:hover { background: var(--rule); }
+.representation .representation-counter.is-held { z-index: 2; translate: var(--pull-x, 0px) var(--pull-y, 0px); }
+.representation-counter[data-letter="C"]::before {
+  content: '';
+  position: absolute;
+  inset: 3px;
+  border: 1px solid currentColor;
+  border-radius: inherit;
+  pointer-events: none;
+}
+.representation-bond {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 32rem;
+  margin-top: .5rem;
+  text-align: center;
+}
+.representation-bond svg, .representation-whole { grid-column: 1 / -1; }
+.representation .representation-bond svg { display: block; width: 100%; height: 1.25rem; }
+.representation-bond path { fill: none; stroke: var(--ink); stroke-width: 2; }
+.representation-part { font-weight: 650; }
+
+.representation-diagram { position: relative; width: 100%; max-width: 27rem; }
+.representation .representation-diagram > svg { display: block; width: 100%; height: auto; }
+.representation-diagram text { fill: var(--ink); font-size: 16px; font-weight: 700; text-anchor: middle; }
+.representation-tab {
+  position: absolute;
+  z-index: 1;
+  left: var(--grip-x);
+  top: var(--grip-y);
+  translate: -50% -50%;
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--ink);
+  border-radius: .55rem;
+  background: var(--surface);
+  color: var(--action-ink);
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1;
+}
+.representation-tab:hover, .representation-tab.is-held { background: var(--soft); }
+.representation :is(.representation-arc, .representation-arc-arrow, .representation-landing,
+.representation-bracket, .representation-divider, .representation-tick, .representation-corner) {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+}
+.representation-arc, .representation-landing { stroke-dasharray: 4 4; }
+.representation .representation-landing.is-target { stroke: var(--action); stroke-width: 3; fill: var(--soft); }
+.representation :is(.representation-tray-outline, .representation-piece, .representation-unfilled) {
+  fill: var(--surface);
+  stroke: var(--ink);
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+}
+.representation .representation-corner { stroke-width: 3; }
+.representation .representation-piece-left, .representation-turn-dot { fill: var(--soft); }
+.representation .representation-piece-right { fill: var(--rule); }
+.representation .representation-divider { stroke: var(--action-ink); stroke-width: 3; }
+.representation-turn-dot { stroke: var(--ink); stroke-width: 1.5; }
+.representation-array-dot { fill: var(--ink); }
+.representation button:disabled,
+.representation button[aria-disabled="true"] {
+  background: var(--soft);
+  border-color: var(--boundary);
+  color: var(--muted);
+  cursor: default;
+}
+/* Keep the action beside the tall unit and coin diagrams on a laptop. */
+:is([data-representation-key="division/place-quotient-share-and-trade"],
+    [data-representation-key="exchanges/place-unit-exchange-exchanges"],
+    [data-representation-key="exchanges/subtract-and-restore-units-subtract"],
+    [data-representation-key="decimal-money/count-coins-to-a-dollar"]) {
+  container: guided-lesson / inline-size;
+}
+@container guided-lesson (min-width: 38rem) {
+  .representation-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    grid-template-rows: auto auto auto auto auto 1fr;
+    grid-template-areas:
+      "title title"
+      "instruction instruction"
+      "drawing current"
+      "drawing equation"
+      "drawing actions"
+      "drawing .";
+    column-gap: 1.25rem;
+    align-items: start;
+  }
+  [data-representation-key="division/place-quotient-share-and-trade"] .representation-panel {
+    grid-template-rows: auto auto auto auto auto 1fr;
+    grid-template-areas:
+      "title title"
+      "instruction instruction"
+      "drawing record"
+      "drawing current"
+      "drawing equation"
+      "drawing actions";
+  }
+  .representation-share-record { grid-area: record; }
+  .representation-title { grid-area: title; }
+  .representation-instruction { grid-area: instruction; }
+  .representation-scene { grid-area: drawing; }
+  .representation-current { grid-area: current; }
+  .representation-equation { grid-area: equation; }
+  .representation-actions { grid-area: actions; align-items: start; }
+}
+@media print { .representation { display: none; } }
