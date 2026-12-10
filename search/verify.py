@@ -14,10 +14,10 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 PINNED = {
-    'foundation': (220, '9391d97d4f0dbe11111d90d8f3afd9a09f6acb8f2795bae3aa2abdb4b7073667'),
+    'foundation': (242, '57f4621c899338f2f98386898b7f99ac840c66542ef1b9582a5d9966d1c20844'),
     'teaching': (23, '853c54ea99c569b929266f392db55566642480d3597d25aadbd6287844e0b543'),
 }
-REVIEWED_SITE = '6e2ca664def4caca5c4e603c381c34bcb2aece75b48a242aebe1f5eb3fc0222c'
+REVIEWED_SITE = 'b254fe48b195b4eb53d01d8e0c530b5e2864e4bb2418a2d6b7cae0f23f213414'
 SEARCH_FILES = {
     'README.md', 'browse.js', 'browse.py', 'build.py', 'catalog.json', 'index.html',
     'lesson.py', 'routes.json', 'search.js', 'standards.json', 'style.css', 'verify.py',
@@ -26,11 +26,11 @@ PROTECTED_SEARCH = {
     'browse.js': 'd6e59097768b46588daa7b816cebed1dc74665922a2fc97e85ade4489fd5f62c',
     'browse.py': 'bad8ad7dc3b14584bd216ab661261356235c4a7ae79a526ad81f45cb5a448b92',
     'index.html': '0d06a51485f14f2a37a384899cd516571eb26d81774a6d3f76e0b70fc503e7ce',
-    'lesson.py': '2674b0834b73e6af6a6452fc8598a96ffcbac9e13f44ad4b2c3d8dcc8c5f71ee',
-    'style.css': '30643ab5d32f468d4c3184e6e6b9669502793124dc6831016406b1fd398fc30a',
+    'lesson.py': '834b35a4e4a32e25703123450728835b8e0596aa511d7338579e52bb8402a271',
+    'style.css': '907245d0ea1d9aeaa1a6a9c60ef37f51436a5976daf64033a671d483d432c24b',
 }
 REVIEWED_ROUTES = '838b8c77873c931e34b3fdaf48c99e78e5c9c349f51c772b91cb2af4b1066911'
-PROTECTED_SITE = '095600532711783c8a99db12b2581ad99789db9fcb9673f11fd7d1cc22914c1d'
+PROTECTED_SITE = 'd3c8f0e1f45dad1d359a249e5e66a8cefe843c31aaf743285c7f507ae8e14488'
 BUTTON_LESSON = 'lessons/sharing-or-packing.html'
 CART_LESSON = 'lessons/trades-across-empty-tens.html'
 AREA_LESSON = 'lessons/area-model-to-written-rows.html'
@@ -824,7 +824,15 @@ def check_site(site):
     readers = {p.relative_to(ROOT).with_suffix('.html').as_posix() for p in docs}
     images = {p.relative_to(ROOT).as_posix() for p in (ROOT / 'examples').rglob('*.svg')}
     require(len(readers) == 77 and len(images) == 147, 'Incomplete course')
-    expected = ASSETS | readers | images | set(LESSON_HOMES) | {'lessons/reading-position.js'}
+    expected = ASSETS | readers | images | set(LESSON_HOMES) | {'lessons/reading-position.js', 'lessons/representations.js'}
+    bindings = read_json(ROOT / 'lessons/representation-sources.json')
+    families = {key.split('/')[0] for _, _, _, _, keys in bindings for key in keys.split() if '/' in key}
+    for family in families:
+        require(re.fullmatch(r'[a-z]+(?:-[a-z]+)*', family), f'Invalid representation family: {family}')
+        module = f'lessons/representations/{family}.js'
+        require((site / module).is_file() and (site / module).read_bytes() == (ROOT / module).read_bytes(),
+                f'Missing or changed representation module: {family}')
+        expected.add(module)
     require(files == expected, f'Incorrect bundle membership: {sorted(files ^ expected)}')
     for name in images:
         require((site / name).read_bytes() == (ROOT / name).read_bytes(), f'Changed image: {name}')
@@ -991,7 +999,7 @@ def check_site(site):
             'Lost table, preformatted block or image')
     require(len(routes) == 139 and sum(len(d['claims']) for d in catalog['destinations']) == 234,
             'Incomplete search index')
-    require((internal, external) == (2243, 312), f'Course link inventory changed: {internal}, {external}')
+    require((internal, external) == (2317, 312), f'Course link inventory changed: {internal}, {external}')
     rows = {name: f'{fingerprint(site / name)}  {name}\n' for name in sorted(files)}
     protected = ''.join(row for name, row in rows.items() if name not in {'index.json', 'search.js'})
     require(sha256(protected.encode()).hexdigest() == PROTECTED_SITE, 'Protected site differs from reviewed course')
