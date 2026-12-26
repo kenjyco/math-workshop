@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 405" width="720" height="810" role="img" aria-labelledby="title desc">
+  <title id="title">Three kinds of change</title>
+  <desc id="desc">Square for linear, triangle for quadratic, ring for exponential. All agree at stages zero and two. At stage six the counts are forty, one hundred thirty-six and two hundred fifty-six.</desc>
+  <rect width="360" height="405" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="26" fill="#223950" text-anchor="middle">Bulbs</text>
+    <text x="180" y="351" fill="#223950" text-anchor="middle">Stage</text>
+    <line x1="54.0" y1="48" x2="54.0" y2="296" stroke="#223950" stroke-width="1.5"/>
+    <text x="54.0" y="322" fill="#223950" text-anchor="middle">0</text>
+    <line x1="99.0" y1="48" x2="99.0" y2="296" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="99.0" y="322" fill="#223950" text-anchor="middle">1</text>
+    <line x1="144.0" y1="48" x2="144.0" y2="296" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="144.0" y="322" fill="#223950" text-anchor="middle">2</text>
+    <line x1="189.0" y1="48" x2="189.0" y2="296" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="189.0" y="322" fill="#223950" text-anchor="middle">3</text>
+    <line x1="234.0" y1="48" x2="234.0" y2="296" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="234.0" y="322" fill="#223950" text-anchor="middle">4</text>
+    <line x1="279.0" y1="48" x2="279.0" y2="296" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="279.0" y="322" fill="#223950" text-anchor="middle">5</text>
+    <line x1="324.0" y1="48" x2="324.0" y2="296" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="324.0" y="322" fill="#223950" text-anchor="middle">6</text>
+    <line x1="54" y1="296.0" x2="324" y2="296.0" stroke="#223950" stroke-width="1.5"/>
+    <text x="38" y="301.0" fill="#223950" text-anchor="end">0</text>
+    <line x1="54" y1="234.0" x2="324" y2="234.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="239.0" fill="#223950" text-anchor="end">64</text>
+    <line x1="54" y1="172.0" x2="324" y2="172.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="177.0" fill="#223950" text-anchor="end">128</text>
+    <line x1="54" y1="110.0" x2="324" y2="110.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="115.0" fill="#223950" text-anchor="end">192</text>
+    <line x1="54" y1="48.0" x2="324" y2="48.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="53.0" fill="#223950" text-anchor="end">256</text>
+    <circle cx="54.0" cy="292.125" r="10" fill="none" stroke="#223950" stroke-width="1.5"/>
+    <polygon points="54.000,285.125 48.000,297.125 60.000,297.125" fill="#ffe0bc" stroke="#944714" stroke-width="1.6"/>
+    <rect x="51.0" y="289.125" width="6" height="6" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="99.0" cy="288.25" r="10" fill="none" stroke="#223950" stroke-width="1.5"/>
+    <polygon points="99.000,283.188 93.000,295.188 105.000,295.188" fill="#ffe0bc" stroke="#944714" stroke-width="1.6"/>
+    <rect x="96.0" y="283.3125" width="6" height="6" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="144.0" cy="280.5" r="10" fill="none" stroke="#223950" stroke-width="1.5"/>
+    <polygon points="144.000,273.500 138.000,285.500 150.000,285.500" fill="#ffe0bc" stroke="#944714" stroke-width="1.6"/>
+    <rect x="141.0" y="277.5" width="6" height="6" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="189.0" cy="265.0" r="10" fill="none" stroke="#223950" stroke-width="1.5"/>
+    <polygon points="189.000,256.062 183.000,268.062 195.000,268.062" fill="#ffe0bc" stroke="#944714" stroke-width="1.6"/>
+    <rect x="186.0" y="271.6875" width="6" height="6" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="234.0" cy="234.0" r="10" fill="none" stroke="#223950" stroke-width="1.5"/>
+    <polygon points="234.000,230.875 228.000,242.875 240.000,242.875" fill="#ffe0bc" stroke="#944714" stroke-width="1.6"/>
+    <rect x="231.0" y="265.875" width="6" height="6" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="279.0" cy="172.0" r="10" fill="none" stroke="#223950" stroke-width="1.5"/>
+    <polygon points="279.000,197.938 273.000,209.938 285.000,209.938" fill="#ffe0bc" stroke="#944714" stroke-width="1.6"/>
+    <rect x="276.0" y="260.0625" width="6" height="6" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="324.0" cy="48.0" r="10" fill="none" stroke="#223950" stroke-width="1.5"/>
+    <polygon points="324.000,157.250 318.000,169.250 330.000,169.250" fill="#ffe0bc" stroke="#944714" stroke-width="1.6"/>
+    <rect x="321.0" y="254.25" width="6" height="6" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <rect x="46" y="376" width="7" height="7" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="74" y="385" fill="#223950" text-anchor="middle">L</text>
+    <polygon points="153.000,373.000 147.000,385.000 159.000,385.000" fill="#ffe0bc" stroke="#944714" stroke-width="1.6"/>
+    <text x="178" y="385" fill="#223950" text-anchor="middle">Q</text>
+    <circle cx="261" cy="380" r="10" fill="none" stroke="#223950" stroke-width="1.5"/>
+    <text x="289" y="385" fill="#223950" text-anchor="middle">E</text>
+  </g>
+</svg>
