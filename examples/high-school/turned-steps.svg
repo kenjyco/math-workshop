@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 452" width="720" height="904" role="img" aria-labelledby="title desc">
+  <title id="title">Turn both legs of a path</title>
+  <desc id="desc">Solid OQ and dashed QP reach the unit point P. The turn of forty-five degrees moves both perpendicular steps without changing their lengths. The new endpoint is at seventy-five degrees.</desc>
+  <rect width="360" height="452" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <line x1="65" y1="176" x2="309" y2="176" stroke="#223950" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <path d="M65.0000 176.0000 L234.7410 78.0000" fill="none" stroke="#223950" stroke-width="2.5"/>
+    <path d="M65.0000 176.0000 L234.7410 176.0000" fill="none" stroke="#08656b" stroke-width="4"/>
+    <path d="M234.7410 176.0000 L234.7410 78.0000" fill="none" stroke="#944714" stroke-width="4" stroke-dasharray="5 4"/>
+    <circle cx="65" cy="176" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="234.74097914175" cy="176.0" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="234.74097914175" cy="78.00000000000001" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="25" fill="#223950" text-anchor="middle">First · B = 30°</text>
+    <text x="260.74097914175" y="165.0" fill="#223950" text-anchor="middle">Q</text>
+    <text x="252.74097914175" y="71.00000000000001" fill="#223950" text-anchor="middle">P</text>
+    <text x="47" y="181" fill="#223950" text-anchor="middle">O</text>
+    <line x1="65" y1="424" x2="309" y2="424" stroke="#223950" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <path d="M65.0000 424.0000 L115.7285 234.6785" fill="none" stroke="#223950" stroke-width="2.5"/>
+    <path d="M65.0000 424.0000 L185.0250 303.9750" fill="none" stroke="#08656b" stroke-width="4"/>
+    <path d="M185.0250 303.9750 L115.7285 234.6785" fill="none" stroke="#944714" stroke-width="4" stroke-dasharray="5 4"/>
+    <circle cx="65" cy="424" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="185.02499739637574" cy="303.97500260362426" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="115.72853284009406" cy="234.6785380473426" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="215" fill="#223950" text-anchor="middle">Turn both steps by A = 45°</text>
+    <text x="211.02499739637574" y="308.97500260362426" fill="#223950" text-anchor="middle">Q</text>
+    <text x="95.72853284009406" y="239.6785380473426" fill="#223950" text-anchor="middle">P</text>
+    <text x="47" y="429" fill="#223950" text-anchor="middle">O</text>
+  </g>
+</svg>

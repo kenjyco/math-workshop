@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 418" width="720" height="836" role="img" aria-labelledby="title desc">
+  <title id="title">Halfway up a dome and a wedge</title>
+  <desc id="desc">A parabolic profile and triangular end are cut halfway up. The disk radius is two square roots of two meters. The rectangle is four by two pi meters.</desc>
+  <rect width="360" height="418" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="24" fill="#223950" text-anchor="middle">Vertical sections</text>
+    <path d="M28 145 Q88 -35 148 145 Z" fill="#d3ede9" stroke="#223950" stroke-width="2"/>
+    <polygon points="212.000,145.000 212.000,55.000 332.000,145.000" fill="#d3ede9" stroke="#223950" stroke-width="1.6"/>
+    <line x1="45.57359312880715" y1="100" x2="130.42640687119285" y2="100" stroke="#944714" stroke-width="4"/>
+    <line x1="212" y1="100" x2="272" y2="100" stroke="#944714" stroke-width="4"/>
+    <circle cx="88" cy="285" r="42.42640687119285" fill="#ffe0bc" stroke="#223950" stroke-width="1.8"/>
+    <rect x="212" y="237.8761101961531" width="60" height="94.24777960769379" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="88" y="170" fill="#223950" text-anchor="middle">Dome</text>
+    <text x="272" y="170" fill="#223950" text-anchor="middle">Wedge</text>
+    <text x="180" y="207" fill="#223950" text-anchor="middle">Horizontal cuts from above</text>
+    <text x="180" y="395" fill="#223950" text-anchor="middle">Each cut has area 8π m²</text>
+  </g>
+</svg>

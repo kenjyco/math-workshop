@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 418" width="720" height="836" role="img" aria-labelledby="title desc">
+  <title id="title">A disk and an equal ring</title>
+  <desc id="desc">At three centimeters up the radius of a hemisphere section is four. The cylinder has radius five and the conical hole has radius three. Both cut areas are sixteen pi square centimeters.</desc>
+  <rect width="360" height="418" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="24" fill="#223950" text-anchor="middle">Vertical sections</text>
+    <path d="M18 145 A70 70 0 0 1 158 145 Z" fill="#d3ede9" stroke="#223950" stroke-width="2"/>
+    <polygon points="202.000,145.000 202.000,75.000 272.000,145.000 342.000,75.000 342.000,145.000" fill="#d3ede9" stroke="#223950" stroke-width="1.6"/>
+    <path d="M88.0000 145.0000 L88.0000 103.0000 L144.0000 103.0000 L88.0000 145.0000" fill="none" stroke="#223950" stroke-width="1.8" stroke-dasharray="5 4"/>
+    <line x1="32" y1="103" x2="144" y2="103" stroke="#944714" stroke-width="4"/>
+    <line x1="202" y1="103" x2="230" y2="103" stroke="#944714" stroke-width="4"/>
+    <line x1="314" y1="103" x2="342" y2="103" stroke="#944714" stroke-width="4"/>
+    <circle cx="88" cy="291" r="56" fill="#ffe0bc" stroke="#223950" stroke-width="1.8"/>
+    <circle cx="272" cy="291" r="70" fill="#ffe0bc" stroke="#223950" stroke-width="1.8"/>
+    <circle cx="272" cy="291" r="42" fill="white" stroke="#223950" stroke-width="1.8"/>
+    <text x="88" y="170" fill="#223950" text-anchor="middle">Hemisphere</text>
+    <text x="272" y="170" fill="#223950" text-anchor="middle">Cylinder − cone</text>
+    <text x="180" y="207" fill="#223950" text-anchor="middle">Horizontal cuts from above</text>
+    <text x="180" y="395" fill="#223950" text-anchor="middle">Each cut has area 16π cm²</text>
+  </g>
+</svg>

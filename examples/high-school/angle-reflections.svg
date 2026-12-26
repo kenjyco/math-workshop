@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 339" width="720" height="678" role="img" aria-labelledby="title desc">
+  <title id="title">Reflections and a half turn</title>
+  <desc id="desc">From the first quadrant a vertical-axis reflection reaches pi minus x. A half turn reaches pi plus x. A horizontal-axis reflection reaches two pi minus x.</desc>
+  <rect width="360" height="339" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <circle cx="180" cy="171" r="124" fill="none" stroke="#223950" stroke-width="2"/>
+    <line x1="16" y1="171" x2="344" y2="171" stroke="#223950" stroke-width="2"/>
+    <line x1="180" y1="28" x2="180" y2="312" stroke="#223950" stroke-width="2"/>
+    <line x1="180" y1="171" x2="287.38715006927043" y2="109.0" stroke="#08656b" stroke-width="3"/>
+    <circle cx="287.38715006927043" cy="109.0" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="313" y="93.0" fill="#223950" text-anchor="middle">x</text>
+    <line x1="180" y1="171" x2="72.6128499307296" y2="109.0" stroke="#08656b" stroke-width="3"/>
+    <circle cx="72.6128499307296" cy="109.0" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="47" y="93.0" fill="#223950" text-anchor="middle">π − x</text>
+    <line x1="180" y1="171" x2="72.61284993072961" y2="233.0" stroke="#08656b" stroke-width="3"/>
+    <circle cx="72.61284993072961" cy="233.0" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="47" y="261.0" fill="#223950" text-anchor="middle">π + x</text>
+    <line x1="180" y1="171" x2="287.3871500692704" y2="233.00000000000006" stroke="#08656b" stroke-width="3"/>
+    <circle cx="287.3871500692704" cy="233.00000000000006" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="313" y="261.00000000000006" fill="#223950" text-anchor="middle">2π − x</text>
+    <line x1="287.38715006927043" y1="109.0" x2="72.6128499307296" y2="109.0" stroke="#944714" stroke-width="2" stroke-dasharray="5 4"/>
+    <line x1="287.38715006927043" y1="109.0" x2="287.3871500692704" y2="233.00000000000006" stroke="#944714" stroke-width="2" stroke-dasharray="5 4"/>
+  </g>
+</svg>

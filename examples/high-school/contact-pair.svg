@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 324" width="720" height="648" role="img" aria-labelledby="title desc">
+  <title id="title">A diameter supplies two right angles</title>
+  <desc id="desc">The diameter circle through O and P crosses the given circle centered at O at T and U. Both angles OTP and OUP are right angles.</desc>
+  <rect width="360" height="324" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <circle cx="130" cy="161" r="115.2" fill="none" stroke="#223950" stroke-width="2"/>
+    <circle cx="226" cy="161" r="96" fill="none" stroke="#08656b" stroke-width="2"/>
+    <line x1="130" y1="161" x2="322" y2="161" stroke="#223950" stroke-width="2" stroke-dasharray="5 4"/>
+    <line x1="130" y1="161" x2="199.12" y2="68.84" stroke="#223950" stroke-width="2"/>
+    <line x1="337.36" y1="172.52" x2="183.76" y2="57.32000000000001" stroke="#944714" stroke-width="3"/>
+    <path d="M190.1200 80.8400 L202.1200 89.8400 L211.1200 77.8400" fill="none" stroke="#223950" stroke-width="2"/>
+    <circle cx="199.12" cy="68.84" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="194.12" y="40.84" fill="#223950" text-anchor="middle">T</text>
+    <line x1="130" y1="161" x2="199.12" y2="253.16" stroke="#223950" stroke-width="2"/>
+    <line x1="337.36" y1="149.48" x2="183.76" y2="264.68" stroke="#944714" stroke-width="3"/>
+    <path d="M190.1200 241.1600 L202.1200 232.1600 L211.1200 244.1600" fill="none" stroke="#223950" stroke-width="2"/>
+    <circle cx="199.12" cy="253.16" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="194.12" y="292.15999999999997" fill="#223950" text-anchor="middle">U</text>
+    <circle cx="130" cy="161" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="112" y="167" fill="#223950" text-anchor="middle">O</text>
+    <circle cx="226" cy="161" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="217" y="185" fill="#223950" text-anchor="middle">M</text>
+    <circle cx="322" cy="161" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="339" y="166" fill="#223950" text-anchor="middle">P</text>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 329" width="720" height="658" role="img" aria-labelledby="title desc">
+  <title id="title">A baseline and two sight lines</title>
+  <desc id="desc">The marker C is above foot H between the endpoints A and B of the baseline. AC makes forty-five degrees with AB. BC makes sixty-five degrees with BA.</desc>
+  <rect width="360" height="329" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <polygon points="39.000,256.000 321.000,256.000 231.320,63.680" fill="#d3ede9" stroke="#223950" stroke-width="1.6"/>
+    <path d="M231.3198 63.6802 L231.3198 256.0000" fill="none" stroke="#944714" stroke-width="2" stroke-dasharray="5 4"/>
+    <path d="M218.31980303153452 256 v-13 h13" fill="none" stroke="#223950" stroke-width="2"/>
+    <circle cx="39" cy="256" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="26" y="275" fill="#223950" text-anchor="middle">A</text>
+    <circle cx="321" cy="256" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="334" y="275" fill="#223950" text-anchor="middle">B</text>
+    <circle cx="231.31980303153452" cy="63.68019696846548" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="231.31980303153452" y="49.68019696846548" fill="#223950" text-anchor="middle">C</text>
+    <circle cx="231.31980303153452" cy="256" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="239.31980303153452" y="281" fill="#223950" text-anchor="middle">H</text>
+    <text x="96" y="242" fill="#223950" text-anchor="middle">45°</text>
+    <text x="283" y="242" fill="#223950" text-anchor="middle">65°</text>
+    <text x="180" y="305" fill="#223950" text-anchor="middle">100 m</text>
+  </g>
+</svg>
