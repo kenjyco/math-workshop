@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 209" width="720" height="418" role="img" aria-labelledby="title desc">
+  <title id="title">A steady ride</title>
+  <desc id="desc">Every fifteen minutes adds four kilometers. Forty-five minutes pairs with twelve kilometers. Sixty minutes pairs with sixteen.</desc>
+  <rect width="360" height="209" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="28" y="24" fill="#223950" text-anchor="start">Minutes</text>
+    <text x="28" y="194" fill="#223950" text-anchor="start">Kilometers</text>
+    <line x1="28" y1="70" x2="28" y2="140" stroke="#88afac" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <text x="28" y="54" fill="#223950" text-anchor="middle">0</text>
+    <text x="28" y="167" fill="#223950" text-anchor="middle">0</text>
+    <line x1="28" y1="62" x2="28" y2="78" stroke="#223950" stroke-width="2"/>
+    <line x1="28" y1="132" x2="28" y2="148" stroke="#223950" stroke-width="2"/>
+    <text x="66" y="98" fill="#944714" text-anchor="middle">+15</text>
+    <text x="66" y="123" fill="#08656b" text-anchor="middle">+4</text>
+    <line x1="104" y1="70" x2="104" y2="140" stroke="#88afac" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <text x="104" y="54" fill="#223950" text-anchor="middle">15</text>
+    <text x="104" y="167" fill="#223950" text-anchor="middle">4</text>
+    <line x1="104" y1="62" x2="104" y2="78" stroke="#223950" stroke-width="2"/>
+    <line x1="104" y1="132" x2="104" y2="148" stroke="#223950" stroke-width="2"/>
+    <text x="142" y="98" fill="#944714" text-anchor="middle">+15</text>
+    <text x="142" y="123" fill="#08656b" text-anchor="middle">+4</text>
+    <line x1="180" y1="70" x2="180" y2="140" stroke="#88afac" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <text x="180" y="54" fill="#223950" text-anchor="middle">30</text>
+    <text x="180" y="167" fill="#223950" text-anchor="middle">8</text>
+    <line x1="180" y1="62" x2="180" y2="78" stroke="#223950" stroke-width="2"/>
+    <line x1="180" y1="132" x2="180" y2="148" stroke="#223950" stroke-width="2"/>
+    <text x="218" y="98" fill="#944714" text-anchor="middle">+15</text>
+    <text x="218" y="123" fill="#08656b" text-anchor="middle">+4</text>
+    <line x1="256" y1="70" x2="256" y2="140" stroke="#88afac" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <text x="256" y="54" fill="#223950" text-anchor="middle">45</text>
+    <text x="256" y="167" fill="#223950" text-anchor="middle">12</text>
+    <line x1="256" y1="62" x2="256" y2="78" stroke="#223950" stroke-width="2"/>
+    <line x1="256" y1="132" x2="256" y2="148" stroke="#223950" stroke-width="2"/>
+    <text x="294" y="98" fill="#944714" text-anchor="middle">+15</text>
+    <text x="294" y="123" fill="#08656b" text-anchor="middle">+4</text>
+    <line x1="332" y1="70" x2="332" y2="140" stroke="#88afac" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <text x="332" y="54" fill="#223950" text-anchor="middle">60</text>
+    <text x="332" y="167" fill="#223950" text-anchor="middle">16</text>
+    <line x1="332" y1="62" x2="332" y2="78" stroke="#223950" stroke-width="2"/>
+    <line x1="332" y1="132" x2="332" y2="148" stroke="#223950" stroke-width="2"/>
+    <line x1="28" y1="70" x2="332" y2="70" stroke="#944714" stroke-width="3"/>
+    <line x1="28" y1="140" x2="332" y2="140" stroke="#08656b" stroke-width="3"/>
+  </g>
+</svg>

@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 283" width="720" height="566" role="img" aria-labelledby="title desc">
+  <title id="title">Four pencils and five erasers in every pack</title>
+  <desc id="desc">Each of the twelve columns contains four pencil marks above five eraser squares. The entire array uses 48 pencils and 60 erasers.</desc>
+  <rect width="360" height="283" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="24" fill="#223950" text-anchor="middle">12 identical packs</text>
+    <rect x="12" y="40" width="26" height="171" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <line x1="17" y1="53" x2="33" y2="53" stroke="#08656b" stroke-width="5"/>
+    <line x1="17" y1="68" x2="33" y2="68" stroke="#08656b" stroke-width="5"/>
+    <line x1="17" y1="83" x2="33" y2="83" stroke="#08656b" stroke-width="5"/>
+    <line x1="17" y1="98" x2="33" y2="98" stroke="#08656b" stroke-width="5"/>
+    <rect x="19" y="110" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="19" y="130" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="19" y="150" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="19" y="170" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="19" y="190" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <text x="25" y="235" fill="#223950" text-anchor="middle">1</text>
+    <rect x="40" y="40" width="26" height="171" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <line x1="45" y1="53" x2="61" y2="53" stroke="#08656b" stroke-width="5"/>
+    <line x1="45" y1="68" x2="61" y2="68" stroke="#08656b" stroke-width="5"/>
+    <line x1="45" y1="83" x2="61" y2="83" stroke="#08656b" stroke-width="5"/>
+    <line x1="45" y1="98" x2="61" y2="98" stroke="#08656b" stroke-width="5"/>
+    <rect x="47" y="110" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="47" y="130" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="47" y="150" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="47" y="170" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="47" y="190" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <text x="53" y="235" fill="#223950" text-anchor="middle">2</text>
+    <rect x="68" y="40" width="26" height="171" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <line x1="73" y1="53" x2="89" y2="53" stroke="#08656b" stroke-width="5"/>
+    <line x1="73" y1="68" x2="89" y2="68" stroke="#08656b" stroke-width="5"/>
+    <line x1="73" y1="83" x2="89" y2="83" stroke="#08656b" stroke-width="5"/>
+    <line x1="73" y1="98" x2="89" y2="98" stroke="#08656b" stroke-width="5"/>
+    <rect x="75" y="110" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="75" y="130" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="75" y="150" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="75" y="170" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="75" y="190" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <text x="81" y="235" fill="#223950" text-anchor="middle">3</text>
+    <rect x="96" y="40" width="26" height="171" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <line x1="101" y1="53" x2="117" y2="53" stroke="#08656b" stroke-width="5"/>
+    <line x1="101" y1="68" x2="117" y2="68" stroke="#08656b" stroke-width="5"/>
+    <line x1="101" y1="83" x2="117" y2="83" stroke="#08656b" stroke-width="5"/>
+    <line x1="101" y1="98" x2="117" y2="98" stroke="#08656b" stroke-width="5"/>
+    <rect x="103" y="110" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="103" y="130" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="103" y="150" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="103" y="170" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="103" y="190" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <text x="109" y="235" fill="#223950" text-anchor="middle">4</text>
+    <rect x="124" y="40" width="26" height="171" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <line x1="129" y1="53" x2="145" y2="53" stroke="#08656b" stroke-width="5"/>
+    <line x1="129" y1="68" x2="145" y2="68" stroke="#08656b" stroke-width="5"/>
+    <line x1="129" y1="83" x2="145" y2="83" stroke="#08656b" stroke-width="5"/>
+    <line x1="129" y1="98" x2="145" y2="98" stroke="#08656b" stroke-width="5"/>
+    <rect x="131" y="110" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="131" y="130" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="131" y="150" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="131" y="170" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="131" y="190" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <text x="137" y="235" fill="#223950" text-anchor="middle">5</text>
+    <rect x="152" y="40" width="26" height="171" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <line x1="157" y1="53" x2="173" y2="53" stroke="#08656b" stroke-width="5"/>
+    <line x1="157" y1="68" x2="173" y2="68" stroke="#08656b" stroke-width="5"/>
+    <line x1="157" y1="83" x2="173" y2="83" stroke="#08656b" stroke-width="5"/>
+    <line x1="157" y1="98" x2="173" y2="98" stroke="#08656b" stroke-width="5"/>
+    <rect x="159" y="110" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="159" y="130" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="159" y="150" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="159" y="170" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="159" y="190" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <text x="165" y="235" fill="#223950" text-anchor="middle">6</text>
+    <rect x="180" y="40" width="26" height="171" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <line x1="185" y1="53" x2="201" y2="53" stroke="#08656b" stroke-width="5"/>
+    <line x1="185" y1="68" x2="201" y2="68" stroke="#08656b" stroke-width="5"/>
+    <line x1="185" y1="83" x2="201" y2="83" stroke="#08656b" stroke-width="5"/>
+    <line x1="185" y1="98" x2="201" y2="98" stroke="#08656b" stroke-width="5"/>
+    <rect x="187" y="110" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="187" y="130" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="187" y="150" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="187" y="170" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="187" y="190" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <text x="193" y="235" fill="#223950" text-anchor="middle">7</text>
+    <rect x="208" y="40" width="26" height="171" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <line x1="213" y1="53" x2="229" y2="53" stroke="#08656b" stroke-width="5"/>
+    <line x1="213" y1="68" x2="229" y2="68" stroke="#08656b" stroke-width="5"/>
+    <line x1="213" y1="83" x2="229" y2="83" stroke="#08656b" stroke-width="5"/>
+    <line x1="213" y1="98" x2="229" y2="98" stroke="#08656b" stroke-width="5"/>
+    <rect x="215" y="110" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="215" y="130" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="215" y="150" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="215" y="170" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="215" y="190" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <text x="221" y="235" fill="#223950" text-anchor="middle">8</text>
+    <rect x="236" y="40" width="26" height="171" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <line x1="241" y1="53" x2="257" y2="53" stroke="#08656b" stroke-width="5"/>
+    <line x1="241" y1="68" x2="257" y2="68" stroke="#08656b" stroke-width="5"/>
+    <line x1="241" y1="83" x2="257" y2="83" stroke="#08656b" stroke-width="5"/>
+    <line x1="241" y1="98" x2="257" y2="98" stroke="#08656b" stroke-width="5"/>
+    <rect x="243" y="110" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="243" y="130" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="243" y="150" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="243" y="170" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="243" y="190" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <text x="249" y="235" fill="#223950" text-anchor="middle">9</text>
+    <rect x="264" y="40" width="26" height="171" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <line x1="269" y1="53" x2="285" y2="53" stroke="#08656b" stroke-width="5"/>
+    <line x1="269" y1="68" x2="285" y2="68" stroke="#08656b" stroke-width="5"/>
+    <line x1="269" y1="83" x2="285" y2="83" stroke="#08656b" stroke-width="5"/>
+    <line x1="269" y1="98" x2="285" y2="98" stroke="#08656b" stroke-width="5"/>
+    <rect x="271" y="110" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="271" y="130" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="271" y="150" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="271" y="170" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="271" y="190" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <text x="277" y="235" fill="#223950" text-anchor="middle">10</text>
+    <rect x="292" y="40" width="26" height="171" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <line x1="297" y1="53" x2="313" y2="53" stroke="#08656b" stroke-width="5"/>
+    <line x1="297" y1="68" x2="313" y2="68" stroke="#08656b" stroke-width="5"/>
+    <line x1="297" y1="83" x2="313" y2="83" stroke="#08656b" stroke-width="5"/>
+    <line x1="297" y1="98" x2="313" y2="98" stroke="#08656b" stroke-width="5"/>
+    <rect x="299" y="110" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="299" y="130" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="299" y="150" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="299" y="170" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="299" y="190" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <text x="305" y="235" fill="#223950" text-anchor="middle">11</text>
+    <rect x="320" y="40" width="26" height="171" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <line x1="325" y1="53" x2="341" y2="53" stroke="#08656b" stroke-width="5"/>
+    <line x1="325" y1="68" x2="341" y2="68" stroke="#08656b" stroke-width="5"/>
+    <line x1="325" y1="83" x2="341" y2="83" stroke="#08656b" stroke-width="5"/>
+    <line x1="325" y1="98" x2="341" y2="98" stroke="#08656b" stroke-width="5"/>
+    <rect x="327" y="110" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="327" y="130" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="327" y="150" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="327" y="170" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <rect x="327" y="190" width="12" height="12" fill="#ffdfbf" stroke="#944714" stroke-width="1.5"/>
+    <text x="333" y="235" fill="#223950" text-anchor="middle">12</text>
+    <text x="180" y="268" fill="#223950" text-anchor="middle">4 pencils + 5 erasers per pack</text>
+  </g>
+</svg>

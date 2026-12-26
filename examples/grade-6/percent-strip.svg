@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="720" height="440" role="img" aria-labelledby="title desc">
+  <title id="title">Percent of the club</title>
+  <desc id="desc">7 of twenty cells are marked. The marked cells represent 35 percent of 80 members, or 28 people.</desc>
+  <rect width="360" height="220" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="30" y="33" fill="#223950" text-anchor="middle">0%</text>
+    <text x="330" y="33" fill="#223950" text-anchor="middle">100%</text>
+    <text x="135" y="33" fill="#944714" text-anchor="middle">35%</text>
+    <rect x="30" y="57" width="15" height="47" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="45" y="57" width="15" height="47" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="60" y="57" width="15" height="47" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="75" y="57" width="15" height="47" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="90" y="57" width="15" height="47" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="105" y="57" width="15" height="47" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="120" y="57" width="15" height="47" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="135" y="57" width="15" height="47" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="150" y="57" width="15" height="47" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="165" y="57" width="15" height="47" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="180" y="57" width="15" height="47" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="195" y="57" width="15" height="47" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="210" y="57" width="15" height="47" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="225" y="57" width="15" height="47" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="240" y="57" width="15" height="47" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="255" y="57" width="15" height="47" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="270" y="57" width="15" height="47" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="285" y="57" width="15" height="47" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="300" y="57" width="15" height="47" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="315" y="57" width="15" height="47" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <line x1="33" y1="95" x2="42" y2="66" stroke="#08656b" stroke-width="2"/>
+    <line x1="48" y1="95" x2="57" y2="66" stroke="#08656b" stroke-width="2"/>
+    <line x1="63" y1="95" x2="72" y2="66" stroke="#08656b" stroke-width="2"/>
+    <line x1="78" y1="95" x2="87" y2="66" stroke="#08656b" stroke-width="2"/>
+    <line x1="93" y1="95" x2="102" y2="66" stroke="#08656b" stroke-width="2"/>
+    <line x1="108" y1="95" x2="117" y2="66" stroke="#08656b" stroke-width="2"/>
+    <line x1="123" y1="95" x2="132" y2="66" stroke="#08656b" stroke-width="2"/>
+    <line x1="135" y1="38" x2="135" y2="122" stroke="#944714" stroke-width="3"/>
+    <text x="30" y="139" fill="#223950" text-anchor="middle">0</text>
+    <text x="135" y="139" fill="#944714" text-anchor="middle">28</text>
+    <text x="330" y="139" fill="#223950" text-anchor="middle">80</text>
+    <text x="180" y="168" fill="#223950" text-anchor="middle">Club members</text>
+    <text x="180" y="202" fill="#08656b" text-anchor="middle">One cell = 5% = 4 members</text>
+  </g>
+</svg>

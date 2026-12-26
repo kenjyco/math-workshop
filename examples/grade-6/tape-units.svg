@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 174" width="720" height="348" role="img" aria-labelledby="title desc">
+  <title id="title">Tape from the first minute</title>
+  <desc id="desc">Three equal yard intervals align with nine equal foot intervals. Every third foot mark meets a yard mark.</desc>
+  <rect width="360" height="174" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="72" y="31" fill="#223950" text-anchor="middle">1 yard</text>
+    <rect x="18" y="45" width="108" height="36" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="18" y="81" width="36" height="44" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <text x="36" y="110" fill="#223950" text-anchor="middle">1</text>
+    <rect x="54" y="81" width="36" height="44" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <text x="72" y="110" fill="#223950" text-anchor="middle">2</text>
+    <rect x="90" y="81" width="36" height="44" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <text x="108" y="110" fill="#223950" text-anchor="middle">3</text>
+    <text x="180" y="31" fill="#223950" text-anchor="middle">1 yard</text>
+    <rect x="126" y="45" width="108" height="36" fill="#fff0dd" stroke="#223950" stroke-width="1.5"/>
+    <rect x="126" y="81" width="36" height="44" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <text x="144" y="110" fill="#223950" text-anchor="middle">4</text>
+    <rect x="162" y="81" width="36" height="44" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="110" fill="#223950" text-anchor="middle">5</text>
+    <rect x="198" y="81" width="36" height="44" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <text x="216" y="110" fill="#223950" text-anchor="middle">6</text>
+    <text x="288" y="31" fill="#223950" text-anchor="middle">1 yard</text>
+    <rect x="234" y="45" width="108" height="36" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="234" y="81" width="36" height="44" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <text x="252" y="110" fill="#223950" text-anchor="middle">7</text>
+    <rect x="270" y="81" width="36" height="44" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <text x="288" y="110" fill="#223950" text-anchor="middle">8</text>
+    <rect x="306" y="81" width="36" height="44" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <text x="324" y="110" fill="#223950" text-anchor="middle">9</text>
+    <text x="180" y="153" fill="#223950" text-anchor="middle">Feet from the start</text>
+  </g>
+</svg>

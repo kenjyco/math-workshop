@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 151" width="720" height="302" role="img" aria-labelledby="title desc">
+  <title id="title">Two repeats of the bead pattern</title>
+  <desc id="desc">Each row has two plain beads and three striped beads. Together there are four plain and six striped.</desc>
+  <rect width="360" height="151" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <rect x="18" y="10" width="324" height="48" fill="white" stroke="#08656b" stroke-width="1.5"/>
+    <line x1="42" y1="34" x2="318" y2="34" stroke="#223950" stroke-width="2"/>
+    <circle cx="60" cy="34" r="18" fill="#d3ede9" stroke="#223950" stroke-width="2"/>
+    <circle cx="120" cy="34" r="18" fill="#d3ede9" stroke="#223950" stroke-width="2"/>
+    <circle cx="180" cy="34" r="18" fill="#ffe1c2" stroke="#223950" stroke-width="2"/>
+    <line x1="166" y1="28" x2="194" y2="28" stroke="#944714" stroke-width="3"/>
+    <line x1="166" y1="34" x2="194" y2="34" stroke="#944714" stroke-width="3"/>
+    <line x1="166" y1="40" x2="194" y2="40" stroke="#944714" stroke-width="3"/>
+    <circle cx="240" cy="34" r="18" fill="#ffe1c2" stroke="#223950" stroke-width="2"/>
+    <line x1="226" y1="28" x2="254" y2="28" stroke="#944714" stroke-width="3"/>
+    <line x1="226" y1="34" x2="254" y2="34" stroke="#944714" stroke-width="3"/>
+    <line x1="226" y1="40" x2="254" y2="40" stroke="#944714" stroke-width="3"/>
+    <circle cx="300" cy="34" r="18" fill="#ffe1c2" stroke="#223950" stroke-width="2"/>
+    <line x1="286" y1="28" x2="314" y2="28" stroke="#944714" stroke-width="3"/>
+    <line x1="286" y1="34" x2="314" y2="34" stroke="#944714" stroke-width="3"/>
+    <line x1="286" y1="40" x2="314" y2="40" stroke="#944714" stroke-width="3"/>
+    <rect x="18" y="64" width="324" height="48" fill="white" stroke="#08656b" stroke-width="1.5"/>
+    <line x1="42" y1="88" x2="318" y2="88" stroke="#223950" stroke-width="2"/>
+    <circle cx="60" cy="88" r="18" fill="#d3ede9" stroke="#223950" stroke-width="2"/>
+    <circle cx="120" cy="88" r="18" fill="#d3ede9" stroke="#223950" stroke-width="2"/>
+    <circle cx="180" cy="88" r="18" fill="#ffe1c2" stroke="#223950" stroke-width="2"/>
+    <line x1="166" y1="82" x2="194" y2="82" stroke="#944714" stroke-width="3"/>
+    <line x1="166" y1="88" x2="194" y2="88" stroke="#944714" stroke-width="3"/>
+    <line x1="166" y1="94" x2="194" y2="94" stroke="#944714" stroke-width="3"/>
+    <circle cx="240" cy="88" r="18" fill="#ffe1c2" stroke="#223950" stroke-width="2"/>
+    <line x1="226" y1="82" x2="254" y2="82" stroke="#944714" stroke-width="3"/>
+    <line x1="226" y1="88" x2="254" y2="88" stroke="#944714" stroke-width="3"/>
+    <line x1="226" y1="94" x2="254" y2="94" stroke="#944714" stroke-width="3"/>
+    <circle cx="300" cy="88" r="18" fill="#ffe1c2" stroke="#223950" stroke-width="2"/>
+    <line x1="286" y1="82" x2="314" y2="82" stroke="#944714" stroke-width="3"/>
+    <line x1="286" y1="88" x2="314" y2="88" stroke="#944714" stroke-width="3"/>
+    <line x1="286" y1="94" x2="314" y2="94" stroke="#944714" stroke-width="3"/>
+    <text x="90" y="138" fill="#08656b" text-anchor="middle">4 plain</text>
+    <text x="240" y="138" fill="#944714" text-anchor="middle">6 striped</text>
+  </g>
+</svg>
