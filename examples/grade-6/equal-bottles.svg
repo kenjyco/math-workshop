@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 173" width="720" height="346" role="img" aria-labelledby="title desc">
+  <title id="title">Three matching volumes</title>
+  <desc id="desc">Each of three equal amounts measures one and a half liters. The scale below gives the running total in liters.</desc>
+  <rect width="360" height="173" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="22" fill="#223950" text-anchor="middle">4.5 liters</text>
+    <rect x="30" y="39" width="100" height="40" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="30" y="89" width="100" height="40" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="80" y="65" fill="#223950" text-anchor="middle">x</text>
+    <text x="80" y="115" fill="#223950" text-anchor="middle">1.5</text>
+    <rect x="130" y="39" width="100" height="40" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="130" y="89" width="100" height="40" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="65" fill="#223950" text-anchor="middle">x</text>
+    <text x="180" y="115" fill="#223950" text-anchor="middle">1.5</text>
+    <rect x="230" y="39" width="100" height="40" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="230" y="89" width="100" height="40" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="280" y="65" fill="#223950" text-anchor="middle">x</text>
+    <text x="280" y="115" fill="#223950" text-anchor="middle">1.5</text>
+    <line x1="30" y1="129" x2="30" y2="138" stroke="#223950" stroke-width="2"/>
+    <text x="30" y="158" fill="#223950" text-anchor="middle">0</text>
+    <line x1="130" y1="129" x2="130" y2="138" stroke="#223950" stroke-width="2"/>
+    <text x="130" y="158" fill="#223950" text-anchor="middle">1.5</text>
+    <line x1="230" y1="129" x2="230" y2="138" stroke="#223950" stroke-width="2"/>
+    <text x="230" y="158" fill="#223950" text-anchor="middle">3</text>
+    <line x1="330" y1="129" x2="330" y2="138" stroke="#223950" stroke-width="2"/>
+    <text x="330" y="158" fill="#223950" text-anchor="middle">4.5</text>
+  </g>
+</svg>

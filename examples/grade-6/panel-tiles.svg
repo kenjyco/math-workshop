@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 178" width="720" height="356" role="img" aria-labelledby="title desc">
+  <title id="title">Two square panels and spares</title>
+  <desc id="desc">Each of two squares has sixteen tiles. The three spare tiles stand apart.</desc>
+  <rect width="360" height="178" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <rect x="17" y="19" width="29" height="29" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="17" y="48" width="29" height="29" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="17" y="77" width="29" height="29" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="17" y="106" width="29" height="29" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="46" y="19" width="29" height="29" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="46" y="48" width="29" height="29" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="46" y="77" width="29" height="29" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="46" y="106" width="29" height="29" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="75" y="19" width="29" height="29" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="75" y="48" width="29" height="29" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="75" y="77" width="29" height="29" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="75" y="106" width="29" height="29" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="104" y="19" width="29" height="29" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="104" y="48" width="29" height="29" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="104" y="77" width="29" height="29" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="104" y="106" width="29" height="29" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="151" y="19" width="29" height="29" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="151" y="48" width="29" height="29" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="151" y="77" width="29" height="29" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="151" y="106" width="29" height="29" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="180" y="19" width="29" height="29" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="180" y="48" width="29" height="29" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="180" y="77" width="29" height="29" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="180" y="106" width="29" height="29" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="209" y="19" width="29" height="29" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="209" y="48" width="29" height="29" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="209" y="77" width="29" height="29" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="209" y="106" width="29" height="29" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="238" y="19" width="29" height="29" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="238" y="48" width="29" height="29" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="238" y="77" width="29" height="29" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="238" y="106" width="29" height="29" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="302" y="24" width="29" height="29" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <rect x="302" y="63" width="29" height="29" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <rect x="302" y="102" width="29" height="29" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="75" y="160" fill="#223950" text-anchor="middle">4 × 4</text>
+    <text x="209" y="160" fill="#223950" text-anchor="middle">4 × 4</text>
+    <text x="317" y="160" fill="#944714" text-anchor="middle">3 extra</text>
+  </g>
+</svg>

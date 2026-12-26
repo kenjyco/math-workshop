@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 207" width="720" height="414" role="img" aria-labelledby="title desc">
+  <title id="title">The same length removed twice</title>
+  <desc id="desc">Each strip measures seventeen quarter meters. Six quarters at the right of each leave eleven on the left.</desc>
+  <rect width="360" height="207" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="22" fill="#223950" text-anchor="middle">4.25 m in all</text>
+    <rect x="27" y="39" width="198" height="40" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="225" y="39" width="108" height="40" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="279" y="65" fill="#944714" text-anchor="middle">1.5 m</text>
+    <line x1="27" y1="79" x2="27" y2="88" stroke="#223950" stroke-width="1.5"/>
+    <line x1="45" y1="79" x2="45" y2="88" stroke="#223950" stroke-width="1.5"/>
+    <line x1="63" y1="79" x2="63" y2="88" stroke="#223950" stroke-width="1.5"/>
+    <line x1="81" y1="79" x2="81" y2="88" stroke="#223950" stroke-width="1.5"/>
+    <line x1="99" y1="79" x2="99" y2="88" stroke="#223950" stroke-width="1.5"/>
+    <line x1="117" y1="79" x2="117" y2="88" stroke="#223950" stroke-width="1.5"/>
+    <line x1="135" y1="79" x2="135" y2="88" stroke="#223950" stroke-width="1.5"/>
+    <line x1="153" y1="79" x2="153" y2="88" stroke="#223950" stroke-width="1.5"/>
+    <line x1="171" y1="79" x2="171" y2="88" stroke="#223950" stroke-width="1.5"/>
+    <line x1="189" y1="79" x2="189" y2="88" stroke="#223950" stroke-width="1.5"/>
+    <line x1="207" y1="79" x2="207" y2="88" stroke="#223950" stroke-width="1.5"/>
+    <line x1="225" y1="79" x2="225" y2="88" stroke="#223950" stroke-width="1.5"/>
+    <line x1="243" y1="79" x2="243" y2="88" stroke="#223950" stroke-width="1.5"/>
+    <line x1="261" y1="79" x2="261" y2="88" stroke="#223950" stroke-width="1.5"/>
+    <line x1="279" y1="79" x2="279" y2="88" stroke="#223950" stroke-width="1.5"/>
+    <line x1="297" y1="79" x2="297" y2="88" stroke="#223950" stroke-width="1.5"/>
+    <line x1="315" y1="79" x2="315" y2="88" stroke="#223950" stroke-width="1.5"/>
+    <line x1="333" y1="79" x2="333" y2="88" stroke="#223950" stroke-width="1.5"/>
+    <rect x="27" y="114" width="198" height="40" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="225" y="114" width="108" height="40" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="279" y="140" fill="#944714" text-anchor="middle">1.5 m</text>
+    <line x1="27" y1="154" x2="27" y2="163" stroke="#223950" stroke-width="1.5"/>
+    <line x1="45" y1="154" x2="45" y2="163" stroke="#223950" stroke-width="1.5"/>
+    <line x1="63" y1="154" x2="63" y2="163" stroke="#223950" stroke-width="1.5"/>
+    <line x1="81" y1="154" x2="81" y2="163" stroke="#223950" stroke-width="1.5"/>
+    <line x1="99" y1="154" x2="99" y2="163" stroke="#223950" stroke-width="1.5"/>
+    <line x1="117" y1="154" x2="117" y2="163" stroke="#223950" stroke-width="1.5"/>
+    <line x1="135" y1="154" x2="135" y2="163" stroke="#223950" stroke-width="1.5"/>
+    <line x1="153" y1="154" x2="153" y2="163" stroke="#223950" stroke-width="1.5"/>
+    <line x1="171" y1="154" x2="171" y2="163" stroke="#223950" stroke-width="1.5"/>
+    <line x1="189" y1="154" x2="189" y2="163" stroke="#223950" stroke-width="1.5"/>
+    <line x1="207" y1="154" x2="207" y2="163" stroke="#223950" stroke-width="1.5"/>
+    <line x1="225" y1="154" x2="225" y2="163" stroke="#223950" stroke-width="1.5"/>
+    <line x1="243" y1="154" x2="243" y2="163" stroke="#223950" stroke-width="1.5"/>
+    <line x1="261" y1="154" x2="261" y2="163" stroke="#223950" stroke-width="1.5"/>
+    <line x1="279" y1="154" x2="279" y2="163" stroke="#223950" stroke-width="1.5"/>
+    <line x1="297" y1="154" x2="297" y2="163" stroke="#223950" stroke-width="1.5"/>
+    <line x1="315" y1="154" x2="315" y2="163" stroke="#223950" stroke-width="1.5"/>
+    <line x1="333" y1="154" x2="333" y2="163" stroke="#223950" stroke-width="1.5"/>
+    <text x="126" y="65" fill="#223950" text-anchor="middle">x meters</text>
+    <text x="126" y="140" fill="#223950" text-anchor="middle">11 quarters</text>
+    <text x="180" y="190" fill="#223950" text-anchor="middle">Each interval is ¼ m</text>
+  </g>
+</svg>

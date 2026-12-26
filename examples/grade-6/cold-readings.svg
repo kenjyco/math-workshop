@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 175" width="720" height="350" role="img" aria-labelledby="title desc">
+  <title id="title">Compare positions with zero</title>
+  <desc id="desc">Each short step is one half. The negative readings are nine and three half steps left of zero.</desc>
+  <rect width="360" height="175" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <line x1="30" y1="91" x2="330" y2="91" stroke="#223950" stroke-width="2"/>
+    <line x1="30" y1="81" x2="30" y2="101" stroke="#223950" stroke-width="2"/>
+    <text x="30" y="123" fill="#223950" text-anchor="middle">−5</text>
+    <line x1="55" y1="85" x2="55" y2="97" stroke="#223950" stroke-width="2"/>
+    <line x1="80" y1="81" x2="80" y2="101" stroke="#223950" stroke-width="2"/>
+    <text x="80" y="123" fill="#223950" text-anchor="middle">−4</text>
+    <line x1="105" y1="85" x2="105" y2="97" stroke="#223950" stroke-width="2"/>
+    <line x1="130" y1="81" x2="130" y2="101" stroke="#223950" stroke-width="2"/>
+    <text x="130" y="123" fill="#223950" text-anchor="middle">−3</text>
+    <line x1="155" y1="85" x2="155" y2="97" stroke="#223950" stroke-width="2"/>
+    <line x1="180" y1="81" x2="180" y2="101" stroke="#223950" stroke-width="2"/>
+    <text x="180" y="123" fill="#223950" text-anchor="middle">−2</text>
+    <line x1="205" y1="85" x2="205" y2="97" stroke="#223950" stroke-width="2"/>
+    <line x1="230" y1="81" x2="230" y2="101" stroke="#223950" stroke-width="2"/>
+    <text x="230" y="123" fill="#223950" text-anchor="middle">−1</text>
+    <line x1="255" y1="85" x2="255" y2="97" stroke="#223950" stroke-width="2"/>
+    <line x1="280" y1="81" x2="280" y2="101" stroke="#223950" stroke-width="2"/>
+    <text x="280" y="123" fill="#223950" text-anchor="middle">0</text>
+    <line x1="305" y1="85" x2="305" y2="97" stroke="#223950" stroke-width="2"/>
+    <line x1="330" y1="81" x2="330" y2="101" stroke="#223950" stroke-width="2"/>
+    <text x="330" y="123" fill="#223950" text-anchor="middle">1</text>
+    <line x1="280" y1="37" x2="55" y2="37" stroke="#944714" stroke-width="3"/>
+    <line x1="55" y1="37" x2="55" y2="90" stroke="#944714" stroke-width="2" stroke-dasharray="4 2"/>
+    <line x1="280" y1="37" x2="280" y2="91" stroke="#944714" stroke-width="2" stroke-dasharray="4 2"/>
+    <circle cx="55" cy="91" r="6" fill="#944714" stroke="white" stroke-width="1.5"/>
+    <text x="55" y="26" fill="#944714" text-anchor="middle">−4.5</text>
+    <line x1="280" y1="68" x2="205" y2="68" stroke="#08656b" stroke-width="3"/>
+    <line x1="205" y1="68" x2="205" y2="90" stroke="#08656b" stroke-width="2" stroke-dasharray="4 2"/>
+    <line x1="280" y1="68" x2="280" y2="91" stroke="#08656b" stroke-width="2" stroke-dasharray="4 2"/>
+    <circle cx="205" cy="91" r="6" fill="#08656b" stroke="white" stroke-width="1.5"/>
+    <text x="205" y="57" fill="#08656b" text-anchor="middle">−1.5</text>
+    <text x="180" y="158" fill="#223950" text-anchor="middle">Temperature (°C)</text>
+  </g>
+</svg>
