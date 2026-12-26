@@ -1,0 +1,75 @@
+<svg aria-labelledby="title desc" xmlns="http://www.w3.org/2000/svg" role="img" width="440" height="543" viewBox="0 0 440 543">
+  <title id="title">Share the same third of a liter</title>
+  <desc id="desc">Only the first third of each liter outline contains juice. Two people each take one sixth of a liter. Four people each take one twelfth. Unfilled reference pieces stay in place.</desc>
+  <rect width="440" fill="#fff" height="543" />
+  <g font-family="system-ui, sans-serif" fill="#20333a" font-size="13">
+    <text x="14" y="30" font-size="17" font-weight="650">Share the same third of a liter</text>
+    <path d="M28.0 59H340.0" stroke="#263a40" />
+    <path d="M28.0 54v10" stroke="#243b43" />
+    <text x="28.0" y="78" text-anchor="middle">0 L</text>
+    <path d="M340.0 54v10" stroke="#243b43" />
+    <text x="340.0" y="78" text-anchor="middle">1 L</text>
+    <text x="14" y="107" font-weight="600">Available third · 2 people</text>
+    <rect x="28.0" y="116" width="52.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="0" data-end="1/6" />
+    <rect x="80.0" y="116" width="52.0" height="23" fill="url(#piece1)" stroke="#334b52" stroke-dasharray="none" data-start="1/6" data-end="1/3" />
+    <rect x="132.0" y="116" width="52.0" height="23" fill="white" stroke="#334b52" stroke-dasharray="4 2" data-start="1/3" data-end="1/2" />
+    <rect x="184.0" y="116" width="52.0" height="23" fill="white" stroke="#334b52" stroke-dasharray="4 2" data-start="1/2" data-end="2/3" />
+    <rect x="236.0" y="116" width="52.0" height="23" fill="white" stroke="#334b52" stroke-dasharray="4 2" data-start="2/3" data-end="5/6" />
+    <rect x="288.0" y="116" width="52.0" height="23" fill="white" stroke="#334b52" stroke-dasharray="4 2" data-start="5/6" data-end="1" />
+    <text x="14" y="163" font-weight="600">Person 1 · piece 1</text>
+    <rect x="28.0" y="172" width="52.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="0" data-end="1/6" />
+    <text x="14" y="219" font-weight="600">Person 2 · piece 2</text>
+    <rect x="28.0" y="228" width="52.0" height="23" fill="url(#piece1)" stroke="#334b52" stroke-dasharray="none" data-start="0" data-end="1/6" />
+    <text x="14" y="275" font-weight="600">Available third · 4 people</text>
+    <rect x="28.0" y="284" width="26.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="0" data-end="1/12" />
+    <rect x="54.0" y="284" width="26.0" height="23" fill="url(#piece1)" stroke="#334b52" stroke-dasharray="none" data-start="1/12" data-end="1/6" />
+    <rect x="80.0" y="284" width="26.0" height="23" fill="url(#piece2)" stroke="#334b52" stroke-dasharray="none" data-start="1/6" data-end="1/4" />
+    <rect x="106.0" y="284" width="26.0" height="23" fill="url(#piece3)" stroke="#334b52" stroke-dasharray="none" data-start="1/4" data-end="1/3" />
+    <rect x="132.0" y="284" width="26.0" height="23" fill="white" stroke="#334b52" stroke-dasharray="4 2" data-start="1/3" data-end="5/12" />
+    <rect x="158.0" y="284" width="26.0" height="23" fill="white" stroke="#334b52" stroke-dasharray="4 2" data-start="5/12" data-end="1/2" />
+    <rect x="184.0" y="284" width="26.0" height="23" fill="white" stroke="#334b52" stroke-dasharray="4 2" data-start="1/2" data-end="7/12" />
+    <rect x="210.0" y="284" width="26.0" height="23" fill="white" stroke="#334b52" stroke-dasharray="4 2" data-start="7/12" data-end="2/3" />
+    <rect x="236.0" y="284" width="26.0" height="23" fill="white" stroke="#334b52" stroke-dasharray="4 2" data-start="2/3" data-end="3/4" />
+    <rect x="262.0" y="284" width="26.0" height="23" fill="white" stroke="#334b52" stroke-dasharray="4 2" data-start="3/4" data-end="5/6" />
+    <rect x="288.0" y="284" width="26.0" height="23" fill="white" stroke="#334b52" stroke-dasharray="4 2" data-start="5/6" data-end="11/12" />
+    <rect x="314.0" y="284" width="26.0" height="23" fill="white" stroke="#334b52" stroke-dasharray="4 2" data-start="11/12" data-end="1" />
+    <text x="14" y="331" font-weight="600">Person 1 · piece 1</text>
+    <rect x="28.0" y="340" width="26.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="0" data-end="1/12" />
+    <text x="14" y="387" font-weight="600">Person 2 · piece 2</text>
+    <rect x="28.0" y="396" width="26.0" height="23" fill="url(#piece1)" stroke="#334b52" stroke-dasharray="none" data-start="0" data-end="1/12" />
+    <text x="14" y="443" font-weight="600">Person 3 · piece 3</text>
+    <rect x="28.0" y="452" width="26.0" height="23" fill="url(#piece2)" stroke="#334b52" stroke-dasharray="none" data-start="0" data-end="1/12" />
+    <text x="14" y="499" font-weight="600">Person 4 · piece 4</text>
+    <rect x="28.0" y="508" width="26.0" height="23" fill="url(#piece3)" stroke="#334b52" stroke-dasharray="none" data-start="0" data-end="1/12" />
+  </g>
+  <defs>
+    <pattern id="piece0" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#bddcd6" />
+      <path d="M0 7L7 0" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece1" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#f4d7ac" />
+      <path d="M0 0L7 7" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece2" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#c8d8ee" />
+      <path d="M0 4H7" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece3" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#e6cbdc" />
+      <path d="M3 0V7" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece4" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#dcd8b8" />
+      <path d="M1 2H3 M4 6H6" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece5" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#bebfdc" />
+      <path d="M4 0V3" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece6" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#c2d7b9" />
+      <path d="M0 5L3 5" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+  </defs>
+</svg>

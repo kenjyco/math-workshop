@@ -1,0 +1,80 @@
+<svg aria-labelledby="title desc" xmlns="http://www.w3.org/2000/svg" role="img" width="712" height="229" viewBox="0 0 712 229">
+  <title id="title">Four equal amounts from six liters</title>
+  <desc id="desc">The group boundaries are 0, 1½, 3, 4½ and 6 L. Three groups cover 4½ L.</desc>
+  <rect width="712" fill="#fff" height="229" />
+  <g font-family="system-ui, sans-serif" fill="#20333a" font-size="13">
+    <text x="14" y="30" font-size="17" font-weight="650">Four equal amounts from six liters</text>
+    <path d="M28.0 59H676.0" stroke="#263a40" />
+    <path d="M28.0 54v10" stroke="#243b43" />
+    <text x="28.0" y="78" text-anchor="middle">0 L</text>
+    <path d="M136.0 54v10" stroke="#243b43" />
+    <text x="136.0" y="78" text-anchor="middle">1 L</text>
+    <path d="M244.0 54v10" stroke="#243b43" />
+    <text x="244.0" y="78" text-anchor="middle">2 L</text>
+    <path d="M352.0 54v10" stroke="#243b43" />
+    <text x="352.0" y="78" text-anchor="middle">3 L</text>
+    <path d="M460.0 54v10" stroke="#243b43" />
+    <text x="460.0" y="78" text-anchor="middle">4 L</text>
+    <path d="M568.0 54v10" stroke="#243b43" />
+    <text x="568.0" y="78" text-anchor="middle">5 L</text>
+    <path d="M676.0 54v10" stroke="#243b43" />
+    <text x="676.0" y="78" text-anchor="middle">6 L</text>
+    <text x="14" y="107" font-weight="600">Divide 6 L into four equal amounts</text>
+    <rect x="28.0" y="116" width="162.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="0" data-end="3/2" />
+    <text x="109.0" y="132" text-anchor="middle" font-size="12">1</text>
+    <rect x="190.0" y="116" width="162.0" height="23" fill="url(#piece1)" stroke="#334b52" stroke-dasharray="none" data-start="3/2" data-end="3" />
+    <text x="271.0" y="132" text-anchor="middle" font-size="12">2</text>
+    <rect x="352.0" y="116" width="162.0" height="23" fill="url(#piece2)" stroke="#334b52" stroke-dasharray="none" data-start="3" data-end="9/2" />
+    <text x="433.0" y="132" text-anchor="middle" font-size="12">3</text>
+    <rect x="514.0" y="116" width="162.0" height="23" fill="url(#piece3)" stroke="#334b52" stroke-dasharray="none" data-start="9/2" data-end="6" />
+    <text x="595.0" y="132" text-anchor="middle" font-size="12">4</text>
+    <path d="M82.0 116v23" stroke="#334b52" />
+    <path d="M136.0 116v23" stroke="#334b52" />
+    <path d="M190.0 116v23" stroke="#334b52" />
+    <path d="M244.0 116v23" stroke="#334b52" />
+    <path d="M298.0 116v23" stroke="#334b52" />
+    <path d="M352.0 116v23" stroke="#334b52" />
+    <path d="M406.0 116v23" stroke="#334b52" />
+    <path d="M460.0 116v23" stroke="#334b52" />
+    <path d="M514.0 116v23" stroke="#334b52" />
+    <path d="M568.0 116v23" stroke="#334b52" />
+    <path d="M622.0 116v23" stroke="#334b52" />
+    <text x="14" y="163" font-weight="600">Take three amounts · leave the fourth in the jug</text>
+    <rect x="28.0" y="172" width="162.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="0" data-end="3/2" />
+    <rect x="190.0" y="172" width="162.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="3/2" data-end="3" />
+    <rect x="352.0" y="172" width="162.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="3" data-end="9/2" />
+    <rect x="514.0" y="172" width="162.0" height="23" fill="white" stroke="#334b52" stroke-dasharray="4 2" data-start="9/2" data-end="6" />
+    <path d="M28.0 198v5H514.0v-5" stroke="#243940" fill="none" />
+    <text x="271.0" y="218" text-anchor="middle">4 1/2 L used</text>
+  </g>
+  <defs>
+    <pattern id="piece0" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#bddcd6" />
+      <path d="M0 7L7 0" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece1" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#f4d7ac" />
+      <path d="M0 0L7 7" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece2" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#c8d8ee" />
+      <path d="M0 4H7" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece3" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#e6cbdc" />
+      <path d="M3 0V7" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece4" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#dcd8b8" />
+      <path d="M1 2H3 M4 6H6" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece5" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#bebfdc" />
+      <path d="M4 0V3" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece6" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#c2d7b9" />
+      <path d="M0 5L3 5" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+  </defs>
+</svg>

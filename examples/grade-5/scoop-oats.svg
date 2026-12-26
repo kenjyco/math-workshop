@@ -1,0 +1,83 @@
+<svg aria-labelledby="title desc" xmlns="http://www.w3.org/2000/svg" role="img" width="440" height="375" viewBox="0 0 440 375">
+  <title id="title">Count full scoops across two cups</title>
+  <desc id="desc">Six third-cup scoops, or eight quarter-cup scoops, fit into two cups. Each number is inside one serving interval. With no oats there are no serving intervals.</desc>
+  <rect width="440" fill="#fff" height="375" />
+  <g font-family="system-ui, sans-serif" fill="#20333a" font-size="13">
+    <text x="14" y="30" font-size="17" font-weight="650">Count full scoops across two cups</text>
+    <path d="M28.0 59H388.0" stroke="#263a40" />
+    <path d="M28.0 54v10" stroke="#243b43" />
+    <text x="28.0" y="78" text-anchor="middle">0 cups</text>
+    <path d="M208.0 54v10" stroke="#243b43" />
+    <text x="208.0" y="78" text-anchor="middle">1 cup</text>
+    <path d="M388.0 54v10" stroke="#243b43" />
+    <text x="388.0" y="78" text-anchor="middle">2 cups</text>
+    <text x="14" y="107" font-weight="600">Scoop size · 1/3 cup</text>
+    <rect x="28.0" y="116" width="60.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="0" data-end="1/3" />
+    <text x="14" y="163" font-weight="600">Servings in two cups</text>
+    <rect x="28.0" y="172" width="60.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="0" data-end="1/3" />
+    <text x="58.0" y="188" text-anchor="middle" font-size="12">1</text>
+    <rect x="88.0" y="172" width="60.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="1/3" data-end="2/3" />
+    <text x="118.0" y="188" text-anchor="middle" font-size="12">2</text>
+    <rect x="148.0" y="172" width="60.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="2/3" data-end="1" />
+    <text x="178.0" y="188" text-anchor="middle" font-size="12">3</text>
+    <rect x="208.0" y="172" width="60.0" height="23" fill="url(#piece1)" stroke="#334b52" stroke-dasharray="none" data-start="1" data-end="4/3" />
+    <text x="238.0" y="188" text-anchor="middle" font-size="12">4</text>
+    <rect x="268.0" y="172" width="60.0" height="23" fill="url(#piece1)" stroke="#334b52" stroke-dasharray="none" data-start="4/3" data-end="5/3" />
+    <text x="298.0" y="188" text-anchor="middle" font-size="12">5</text>
+    <rect x="328.0" y="172" width="60.0" height="23" fill="url(#piece1)" stroke="#334b52" stroke-dasharray="none" data-start="5/3" data-end="2" />
+    <text x="358.0" y="188" text-anchor="middle" font-size="12">6</text>
+    <path d="M208.0 172v23" stroke="#334b52" />
+    <text x="14" y="219" font-weight="600">Scoop size · 1/4 cup</text>
+    <rect x="28.0" y="228" width="45.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="0" data-end="1/4" />
+    <text x="14" y="275" font-weight="600">Servings in two cups</text>
+    <rect x="28.0" y="284" width="45.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="0" data-end="1/4" />
+    <text x="50.5" y="300" text-anchor="middle" font-size="12">1</text>
+    <rect x="73.0" y="284" width="45.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="1/4" data-end="1/2" />
+    <text x="95.5" y="300" text-anchor="middle" font-size="12">2</text>
+    <rect x="118.0" y="284" width="45.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="1/2" data-end="3/4" />
+    <text x="140.5" y="300" text-anchor="middle" font-size="12">3</text>
+    <rect x="163.0" y="284" width="45.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="3/4" data-end="1" />
+    <text x="185.5" y="300" text-anchor="middle" font-size="12">4</text>
+    <rect x="208.0" y="284" width="45.0" height="23" fill="url(#piece1)" stroke="#334b52" stroke-dasharray="none" data-start="1" data-end="5/4" />
+    <text x="230.5" y="300" text-anchor="middle" font-size="12">5</text>
+    <rect x="253.0" y="284" width="45.0" height="23" fill="url(#piece1)" stroke="#334b52" stroke-dasharray="none" data-start="5/4" data-end="3/2" />
+    <text x="275.5" y="300" text-anchor="middle" font-size="12">6</text>
+    <rect x="298.0" y="284" width="45.0" height="23" fill="url(#piece1)" stroke="#334b52" stroke-dasharray="none" data-start="3/2" data-end="7/4" />
+    <text x="320.5" y="300" text-anchor="middle" font-size="12">7</text>
+    <rect x="343.0" y="284" width="45.0" height="23" fill="url(#piece1)" stroke="#334b52" stroke-dasharray="none" data-start="7/4" data-end="2" />
+    <text x="365.5" y="300" text-anchor="middle" font-size="12">8</text>
+    <path d="M208.0 284v23" stroke="#334b52" />
+    <text x="14" y="331" font-weight="600">Zero cups · empty measuring space</text>
+    <rect x="28.0" y="340" width="360.0" height="23" fill="white" stroke="#334b52" stroke-dasharray="4 2" data-start="0" data-end="2" />
+  </g>
+  <defs>
+    <pattern id="piece0" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#bddcd6" />
+      <path d="M0 7L7 0" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece1" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#f4d7ac" />
+      <path d="M0 0L7 7" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece2" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#c8d8ee" />
+      <path d="M0 4H7" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece3" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#e6cbdc" />
+      <path d="M3 0V7" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece4" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#dcd8b8" />
+      <path d="M1 2H3 M4 6H6" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece5" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#bebfdc" />
+      <path d="M4 0V3" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece6" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#c2d7b9" />
+      <path d="M0 5L3 5" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+  </defs>
+</svg>

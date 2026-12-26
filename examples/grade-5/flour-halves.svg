@@ -1,0 +1,70 @@
+<svg aria-labelledby="title desc" xmlns="http://www.w3.org/2000/svg" role="img" width="568" height="263" viewBox="0 0 568 263">
+  <title id="title">Make two matching half recipes</title>
+  <desc id="desc">A full batch has two whole cups and two thirds of a cup. One half of each component gives a half cup, a half cup and a third cup, measuring 1⅓ cups together.</desc>
+  <rect width="568" fill="#fff" height="263" />
+  <g font-family="system-ui, sans-serif" fill="#20333a" font-size="13">
+    <text x="14" y="30" font-size="17" font-weight="650">Make two matching half recipes</text>
+    <path d="M28.0 59H532.0" stroke="#263a40" />
+    <path d="M28.0 54v10" stroke="#243b43" />
+    <text x="28.0" y="78" text-anchor="middle">0 cups</text>
+    <path d="M154.0 54v10" stroke="#243b43" />
+    <text x="154.0" y="78" text-anchor="middle">1 cup</text>
+    <path d="M280.0 54v10" stroke="#243b43" />
+    <text x="280.0" y="78" text-anchor="middle">2 cups</text>
+    <path d="M406.0 54v10" stroke="#243b43" />
+    <text x="406.0" y="78" text-anchor="middle">3 cups</text>
+    <path d="M532.0 54v10" stroke="#243b43" />
+    <text x="532.0" y="78" text-anchor="middle">4 cups</text>
+    <text x="14" y="107" font-weight="600">Full recipe · mark the middle of each ingredient portion</text>
+    <rect x="28.0" y="116" width="126.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="0" data-end="1" />
+    <rect x="154.0" y="116" width="126.0" height="23" fill="url(#piece1)" stroke="#334b52" stroke-dasharray="none" data-start="1" data-end="2" />
+    <rect x="280.0" y="116" width="84.0" height="23" fill="url(#piece2)" stroke="#334b52" stroke-dasharray="none" data-start="2" data-end="8/3" />
+    <path d="M91.0 116v23" stroke="#334b52" />
+    <path d="M217.0 116v23" stroke="#334b52" />
+    <path d="M322.0 116v23" stroke="#334b52" />
+    <text x="14" y="163" font-weight="600">First matching half</text>
+    <rect x="28.0" y="172" width="63.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="0" data-end="1/2" />
+    <text x="59.5" y="188" text-anchor="middle" font-size="12">½</text>
+    <rect x="91.0" y="172" width="63.0" height="23" fill="url(#piece1)" stroke="#334b52" stroke-dasharray="none" data-start="1/2" data-end="1" />
+    <text x="122.5" y="188" text-anchor="middle" font-size="12">½</text>
+    <rect x="154.0" y="172" width="42.0" height="23" fill="url(#piece2)" stroke="#334b52" stroke-dasharray="none" data-start="1" data-end="4/3" />
+    <text x="175.0" y="188" text-anchor="middle" font-size="12">⅓</text>
+    <text x="14" y="219" font-weight="600">Second matching half</text>
+    <rect x="28.0" y="228" width="63.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="0" data-end="1/2" />
+    <text x="59.5" y="244" text-anchor="middle" font-size="12">½</text>
+    <rect x="91.0" y="228" width="63.0" height="23" fill="url(#piece1)" stroke="#334b52" stroke-dasharray="none" data-start="1/2" data-end="1" />
+    <text x="122.5" y="244" text-anchor="middle" font-size="12">½</text>
+    <rect x="154.0" y="228" width="42.0" height="23" fill="url(#piece2)" stroke="#334b52" stroke-dasharray="none" data-start="1" data-end="4/3" />
+    <text x="175.0" y="244" text-anchor="middle" font-size="12">⅓</text>
+  </g>
+  <defs>
+    <pattern id="piece0" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#bddcd6" />
+      <path d="M0 7L7 0" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece1" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#f4d7ac" />
+      <path d="M0 0L7 7" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece2" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#c8d8ee" />
+      <path d="M0 4H7" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece3" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#e6cbdc" />
+      <path d="M3 0V7" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece4" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#dcd8b8" />
+      <path d="M1 2H3 M4 6H6" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece5" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#bebfdc" />
+      <path d="M4 0V3" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece6" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#c2d7b9" />
+      <path d="M0 5L3 5" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+  </defs>
+</svg>

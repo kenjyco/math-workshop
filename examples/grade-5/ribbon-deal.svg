@@ -1,0 +1,102 @@
+<svg aria-labelledby="title desc" xmlns="http://www.w3.org/2000/svg" role="img" width="496" height="487" viewBox="0 0 496 487">
+  <title id="title">Three meters shared by four</title>
+  <desc id="desc">Each person gets one quarter of A, one quarter of B and one quarter of C. Piece numbers give each recipient.</desc>
+  <rect width="496" fill="#fff" height="487" />
+  <g font-family="system-ui, sans-serif" fill="#20333a" font-size="13">
+    <text x="14" y="30" font-size="17" font-weight="650">Three meters shared by four</text>
+    <path d="M28.0 59H460.0" stroke="#263a40" />
+    <path d="M28.0 54v10" stroke="#243b43" />
+    <text x="28.0" y="78" text-anchor="middle">0 m</text>
+    <path d="M172.0 54v10" stroke="#243b43" />
+    <text x="172.0" y="78" text-anchor="middle">1 m</text>
+    <path d="M316.0 54v10" stroke="#243b43" />
+    <text x="316.0" y="78" text-anchor="middle">2 m</text>
+    <path d="M460.0 54v10" stroke="#243b43" />
+    <text x="460.0" y="78" text-anchor="middle">3 m</text>
+    <text x="14" y="107" font-weight="600">Source A</text>
+    <rect x="28.0" y="116" width="36.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="0" data-end="1/4" />
+    <text x="46.0" y="132" text-anchor="middle" font-size="12">A1</text>
+    <rect x="64.0" y="116" width="36.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="1/4" data-end="1/2" />
+    <text x="82.0" y="132" text-anchor="middle" font-size="12">A2</text>
+    <rect x="100.0" y="116" width="36.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="1/2" data-end="3/4" />
+    <text x="118.0" y="132" text-anchor="middle" font-size="12">A3</text>
+    <rect x="136.0" y="116" width="36.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="3/4" data-end="1" />
+    <text x="154.0" y="132" text-anchor="middle" font-size="12">A4</text>
+    <text x="14" y="163" font-weight="600">Source B</text>
+    <rect x="28.0" y="172" width="36.0" height="23" fill="url(#piece1)" stroke="#334b52" stroke-dasharray="none" data-start="0" data-end="1/4" />
+    <text x="46.0" y="188" text-anchor="middle" font-size="12">B1</text>
+    <rect x="64.0" y="172" width="36.0" height="23" fill="url(#piece1)" stroke="#334b52" stroke-dasharray="none" data-start="1/4" data-end="1/2" />
+    <text x="82.0" y="188" text-anchor="middle" font-size="12">B2</text>
+    <rect x="100.0" y="172" width="36.0" height="23" fill="url(#piece1)" stroke="#334b52" stroke-dasharray="none" data-start="1/2" data-end="3/4" />
+    <text x="118.0" y="188" text-anchor="middle" font-size="12">B3</text>
+    <rect x="136.0" y="172" width="36.0" height="23" fill="url(#piece1)" stroke="#334b52" stroke-dasharray="none" data-start="3/4" data-end="1" />
+    <text x="154.0" y="188" text-anchor="middle" font-size="12">B4</text>
+    <text x="14" y="219" font-weight="600">Source C</text>
+    <rect x="28.0" y="228" width="36.0" height="23" fill="url(#piece2)" stroke="#334b52" stroke-dasharray="none" data-start="0" data-end="1/4" />
+    <text x="46.0" y="244" text-anchor="middle" font-size="12">C1</text>
+    <rect x="64.0" y="228" width="36.0" height="23" fill="url(#piece2)" stroke="#334b52" stroke-dasharray="none" data-start="1/4" data-end="1/2" />
+    <text x="82.0" y="244" text-anchor="middle" font-size="12">C2</text>
+    <rect x="100.0" y="228" width="36.0" height="23" fill="url(#piece2)" stroke="#334b52" stroke-dasharray="none" data-start="1/2" data-end="3/4" />
+    <text x="118.0" y="244" text-anchor="middle" font-size="12">C3</text>
+    <rect x="136.0" y="228" width="36.0" height="23" fill="url(#piece2)" stroke="#334b52" stroke-dasharray="none" data-start="3/4" data-end="1" />
+    <text x="154.0" y="244" text-anchor="middle" font-size="12">C4</text>
+    <text x="14" y="275" font-weight="600">Person 1</text>
+    <rect x="28.0" y="284" width="36.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="0" data-end="1/4" />
+    <text x="46.0" y="300" text-anchor="middle" font-size="12">A1</text>
+    <rect x="64.0" y="284" width="36.0" height="23" fill="url(#piece1)" stroke="#334b52" stroke-dasharray="none" data-start="1/4" data-end="1/2" />
+    <text x="82.0" y="300" text-anchor="middle" font-size="12">B1</text>
+    <rect x="100.0" y="284" width="36.0" height="23" fill="url(#piece2)" stroke="#334b52" stroke-dasharray="none" data-start="1/2" data-end="3/4" />
+    <text x="118.0" y="300" text-anchor="middle" font-size="12">C1</text>
+    <text x="14" y="331" font-weight="600">Person 2</text>
+    <rect x="28.0" y="340" width="36.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="0" data-end="1/4" />
+    <text x="46.0" y="356" text-anchor="middle" font-size="12">A2</text>
+    <rect x="64.0" y="340" width="36.0" height="23" fill="url(#piece1)" stroke="#334b52" stroke-dasharray="none" data-start="1/4" data-end="1/2" />
+    <text x="82.0" y="356" text-anchor="middle" font-size="12">B2</text>
+    <rect x="100.0" y="340" width="36.0" height="23" fill="url(#piece2)" stroke="#334b52" stroke-dasharray="none" data-start="1/2" data-end="3/4" />
+    <text x="118.0" y="356" text-anchor="middle" font-size="12">C2</text>
+    <text x="14" y="387" font-weight="600">Person 3</text>
+    <rect x="28.0" y="396" width="36.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="0" data-end="1/4" />
+    <text x="46.0" y="412" text-anchor="middle" font-size="12">A3</text>
+    <rect x="64.0" y="396" width="36.0" height="23" fill="url(#piece1)" stroke="#334b52" stroke-dasharray="none" data-start="1/4" data-end="1/2" />
+    <text x="82.0" y="412" text-anchor="middle" font-size="12">B3</text>
+    <rect x="100.0" y="396" width="36.0" height="23" fill="url(#piece2)" stroke="#334b52" stroke-dasharray="none" data-start="1/2" data-end="3/4" />
+    <text x="118.0" y="412" text-anchor="middle" font-size="12">C3</text>
+    <text x="14" y="443" font-weight="600">Person 4</text>
+    <rect x="28.0" y="452" width="36.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="0" data-end="1/4" />
+    <text x="46.0" y="468" text-anchor="middle" font-size="12">A4</text>
+    <rect x="64.0" y="452" width="36.0" height="23" fill="url(#piece1)" stroke="#334b52" stroke-dasharray="none" data-start="1/4" data-end="1/2" />
+    <text x="82.0" y="468" text-anchor="middle" font-size="12">B4</text>
+    <rect x="100.0" y="452" width="36.0" height="23" fill="url(#piece2)" stroke="#334b52" stroke-dasharray="none" data-start="1/2" data-end="3/4" />
+    <text x="118.0" y="468" text-anchor="middle" font-size="12">C4</text>
+  </g>
+  <defs>
+    <pattern id="piece0" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#bddcd6" />
+      <path d="M0 7L7 0" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece1" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#f4d7ac" />
+      <path d="M0 0L7 7" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece2" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#c8d8ee" />
+      <path d="M0 4H7" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece3" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#e6cbdc" />
+      <path d="M3 0V7" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece4" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#dcd8b8" />
+      <path d="M1 2H3 M4 6H6" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece5" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#bebfdc" />
+      <path d="M4 0V3" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece6" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#c2d7b9" />
+      <path d="M0 5L3 5" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+  </defs>
+</svg>

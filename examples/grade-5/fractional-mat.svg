@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="238" viewBox="0 0 448 238" role="img" aria-labelledby="title desc">
+  <title id="title">Two ways to measure the same mat</title>
+  <desc id="desc">Each outer square is one meter on each side. The mat occupies the lower left three quarters of its width and one half of its height. On the left it covers six of sixteen quarter-meter tiles. On the right it covers three of eight equal rectangles.</desc>
+  <rect width="448" height="238" fill="white"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle" fill="#19252c">
+    <text x="120" y="22" font-size="17">Count square tiles</text>
+    <text x="328" y="22" font-size="17">Multiply side lengths</text>
+    <g transform="translate(48 45)" fill="none" stroke="#253641">
+      <rect width="144" height="144"/>
+      <rect y="72" width="108" height="72" fill="#d8e3e5"/>
+      <path d="M36 0V144 M72 0V144 M108 0V144 M0 36H144 M0 72H144 M0 108H144"/>
+      <rect y="72" width="108" height="72" stroke-width="3"/>
+      <rect y="108" width="36" height="36" stroke-dasharray="4 2" stroke-width="2"/>
+      <path d="M0 151v4h108v-4 M-8 72h-4v72h4"/>
+    </g>
+    <g transform="translate(256 45)" fill="none" stroke="#253641">
+      <rect width="144" height="144"/>
+      <rect y="72" width="108" height="72" fill="#d8e3e5"/>
+      <path d="M36 0V144 M72 0V144 M108 0V144 M0 72H144"/>
+      <rect y="72" width="108" height="72" stroke-width="3"/>
+    </g>
+    <g font-size="15">
+      <text x="102" y="216">¾ m</text>
+      <text x="24" y="154" transform="rotate(-90 24 154)">½ m</text>
+      <text x="328" y="211">3 of 8 equal parts</text>
+      <text x="224" y="234">Each outer square covers 1 m².</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,69 @@
+<svg aria-labelledby="title desc" xmlns="http://www.w3.org/2000/svg" role="img" width="544" height="375" viewBox="0 0 544 375">
+  <title id="title">Compare each length with the reference</title>
+  <desc id="desc">All lengths begin at the same zero. The first choice stops before the reference end, the second reaches it, and the last two extend beyond it.</desc>
+  <rect width="544" fill="#fff" height="375" />
+  <g font-family="system-ui, sans-serif" fill="#20333a" font-size="13">
+    <text x="14" y="30" font-size="17" font-weight="650">Compare each length with the reference</text>
+    <path d="M28.0 59H508.0" stroke="#263a40" />
+    <path d="M28.0 54v10" stroke="#243b43" />
+    <text x="28.0" y="78" text-anchor="middle">0 m</text>
+    <path d="M268.0 54v10" stroke="#243b43" />
+    <text x="268.0" y="78" text-anchor="middle">1 m</text>
+    <path d="M508.0 54v10" stroke="#243b43" />
+    <text x="508.0" y="78" text-anchor="middle">2 m</text>
+    <text x="14" y="107" font-weight="600">Reference · one copy</text>
+    <rect x="28.0" y="116" width="180.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="0" data-end="3/4" />
+    <text x="14" y="163" font-weight="600">Take 2 of 3 parts</text>
+    <rect x="28.0" y="172" width="60.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="0" data-end="1/4" />
+    <rect x="88.0" y="172" width="60.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="1/4" data-end="1/2" />
+    <rect x="148.0" y="172" width="60.0" height="23" fill="white" stroke="#334b52" stroke-dasharray="4 2" data-start="1/2" data-end="3/4" />
+    <text x="14" y="219" font-weight="600">Take 3 of 3 parts</text>
+    <rect x="28.0" y="228" width="60.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="0" data-end="1/4" />
+    <rect x="88.0" y="228" width="60.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="1/4" data-end="1/2" />
+    <rect x="148.0" y="228" width="60.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="1/2" data-end="3/4" />
+    <text x="14" y="275" font-weight="600">Take 5 of 3 parts</text>
+    <rect x="28.0" y="284" width="60.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="0" data-end="1/4" />
+    <rect x="88.0" y="284" width="60.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="1/4" data-end="1/2" />
+    <rect x="148.0" y="284" width="60.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="1/2" data-end="3/4" />
+    <rect x="208.0" y="284" width="60.0" height="23" fill="url(#piece1)" stroke="#334b52" stroke-dasharray="none" data-start="3/4" data-end="1" />
+    <rect x="268.0" y="284" width="60.0" height="23" fill="url(#piece1)" stroke="#334b52" stroke-dasharray="none" data-start="1" data-end="5/4" />
+    <text x="14" y="331" font-weight="600">Take two copies</text>
+    <rect x="28.0" y="340" width="60.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="0" data-end="1/4" />
+    <rect x="88.0" y="340" width="60.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="1/4" data-end="1/2" />
+    <rect x="148.0" y="340" width="60.0" height="23" fill="url(#piece0)" stroke="#334b52" stroke-dasharray="none" data-start="1/2" data-end="3/4" />
+    <rect x="208.0" y="340" width="60.0" height="23" fill="url(#piece1)" stroke="#334b52" stroke-dasharray="none" data-start="3/4" data-end="1" />
+    <rect x="268.0" y="340" width="60.0" height="23" fill="url(#piece1)" stroke="#334b52" stroke-dasharray="none" data-start="1" data-end="5/4" />
+    <rect x="328.0" y="340" width="60.0" height="23" fill="url(#piece1)" stroke="#334b52" stroke-dasharray="none" data-start="5/4" data-end="3/2" />
+    <path d="M208.0 116V363" stroke="#263a40" fill="none" stroke-dasharray="4 4" />
+  </g>
+  <defs>
+    <pattern id="piece0" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#bddcd6" />
+      <path d="M0 7L7 0" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece1" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#f4d7ac" />
+      <path d="M0 0L7 7" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece2" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#c8d8ee" />
+      <path d="M0 4H7" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece3" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#e6cbdc" />
+      <path d="M3 0V7" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece4" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#dcd8b8" />
+      <path d="M1 2H3 M4 6H6" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece5" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#bebfdc" />
+      <path d="M4 0V3" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+    <pattern id="piece6" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#c2d7b9" />
+      <path d="M0 5L3 5" stroke="#3a5157" opacity=".35" fill="none" />
+    </pattern>
+  </defs>
+</svg>
