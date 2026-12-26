@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 336" width="720" height="672" role="img" aria-labelledby="title desc">
+  <title id="title">Parallel sections at half height</title>
+  <desc id="desc">The prism and pyramid share the same base and height. At the middle the prism has a six by four rectangle and the pyramid has a three by two. Dashes show hidden edges. Depth lines in the upper views are shortened.</desc>
+  <rect width="360" height="336" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <line x1="15" y1="169" x2="51" y2="149" stroke="#223950" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <line x1="51" y1="149" x2="153" y2="149" stroke="#223950" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <line x1="51" y1="149" x2="51" y2="47" stroke="#223950" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <line x1="15" y1="169" x2="117" y2="169" stroke="#223950" stroke-width="2"/>
+    <line x1="117" y1="169" x2="153" y2="149" stroke="#223950" stroke-width="2"/>
+    <line x1="15" y1="169" x2="15" y2="67" stroke="#223950" stroke-width="2"/>
+    <line x1="117" y1="169" x2="117" y2="67" stroke="#223950" stroke-width="2"/>
+    <line x1="153" y1="149" x2="153" y2="47" stroke="#223950" stroke-width="2"/>
+    <polygon points="15.000,67.000 117.000,67.000 153.000,47.000 51.000,47.000" fill="white" stroke="#223950" stroke-width="1.6"/>
+    <polygon points="15.000,118.000 117.000,118.000 153.000,98.000 51.000,98.000" fill="#ffe0bc" stroke="#223950" stroke-width="1.6"/>
+    <line x1="117" y1="169" x2="117" y2="67" stroke="#223950" stroke-width="2"/>
+    <line x1="206" y1="169" x2="242" y2="149" stroke="#223950" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <line x1="242" y1="149" x2="344" y2="149" stroke="#223950" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <line x1="242" y1="149" x2="275" y2="57" stroke="#223950" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <line x1="206" y1="169" x2="308" y2="169" stroke="#223950" stroke-width="2"/>
+    <line x1="308" y1="169" x2="344" y2="149" stroke="#223950" stroke-width="2"/>
+    <line x1="206" y1="169" x2="275" y2="57" stroke="#223950" stroke-width="2"/>
+    <line x1="308" y1="169" x2="275" y2="57" stroke="#223950" stroke-width="2"/>
+    <line x1="344" y1="149" x2="275" y2="57" stroke="#223950" stroke-width="2"/>
+    <polygon points="240.500,113.000 291.500,113.000 309.500,103.000 258.500,103.000" fill="#ffe0bc" stroke="#223950" stroke-width="1.6"/>
+    <line x1="308" y1="169" x2="275" y2="57" stroke="#223950" stroke-width="2"/>
+    <text x="84" y="25" fill="#223950" text-anchor="middle">Prism</text>
+    <text x="275" y="25" fill="#223950" text-anchor="middle">Pyramid</text>
+    <text x="180" y="201" fill="#223950" text-anchor="middle">Middle sections from above</text>
+    <rect x="33" y="218" width="102" height="68" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="249.5" y="235" width="51" height="34" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <text x="84" y="315" fill="#223950" text-anchor="middle">6 × 4 cm</text>
+    <text x="275" y="315" fill="#223950" text-anchor="middle">3 × 2 cm</text>
+  </g>
+</svg>

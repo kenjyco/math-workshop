@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 274" width="720" height="548" role="img" aria-labelledby="title desc">
+  <title id="title">Two vertical sections</title>
+  <desc id="desc">The prism gives a square. The pyramid gives a triangle. Each has base and height six centimeters.</desc>
+  <rect width="360" height="274" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="23" fill="#223950" text-anchor="middle">View along the depth</text>
+    <rect x="23" y="56" width="132" height="132" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <polygon points="202.000,188.000 334.000,188.000 268.000,56.000" fill="#ffe0bc" stroke="#223950" stroke-width="1.6"/>
+    <line x1="268" y1="56" x2="268" y2="188" stroke="#944714" stroke-width="2" stroke-dasharray="5 4"/>
+    <text x="89" y="222" fill="#223950" text-anchor="middle">Prism</text>
+    <text x="268" y="222" fill="#223950" text-anchor="middle">Pyramid</text>
+    <text x="180" y="257" fill="#223950" text-anchor="middle">Both 6 cm wide and 6 cm high</text>
+  </g>
+</svg>

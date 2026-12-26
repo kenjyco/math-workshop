@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 356" width="720" height="712" role="img" aria-labelledby="title desc">
+  <title id="title">Meeting or falling short</title>
+  <desc id="desc">The two five-centimeter arcs meet above AB at C. On the same base, two arcs of radius two centimeters do not reach each other.</desc>
+  <rect width="360" height="356" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="29" fill="#223950" text-anchor="middle">Two 5 cm sides</text>
+    <line x1="108" y1="163" x2="252" y2="163" stroke="#223950" stroke-width="2"/>
+    <text x="108" y="187" fill="#223950" text-anchor="middle">A</text>
+    <text x="252" y="187" fill="#223950" text-anchor="middle">B</text>
+    <text x="180" y="187" fill="#223950" text-anchor="middle">6 cm</text>
+    <path d="M 228 163 A 120 120 0 0 0 108 43" fill="none" stroke="#08656b" stroke-width="2" stroke-dasharray="5 4"/>
+    <path d="M 132 163 A 120 120 0 0 1 252 43" fill="none" stroke="#944714" stroke-width="2" stroke-dasharray="5 4"/>
+    <line x1="108" y1="163" x2="180" y2="67" stroke="#223950" stroke-width="2"/>
+    <line x1="252" y1="163" x2="180" y2="67" stroke="#223950" stroke-width="2"/>
+    <circle cx="180" cy="67" r="4" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="55" fill="#223950" text-anchor="middle">C</text>
+    <text x="180" y="253" fill="#223950" text-anchor="middle">Two 2 cm sides</text>
+    <line x1="108" y1="315" x2="252" y2="315" stroke="#223950" stroke-width="2"/>
+    <text x="108" y="339" fill="#223950" text-anchor="middle">A</text>
+    <text x="252" y="339" fill="#223950" text-anchor="middle">B</text>
+    <text x="180" y="339" fill="#223950" text-anchor="middle">6 cm</text>
+    <path d="M 156 315 A 48 48 0 0 0 108 267" fill="none" stroke="#08656b" stroke-width="2" stroke-dasharray="5 4"/>
+    <path d="M 204 315 A 48 48 0 0 1 252 267" fill="none" stroke="#944714" stroke-width="2" stroke-dasharray="5 4"/>
+  </g>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 255" width="720" height="510" role="img" aria-labelledby="title desc">
+  <title id="title">A top view and a filled crate</title>
+  <desc id="desc">Twelve half-foot cubes tile each layer. Three layers fill the crate. Rear and interior edges are hidden. Depth lines are shortened in this view.</desc>
+  <rect width="360" height="255" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="77" y="26" fill="#223950" text-anchor="middle">One layer</text>
+    <text x="257" y="26" fill="#223950" text-anchor="middle">Three layers</text>
+    <rect x="17" y="74" width="30" height="30" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="17" y="104" width="30" height="30" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="17" y="134" width="30" height="30" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="47" y="74" width="30" height="30" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="47" y="104" width="30" height="30" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="47" y="134" width="30" height="30" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="77" y="74" width="30" height="30" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="77" y="104" width="30" height="30" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="77" y="134" width="30" height="30" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="107" y="74" width="30" height="30" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="107" y="104" width="30" height="30" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="107" y="134" width="30" height="30" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <text x="77" y="192" fill="#223950" text-anchor="middle">4 × 3 cubes</text>
+    <polygon points="174,84 204,84 218,74 188,74" fill="#d3ede9" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="174,174 204,174 204,144 174,144" fill="white" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="188,74 218,74 232,64 202,64" fill="#d3ede9" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="174,144 204,144 204,114 174,114" fill="white" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="202,64 232,64 246,54 216,54" fill="#d3ede9" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="174,114 204,114 204,84 174,84" fill="white" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="204,84 234,84 248,74 218,74" fill="#d3ede9" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="204,174 234,174 234,144 204,144" fill="white" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="218,74 248,74 262,64 232,64" fill="#d3ede9" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="204,144 234,144 234,114 204,114" fill="white" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="232,64 262,64 276,54 246,54" fill="#d3ede9" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="204,114 234,114 234,84 204,84" fill="white" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="234,84 264,84 278,74 248,74" fill="#d3ede9" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="234,174 264,174 264,144 234,144" fill="white" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="248,74 278,74 292,64 262,64" fill="#d3ede9" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="234,144 264,144 264,114 234,114" fill="white" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="262,64 292,64 306,54 276,54" fill="#d3ede9" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="234,114 264,114 264,84 234,84" fill="white" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="264,84 294,84 308,74 278,74" fill="#d3ede9" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="264,174 294,174 294,144 264,144" fill="white" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="278,74 308,74 322,64 292,64" fill="#d3ede9" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="264,144 294,144 294,114 264,114" fill="white" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="292,64 322,64 336,54 306,54" fill="#d3ede9" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="264,114 294,114 294,84 264,84" fill="white" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="294,174 308,164 308,134 294,144" fill="#ffe0bc" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="294,144 308,134 308,104 294,114" fill="#ffe0bc" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="294,114 308,104 308,74 294,84" fill="#ffe0bc" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="308,164 322,154 322,124 308,134" fill="#ffe0bc" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="308,134 322,124 322,94 308,104" fill="#ffe0bc" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="308,104 322,94 322,64 308,74" fill="#ffe0bc" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="322,154 336,144 336,114 322,124" fill="#ffe0bc" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="322,124 336,114 336,84 322,94" fill="#ffe0bc" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="322,94 336,84 336,54 322,64" fill="#ffe0bc" stroke="#223950" stroke-width="1.7"/>
+    <text x="251" y="201" fill="#223950" text-anchor="middle">3 × 12 cubes</text>
+    <text x="180" y="237" fill="#223950" text-anchor="middle">Each cube edge is ½ ft</text>
+  </g>
+</svg>

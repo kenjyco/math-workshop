@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 248" width="720" height="496" role="img" aria-labelledby="title desc">
+  <title id="title">Two scales for one courtyard</title>
+  <desc id="desc">A six by four grid represents two meters per centimeter. A three by two grid represents four meters per centimeter. A single square is marked on each plan.</desc>
+  <rect width="360" height="248" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <rect x="20" y="42" width="30" height="30" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="20" y="72" width="30" height="30" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="20" y="102" width="30" height="30" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="20" y="132" width="30" height="30" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="50" y="42" width="30" height="30" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="50" y="72" width="30" height="30" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="50" y="102" width="30" height="30" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="50" y="132" width="30" height="30" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="80" y="42" width="30" height="30" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="80" y="72" width="30" height="30" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="80" y="102" width="30" height="30" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="80" y="132" width="30" height="30" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="110" y="42" width="30" height="30" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="110" y="72" width="30" height="30" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="110" y="102" width="30" height="30" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="110" y="132" width="30" height="30" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="140" y="42" width="30" height="30" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="140" y="72" width="30" height="30" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="140" y="102" width="30" height="30" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="140" y="132" width="30" height="30" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="170" y="42" width="30" height="30" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="170" y="72" width="30" height="30" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="170" y="102" width="30" height="30" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="170" y="132" width="30" height="30" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <text x="110" y="28" fill="#223950" text-anchor="middle">6 × 4 cm</text>
+    <text x="110" y="190" fill="#223950" text-anchor="middle">1 cm → 2 m</text>
+    <rect x="239" y="102" width="30" height="30" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="239" y="132" width="30" height="30" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="269" y="102" width="30" height="30" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="269" y="132" width="30" height="30" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="299" y="102" width="30" height="30" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="299" y="132" width="30" height="30" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <text x="284" y="88" fill="#223950" text-anchor="middle">3 × 2 cm</text>
+    <text x="284" y="190" fill="#223950" text-anchor="middle">1 cm → 4 m</text>
+    <text x="180" y="230" fill="#223950" text-anchor="middle">Each plan shows 12 m by 8 m</text>
+  </g>
+</svg>

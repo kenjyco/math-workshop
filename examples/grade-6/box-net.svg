@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 379" width="720" height="758" role="img" aria-labelledby="title desc">
+  <title id="title">A net of six rectangles</title>
+  <desc id="desc">A four by three floor meets two four by two and two three by two walls. The four by three lid joins the far edge of a long wall. Lengths are centimeters.</desc>
+  <rect width="360" height="379" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <rect x="116" y="17" width="128" height="96" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="70" fill="#223950" text-anchor="middle">Lid</text>
+    <rect x="116" y="113" width="128" height="64" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="150" fill="#223950" text-anchor="middle">4 × 2</text>
+    <rect x="116" y="177" width="128" height="96" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="230" fill="#223950" text-anchor="middle">4 × 3</text>
+    <rect x="52" y="177" width="64" height="96" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <text x="84" y="230" fill="#223950" text-anchor="middle">2 × 3</text>
+    <rect x="244" y="177" width="64" height="96" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <text x="276" y="230" fill="#223950" text-anchor="middle">2 × 3</text>
+    <rect x="116" y="273" width="128" height="64" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="310" fill="#223950" text-anchor="middle">4 × 2</text>
+    <line x1="116" y1="113" x2="244" y2="113" stroke="white" stroke-width="3"/>
+    <line x1="116" y1="113" x2="244" y2="113" stroke="#223950" stroke-width="2" stroke-dasharray="5 4"/>
+    <line x1="116" y1="177" x2="244" y2="177" stroke="white" stroke-width="3"/>
+    <line x1="116" y1="177" x2="244" y2="177" stroke="#223950" stroke-width="2" stroke-dasharray="5 4"/>
+    <line x1="116" y1="273" x2="244" y2="273" stroke="white" stroke-width="3"/>
+    <line x1="116" y1="273" x2="244" y2="273" stroke="#223950" stroke-width="2" stroke-dasharray="5 4"/>
+    <line x1="116" y1="177" x2="116" y2="273" stroke="white" stroke-width="3"/>
+    <line x1="116" y1="177" x2="116" y2="273" stroke="#223950" stroke-width="2" stroke-dasharray="5 4"/>
+    <line x1="244" y1="177" x2="244" y2="273" stroke="white" stroke-width="3"/>
+    <line x1="244" y1="177" x2="244" y2="273" stroke="#223950" stroke-width="2" stroke-dasharray="5 4"/>
+    <text x="180" y="363" fill="#223950" text-anchor="middle">Fold on dashes · lengths in cm</text>
+  </g>
+</svg>

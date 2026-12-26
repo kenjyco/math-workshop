@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 384" width="720" height="768" role="img" aria-labelledby="title desc">
+  <title id="title">A square with four matching triangles</title>
+  <desc id="desc">The square has sides of six centimeters. A segment from the top tip perpendicular to the adjacent side measures five centimeters. The dashed edges are folds.</desc>
+  <rect width="360" height="384" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <rect x="120" y="120" width="120" height="120" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <g transform="rotate(0 180 180)">
+    <polygon points="120,120 180,20 240,120" fill="#ffe0bc" stroke="#223950" stroke-width="1.7"/>
+    <line x1="120" y1="120" x2="240" y2="120" stroke="white" stroke-width="3"/>
+    <line x1="120" y1="120" x2="240" y2="120" stroke="#223950" stroke-width="2" stroke-dasharray="5 4"/>
+    </g>
+    <g transform="rotate(90 180 180)">
+    <polygon points="120,120 180,20 240,120" fill="#ffe0bc" stroke="#223950" stroke-width="1.7"/>
+    <line x1="120" y1="120" x2="240" y2="120" stroke="white" stroke-width="3"/>
+    <line x1="120" y1="120" x2="240" y2="120" stroke="#223950" stroke-width="2" stroke-dasharray="5 4"/>
+    </g>
+    <g transform="rotate(180 180 180)">
+    <polygon points="120,120 180,20 240,120" fill="#ffe0bc" stroke="#223950" stroke-width="1.7"/>
+    <line x1="120" y1="120" x2="240" y2="120" stroke="white" stroke-width="3"/>
+    <line x1="120" y1="120" x2="240" y2="120" stroke="#223950" stroke-width="2" stroke-dasharray="5 4"/>
+    </g>
+    <g transform="rotate(270 180 180)">
+    <polygon points="120,120 180,20 240,120" fill="#ffe0bc" stroke="#223950" stroke-width="1.7"/>
+    <line x1="120" y1="120" x2="240" y2="120" stroke="white" stroke-width="3"/>
+    <line x1="120" y1="120" x2="240" y2="120" stroke="#223950" stroke-width="2" stroke-dasharray="5 4"/>
+    </g>
+    <line x1="180" y1="20" x2="180" y2="120" stroke="#944714" stroke-width="2"/>
+    <line x1="180" y1="110" x2="190" y2="110" stroke="#944714" stroke-width="2"/>
+    <line x1="190" y1="110" x2="190" y2="120" stroke="#944714" stroke-width="2"/>
+    <text x="166" y="96" fill="#944714" text-anchor="middle">5</text>
+    <text x="180" y="146" fill="#223950" text-anchor="middle">6 cm</text>
+    <text x="180" y="194" fill="#223950" text-anchor="middle">Base</text>
+    <text x="180" y="368" fill="#223950" text-anchor="middle">Face height 5 cm</text>
+  </g>
+</svg>

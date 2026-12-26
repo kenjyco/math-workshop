@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 389" width="720" height="778" role="img" aria-labelledby="title desc">
+  <title id="title">From sectors to a strip</title>
+  <desc id="desc">Sixteen circular sectors also fit into a scalloped strip. Eight arcs sit above and eight below. Each straight outer end is one radius long.</desc>
+  <rect width="360" height="389" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="22" fill="#223950" text-anchor="middle">16 equal sectors</text>
+    <g transform="translate(180.00000 123.00000) rotate(0.00000)">
+    <path d="M 0 0 L -16.387587049354774 -82.38596355387136 A 84 84 0 0 1 16.387587049354774 -82.38596355387136 Z" fill="#d3ede9" stroke="#223950" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(180.00000 123.00000) rotate(22.50000)">
+    <path d="M 0 0 L -16.387587049354774 -82.38596355387136 A 84 84 0 0 1 16.387587049354774 -82.38596355387136 Z" fill="#ffe0bc" stroke="#223950" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(180.00000 123.00000) rotate(45.00000)">
+    <path d="M 0 0 L -16.387587049354774 -82.38596355387136 A 84 84 0 0 1 16.387587049354774 -82.38596355387136 Z" fill="#d3ede9" stroke="#223950" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(180.00000 123.00000) rotate(67.50000)">
+    <path d="M 0 0 L -16.387587049354774 -82.38596355387136 A 84 84 0 0 1 16.387587049354774 -82.38596355387136 Z" fill="#ffe0bc" stroke="#223950" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(180.00000 123.00000) rotate(90.00000)">
+    <path d="M 0 0 L -16.387587049354774 -82.38596355387136 A 84 84 0 0 1 16.387587049354774 -82.38596355387136 Z" fill="#d3ede9" stroke="#223950" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(180.00000 123.00000) rotate(112.50000)">
+    <path d="M 0 0 L -16.387587049354774 -82.38596355387136 A 84 84 0 0 1 16.387587049354774 -82.38596355387136 Z" fill="#ffe0bc" stroke="#223950" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(180.00000 123.00000) rotate(135.00000)">
+    <path d="M 0 0 L -16.387587049354774 -82.38596355387136 A 84 84 0 0 1 16.387587049354774 -82.38596355387136 Z" fill="#d3ede9" stroke="#223950" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(180.00000 123.00000) rotate(157.50000)">
+    <path d="M 0 0 L -16.387587049354774 -82.38596355387136 A 84 84 0 0 1 16.387587049354774 -82.38596355387136 Z" fill="#ffe0bc" stroke="#223950" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(180.00000 123.00000) rotate(180.00000)">
+    <path d="M 0 0 L -16.387587049354774 -82.38596355387136 A 84 84 0 0 1 16.387587049354774 -82.38596355387136 Z" fill="#d3ede9" stroke="#223950" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(180.00000 123.00000) rotate(202.50000)">
+    <path d="M 0 0 L -16.387587049354774 -82.38596355387136 A 84 84 0 0 1 16.387587049354774 -82.38596355387136 Z" fill="#ffe0bc" stroke="#223950" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(180.00000 123.00000) rotate(225.00000)">
+    <path d="M 0 0 L -16.387587049354774 -82.38596355387136 A 84 84 0 0 1 16.387587049354774 -82.38596355387136 Z" fill="#d3ede9" stroke="#223950" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(180.00000 123.00000) rotate(247.50000)">
+    <path d="M 0 0 L -16.387587049354774 -82.38596355387136 A 84 84 0 0 1 16.387587049354774 -82.38596355387136 Z" fill="#ffe0bc" stroke="#223950" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(180.00000 123.00000) rotate(270.00000)">
+    <path d="M 0 0 L -16.387587049354774 -82.38596355387136 A 84 84 0 0 1 16.387587049354774 -82.38596355387136 Z" fill="#d3ede9" stroke="#223950" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(180.00000 123.00000) rotate(292.50000)">
+    <path d="M 0 0 L -16.387587049354774 -82.38596355387136 A 84 84 0 0 1 16.387587049354774 -82.38596355387136 Z" fill="#ffe0bc" stroke="#223950" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(180.00000 123.00000) rotate(315.00000)">
+    <path d="M 0 0 L -16.387587049354774 -82.38596355387136 A 84 84 0 0 1 16.387587049354774 -82.38596355387136 Z" fill="#d3ede9" stroke="#223950" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(180.00000 123.00000) rotate(337.50000)">
+    <path d="M 0 0 L -16.387587049354774 -82.38596355387136 A 84 84 0 0 1 16.387587049354774 -82.38596355387136 Z" fill="#ffe0bc" stroke="#223950" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(57.09310 335.00000) rotate(0.00000)">
+    <path d="M 0 0 L -16.387587049354774 -82.38596355387136 A 84 84 0 0 1 16.387587049354774 -82.38596355387136 Z" fill="#d3ede9" stroke="#223950" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(73.48068 252.61404) rotate(180.00000)">
+    <path d="M 0 0 L -16.387587049354774 -82.38596355387136 A 84 84 0 0 1 16.387587049354774 -82.38596355387136 Z" fill="#ffe0bc" stroke="#223950" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(89.86827 335.00000) rotate(0.00000)">
+    <path d="M 0 0 L -16.387587049354774 -82.38596355387136 A 84 84 0 0 1 16.387587049354774 -82.38596355387136 Z" fill="#d3ede9" stroke="#223950" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(106.25586 252.61404) rotate(180.00000)">
+    <path d="M 0 0 L -16.387587049354774 -82.38596355387136 A 84 84 0 0 1 16.387587049354774 -82.38596355387136 Z" fill="#ffe0bc" stroke="#223950" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(122.64345 335.00000) rotate(0.00000)">
+    <path d="M 0 0 L -16.387587049354774 -82.38596355387136 A 84 84 0 0 1 16.387587049354774 -82.38596355387136 Z" fill="#d3ede9" stroke="#223950" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(139.03103 252.61404) rotate(180.00000)">
+    <path d="M 0 0 L -16.387587049354774 -82.38596355387136 A 84 84 0 0 1 16.387587049354774 -82.38596355387136 Z" fill="#ffe0bc" stroke="#223950" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(155.41862 335.00000) rotate(0.00000)">
+    <path d="M 0 0 L -16.387587049354774 -82.38596355387136 A 84 84 0 0 1 16.387587049354774 -82.38596355387136 Z" fill="#d3ede9" stroke="#223950" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(171.80621 252.61404) rotate(180.00000)">
+    <path d="M 0 0 L -16.387587049354774 -82.38596355387136 A 84 84 0 0 1 16.387587049354774 -82.38596355387136 Z" fill="#ffe0bc" stroke="#223950" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(188.19379 335.00000) rotate(0.00000)">
+    <path d="M 0 0 L -16.387587049354774 -82.38596355387136 A 84 84 0 0 1 16.387587049354774 -82.38596355387136 Z" fill="#d3ede9" stroke="#223950" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(204.58138 252.61404) rotate(180.00000)">
+    <path d="M 0 0 L -16.387587049354774 -82.38596355387136 A 84 84 0 0 1 16.387587049354774 -82.38596355387136 Z" fill="#ffe0bc" stroke="#223950" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(220.96897 335.00000) rotate(0.00000)">
+    <path d="M 0 0 L -16.387587049354774 -82.38596355387136 A 84 84 0 0 1 16.387587049354774 -82.38596355387136 Z" fill="#d3ede9" stroke="#223950" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(237.35655 252.61404) rotate(180.00000)">
+    <path d="M 0 0 L -16.387587049354774 -82.38596355387136 A 84 84 0 0 1 16.387587049354774 -82.38596355387136 Z" fill="#ffe0bc" stroke="#223950" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(253.74414 335.00000) rotate(0.00000)">
+    <path d="M 0 0 L -16.387587049354774 -82.38596355387136 A 84 84 0 0 1 16.387587049354774 -82.38596355387136 Z" fill="#d3ede9" stroke="#223950" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(270.13173 252.61404) rotate(180.00000)">
+    <path d="M 0 0 L -16.387587049354774 -82.38596355387136 A 84 84 0 0 1 16.387587049354774 -82.38596355387136 Z" fill="#ffe0bc" stroke="#223950" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(286.51932 335.00000) rotate(0.00000)">
+    <path d="M 0 0 L -16.387587049354774 -82.38596355387136 A 84 84 0 0 1 16.387587049354774 -82.38596355387136 Z" fill="#d3ede9" stroke="#223950" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(302.90690 252.61404) rotate(180.00000)">
+    <path d="M 0 0 L -16.387587049354774 -82.38596355387136 A 84 84 0 0 1 16.387587049354774 -82.38596355387136 Z" fill="#ffe0bc" stroke="#223950" stroke-width="1.2"/>
+    </g>
+    <text x="180" y="236" fill="#223950" text-anchor="middle">Half the rim on each long edge</text>
+    <text x="180" y="372" fill="#223950" text-anchor="middle">The edges are still curved</text>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 181" width="720" height="362" role="img" aria-labelledby="title desc">
+  <title id="title">The same height in two triangles</title>
+  <desc id="desc">At left the right triangle halves a six by four rectangle. At right two right triangles halve two by four and four by four rectangles.</desc>
+  <rect width="360" height="181" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <rect x="26" y="23" width="120" height="80" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <polygon points="26,103 26,23 146,103" fill="#d3ede9" stroke="#223950" stroke-width="1.7"/>
+    <line x1="26" y1="23" x2="26" y2="103" stroke="#944714" stroke-width="2" stroke-dasharray="5 4"/>
+    <line x1="36" y1="103" x2="36" y2="93" stroke="#944714" stroke-width="2"/>
+    <line x1="26" y1="93" x2="36" y2="93" stroke="#944714" stroke-width="2"/>
+    <text x="14" y="69" fill="#223950" text-anchor="middle">4</text>
+    <text x="86" y="130" fill="#223950" text-anchor="middle">6 cm</text>
+    <rect x="206" y="23" width="120" height="80" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <polygon points="206,103 246,23 326,103" fill="#d3ede9" stroke="#223950" stroke-width="1.7"/>
+    <line x1="246" y1="23" x2="246" y2="103" stroke="#944714" stroke-width="2" stroke-dasharray="5 4"/>
+    <line x1="256" y1="103" x2="256" y2="93" stroke="#944714" stroke-width="2"/>
+    <line x1="246" y1="93" x2="256" y2="93" stroke="#944714" stroke-width="2"/>
+    <text x="194" y="69" fill="#223950" text-anchor="middle">4</text>
+    <text x="226" y="130" fill="#223950" text-anchor="middle">2</text>
+    <text x="286" y="130" fill="#223950" text-anchor="middle">4</text>
+    <text x="180" y="165" fill="#223950" text-anchor="middle">All lengths in centimeters</text>
+  </g>
+</svg>

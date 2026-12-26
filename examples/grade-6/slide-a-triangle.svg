@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 304" width="720" height="608" role="img" aria-labelledby="title desc">
+  <title id="title">A triangle moves eight centimeters</title>
+  <desc id="desc">The upper parallelogram and lower rectangle have the same base and height. A triangular piece with a vertical cut edge moves right without turning.</desc>
+  <rect width="360" height="304" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <polygon points="76,37 300,37 244,121 76,121" fill="#d3ede9" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="20,121 76,37 76,121" fill="#ffe0bc" stroke="#223950" stroke-width="1.7"/>
+    <line x1="76" y1="37" x2="76" y2="121" stroke="#944714" stroke-width="2" stroke-dasharray="5 4"/>
+    <text x="188" y="25" fill="#223950" text-anchor="middle">8 cm</text>
+    <text x="132.0" y="147" fill="#223950" text-anchor="middle">8 cm</text>
+    <text x="331" y="85" fill="#223950" text-anchor="middle">3 cm</text>
+    <line x1="307" y1="37" x2="307" y2="121" stroke="#08656b" stroke-width="2"/>
+    <line x1="303" y1="37" x2="311" y2="37" stroke="#223950" stroke-width="2"/>
+    <line x1="303" y1="121" x2="311" y2="121" stroke="#223950" stroke-width="2"/>
+    <polygon points="76,178 300,178 244,262 76,262" fill="#d3ede9" stroke="#223950" stroke-width="1.7"/>
+    <polygon points="244,262 300,178 300,262" fill="#ffe0bc" stroke="#223950" stroke-width="1.7"/>
+    <line x1="300" y1="178" x2="300" y2="262" stroke="#944714" stroke-width="2" stroke-dasharray="5 4"/>
+    <text x="188" y="166" fill="#223950" text-anchor="middle">8 cm</text>
+    <text x="188.0" y="288" fill="#223950" text-anchor="middle">8 cm</text>
+    <text x="331" y="226" fill="#223950" text-anchor="middle">3 cm</text>
+    <line x1="307" y1="178" x2="307" y2="262" stroke="#08656b" stroke-width="2"/>
+    <line x1="303" y1="178" x2="311" y2="178" stroke="#223950" stroke-width="2"/>
+    <line x1="303" y1="262" x2="311" y2="262" stroke="#223950" stroke-width="2"/>
+  </g>
+</svg>

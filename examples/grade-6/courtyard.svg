@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 355" width="720" height="710" role="img" aria-labelledby="title desc">
+  <title id="title">A courtyard around a tree</title>
+  <desc id="desc">The six corners in order are A negative three negative two, B three negative two, C three one, D one one, E one three and F negative three three. The corner outside D is unpaved.</desc>
+  <rect width="360" height="355" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <polygon points="60,240 300,240 300,120 220,120 220,40 60,40" fill="#d3ede9" stroke="#223950" stroke-width="1.7"/>
+    <line x1="60" y1="29" x2="60" y2="287" stroke="#9bb4bb" stroke-width="1"/>
+    <text x="60" y="308" fill="#223950" text-anchor="middle">−3</text>
+    <line x1="39" y1="40" x2="319" y2="40" stroke="#9bb4bb" stroke-width="1"/>
+    <text x="21" y="45" fill="#223950" text-anchor="middle">3</text>
+    <line x1="100" y1="29" x2="100" y2="287" stroke="#9bb4bb" stroke-width="1"/>
+    <text x="100" y="308" fill="#223950" text-anchor="middle">−2</text>
+    <line x1="39" y1="80" x2="319" y2="80" stroke="#9bb4bb" stroke-width="1"/>
+    <text x="21" y="85" fill="#223950" text-anchor="middle">2</text>
+    <line x1="140" y1="29" x2="140" y2="287" stroke="#9bb4bb" stroke-width="1"/>
+    <text x="140" y="308" fill="#223950" text-anchor="middle">−1</text>
+    <line x1="39" y1="120" x2="319" y2="120" stroke="#9bb4bb" stroke-width="1"/>
+    <text x="21" y="125" fill="#223950" text-anchor="middle">1</text>
+    <line x1="180" y1="29" x2="180" y2="287" stroke="#9bb4bb" stroke-width="1"/>
+    <text x="180" y="308" fill="#223950" text-anchor="middle">0</text>
+    <line x1="39" y1="160" x2="319" y2="160" stroke="#9bb4bb" stroke-width="1"/>
+    <text x="21" y="165" fill="#223950" text-anchor="middle">0</text>
+    <line x1="220" y1="29" x2="220" y2="287" stroke="#9bb4bb" stroke-width="1"/>
+    <text x="220" y="308" fill="#223950" text-anchor="middle">1</text>
+    <line x1="39" y1="200" x2="319" y2="200" stroke="#9bb4bb" stroke-width="1"/>
+    <text x="21" y="205" fill="#223950" text-anchor="middle">−1</text>
+    <line x1="260" y1="29" x2="260" y2="287" stroke="#9bb4bb" stroke-width="1"/>
+    <text x="260" y="308" fill="#223950" text-anchor="middle">2</text>
+    <line x1="39" y1="240" x2="319" y2="240" stroke="#9bb4bb" stroke-width="1"/>
+    <text x="21" y="245" fill="#223950" text-anchor="middle">−2</text>
+    <line x1="300" y1="29" x2="300" y2="287" stroke="#9bb4bb" stroke-width="1"/>
+    <text x="300" y="308" fill="#223950" text-anchor="middle">3</text>
+    <line x1="39" y1="280" x2="319" y2="280" stroke="#9bb4bb" stroke-width="1"/>
+    <text x="21" y="285" fill="#223950" text-anchor="middle">−3</text>
+    <line x1="180" y1="24" x2="180" y2="290" stroke="#223950" stroke-width="2"/>
+    <line x1="36" y1="160" x2="323" y2="160" stroke="#223950" stroke-width="2"/>
+    <text x="338" y="166" fill="#223950" text-anchor="middle">x</text>
+    <text x="180" y="17" fill="#223950" text-anchor="middle">y</text>
+    <polygon points="60,240 300,240 300,120 220,120 220,40 60,40" fill="none" stroke="#223950" stroke-width="1.7"/>
+    <line x1="220" y1="40" x2="300" y2="40" stroke="#944714" stroke-width="2" stroke-dasharray="5 4"/>
+    <line x1="300" y1="40" x2="300" y2="120" stroke="#944714" stroke-width="2" stroke-dasharray="5 4"/>
+    <circle cx="60" cy="240" r="4" fill="#944714" stroke="white"/>
+    <text x="47" y="261" fill="#223950" text-anchor="middle">A</text>
+    <circle cx="300" cy="240" r="4" fill="#944714" stroke="white"/>
+    <text x="314" y="261" fill="#223950" text-anchor="middle">B</text>
+    <circle cx="300" cy="120" r="4" fill="#944714" stroke="white"/>
+    <text x="313" y="112" fill="#223950" text-anchor="middle">C</text>
+    <circle cx="220" cy="120" r="4" fill="#944714" stroke="white"/>
+    <text x="206" y="142" fill="#223950" text-anchor="middle">D</text>
+    <circle cx="220" cy="40" r="4" fill="#944714" stroke="white"/>
+    <text x="234" y="30" fill="#223950" text-anchor="middle">E</text>
+    <circle cx="60" cy="40" r="4" fill="#944714" stroke="white"/>
+    <text x="47" y="30" fill="#223950" text-anchor="middle">F</text>
+    <text x="180" y="339" fill="#223950" text-anchor="middle">Each grid step is 1 m</text>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 306" width="720" height="612" role="img" aria-labelledby="title desc">
+  <title id="title">Radius and diameter</title>
+  <desc id="desc">The diameter through the center is six meters. Its right half is a radius of three meters. The circumference is six pi meters.</desc>
+  <rect width="360" height="306" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <circle cx="180" cy="144" r="116" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <line x1="64" y1="144" x2="296" y2="144" stroke="#223950" stroke-width="2"/>
+    <line x1="180" y1="144" x2="296" y2="144" stroke="#944714" stroke-width="4"/>
+    <circle cx="180" cy="144" r="4" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="235" y="131" fill="#944714" text-anchor="middle">r = 3 m</text>
+    <text x="180" y="183" fill="#223950" text-anchor="middle">d = 6 m</text>
+    <text x="180" y="287" fill="#223950" text-anchor="middle">C = 6π m</text>
+  </g>
+</svg>
