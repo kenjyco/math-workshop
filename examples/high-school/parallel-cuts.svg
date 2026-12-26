@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 265" width="720" height="530" role="img" aria-labelledby="title desc">
+  <title id="title">One common fraction</title>
+  <desc id="desc">The cuts land two thirds of the way from the apex on each side. The crossbar is parallel to the base.</desc>
+  <rect width="360" height="265" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <polygon points="142.800,56.000 45.600,185.600 315.600,185.600" fill="none" stroke="#223950" stroke-width="1.6"/>
+    <path d="M78.0000 142.4000 L258.0000 142.4000" fill="none" stroke="#08656b" stroke-width="3"/>
+    <circle cx="142.8" cy="56" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="142.8" y="38" fill="#223950" text-anchor="middle">A</text>
+    <circle cx="45.6" cy="185.6" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="32.6" y="206.6" fill="#223950" text-anchor="middle">B</text>
+    <circle cx="315.6" cy="185.6" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="326.6" y="208.6" fill="#223950" text-anchor="middle">C</text>
+    <circle cx="78.0" cy="142.4" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="101.0" y="161.4" fill="#223950" text-anchor="middle">D</text>
+    <circle cx="258.0" cy="142.4" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="235.0" y="161.4" fill="#223950" text-anchor="middle">E</text>
+    <text x="87" y="90" fill="#223950" text-anchor="middle">6</text>
+    <text x="44" y="154" fill="#223950" text-anchor="middle">3</text>
+    <text x="227" y="90" fill="#223950" text-anchor="middle">8</text>
+    <text x="306" y="154" fill="#223950" text-anchor="middle">4</text>
+    <text x="180" y="243" fill="#223950" text-anchor="middle">Lengths in centimeters</text>
+  </g>
+</svg>

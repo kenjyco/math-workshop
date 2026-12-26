@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 314" width="720" height="628" role="img" aria-labelledby="title desc">
+  <title id="title">Corresponding triangles</title>
+  <desc id="desc">The first triangle has legs four and three. In the second the leg corresponding to four is vertical and measures eight. The other leg measures six.</desc>
+  <rect width="360" height="314" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <polygon points="52.000,266.000 144.000,266.000 52.000,197.000" fill="#d3ede9" stroke="#223950" stroke-width="1.6"/>
+    <circle cx="52" cy="266" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="41" y="291" fill="#223950" text-anchor="middle">A</text>
+    <circle cx="144" cy="266" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="158" y="285" fill="#223950" text-anchor="middle">B</text>
+    <circle cx="52" cy="197" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="43" y="182" fill="#223950" text-anchor="middle">C</text>
+    <path d="M52 251 h15 v15" fill="none" stroke="#223950" stroke-width="2"/>
+    <polygon points="184.000,266.000 184.000,82.000 322.000,266.000" fill="#d3ede9" stroke="#223950" stroke-width="1.6"/>
+    <circle cx="184" cy="266" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="179" y="291" fill="#223950" text-anchor="middle">P</text>
+    <circle cx="184" cy="82" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="184" y="66" fill="#223950" text-anchor="middle">Q</text>
+    <circle cx="322" cy="266" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="334" y="287" fill="#223950" text-anchor="middle">R</text>
+    <path d="M184 251 h15 v15" fill="none" stroke="#223950" stroke-width="2"/>
+    <text x="97" y="289" fill="#223950" text-anchor="middle">4</text>
+    <text x="35" y="238" fill="#223950" text-anchor="middle">3</text>
+    <text x="165" y="167" fill="#223950" text-anchor="middle">8</text>
+    <text x="253" y="289" fill="#223950" text-anchor="middle">6</text>
+    <text x="180" y="31" fill="#223950" text-anchor="middle">Same length scale</text>
+  </g>
+</svg>

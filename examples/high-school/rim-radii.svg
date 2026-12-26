@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" width="720" height="720" role="img" aria-labelledby="title desc">
+  <title id="title">Equal radii and the exterior angle</title>
+  <desc id="desc">Matching ticks show OA equals OV. The two base angles at A and V are α. Extending VO to D gives the exterior angle AOD of 2α and the thick arc AD.</desc>
+  <rect width="360" height="360" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="17" font-weight="600" text-anchor="middle">
+    <circle cx="180" cy="180" r="124" fill="none" stroke="#223950" stroke-width="1.8"/>
+    <text x="105.5" y="56.96221" fill="#944714">2α</text>
+    <path d="M 180 56 A 124 124 0 0 0 72.61285 118" fill="none" stroke="#944714" stroke-width="6"/>
+    <path d="M 180 180 L 72.61285 118" fill="none" stroke="#08656b" stroke-width="2.4"/>
+    <path d="M 180 304 L 72.61285 118" fill="none" stroke="#223950" stroke-width="2.8"/>
+    <path d="M 180 304 L 180 56" fill="none" stroke="#223950" stroke-width="2.4" stroke-dasharray="7 4"/>
+    <path d="M 127.57437 142.80385 L 121.57437 153.19615" fill="none" stroke="#08656b" stroke-width="3"/>
+    <path d="M 174 244 L 186 244" fill="none" stroke="#08656b" stroke-width="3"/>
+    <path d="M 180 146 A 34 34 0 0 0 150.55514 163" fill="none" stroke="#08656b" stroke-width="2.5"/>
+    <text x="152" y="137.50258" fill="#08656b">2α</text>
+    <path d="M 180 273 A 31 31 0 0 0 164.5 277.15321" fill="none" stroke="#944714" stroke-width="2.5"/>
+    <text x="166.02377" y="257.84001" fill="#944714">α</text>
+    <path d="M 88.11285 144.84679 A 31 31 0 0 0 99.45964 133.5" fill="none" stroke="#944714" stroke-width="2.5"/>
+    <text x="110.79662" y="162.18377" fill="#944714">α</text>
+    <circle cx="72.61285" cy="118" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.6"/>
+    <text x="52.69427" y="111.5" fill="#223950">A</text>
+    <circle cx="180" cy="304" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.6"/>
+    <text x="180" y="334" fill="#223950">V</text>
+    <circle cx="180" cy="180" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.6"/>
+    <text x="197" y="201" fill="#223950">O</text>
+    <circle cx="180" cy="56" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.6"/>
+    <text x="180" y="38" fill="#223950">D</text>
+  </g>
+</svg>

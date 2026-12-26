@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 345" width="720" height="690" role="img" aria-labelledby="title desc">
+  <title id="title">Equal distances to the corners</title>
+  <desc id="desc">A right triangle with legs eight and six. The bisectors of the legs intersect at the hypotenuse midpoint O, the center of the circle through all three vertices.</desc>
+  <rect width="360" height="345" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <circle cx="180" cy="173" r="140" fill="none" stroke="#08656b" stroke-width="2"/>
+    <polygon points="68.000,257.000 292.000,257.000 68.000,89.000" fill="none" stroke="#223950" stroke-width="1.6"/>
+    <line x1="180" y1="63" x2="180" y2="288" stroke="#944714" stroke-width="2" stroke-dasharray="5 4"/>
+    <line x1="40" y1="173" x2="316" y2="173" stroke="#944714" stroke-width="2" stroke-dasharray="5 4"/>
+    <circle cx="68" cy="257" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="52" y="275" fill="#223950" text-anchor="middle">A</text>
+    <circle cx="292" cy="257" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="308" y="275" fill="#223950" text-anchor="middle">B</text>
+    <circle cx="68" cy="89" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="53" y="79" fill="#223950" text-anchor="middle">C</text>
+    <circle cx="180" cy="173" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="162" y="196" fill="#223950" text-anchor="middle">O</text>
+  </g>
+</svg>

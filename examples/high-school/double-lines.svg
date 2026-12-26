@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 386" width="720" height="772" role="img" aria-labelledby="title desc">
+  <title id="title">A dilation about the origin</title>
+  <desc id="desc">The heavy portion spans three grid units on the line at two. Its image at height four spans six squares. Both right endpoints share the diagonal.</desc>
+  <rect width="360" height="386" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="24" fill="#223950" text-anchor="middle">y</text>
+    <text x="180" y="371" fill="#223950" text-anchor="middle">x</text>
+    <line x1="54.0" y1="46" x2="54.0" y2="316" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="54.0" y="342" fill="#223950" text-anchor="middle">−4</text>
+    <line x1="87.75" y1="46" x2="87.75" y2="316" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="87.75" y="342" fill="#223950" text-anchor="middle">−3</text>
+    <line x1="121.5" y1="46" x2="121.5" y2="316" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="121.5" y="342" fill="#223950" text-anchor="middle">−2</text>
+    <line x1="155.25" y1="46" x2="155.25" y2="316" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="155.25" y="342" fill="#223950" text-anchor="middle">−1</text>
+    <line x1="189.0" y1="46" x2="189.0" y2="316" stroke="#223950" stroke-width="1.5"/>
+    <text x="189.0" y="342" fill="#223950" text-anchor="middle">0</text>
+    <line x1="222.75" y1="46" x2="222.75" y2="316" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="222.75" y="342" fill="#223950" text-anchor="middle">1</text>
+    <line x1="256.5" y1="46" x2="256.5" y2="316" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="256.5" y="342" fill="#223950" text-anchor="middle">2</text>
+    <line x1="290.25" y1="46" x2="290.25" y2="316" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="290.25" y="342" fill="#223950" text-anchor="middle">3</text>
+    <line x1="324.0" y1="46" x2="324.0" y2="316" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="324.0" y="342" fill="#223950" text-anchor="middle">4</text>
+    <line x1="54" y1="316.0" x2="324" y2="316.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="321.0" fill="#223950" text-anchor="end">−4</text>
+    <line x1="54" y1="282.25" x2="324" y2="282.25" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="287.25" fill="#223950" text-anchor="end">−3</text>
+    <line x1="54" y1="248.5" x2="324" y2="248.5" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="253.5" fill="#223950" text-anchor="end">−2</text>
+    <line x1="54" y1="214.75" x2="324" y2="214.75" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="219.75" fill="#223950" text-anchor="end">−1</text>
+    <line x1="54" y1="181.0" x2="324" y2="181.0" stroke="#223950" stroke-width="1.5"/>
+    <text x="38" y="186.0" fill="#223950" text-anchor="end">0</text>
+    <line x1="54" y1="147.25" x2="324" y2="147.25" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="152.25" fill="#223950" text-anchor="end">1</text>
+    <line x1="54" y1="113.5" x2="324" y2="113.5" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="118.5" fill="#223950" text-anchor="end">2</text>
+    <line x1="54" y1="79.75" x2="324" y2="79.75" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="84.75" fill="#223950" text-anchor="end">3</text>
+    <line x1="54" y1="46.0" x2="324" y2="46.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="51.0" fill="#223950" text-anchor="end">4</text>
+    <line x1="54.0" y1="316.0" x2="324.0" y2="46.0" stroke="#223950" stroke-width="2" stroke-dasharray="5 4"/>
+    <line x1="54.0" y1="113.5" x2="324.0" y2="113.5" stroke="#944714" stroke-width="2"/>
+    <line x1="155.25" y1="113.5" x2="256.5" y2="113.5" stroke="#944714" stroke-width="6"/>
+    <circle cx="155.25" cy="113.5" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="256.5" cy="113.5" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <line x1="54.0" y1="46.0" x2="324.0" y2="46.0" stroke="#08656b" stroke-width="2"/>
+    <line x1="121.5" y1="46.0" x2="324.0" y2="46.0" stroke="#08656b" stroke-width="6"/>
+    <circle cx="121.5" cy="46.0" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="324.0" cy="46.0" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="189.0" cy="181.0" r="4" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+  </g>
+</svg>

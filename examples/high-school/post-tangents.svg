@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 362" width="720" height="724" role="img" aria-labelledby="title desc">
+  <title id="title">The two contact points</title>
+  <desc id="desc">Two paths from P touch the circle at A and B. OA and OB are perpendicular to the respective paths. The dashed chord joins the contact points.</desc>
+  <rect width="360" height="362" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <circle cx="180" cy="235" r="99" fill="none" stroke="#223950" stroke-width="2"/>
+    <path d="M94.2635 185.5000 L180.0000 235.0000 L265.7365 185.5000" fill="none" stroke="#08656b" stroke-width="3"/>
+    <path d="M94.2635 185.5000 L265.7365 185.5000" fill="none" stroke="#223950" stroke-width="2" stroke-dasharray="5 4"/>
+    <path d="M73.6867 221.1400 L180.0000 37.0000" fill="none" stroke="#944714" stroke-width="3"/>
+    <path d="M102.4085 171.3925 L116.5550 179.5600 L108.4100 193.6675" fill="none" stroke="#223950" stroke-width="2"/>
+    <path d="M286.3133 221.1400 L180.0000 37.0000" fill="none" stroke="#944714" stroke-width="3"/>
+    <path d="M257.5915 171.3925 L243.4450 179.5600 L251.5900 193.6675" fill="none" stroke="#223950" stroke-width="2"/>
+    <circle cx="180" cy="37" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="21" fill="#223950" text-anchor="middle">P</text>
+    <circle cx="94.26348502534057" cy="185.5" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="74.26348502534057" y="180.5" fill="#223950" text-anchor="middle">A</text>
+    <circle cx="265.7365149746594" cy="185.5" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="285.7365149746594" y="180.5" fill="#223950" text-anchor="middle">B</text>
+    <circle cx="180" cy="235" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="260" fill="#223950" text-anchor="middle">O</text>
+  </g>
+</svg>

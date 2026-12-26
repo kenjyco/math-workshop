@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 302" width="720" height="604" role="img" aria-labelledby="title desc">
+  <title id="title">Equal distances to the edges</title>
+  <desc id="desc">At the intersection of two angle bisectors, perpendiculars to the three sides have length two. The circle touches the bottom edge at T.</desc>
+  <rect width="360" height="302" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <polygon points="48.000,247.000 312.000,247.000 48.000,49.000" fill="none" stroke="#223950" stroke-width="1.6"/>
+    <circle cx="114" cy="181" r="66" fill="none" stroke="#08656b" stroke-width="3"/>
+    <path d="M48.0000 247.0000 L114.0000 181.0000 L312.0000 247.0000" fill="none" stroke="#944714" stroke-width="2" stroke-dasharray="5 4"/>
+    <path d="M114.0000 247.0000 L114.0000 181.0000 L153.6000 128.2000" fill="none" stroke="#223950" stroke-width="2"/>
+    <path d="M114 233 H128 V247" fill="none" stroke="#223950" stroke-width="2"/>
+    <circle cx="48" cy="247" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="35" y="269" fill="#223950" text-anchor="middle">A</text>
+    <circle cx="312" cy="247" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="326" y="269" fill="#223950" text-anchor="middle">B</text>
+    <circle cx="48" cy="49" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="34" y="41" fill="#223950" text-anchor="middle">C</text>
+    <circle cx="114" cy="181" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="95" y="175" fill="#223950" text-anchor="middle">I</text>
+    <circle cx="114" cy="247" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="114" y="275" fill="#223950" text-anchor="middle">T</text>
+    <circle cx="153.60000000000002" cy="128.2" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="153.60000000000002" y="128.2" fill="#223950" text-anchor="middle"> </text>
+  </g>
+</svg>

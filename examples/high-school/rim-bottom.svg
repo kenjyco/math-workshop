@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" width="720" height="720" role="img" aria-labelledby="title desc">
+  <title id="title">Bottom · add the two parts</title>
+  <desc id="desc">Diameter VD separates the rays to A and B. Each 60° arc above corresponds to one 30° angle at V below.</desc>
+  <rect width="360" height="360" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="17" font-weight="600" text-anchor="middle">
+    <circle cx="180" cy="180" r="124" fill="none" stroke="#223950" stroke-width="1.8"/>
+    <text x="255" y="56.09619" fill="#944714">60°</text>
+    <text x="105" y="56.09619" fill="#944714">60°</text>
+    <path d="M 287.38715 118 A 124 124 0 0 0 72.61285 118" fill="none" stroke="#944714" stroke-width="6"/>
+    <path d="M 180 180 L 72.61285 118" fill="none" stroke="#08656b" stroke-width="2.4"/>
+    <path d="M 180 180 L 287.38715 118" fill="none" stroke="#08656b" stroke-width="2.4"/>
+    <path d="M 180 304 L 72.61285 118" fill="none" stroke="#223950" stroke-width="2.8"/>
+    <path d="M 180 304 L 287.38715 118" fill="none" stroke="#223950" stroke-width="2.8"/>
+    <path d="M 180 304 L 180 56" fill="none" stroke="#223950" stroke-width="2.4" stroke-dasharray="7 4"/>
+    <path d="M 202 265.89488 A 44 44 0 0 0 180 260" fill="none" stroke="#944714" stroke-width="2.5"/>
+    <text x="200.70552" y="232.72593" fill="#944714">30°</text>
+    <path d="M 180 260 A 44 44 0 0 0 158 265.89488" fill="none" stroke="#944714" stroke-width="2.5"/>
+    <text x="159.29448" y="232.72593" fill="#944714">30°</text>
+    <circle cx="72.61285" cy="118" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.6"/>
+    <text x="52.69427" y="111.5" fill="#223950">A</text>
+    <circle cx="180" cy="304" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.6"/>
+    <text x="180" y="334" fill="#223950">V</text>
+    <circle cx="180" cy="180" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.6"/>
+    <text x="197" y="201" fill="#223950">O</text>
+    <circle cx="287.38715" cy="118" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.6"/>
+    <text x="310.76984" y="109.5" fill="#223950">B</text>
+    <circle cx="180" cy="56" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.6"/>
+    <text x="180" y="38" fill="#223950">D</text>
+  </g>
+</svg>
