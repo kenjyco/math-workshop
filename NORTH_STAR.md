@@ -1,12 +1,12 @@
 # Math Workshop V2 — North Star
 
-**Build a complete, accurate K–4 mathematics foundation that supports an activity-first workshop: start where you are, explore in any direction, understand why the mathematics works, and return to your work without friction.**
+**Build a complete, accurate mathematics course from kindergarten through high school. Start where you are, explore in any direction, understand why the mathematics works, and return to your work without friction.**
 
 ## A verified foundation before the teaching interface
 
-Begin with the mathematical concepts, definitions, terminology, worked examples, and visual representations needed across kindergarten through fourth grade. Connect standards to concepts without treating the standards list as the only possible teaching sequence.
+Begin with the mathematical concepts, definitions, terminology, worked examples, and visual representations needed for the question at hand. Connect standards to concepts without treating the standards list as the only possible teaching sequence.
 
-The first implementation pass is examples and concise explanations of those examples. After their correctness and coverage are established, a separate teaching pass creates thoughtfully arranged explanations. Interactive activities then apply and combine that foundation. A glossary alone, a premature lesson book, or a collection of unrelated mini-games would leave the foundation incomplete.
+Develop the worked example, its teaching chapter, artwork, interactive explanation and independent question together. Check the reasoning in the actual reading order, including the feedback after an attempt. A glossary alone, a premature lesson book, or a collection of unrelated mini-games would leave the foundation incomplete.
 
 ## Activity-first experience
 
@@ -38,15 +38,15 @@ Later teaching can reuse the same material in child help and parent support with
 
 ## Complete coverage and selective activity priority
 
-The foundational map covers all K–4 domains. Later interactive work first emphasizes multiplication and division, including place value, partial products, factors, multi-step completion, and checking work. Counting, grouping, and early arithmetic remain part of the complete foundation, with their interactive activities coming later.
+Connect counting and grouping to arithmetic, ratios and functions. Link measurement and shape to geometric arguments. Connect data displays to statistical inference. A student should be able to follow a familiar idea into a new representation and return to the earlier question.
 
 Support sufficient working space, clear place-value structure, and careful completion. Avoid treating every execution slip as a lack of conceptual understanding. Activities may combine several concepts; every standard does not need a separate game.
 
-## Expansion without an oversized first release
+## One course across grades and domains
 
-Plan K–4 in depth and keep later grades at roadmap level. Concepts may develop across grades, with appropriately scoped examples added over time. Adding grade five should be another bounded extension, not a rebuild of the project or a requirement to implement high-school mathematics now.
+Keep the K–8 grade and topic paths. Group high school by mathematical domain with prerequisites visible and advanced (+) paths clearly marked. Show modeling across domains. State an assumption, choose variables and a representation, calculate, interpret the answer, then test the model against the situation. Change the model when the evidence calls for it.
 
-Go, SQLite, and Svelte are the provisional application direction. A small equivalent Elm/Svelte interaction may inform the final frontend choice before interactive implementation. It should not create two production applications, a plugin system, or a graph database.
+Use the canonical worked passages in the static reader and the integrated lessons. Keep examples, figures and practice usable without scripts. Enhance the same mathematical step with local controls when a learner benefits from seeing a change. A graph should show its scale, excluded points and relevant limits. An animation can suggest a conjecture. Supply the argument that explains why it holds.
 
 The later interface should follow the actual Kenjyco Visual Identity Kit v2.1 when it has been inspected. Preserve an inviting, clear, coherent visual identity without inventing unseen design details or making private source assets a runtime dependency.
 
