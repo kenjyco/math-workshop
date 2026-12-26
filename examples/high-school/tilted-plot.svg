@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 391" width="720" height="782" role="img" aria-labelledby="title desc">
+  <title id="title">An oblique rectangle</title>
+  <desc id="desc">A at one comma one, B at seven comma three, C at six comma six and D at zero comma four. The diagonals meet at three and a half in each direction.</desc>
+  <rect width="360" height="391" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="24" fill="#223950" text-anchor="middle">North (m)</text>
+    <text x="180" y="371" fill="#223950" text-anchor="middle">East (m)</text>
+    <line x1="54.0" y1="46" x2="54.0" y2="316" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="54.0" y="342" fill="#223950" text-anchor="middle">−1</text>
+    <line x1="84.0" y1="46" x2="84.0" y2="316" stroke="#223950" stroke-width="1.5"/>
+    <text x="84.0" y="342" fill="#223950" text-anchor="middle">0</text>
+    <line x1="114.0" y1="46" x2="114.0" y2="316" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="114.0" y="342" fill="#223950" text-anchor="middle">1</text>
+    <line x1="144.0" y1="46" x2="144.0" y2="316" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="144.0" y="342" fill="#223950" text-anchor="middle">2</text>
+    <line x1="174.0" y1="46" x2="174.0" y2="316" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="174.0" y="342" fill="#223950" text-anchor="middle">3</text>
+    <line x1="204.0" y1="46" x2="204.0" y2="316" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="204.0" y="342" fill="#223950" text-anchor="middle">4</text>
+    <line x1="234.0" y1="46" x2="234.0" y2="316" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="234.0" y="342" fill="#223950" text-anchor="middle">5</text>
+    <line x1="264.0" y1="46" x2="264.0" y2="316" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="264.0" y="342" fill="#223950" text-anchor="middle">6</text>
+    <line x1="294.0" y1="46" x2="294.0" y2="316" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="294.0" y="342" fill="#223950" text-anchor="middle">7</text>
+    <line x1="324.0" y1="46" x2="324.0" y2="316" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="324.0" y="342" fill="#223950" text-anchor="middle">8</text>
+    <line x1="54" y1="316.0" x2="324" y2="316.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="321.0" fill="#223950" text-anchor="end">−1</text>
+    <line x1="54" y1="286.0" x2="324" y2="286.0" stroke="#223950" stroke-width="1.5"/>
+    <text x="38" y="291.0" fill="#223950" text-anchor="end">0</text>
+    <line x1="54" y1="256.0" x2="324" y2="256.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="261.0" fill="#223950" text-anchor="end">1</text>
+    <line x1="54" y1="226.0" x2="324" y2="226.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="231.0" fill="#223950" text-anchor="end">2</text>
+    <line x1="54" y1="196.0" x2="324" y2="196.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="201.0" fill="#223950" text-anchor="end">3</text>
+    <line x1="54" y1="166.0" x2="324" y2="166.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="171.0" fill="#223950" text-anchor="end">4</text>
+    <line x1="54" y1="136.0" x2="324" y2="136.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="141.0" fill="#223950" text-anchor="end">5</text>
+    <line x1="54" y1="106.0" x2="324" y2="106.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="111.0" fill="#223950" text-anchor="end">6</text>
+    <line x1="54" y1="76.0" x2="324" y2="76.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="81.0" fill="#223950" text-anchor="end">7</text>
+    <line x1="54" y1="46.0" x2="324" y2="46.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="51.0" fill="#223950" text-anchor="end">8</text>
+    <polygon points="114.000,256.000 294.000,196.000 264.000,106.000 84.000,166.000" fill="#d3ede9" stroke="#223950" stroke-width="1.6"/>
+    <path d="M114.0000 256.0000 L264.0000 106.0000" fill="none" stroke="#08656b" stroke-width="3"/>
+    <path d="M294.0000 196.0000 L84.0000 166.0000" fill="none" stroke="#944714" stroke-width="2" stroke-dasharray="5 4"/>
+    <circle cx="114.0" cy="256.0" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="114.0" y="279.0" fill="#223950" text-anchor="middle">A</text>
+    <circle cx="294.0" cy="196.0" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="312.0" y="204.0" fill="#223950" text-anchor="middle">B</text>
+    <circle cx="264.0" cy="106.0" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="272.0" y="94.0" fill="#223950" text-anchor="middle">C</text>
+    <circle cx="84.0" cy="166.0" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="69.0" y="156.0" fill="#223950" text-anchor="middle">D</text>
+    <circle cx="189.0" cy="181.0" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="189.0" y="181.0" fill="#223950" text-anchor="middle"> </text>
+  </g>
+</svg>

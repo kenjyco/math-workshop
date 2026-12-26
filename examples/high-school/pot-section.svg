@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 212" width="720" height="424" role="img" aria-labelledby="title desc">
+  <title id="title">Inside profiles through the axis</title>
+  <desc id="desc">The first model is eight decimeters across at every height. The lower two decimeters in the revised model are two decimeters narrower.</desc>
+  <rect width="360" height="212" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="92" y="29" fill="#223950" text-anchor="middle">First model</text>
+    <text x="268" y="29" fill="#223950" text-anchor="middle">Revised</text>
+    <rect x="20" y="72" width="144" height="90" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <polygon points="196.000,72.000 340.000,72.000 340.000,126.000 322.000,126.000 322.000,162.000 214.000,162.000 214.000,126.000 196.000,126.000" fill="#d3ede9" stroke="#223950" stroke-width="1.6"/>
+    <line x1="214" y1="126" x2="322" y2="126" stroke="#223950" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <text x="92" y="124" fill="#223950" text-anchor="middle">5 dm</text>
+    <text x="268" y="105" fill="#223950" text-anchor="middle">3 dm</text>
+    <text x="268" y="150" fill="#223950" text-anchor="middle">2 dm</text>
+    <text x="92" y="60" fill="#223950" text-anchor="middle">8 dm</text>
+    <text x="268" y="60" fill="#223950" text-anchor="middle">8 dm</text>
+    <text x="92" y="190" fill="#223950" text-anchor="middle">8 dm</text>
+    <text x="268" y="190" fill="#223950" text-anchor="middle">6 dm</text>
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 530" width="720" height="1060" role="img" aria-labelledby="title desc">
+  <title id="title">Six edge midpoints in a plane</title>
+  <desc id="desc">The oblique drawing shows which edges the plane cuts. In the straight-on view the six sides are the bases of six equilateral triangles around the center.</desc>
+  <rect width="360" height="530" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="23" fill="#223950" text-anchor="middle">Projection · hidden edges dashed</text>
+    <polygon points="139.680,265.880 264.000,239.000 304.320,128.120 220.320,44.120 96.000,71.000 55.680,181.880" fill="#d3ede9" stroke="#223950" stroke-width="1.6"/>
+    <path d="M136.3200 212.1200 L304.3200 212.1200" fill="none" stroke="#223950" stroke-width="1.6" stroke-dasharray="5 4"/>
+    <path d="M136.3200 212.1200 L136.3200 44.1200" fill="none" stroke="#223950" stroke-width="1.6" stroke-dasharray="5 4"/>
+    <path d="M136.3200 212.1200 L55.6800 265.8800" fill="none" stroke="#223950" stroke-width="1.6" stroke-dasharray="5 4"/>
+    <path d="M55.6800 265.8800 L223.6800 265.8800" fill="none" stroke="#223950" stroke-width="1.6"/>
+    <path d="M55.6800 265.8800 L55.6800 97.8800" fill="none" stroke="#223950" stroke-width="1.6"/>
+    <path d="M136.3200 44.1200 L304.3200 44.1200" fill="none" stroke="#223950" stroke-width="1.6"/>
+    <path d="M136.3200 44.1200 L55.6800 97.8800" fill="none" stroke="#223950" stroke-width="1.6"/>
+    <path d="M55.6800 97.8800 L223.6800 97.8800" fill="none" stroke="#223950" stroke-width="1.6"/>
+    <path d="M304.3200 212.1200 L304.3200 44.1200" fill="none" stroke="#223950" stroke-width="1.6"/>
+    <path d="M304.3200 212.1200 L223.6800 265.8800" fill="none" stroke="#223950" stroke-width="1.6"/>
+    <path d="M223.6800 265.8800 L223.6800 97.8800" fill="none" stroke="#223950" stroke-width="1.6"/>
+    <path d="M304.3200 44.1200 L223.6800 97.8800" fill="none" stroke="#223950" stroke-width="1.6"/>
+    <path d="M139.6800 265.8800 L264.0000 239.0000 L304.3200 128.1200 L220.3200 44.1200 L96.0000 71.0000 L55.6800 181.8800 L139.6800 265.8800" fill="none" stroke="#08656b" stroke-width="3"/>
+    <circle cx="139.68" cy="265.88" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="264.0" cy="239.0" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="304.32" cy="128.12" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="220.32" cy="44.12000000000002" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="96.0" cy="71.00000000000001" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="55.68000000000001" cy="181.88" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="311" fill="#223950" text-anchor="middle">True shape</text>
+    <polygon points="273.000,421.000 226.500,340.460 133.500,340.460 87.000,421.000 133.500,501.540 226.500,501.540" fill="#d3ede9" stroke="#223950" stroke-width="1.6"/>
+    <line x1="180" y1="421" x2="273.0" y2="421.0" stroke="#223950" stroke-width="1.6" stroke-dasharray="5 4"/>
+    <circle cx="273.0" cy="421.0" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <line x1="180" y1="421" x2="226.5" y2="340.4596374480472" stroke="#223950" stroke-width="1.6" stroke-dasharray="5 4"/>
+    <circle cx="226.5" cy="340.4596374480472" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <line x1="180" y1="421" x2="133.5" y2="340.4596374480472" stroke="#223950" stroke-width="1.6" stroke-dasharray="5 4"/>
+    <circle cx="133.5" cy="340.4596374480472" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <line x1="180" y1="421" x2="87.0" y2="421.0" stroke="#223950" stroke-width="1.6" stroke-dasharray="5 4"/>
+    <circle cx="87.0" cy="421.0" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <line x1="180" y1="421" x2="133.49999999999994" y2="501.54036255195274" stroke="#223950" stroke-width="1.6" stroke-dasharray="5 4"/>
+    <circle cx="133.49999999999994" cy="501.54036255195274" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <line x1="180" y1="421" x2="226.5" y2="501.5403625519528" stroke="#223950" stroke-width="1.6" stroke-dasharray="5 4"/>
+    <circle cx="226.5" cy="501.5403625519528" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+  </g>
+</svg>

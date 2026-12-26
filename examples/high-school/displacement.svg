@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420" width="720" height="840" role="img" aria-labelledby="title desc">
+  <title id="title">Center cuts before immersion</title>
+  <desc id="desc">The two equal tanks have two centimeters of space above the water. Both solids are shown outside at the same scale, ready for separate trials.</desc>
+  <rect width="360" height="420" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="24" fill="#223950" text-anchor="middle">Before lowering · dimensions in cm</text>
+    <rect x="23" y="76" width="144" height="120" fill="#d3ede9" stroke="none" stroke-width="1.5"/>
+    <path d="M23 52 V196 H167 V52" fill="none" stroke="#223950" stroke-width="2"/>
+    <line x1="23" y1="76" x2="167" y2="76" stroke="#08656b" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect x="193" y="76" width="144" height="120" fill="#d3ede9" stroke="none" stroke-width="1.5"/>
+    <path d="M193 52 V196 H337 V52" fill="none" stroke="#223950" stroke-width="2"/>
+    <line x1="193" y1="76" x2="337" y2="76" stroke="#08656b" stroke-width="2" stroke-dasharray="5 4"/>
+    <text x="180" y="227" fill="#223950" text-anchor="middle">Tank height 12 · water depth 10</text>
+    <circle cx="95" cy="320" r="48.00000" fill="#ffe0bc" stroke="#223950" stroke-width="2"/>
+    <polygon points="217.000,368.000 313.000,368.000 265.000,260.000" fill="#ffe0bc" stroke="#223950" stroke-width="1.6"/>
+    <text x="95" y="398" fill="#223950" text-anchor="middle">Diameter 8</text>
+    <text x="265" y="398" fill="#223950" text-anchor="middle">Height 9</text>
+  </g>
+</svg>

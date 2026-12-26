@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 338" width="720" height="676" role="img" aria-labelledby="title desc">
+  <title id="title">Two hexagons bound a circle</title>
+  <desc id="desc">Each side of the outer hexagon touches the circle at one point. The inner hexagon meets it at six vertices. The apothem a is shorter than r.</desc>
+  <rect width="360" height="338" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <path d="M288.0000 98.6462 L180.0000 36.2923 L72.0000 98.6462 L72.0000 223.3538 L180.0000 285.7077 L288.0000 223.3538 L288.0000 98.6462" fill="none" stroke="#944714" stroke-width="2" stroke-dasharray="5 4"/>
+    <circle cx="180" cy="161" r="108" fill="none" stroke="#08656b" stroke-width="3"/>
+    <polygon points="288.000,161.000 234.000,67.469 126.000,67.469 72.000,161.000 126.000,254.531 234.000,254.531" fill="#d3ede9" stroke="#223950" stroke-width="1.6"/>
+    <line x1="180" y1="161" x2="288.0" y2="161.0" stroke="#223950" stroke-width="1.5"/>
+    <line x1="180" y1="161" x2="234.0" y2="67.46925639128064" stroke="#223950" stroke-width="1.5"/>
+    <line x1="180" y1="161" x2="126.00000000000003" y2="67.46925639128062" stroke="#223950" stroke-width="1.5"/>
+    <line x1="180" y1="161" x2="72.0" y2="161.0" stroke="#223950" stroke-width="1.5"/>
+    <line x1="180" y1="161" x2="125.99999999999994" y2="254.53074360871935" stroke="#223950" stroke-width="1.5"/>
+    <line x1="180" y1="161" x2="234.0" y2="254.53074360871938" stroke="#223950" stroke-width="1.5"/>
+    <line x1="180" y1="161" x2="180" y2="67.46925639128064" stroke="#944714" stroke-width="3"/>
+    <path d="M180 77 H190 V67.47" fill="none" stroke="#944714" stroke-width="2"/>
+    <text x="165" y="114" fill="#944714" text-anchor="middle">a</text>
+    <text x="234" y="182" fill="#223950" text-anchor="middle">r</text>
+    <circle cx="180" cy="161" r="4" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="319" fill="#223950" text-anchor="middle">Inner side = r and a &lt; r</text>
+  </g>
+</svg>

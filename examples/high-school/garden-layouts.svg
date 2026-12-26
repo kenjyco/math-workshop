@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 447" width="720" height="894" role="img" aria-labelledby="title desc">
+  <title id="title">Constant area along a wall</title>
+  <desc id="desc">A twelve by two layout has sixteen meters of exposed edge. Eight by three and six by four both have fourteen meters.</desc>
+  <rect width="360" height="447" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="25" fill="#223950" text-anchor="middle">Wall above · each cell is 1 m²</text>
+    <rect x="36" y="53" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="36" y="77" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="60" y="53" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="60" y="77" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="84" y="53" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="84" y="77" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="108" y="53" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="108" y="77" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="132" y="53" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="132" y="77" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="156" y="53" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="156" y="77" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="180" y="53" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="180" y="77" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="204" y="53" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="204" y="77" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="228" y="53" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="228" y="77" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="252" y="53" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="252" y="77" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="276" y="53" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="276" y="77" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="300" y="53" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="300" y="77" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <line x1="36" y1="53" x2="324" y2="53" stroke="#223950" stroke-width="6"/>
+    <path d="M36 56 V101 H324 V56" fill="none" stroke="#944714" stroke-width="4"/>
+    <text x="180" y="130" fill="#223950" text-anchor="middle">12 by 2 · 16 m of edging</text>
+    <rect x="84" y="165" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="84" y="189" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="84" y="213" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="108" y="165" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="108" y="189" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="108" y="213" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="132" y="165" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="132" y="189" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="132" y="213" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="156" y="165" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="156" y="189" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="156" y="213" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="180" y="165" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="180" y="189" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="180" y="213" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="204" y="165" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="204" y="189" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="204" y="213" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="228" y="165" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="228" y="189" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="228" y="213" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="252" y="165" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="252" y="189" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="252" y="213" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <line x1="84" y1="165" x2="276" y2="165" stroke="#223950" stroke-width="6"/>
+    <path d="M84 168 V237 H276 V168" fill="none" stroke="#944714" stroke-width="4"/>
+    <text x="180" y="266" fill="#223950" text-anchor="middle">8 by 3 · 14 m of edging</text>
+    <rect x="108" y="301" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="108" y="325" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="108" y="349" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="108" y="373" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="132" y="301" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="132" y="325" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="132" y="349" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="132" y="373" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="156" y="301" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="156" y="325" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="156" y="349" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="156" y="373" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="180" y="301" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="180" y="325" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="180" y="349" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="180" y="373" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="204" y="301" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="204" y="325" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="204" y="349" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="204" y="373" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="228" y="301" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="228" y="325" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="228" y="349" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="228" y="373" width="24" height="24" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <line x1="108" y1="301" x2="252" y2="301" stroke="#223950" stroke-width="6"/>
+    <path d="M108 304 V397 H252 V304" fill="none" stroke="#944714" stroke-width="4"/>
+    <text x="180" y="426" fill="#223950" text-anchor="middle">6 by 4 · 14 m of edging</text>
+  </g>
+</svg>

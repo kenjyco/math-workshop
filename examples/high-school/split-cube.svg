@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 344" width="720" height="688" role="img" aria-labelledby="title desc">
+  <title id="title">A cube split from one vertex</title>
+  <desc id="desc">The three faces that do not touch O are square bases. The internal dividing faces all meet along the segment from O to the diagonally opposite corner.</desc>
+  <rect width="360" height="344" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <polygon points="127.480,24.680 30.520,89.320 232.520,89.320 329.480,24.680" fill="#d3ede9" stroke="#223950" stroke-width="1.6"/>
+    <path d="M127.4800 226.6800 L329.4800 226.6800" fill="none" stroke="#223950" stroke-width="1.6" stroke-dasharray="5 4"/>
+    <path d="M127.4800 226.6800 L127.4800 24.6800" fill="none" stroke="#223950" stroke-width="1.6" stroke-dasharray="5 4"/>
+    <path d="M127.4800 226.6800 L30.5200 291.3200" fill="none" stroke="#223950" stroke-width="1.6" stroke-dasharray="5 4"/>
+    <path d="M30.5200 291.3200 L232.5200 291.3200" fill="none" stroke="#223950" stroke-width="1.6"/>
+    <path d="M30.5200 291.3200 L30.5200 89.3200" fill="none" stroke="#223950" stroke-width="1.6"/>
+    <path d="M127.4800 24.6800 L329.4800 24.6800" fill="none" stroke="#223950" stroke-width="1.6"/>
+    <path d="M127.4800 24.6800 L30.5200 89.3200" fill="none" stroke="#223950" stroke-width="1.6"/>
+    <path d="M30.5200 89.3200 L232.5200 89.3200" fill="none" stroke="#223950" stroke-width="1.6"/>
+    <path d="M329.4800 226.6800 L329.4800 24.6800" fill="none" stroke="#223950" stroke-width="1.6"/>
+    <path d="M329.4800 226.6800 L232.5200 291.3200" fill="none" stroke="#223950" stroke-width="1.6"/>
+    <path d="M232.5200 291.3200 L232.5200 89.3200" fill="none" stroke="#223950" stroke-width="1.6"/>
+    <path d="M329.4800 24.6800 L232.5200 89.3200" fill="none" stroke="#223950" stroke-width="1.6"/>
+    <path d="M127.4800 226.6800 L329.4800 24.6800" fill="none" stroke="#944714" stroke-width="2.4"/>
+    <path d="M127.4800 226.6800 L232.5200 291.3200" fill="none" stroke="#944714" stroke-width="2.4"/>
+    <path d="M127.4800 226.6800 L30.5200 89.3200" fill="none" stroke="#944714" stroke-width="2.4"/>
+    <path d="M127.4800 226.6800 L232.5200 89.3200" fill="none" stroke="#944714" stroke-width="2.4"/>
+    <circle cx="127.47999999999999" cy="226.68" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="106.47999999999999" y="227.68" fill="#223950" text-anchor="middle">O</text>
+    <text x="180" y="323" fill="#223950" text-anchor="middle">One base shaded · hidden edges dashed</text>
+  </g>
+</svg>

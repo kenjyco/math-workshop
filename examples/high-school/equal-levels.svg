@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 374" width="720" height="748" role="img" aria-labelledby="title desc">
+  <title id="title">Square and circular parallel sections</title>
+  <desc id="desc">Viewed perpendicular to the planes, each section halfway up has half the base width and a quarter of its area. One scale throughout.</desc>
+  <rect width="360" height="374" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="91" y="24" fill="#223950" text-anchor="middle">Square</text>
+    <text x="266" y="24" fill="#223950" text-anchor="middle">Disk</text>
+    <rect x="31" y="50" width="120" height="120" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="266" cy="110" r="67.70275" fill="#d3ede9" stroke="#223950" stroke-width="2"/>
+    <text x="180" y="208" fill="#223950" text-anchor="middle">Base area 36 cm² each</text>
+    <rect x="61" y="247" width="60" height="60" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="266" cy="277" r="33.85138" fill="#ffe0bc" stroke="#223950" stroke-width="2"/>
+    <text x="180" y="353" fill="#223950" text-anchor="middle">Halfway from peak · 9 cm² each</text>
+  </g>
+</svg>
