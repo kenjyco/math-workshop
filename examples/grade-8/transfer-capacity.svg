@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 254" width="720" height="508" role="img" aria-labelledby="title desc">
+  <title id="title">A folder fits in the available time</title>
+  <desc id="desc">Each interval is a million bytes. Eight intervals go to images, 1.2 to notes and 0.8 remain free.</desc>
+  <rect width="360" height="254" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="26" fill="#223950" text-anchor="middle">Capacity in 20 seconds</text>
+    <text x="180" y="53" fill="#223950" text-anchor="middle">Millions of bytes</text>
+    <rect x="20" y="106" width="256" height="48" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="276" y="106" width="38.4" height="48" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <rect x="314.4" y="106" width="25.6" height="48" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <text x="148" y="136" fill="#223950" text-anchor="middle">Images · 8</text>
+    <line x1="295.2" y1="106" x2="295.2" y2="88" stroke="#223950" stroke-width="2"/>
+    <text x="268" y="81" fill="#223950" text-anchor="middle">Notes · 1.2</text>
+    <line x1="327.2" y1="154" x2="327.2" y2="178" stroke="#223950" stroke-width="2"/>
+    <text x="286" y="199" fill="#223950" text-anchor="middle">Free · 0.8</text>
+    <line x1="20" y1="154" x2="20" y2="162" stroke="#223950" stroke-width="2"/>
+    <line x1="52" y1="154" x2="52" y2="162" stroke="#223950" stroke-width="2"/>
+    <line x1="84" y1="154" x2="84" y2="162" stroke="#223950" stroke-width="2"/>
+    <line x1="116" y1="154" x2="116" y2="162" stroke="#223950" stroke-width="2"/>
+    <line x1="148" y1="154" x2="148" y2="162" stroke="#223950" stroke-width="2"/>
+    <line x1="180" y1="154" x2="180" y2="162" stroke="#223950" stroke-width="2"/>
+    <line x1="212" y1="154" x2="212" y2="162" stroke="#223950" stroke-width="2"/>
+    <line x1="244" y1="154" x2="244" y2="162" stroke="#223950" stroke-width="2"/>
+    <line x1="276" y1="154" x2="276" y2="162" stroke="#223950" stroke-width="2"/>
+    <line x1="308" y1="154" x2="308" y2="162" stroke="#223950" stroke-width="2"/>
+    <line x1="340" y1="154" x2="340" y2="162" stroke="#223950" stroke-width="2"/>
+    <text x="180" y="235" fill="#223950" text-anchor="middle">Total capacity · 10 million bytes</text>
+  </g>
+</svg>

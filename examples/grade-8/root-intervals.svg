@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 335" width="720" height="670" role="img" aria-labelledby="title desc">
+  <title id="title">Enlarging one tenth of a unit</title>
+  <desc id="desc">The first line spans one to two. Its highlighted tenth fills the second line, which runs from 1.4 to 1.5. There the root lies between 1.41 and 1.42.</desc>
+  <rect width="360" height="335" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="27" fill="#223950" text-anchor="middle">Each step is 0.1</text>
+    <line x1="30" y1="89" x2="330" y2="89" stroke="#223950" stroke-width="2"/>
+    <line x1="150" y1="89" x2="180" y2="89" stroke="#944714" stroke-width="8"/>
+    <line x1="30" y1="81" x2="30" y2="97" stroke="#223950" stroke-width="2"/>
+    <text x="30" y="120" fill="#223950" text-anchor="middle">1</text>
+    <line x1="60" y1="81" x2="60" y2="97" stroke="#223950" stroke-width="2"/>
+    <line x1="90" y1="81" x2="90" y2="97" stroke="#223950" stroke-width="2"/>
+    <line x1="120" y1="81" x2="120" y2="97" stroke="#223950" stroke-width="2"/>
+    <line x1="150" y1="81" x2="150" y2="97" stroke="#223950" stroke-width="2"/>
+    <line x1="180" y1="81" x2="180" y2="97" stroke="#223950" stroke-width="2"/>
+    <line x1="210" y1="81" x2="210" y2="97" stroke="#223950" stroke-width="2"/>
+    <line x1="240" y1="81" x2="240" y2="97" stroke="#223950" stroke-width="2"/>
+    <line x1="270" y1="81" x2="270" y2="97" stroke="#223950" stroke-width="2"/>
+    <line x1="300" y1="81" x2="300" y2="97" stroke="#223950" stroke-width="2"/>
+    <line x1="330" y1="81" x2="330" y2="97" stroke="#223950" stroke-width="2"/>
+    <text x="330" y="120" fill="#223950" text-anchor="middle">2</text>
+    <line x1="154.26406871192853" y1="77" x2="154.26406871192853" y2="99" stroke="#08656b" stroke-width="1.5"/>
+    <circle cx="154.26406871192853" cy="74" r="4" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="62" fill="#223950" text-anchor="middle">1.4 &lt; √2 &lt; 1.5</text>
+    <text x="180" y="179" fill="#223950" text-anchor="middle">Each step is 0.01</text>
+    <line x1="30" y1="241" x2="330" y2="241" stroke="#223950" stroke-width="2"/>
+    <line x1="60" y1="241" x2="90" y2="241" stroke="#944714" stroke-width="8"/>
+    <line x1="30" y1="233" x2="30" y2="249" stroke="#223950" stroke-width="2"/>
+    <text x="30" y="272" fill="#223950" text-anchor="middle">1.4</text>
+    <line x1="60" y1="233" x2="60" y2="249" stroke="#223950" stroke-width="2"/>
+    <line x1="90" y1="233" x2="90" y2="249" stroke="#223950" stroke-width="2"/>
+    <line x1="120" y1="233" x2="120" y2="249" stroke="#223950" stroke-width="2"/>
+    <line x1="150" y1="233" x2="150" y2="249" stroke="#223950" stroke-width="2"/>
+    <line x1="180" y1="233" x2="180" y2="249" stroke="#223950" stroke-width="2"/>
+    <line x1="210" y1="233" x2="210" y2="249" stroke="#223950" stroke-width="2"/>
+    <line x1="240" y1="233" x2="240" y2="249" stroke="#223950" stroke-width="2"/>
+    <line x1="270" y1="233" x2="270" y2="249" stroke="#223950" stroke-width="2"/>
+    <line x1="300" y1="233" x2="300" y2="249" stroke="#223950" stroke-width="2"/>
+    <line x1="330" y1="233" x2="330" y2="249" stroke="#223950" stroke-width="2"/>
+    <text x="330" y="272" fill="#223950" text-anchor="middle">1.5</text>
+    <line x1="72.6406871192857" y1="229" x2="72.6406871192857" y2="251" stroke="#08656b" stroke-width="1.5"/>
+    <circle cx="72.6406871192857" cy="226" r="4" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="214" fill="#223950" text-anchor="middle">1.41 &lt; √2 &lt; 1.42</text>
+    <text x="180" y="315" fill="#223950" text-anchor="middle">The dot marks √2 on each line</text>
+  </g>
+</svg>
