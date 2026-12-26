@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 351" width="720" height="702" role="img" aria-labelledby="title desc">
+  <title id="title">A charge per hour</title>
+  <desc id="desc">Both endpoints are included. A horizontal guide at twenty-seven dollars and a vertical guide at two and a half hours meet on the rental segment.</desc>
+  <rect width="360" height="351" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="27" fill="#223950" text-anchor="middle">Cost ($)</text>
+    <line x1="54" y1="48" x2="54" y2="276" stroke="#223950" stroke-width="1.5"/>
+    <text x="54" y="301" fill="#223950" text-anchor="middle">0</text>
+    <line x1="120" y1="48" x2="120" y2="276" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="120" y="301" fill="#223950" text-anchor="middle">1</text>
+    <line x1="186" y1="48" x2="186" y2="276" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="186" y="301" fill="#223950" text-anchor="middle">2</text>
+    <line x1="252" y1="48" x2="252" y2="276" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="252" y="301" fill="#223950" text-anchor="middle">3</text>
+    <line x1="318" y1="48" x2="318" y2="276" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="318" y="301" fill="#223950" text-anchor="middle">4</text>
+    <line x1="54" y1="276" x2="318" y2="276" stroke="#223950" stroke-width="1.5"/>
+    <text x="40" y="281" fill="#223950" text-anchor="end">0</text>
+    <line x1="54" y1="238" x2="318" y2="238" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="40" y="243" fill="#223950" text-anchor="end">6</text>
+    <line x1="54" y1="200" x2="318" y2="200" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="40" y="205" fill="#223950" text-anchor="end">12</text>
+    <line x1="54" y1="162" x2="318" y2="162" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="40" y="167" fill="#223950" text-anchor="end">18</text>
+    <line x1="54" y1="124" x2="318" y2="124" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="40" y="129" fill="#223950" text-anchor="end">24</text>
+    <line x1="54" y1="86" x2="318" y2="86" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="40" y="91" fill="#223950" text-anchor="end">30</text>
+    <line x1="54" y1="48" x2="318" y2="48" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="40" y="53" fill="#223950" text-anchor="end">36</text>
+    <text x="180" y="329" fill="#223950" text-anchor="middle">Hours</text>
+    <line x1="54" y1="200" x2="318" y2="48" stroke="#08656b" stroke-width="3"/>
+    <path d="M54 105 H219 V276" fill="none" stroke="#944714" stroke-width="2" stroke-dasharray="5 4"/>
+    <circle cx="54" cy="200" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="318" cy="48" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="219" cy="105" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="146" y="91" fill="#944714" text-anchor="middle">(2.5, 27)</text>
+  </g>
+</svg>

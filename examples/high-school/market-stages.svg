@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 455" width="720" height="910" role="img" aria-labelledby="title desc">
+  <title id="title">Fixed fee and repeated doubling</title>
+  <desc id="desc">Selected whole vendor counts with corresponding shares of 96 dollars. Below, four contacts in round zero double to eight, sixteen and thirty-two.</desc>
+  <rect width="360" height="455" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="27" fill="#223950" text-anchor="middle">Share ($)</text>
+    <line x1="54" y1="48" x2="54" y2="152" stroke="#223950" stroke-width="1.5"/>
+    <text x="54" y="177" fill="#223950" text-anchor="middle">0</text>
+    <line x1="88" y1="48" x2="88" y2="152" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="88" y="177" fill="#223950" text-anchor="middle">1</text>
+    <line x1="122" y1="48" x2="122" y2="152" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="122" y="177" fill="#223950" text-anchor="middle">2</text>
+    <line x1="156" y1="48" x2="156" y2="152" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="156" y="177" fill="#223950" text-anchor="middle">3</text>
+    <line x1="190" y1="48" x2="190" y2="152" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="190" y="177" fill="#223950" text-anchor="middle">4</text>
+    <line x1="224" y1="48" x2="224" y2="152" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="224" y="177" fill="#223950" text-anchor="middle">5</text>
+    <line x1="258" y1="48" x2="258" y2="152" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="258" y="177" fill="#223950" text-anchor="middle">6</text>
+    <line x1="292" y1="48" x2="292" y2="152" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="292" y="177" fill="#223950" text-anchor="middle">7</text>
+    <line x1="326" y1="48" x2="326" y2="152" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="326" y="177" fill="#223950" text-anchor="middle">8</text>
+    <line x1="54" y1="152" x2="326" y2="152" stroke="#223950" stroke-width="1.5"/>
+    <text x="40" y="157" fill="#223950" text-anchor="end">0</text>
+    <line x1="54" y1="126" x2="326" y2="126" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="40" y="131" fill="#223950" text-anchor="end">24</text>
+    <line x1="54" y1="100" x2="326" y2="100" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="40" y="105" fill="#223950" text-anchor="end">48</text>
+    <line x1="54" y1="74" x2="326" y2="74" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="40" y="79" fill="#223950" text-anchor="end">72</text>
+    <line x1="54" y1="48" x2="326" y2="48" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="40" y="53" fill="#223950" text-anchor="end">96</text>
+    <text x="180" y="205" fill="#223950" text-anchor="middle">Vendors</text>
+    <circle cx="88" cy="48.0" r="4" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="122" cy="100.0" r="4" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="156" cy="117.33333333333334" r="4" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="190" cy="126.0" r="4" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="258" cy="134.66666666666666" r="4" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="326" cy="139.0" r="4" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="246" fill="#223950" text-anchor="middle">New contacts</text>
+    <line x1="54" y1="267" x2="54" y2="383" stroke="#223950" stroke-width="1.5"/>
+    <text x="54" y="408" fill="#223950" text-anchor="middle">0</text>
+    <line x1="144" y1="267" x2="144" y2="383" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="144" y="408" fill="#223950" text-anchor="middle">1</text>
+    <line x1="234" y1="267" x2="234" y2="383" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="234" y="408" fill="#223950" text-anchor="middle">2</text>
+    <line x1="324" y1="267" x2="324" y2="383" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="324" y="408" fill="#223950" text-anchor="middle">3</text>
+    <line x1="54" y1="383" x2="324" y2="383" stroke="#223950" stroke-width="1.5"/>
+    <text x="40" y="388" fill="#223950" text-anchor="end">0</text>
+    <line x1="54" y1="354" x2="324" y2="354" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="40" y="359" fill="#223950" text-anchor="end">8</text>
+    <line x1="54" y1="325" x2="324" y2="325" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="40" y="330" fill="#223950" text-anchor="end">16</text>
+    <line x1="54" y1="296" x2="324" y2="296" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="40" y="301" fill="#223950" text-anchor="end">24</text>
+    <line x1="54" y1="267" x2="324" y2="267" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="40" y="272" fill="#223950" text-anchor="end">32</text>
+    <text x="180" y="436" fill="#223950" text-anchor="middle">Completed rounds</text>
+    <circle cx="54" cy="368.5" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="144" cy="354.0" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="234" cy="325.0" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="324" cy="267.0" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+  </g>
+</svg>

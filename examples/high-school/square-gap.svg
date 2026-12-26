@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 335" width="720" height="670" role="img" aria-labelledby="title desc">
+  <title id="title">Two strips around the opening</title>
+  <desc id="desc">An eight by four bottom strip and four by four side strip occupy the frame around a four by four opening. All lengths are in centimeters.</desc>
+  <rect width="360" height="335" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="24" fill="#223950" text-anchor="middle">8 cm</text>
+    <rect x="60" y="42" width="240" height="240" fill="none" stroke="#223950" stroke-width="1.5"/>
+    <rect x="60" y="42" width="120" height="120" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <rect x="60" y="162" width="240" height="120" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <text x="240" y="96" fill="#223950" text-anchor="middle">Opening</text>
+    <text x="240" y="120" fill="#223950" text-anchor="middle">4 × 4</text>
+    <text x="120" y="106" fill="#223950" text-anchor="middle">4 × 4</text>
+    <text x="180" y="225" fill="#223950" text-anchor="middle">8 × 4</text>
+    <text x="180" y="313" fill="#223950" text-anchor="middle">32 + 16 = 48 cm²</text>
+  </g>
+</svg>

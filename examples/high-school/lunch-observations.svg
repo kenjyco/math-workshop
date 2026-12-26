@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 398" width="720" height="796" role="img" aria-labelledby="title desc">
+  <title id="title">Oak lunch count</title>
+  <desc id="desc">The dashed model runs from zero to ninety meals at fifteen minutes. The observed counts at five-minute intervals are zero, thirty-one, sixty and eighty-four.</desc>
+  <rect width="360" height="398" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="22" fill="#223950" text-anchor="middle">Meals served</text>
+    <line x1="55" y1="289" x2="325" y2="289" stroke="#223950" stroke-width="1.5"/>
+    <line x1="55" y1="49" x2="55" y2="289" stroke="#223950" stroke-width="1.5"/>
+    <text x="28" y="294" fill="#223950" text-anchor="middle">0</text>
+    <text x="55" y="316" fill="#223950" text-anchor="middle">0</text>
+    <line x1="55" y1="209" x2="325" y2="209" stroke="#bacbd5" stroke-width="1.5"/>
+    <line x1="145" y1="49" x2="145" y2="289" stroke="#bacbd5" stroke-width="1.5"/>
+    <text x="28" y="214" fill="#223950" text-anchor="middle">30</text>
+    <text x="145" y="316" fill="#223950" text-anchor="middle">5</text>
+    <line x1="55" y1="129" x2="325" y2="129" stroke="#bacbd5" stroke-width="1.5"/>
+    <line x1="235" y1="49" x2="235" y2="289" stroke="#bacbd5" stroke-width="1.5"/>
+    <text x="28" y="134" fill="#223950" text-anchor="middle">60</text>
+    <text x="235" y="316" fill="#223950" text-anchor="middle">10</text>
+    <line x1="55" y1="49" x2="325" y2="49" stroke="#bacbd5" stroke-width="1.5"/>
+    <line x1="325" y1="49" x2="325" y2="289" stroke="#bacbd5" stroke-width="1.5"/>
+    <text x="28" y="54" fill="#223950" text-anchor="middle">90</text>
+    <text x="325" y="316" fill="#223950" text-anchor="middle">15</text>
+    <line x1="55" y1="289" x2="325" y2="49" stroke="#944714" stroke-width="2.5" stroke-dasharray="5 4"/>
+    <circle cx="55" cy="289.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="73" y="254.0" fill="#08656b" text-anchor="middle">0</text>
+    <circle cx="145" cy="206.33333333333331" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="122" y="192.33333333333331" fill="#08656b" text-anchor="middle">31</text>
+    <circle cx="235" cy="129.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="212" y="115.0" fill="#08656b" text-anchor="middle">60</text>
+    <circle cx="325" cy="65.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="302" y="93.0" fill="#08656b" text-anchor="middle">84</text>
+    <text x="180" y="346" fill="#223950" text-anchor="middle">Minutes after 11:40</text>
+    <circle cx="53" cy="374" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="108" y="380" fill="#223950" text-anchor="middle">Count</text>
+    <line x1="185" y1="374" x2="219" y2="374" stroke="#944714" stroke-width="2.5" stroke-dasharray="5 4"/>
+    <text x="268" y="380" fill="#223950" text-anchor="middle">Model</text>
+  </g>
+</svg>
