@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" width="720" height="720" role="img" aria-labelledby="title desc">
+  <title id="title">One walk over ten minutes</title>
+  <desc id="desc">The line climbs to four hundred meters, stays flat between minutes four and six and then curves back to zero, getting less steep.</desc>
+  <rect width="360" height="360" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="27" fill="#223950" text-anchor="middle">Distance from home (m)</text>
+    <text x="180" y="339" fill="#223950" text-anchor="middle">Time (min)</text>
+    <line x1="62.0" y1="284.0" x2="62.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="62.0" y="308" fill="#223950" text-anchor="middle">0</text>
+    <line x1="88.8" y1="284.0" x2="88.8" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="88.8" y="308" fill="#223950" text-anchor="middle">1</text>
+    <line x1="115.6" y1="284.0" x2="115.6" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="115.6" y="308" fill="#223950" text-anchor="middle">2</text>
+    <line x1="142.4" y1="284.0" x2="142.4" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="142.4" y="308" fill="#223950" text-anchor="middle">3</text>
+    <line x1="169.2" y1="284.0" x2="169.2" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="169.2" y="308" fill="#223950" text-anchor="middle">4</text>
+    <line x1="196.0" y1="284.0" x2="196.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="196.0" y="308" fill="#223950" text-anchor="middle">5</text>
+    <line x1="222.8" y1="284.0" x2="222.8" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="222.8" y="308" fill="#223950" text-anchor="middle">6</text>
+    <line x1="249.6" y1="284.0" x2="249.6" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="249.6" y="308" fill="#223950" text-anchor="middle">7</text>
+    <line x1="276.4" y1="284.0" x2="276.4" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="276.4" y="308" fill="#223950" text-anchor="middle">8</text>
+    <line x1="303.2" y1="284.0" x2="303.2" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="303.2" y="308" fill="#223950" text-anchor="middle">9</text>
+    <line x1="330.0" y1="284.0" x2="330.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="330.0" y="308" fill="#223950" text-anchor="middle">10</text>
+    <line x1="62.0" y1="284.0" x2="330.0" y2="284.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="51" y="289.0" fill="#223950" text-anchor="end">0</text>
+    <line x1="62.0" y1="238.0" x2="330.0" y2="238.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="51" y="243.0" fill="#223950" text-anchor="end">100</text>
+    <line x1="62.0" y1="192.0" x2="330.0" y2="192.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="51" y="197.0" fill="#223950" text-anchor="end">200</text>
+    <line x1="62.0" y1="146.0" x2="330.0" y2="146.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="51" y="151.0" fill="#223950" text-anchor="end">300</text>
+    <line x1="62.0" y1="100.0" x2="330.0" y2="100.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="51" y="105.0" fill="#223950" text-anchor="end">400</text>
+    <line x1="62.0" y1="54.0" x2="330.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="51" y="59.0" fill="#223950" text-anchor="end">500</text>
+    <line x1="62.0" y1="284.0" x2="62.0" y2="54.0" stroke="#223950" stroke-width="2"/>
+    <line x1="62.0" y1="284.0" x2="330.0" y2="284.0" stroke="#223950" stroke-width="2"/>
+    <line x1="62.0" y1="284.0" x2="169.2" y2="100.0" stroke="#08656b" stroke-width="3"/>
+    <line x1="169.2" y1="100.0" x2="222.8" y2="100.0" stroke="#08656b" stroke-width="3"/>
+    <path d="M 222.8 100.0 Q 276.4 284.0 330.0 284.0" fill="none" stroke="#08656b" stroke-width="3"/>
+    <circle cx="62.0" cy="284.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="169.2" cy="100.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="222.8" cy="100.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="276.4" cy="238.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="330.0" cy="284.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+  </g>
+</svg>

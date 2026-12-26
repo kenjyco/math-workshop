@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 256" width="720" height="512" role="img" aria-labelledby="title desc">
+  <title id="title">Equal counts, different rates</title>
+  <desc id="desc">Six of eight walking students and six of twelve riding students have bottles. Equal full strips represent the entire group in each case.</desc>
+  <rect width="360" height="256" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="37" fill="#223950" text-anchor="middle">Walk · 6 of 8 with a bottle</text>
+    <rect x="24.0" y="53" width="39.0" height="38" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="63.0" y="53" width="39.0" height="38" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="102.0" y="53" width="39.0" height="38" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="141.0" y="53" width="39.0" height="38" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="180.0" y="53" width="39.0" height="38" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="219.0" y="53" width="39.0" height="38" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="258.0" y="53" width="39.0" height="38" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="297.0" y="53" width="39.0" height="38" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <text x="141.0" y="119" fill="#223950" text-anchor="middle">75%</text>
+    <text x="180" y="154" fill="#223950" text-anchor="middle">Bus · 6 of 12 with a bottle</text>
+    <rect x="24.0" y="170" width="26.0" height="38" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="50.0" y="170" width="26.0" height="38" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="76.0" y="170" width="26.0" height="38" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="102.0" y="170" width="26.0" height="38" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="128.0" y="170" width="26.0" height="38" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="154.0" y="170" width="26.0" height="38" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="180.0" y="170" width="26.0" height="38" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="206.0" y="170" width="26.0" height="38" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="232.0" y="170" width="26.0" height="38" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="258.0" y="170" width="26.0" height="38" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="284.0" y="170" width="26.0" height="38" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <rect x="310.0" y="170" width="26.0" height="38" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <text x="102.0" y="236" fill="#223950" text-anchor="middle">50%</text>
+  </g>
+</svg>

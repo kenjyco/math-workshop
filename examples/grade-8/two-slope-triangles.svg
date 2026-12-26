@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 380" width="720" height="760" role="img" aria-labelledby="title desc">
+  <title id="title">Equal ratios on a line</title>
+  <desc id="desc">The right triangles from zero, three to two, four and from two, four to six, six have matching acute angles.</desc>
+  <rect width="360" height="380" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="27" fill="#223950" text-anchor="middle">y</text>
+    <text x="180" y="361" fill="#223950" text-anchor="middle">x</text>
+    <line x1="50.0" y1="306.0" x2="50.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="50.0" y="330" fill="#223950" text-anchor="middle">0</text>
+    <line x1="86.0" y1="306.0" x2="86.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="86.0" y="330" fill="#223950" text-anchor="middle">1</text>
+    <line x1="122.0" y1="306.0" x2="122.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="122.0" y="330" fill="#223950" text-anchor="middle">2</text>
+    <line x1="158.0" y1="306.0" x2="158.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="158.0" y="330" fill="#223950" text-anchor="middle">3</text>
+    <line x1="194.0" y1="306.0" x2="194.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="194.0" y="330" fill="#223950" text-anchor="middle">4</text>
+    <line x1="230.0" y1="306.0" x2="230.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="230.0" y="330" fill="#223950" text-anchor="middle">5</text>
+    <line x1="266.0" y1="306.0" x2="266.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="266.0" y="330" fill="#223950" text-anchor="middle">6</text>
+    <line x1="302.0" y1="306.0" x2="302.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="302.0" y="330" fill="#223950" text-anchor="middle">7</text>
+    <line x1="50.0" y1="306.0" x2="302.0" y2="306.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="311.0" fill="#223950" text-anchor="end">0</text>
+    <line x1="50.0" y1="270.0" x2="302.0" y2="270.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="275.0" fill="#223950" text-anchor="end">1</text>
+    <line x1="50.0" y1="234.0" x2="302.0" y2="234.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="239.0" fill="#223950" text-anchor="end">2</text>
+    <line x1="50.0" y1="198.0" x2="302.0" y2="198.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="203.0" fill="#223950" text-anchor="end">3</text>
+    <line x1="50.0" y1="162.0" x2="302.0" y2="162.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="167.0" fill="#223950" text-anchor="end">4</text>
+    <line x1="50.0" y1="126.0" x2="302.0" y2="126.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="131.0" fill="#223950" text-anchor="end">5</text>
+    <line x1="50.0" y1="90.00000000000001" x2="302.0" y2="90.00000000000001" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="95.00000000000001" fill="#223950" text-anchor="end">6</text>
+    <line x1="50.0" y1="54.0" x2="302.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="59.0" fill="#223950" text-anchor="end">7</text>
+    <line x1="50.0" y1="306.0" x2="50.0" y2="54.0" stroke="#223950" stroke-width="2"/>
+    <line x1="50.0" y1="306.0" x2="302.0" y2="306.0" stroke="#223950" stroke-width="2"/>
+    <polygon points="50.000,198.000 122.000,198.000 122.000,162.000" fill="#d3ede9" stroke="#223950" stroke-width="1.6"/>
+    <path d="M 112.0 198.0 v -10 h 10" fill="none" stroke="#223950" stroke-width="1.4"/>
+    <path d="M 76.0 198.0 A 26 26 0 0 0 73.2551 186.37245000000001" fill="none" stroke="#944714" stroke-width="2"/>
+    <polygon points="122.000,162.000 266.000,162.000 266.000,90.000" fill="#ffe0bc" stroke="#223950" stroke-width="1.6"/>
+    <path d="M 256.0 162.0 v -10 h 10" fill="none" stroke="#223950" stroke-width="1.4"/>
+    <path d="M 148.0 162.0 A 26 26 0 0 0 145.2551 150.37245000000001" fill="none" stroke="#944714" stroke-width="2"/>
+    <line x1="50.0" y1="198.0" x2="302.0" y2="72.0" stroke="#08656b" stroke-width="3"/>
+    <circle cx="50.0" cy="198.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="122.0" cy="162.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="266.0" cy="90.00000000000001" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="179" y="250" fill="#223950" text-anchor="middle">1/2 = 2/4</text>
+  </g>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 380" width="720" height="760" role="img" aria-labelledby="title desc">
+  <title id="title">Where two graphs meet</title>
+  <desc id="desc">The solid line through zero, one rises one per unit. The dashed line starts at height six and falls one per unit. They meet at two and a half, three and a half.</desc>
+  <rect width="360" height="380" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="27" fill="#223950" text-anchor="middle">y</text>
+    <text x="180" y="361" fill="#223950" text-anchor="middle">x</text>
+    <line x1="50.0" y1="306.0" x2="50.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="50.0" y="330" fill="#223950" text-anchor="middle">0</text>
+    <line x1="86.0" y1="306.0" x2="86.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="86.0" y="330" fill="#223950" text-anchor="middle">1</text>
+    <line x1="122.0" y1="306.0" x2="122.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="122.0" y="330" fill="#223950" text-anchor="middle">2</text>
+    <line x1="158.0" y1="306.0" x2="158.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="158.0" y="330" fill="#223950" text-anchor="middle">3</text>
+    <line x1="194.0" y1="306.0" x2="194.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="194.0" y="330" fill="#223950" text-anchor="middle">4</text>
+    <line x1="230.0" y1="306.0" x2="230.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="230.0" y="330" fill="#223950" text-anchor="middle">5</text>
+    <line x1="266.0" y1="306.0" x2="266.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="266.0" y="330" fill="#223950" text-anchor="middle">6</text>
+    <line x1="302.0" y1="306.0" x2="302.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="302.0" y="330" fill="#223950" text-anchor="middle">7</text>
+    <line x1="50.0" y1="306.0" x2="302.0" y2="306.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="311.0" fill="#223950" text-anchor="end">0</text>
+    <line x1="50.0" y1="270.0" x2="302.0" y2="270.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="275.0" fill="#223950" text-anchor="end">1</text>
+    <line x1="50.0" y1="234.0" x2="302.0" y2="234.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="239.0" fill="#223950" text-anchor="end">2</text>
+    <line x1="50.0" y1="198.0" x2="302.0" y2="198.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="203.0" fill="#223950" text-anchor="end">3</text>
+    <line x1="50.0" y1="162.0" x2="302.0" y2="162.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="167.0" fill="#223950" text-anchor="end">4</text>
+    <line x1="50.0" y1="126.0" x2="302.0" y2="126.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="131.0" fill="#223950" text-anchor="end">5</text>
+    <line x1="50.0" y1="90.00000000000001" x2="302.0" y2="90.00000000000001" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="95.00000000000001" fill="#223950" text-anchor="end">6</text>
+    <line x1="50.0" y1="54.0" x2="302.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="59.0" fill="#223950" text-anchor="end">7</text>
+    <line x1="50.0" y1="306.0" x2="50.0" y2="54.0" stroke="#223950" stroke-width="2"/>
+    <line x1="50.0" y1="306.0" x2="302.0" y2="306.0" stroke="#223950" stroke-width="2"/>
+    <line x1="50.0" y1="270.0" x2="266.0" y2="54.0" stroke="#08656b" stroke-width="3"/>
+    <line x1="50.0" y1="90.00000000000001" x2="266.0" y2="306.0" stroke="#944714" stroke-width="3" stroke-dasharray="5 4"/>
+    <circle cx="140.0" cy="180.0" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="241" y="167" fill="#08656b" text-anchor="middle">y = x + 1</text>
+    <text x="161" y="273" fill="#944714" text-anchor="middle">y = 6 − x</text>
+  </g>
+</svg>

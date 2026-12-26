@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" width="720" height="720" role="img" aria-labelledby="title desc">
+  <title id="title">One time for each stop</title>
+  <desc id="desc">Four separate ordered pairs give zero, four, four and nine minutes at stops one through four.</desc>
+  <rect width="360" height="360" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="27" fill="#223950" text-anchor="middle">Minutes after departure</text>
+    <text x="180" y="339" fill="#223950" text-anchor="middle">Stop number</text>
+    <line x1="50.0" y1="284.0" x2="50.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="50.0" y="308" fill="#223950" text-anchor="middle">0</text>
+    <line x1="106.4" y1="284.0" x2="106.4" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="106.4" y="308" fill="#223950" text-anchor="middle">1</text>
+    <line x1="162.8" y1="284.0" x2="162.8" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="162.8" y="308" fill="#223950" text-anchor="middle">2</text>
+    <line x1="219.2" y1="284.0" x2="219.2" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="219.2" y="308" fill="#223950" text-anchor="middle">3</text>
+    <line x1="275.6" y1="284.0" x2="275.6" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="275.6" y="308" fill="#223950" text-anchor="middle">4</text>
+    <line x1="332.0" y1="284.0" x2="332.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="332.0" y="308" fill="#223950" text-anchor="middle">5</text>
+    <line x1="50.0" y1="284.0" x2="332.0" y2="284.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="289.0" fill="#223950" text-anchor="end">0</text>
+    <line x1="50.0" y1="238.0" x2="332.0" y2="238.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="243.0" fill="#223950" text-anchor="end">2</text>
+    <line x1="50.0" y1="192.0" x2="332.0" y2="192.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="197.0" fill="#223950" text-anchor="end">4</text>
+    <line x1="50.0" y1="146.0" x2="332.0" y2="146.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="151.0" fill="#223950" text-anchor="end">6</text>
+    <line x1="50.0" y1="100.0" x2="332.0" y2="100.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="105.0" fill="#223950" text-anchor="end">8</text>
+    <line x1="50.0" y1="54.0" x2="332.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="59.0" fill="#223950" text-anchor="end">10</text>
+    <line x1="50.0" y1="284.0" x2="50.0" y2="54.0" stroke="#223950" stroke-width="2"/>
+    <line x1="50.0" y1="284.0" x2="332.0" y2="284.0" stroke="#223950" stroke-width="2"/>
+    <circle cx="106.4" cy="284.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="162.8" cy="192.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="219.2" cy="192.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="275.6" cy="77.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+  </g>
+</svg>

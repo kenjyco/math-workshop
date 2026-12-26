@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" width="720" height="720" role="img" aria-labelledby="title desc">
+  <title id="title">A steady ride</title>
+  <desc id="desc">The line rises six kilometers over twenty-four minutes. One triangle shows an eight-minute run and a two-kilometer rise.</desc>
+  <rect width="360" height="360" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="27" fill="#223950" text-anchor="middle">Distance (km)</text>
+    <text x="180" y="339" fill="#223950" text-anchor="middle">Time (min)</text>
+    <line x1="50.0" y1="284.0" x2="50.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="50.0" y="308" fill="#223950" text-anchor="middle">0</text>
+    <line x1="97.0" y1="284.0" x2="97.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="97.0" y="308" fill="#223950" text-anchor="middle">4</text>
+    <line x1="144.0" y1="284.0" x2="144.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="144.0" y="308" fill="#223950" text-anchor="middle">8</text>
+    <line x1="191.0" y1="284.0" x2="191.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="191.0" y="308" fill="#223950" text-anchor="middle">12</text>
+    <line x1="238.0" y1="284.0" x2="238.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="238.0" y="308" fill="#223950" text-anchor="middle">16</text>
+    <line x1="285.0" y1="284.0" x2="285.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="285.0" y="308" fill="#223950" text-anchor="middle">20</text>
+    <line x1="332.0" y1="284.0" x2="332.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="332.0" y="308" fill="#223950" text-anchor="middle">24</text>
+    <line x1="50.0" y1="284.0" x2="332.0" y2="284.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="289.0" fill="#223950" text-anchor="end">0</text>
+    <line x1="50.0" y1="245.66666666666669" x2="332.0" y2="245.66666666666669" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="250.66666666666669" fill="#223950" text-anchor="end">1</text>
+    <line x1="50.0" y1="207.33333333333334" x2="332.0" y2="207.33333333333334" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="212.33333333333334" fill="#223950" text-anchor="end">2</text>
+    <line x1="50.0" y1="169.0" x2="332.0" y2="169.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="174.0" fill="#223950" text-anchor="end">3</text>
+    <line x1="50.0" y1="130.66666666666669" x2="332.0" y2="130.66666666666669" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="135.66666666666669" fill="#223950" text-anchor="end">4</text>
+    <line x1="50.0" y1="92.33333333333331" x2="332.0" y2="92.33333333333331" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="97.33333333333331" fill="#223950" text-anchor="end">5</text>
+    <line x1="50.0" y1="54.0" x2="332.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="59.0" fill="#223950" text-anchor="end">6</text>
+    <line x1="50.0" y1="284.0" x2="50.0" y2="54.0" stroke="#223950" stroke-width="2"/>
+    <line x1="50.0" y1="284.0" x2="332.0" y2="284.0" stroke="#223950" stroke-width="2"/>
+    <polygon points="144.000,207.333 238.000,207.333 238.000,130.667" fill="#ffe0bc" stroke="#223950" stroke-width="1.6"/>
+    <path d="M 228.0 207.33333333333334 v -10 h 10" fill="none" stroke="#223950" stroke-width="1.4"/>
+    <line x1="50.0" y1="284.0" x2="332.0" y2="54.0" stroke="#08656b" stroke-width="3"/>
+    <circle cx="50.0" cy="284.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="144.0" cy="207.33333333333334" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="238.0" cy="130.66666666666669" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="332.0" cy="54.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="191" y="232" fill="#223950" text-anchor="middle">8 min</text>
+    <text x="269" y="177" fill="#223950" text-anchor="middle">2 km</text>
+  </g>
+</svg>

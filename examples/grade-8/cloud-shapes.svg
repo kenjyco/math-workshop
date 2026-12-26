@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 550" width="720" height="1100" role="img" aria-labelledby="title desc">
+  <title id="title">A falling pattern and a curved pattern</title>
+  <desc id="desc">Battery charge generally falls as distance grows. The measured heights of a ball rise to a peak near five meters then fall to zero.</desc>
+  <rect width="360" height="550" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="27" fill="#223950" text-anchor="middle">Charge left (%)</text>
+    <text x="180" y="262" fill="#223950" text-anchor="middle">Travel distance (km)</text>
+    <line x1="50.0" y1="207.0" x2="50.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="50.0" y="231" fill="#223950" text-anchor="middle">0</text>
+    <line x1="106.4" y1="207.0" x2="106.4" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="106.4" y="231" fill="#223950" text-anchor="middle">1</text>
+    <line x1="162.8" y1="207.0" x2="162.8" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="162.8" y="231" fill="#223950" text-anchor="middle">2</text>
+    <line x1="219.2" y1="207.0" x2="219.2" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="219.2" y="231" fill="#223950" text-anchor="middle">3</text>
+    <line x1="275.6" y1="207.0" x2="275.6" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="275.6" y="231" fill="#223950" text-anchor="middle">4</text>
+    <line x1="332.0" y1="207.0" x2="332.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="332.0" y="231" fill="#223950" text-anchor="middle">5</text>
+    <line x1="50.0" y1="207.0" x2="332.0" y2="207.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="212.0" fill="#223950" text-anchor="end">0</text>
+    <line x1="50.0" y1="168.75" x2="332.0" y2="168.75" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="173.75" fill="#223950" text-anchor="end">25</text>
+    <line x1="50.0" y1="130.5" x2="332.0" y2="130.5" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="135.5" fill="#223950" text-anchor="end">50</text>
+    <line x1="50.0" y1="92.25" x2="332.0" y2="92.25" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="97.25" fill="#223950" text-anchor="end">75</text>
+    <line x1="50.0" y1="54.0" x2="332.0" y2="54.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="59.0" fill="#223950" text-anchor="end">100</text>
+    <line x1="50.0" y1="207.0" x2="50.0" y2="54.0" stroke="#223950" stroke-width="2"/>
+    <line x1="50.0" y1="207.0" x2="332.0" y2="207.0" stroke="#223950" stroke-width="2"/>
+    <circle cx="106.4" cy="67.77" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="162.8" cy="87.66" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="219.2" cy="96.84" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="275.6" cy="118.26" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="332.0" cy="132.03" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="292" fill="#223950" text-anchor="middle">Height (m)</text>
+    <text x="180" y="527" fill="#223950" text-anchor="middle">Time (s)</text>
+    <line x1="50.0" y1="472.0" x2="50.0" y2="319.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="50.0" y="496" fill="#223950" text-anchor="middle">0</text>
+    <line x1="191.0" y1="472.0" x2="191.0" y2="319.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="191.0" y="496" fill="#223950" text-anchor="middle">1</text>
+    <line x1="332.0" y1="472.0" x2="332.0" y2="319.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="332.0" y="496" fill="#223950" text-anchor="middle">2</text>
+    <line x1="50.0" y1="472.0" x2="332.0" y2="472.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="477.0" fill="#223950" text-anchor="end">0</text>
+    <line x1="50.0" y1="441.4" x2="332.0" y2="441.4" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="446.4" fill="#223950" text-anchor="end">1</text>
+    <line x1="50.0" y1="410.8" x2="332.0" y2="410.8" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="415.8" fill="#223950" text-anchor="end">2</text>
+    <line x1="50.0" y1="380.2" x2="332.0" y2="380.2" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="385.2" fill="#223950" text-anchor="end">3</text>
+    <line x1="50.0" y1="349.6" x2="332.0" y2="349.6" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="354.6" fill="#223950" text-anchor="end">4</text>
+    <line x1="50.0" y1="319.0" x2="332.0" y2="319.0" stroke="#bbccd7" stroke-width="1"/>
+    <text x="39" y="324.0" fill="#223950" text-anchor="end">5</text>
+    <line x1="50.0" y1="472.0" x2="50.0" y2="319.0" stroke="#223950" stroke-width="2"/>
+    <line x1="50.0" y1="472.0" x2="332.0" y2="472.0" stroke="#223950" stroke-width="2"/>
+    <circle cx="50.0" cy="472.0" r="5" fill="#944714" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="120.5" cy="358.78" r="5" fill="#944714" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="191.0" cy="322.06" r="5" fill="#944714" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="261.5" cy="361.84000000000003" r="5" fill="#944714" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="332.0" cy="472.0" r="5" fill="#944714" stroke="#223950" stroke-width="1.5"/>
+    <text x="120.5" y="496" fill="#223950" text-anchor="middle">0.5</text>
+    <text x="261.5" y="496" fill="#223950" text-anchor="middle">1.5</text>
+  </g>
+</svg>
