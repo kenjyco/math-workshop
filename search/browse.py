@@ -4,10 +4,12 @@ from html import escape
 from pathlib import PurePosixPath
 import re
 
-from verify import require
+from verify import ADVANCED, DOMAIN_NAMES, MODELING, SECONDARY_PASSAGES, require
 
 
 def focus_grades(label):
+    if label == 'High school':
+        return ['HS']
     if label == 'Kindergarten':
         return ['K']
     match = re.fullmatch(r'Grades? (K|[1-9]\d*)(?:–([1-9]\d*))?', label)
@@ -41,8 +43,21 @@ def chapter_card(item, docs, homes, grade_by_goal, inline_text):
             grade = grade_by_goal[lesson['goal']]
             available.add(grade)
             grade_label = 'Kindergarten' if grade == 'K' else f'Grade {grade}'
-            lessons.append(f'<li data-grades="{grade}"><span>Integrated lesson · {grade_label}</span>'
-                           f'<a href="lessons/{lesson["id"]}.html">{escape(lesson["title"])}</a></li>')
+            filters, support = grade, ''
+            if grade == 'HS':
+                codes = {code for b in lesson['blocks']
+                         for code in SECONDARY_PASSAGES.get(lesson['id'] + '#' + b['id'], '').split()}
+                domains = sorted({c[:3] for c in codes})
+                filters = ' '.join([grade, *domains])
+                available.update(domains)
+                grade_label = 'High school · ' + ' / '.join(DOMAIN_NAMES[k] for k in domains)
+                if codes & ADVANCED:
+                    grade_label += ' · Advanced (+)'
+                if codes & MODELING:
+                    grade_label += ' · Modeling'
+                support = '<span>Builds on ' + escape(lesson['reading'][0]['label']) + '</span>'
+            lessons.append(f'<li data-grades="{filters}"><span>Integrated lesson · {grade_label}</span>'
+                           f'<a href="lessons/{lesson["id"]}.html">{escape(lesson["title"])}</a>{support}</li>')
         if level == 2 and not section_lessons:
             references.append(f'<li><a href="{chapter_url}#{escape(heading)}">'
                               f'{escape(inline_text(text))}</a></li>')
@@ -54,7 +69,7 @@ def chapter_card(item, docs, homes, grade_by_goal, inline_text):
 <h3 id="{escape(path.stem)}">{escape(title)}</h3>
 <p class="chapter-question">{escape(question)}</p>
 {lesson_list}
-<div class="browse-references" data-grades="{' '.join(grades)}"><span>Reference reading</span>
+<div class="browse-references" data-grades="{' '.join(sorted(available) if focus == 'High school' else grades)}"><span>Reference reading</span>
 <ul>{''.join(references)}<li><a href="{chapter_url}">Full chapter<span class="visually-hidden"> · {escape(title)}</span></a></li></ul></div>
 </article>''', available
 
@@ -81,8 +96,11 @@ def render_browse(out, docs, lessons, grades, inline_text, navigation):
     require(not homes, f'Unlisted lesson homes: {list(homes)}')
 
     choices = ['<li><a href="browse.html" data-grade="">All grades</a></li>']
-    for grade in sorted(grade_choices, key=lambda g: 0 if g == 'K' else int(g)):
+    order = ['K', *'12345678', 'HS', *DOMAIN_NAMES]
+    for grade in sorted(grade_choices, key=order.index):
         label = 'Kindergarten' if grade == 'K' else f'Grade {grade}'
+        if grade.startswith('HS'):
+            label = DOMAIN_NAMES.get(grade, 'High school')
         choices.append(f'<li><a href="?grade={grade}" data-grade="{grade}">{label}</a></li>')
     (out / 'browse.html').write_text(f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -90,7 +108,7 @@ def render_browse(out, docs, lessons, grades, inline_text, navigation):
 <body><header class="reader-nav">{navigation('browse.html', '.')}</header>
 <main class="browse-page"><h1>Browse math</h1>
 <p>Choose a chapter question. Integrated lessons include practice. Reference readings take you straight to a part of the chapter.</p>
-<nav class="grade-nav" aria-label="Grade focus" hidden><h2>Grade focus</h2><ul>{''.join(choices)}</ul></nav>
+<nav class="grade-nav" aria-label="Grade or high-school domain" hidden><h2>Grade or high-school domain</h2><ul>{''.join(choices)}</ul></nav>
 <nav class="topic-nav" aria-label="Topics"><h2>Topics</h2><ul>{''.join(topics)}</ul></nav>
 {''.join(sections)}</main></body></html>
 ''', encoding='utf-8')

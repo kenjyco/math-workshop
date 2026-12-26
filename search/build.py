@@ -22,7 +22,7 @@ from xml.etree import ElementTree
 sys.dont_write_bytecode = True
 from browse import render_browse
 from lesson import nodes, marker, passages, render_lessons
-from verify import Page, check_site, load_standards, require, standard_urls
+from verify import ADVANCED, MODELING, Page, citation_link, check_site, read_json, require, standard_urls
 
 SEARCH = Path(__file__).resolve().parent
 ROOT = SEARCH.parent
@@ -40,18 +40,18 @@ def goal_grades():
     assignments = []
     for path in (ROOT / 'goals').glob('*.md'):
         text = path.read_text(encoding='utf-8')
-        for goal, section in re.findall(r'^## (G\d\d)\. [^\n]+(.*?)(?=^## |\Z)', text, re.M | re.S):
-            codes = re.findall(r'^\| \[([K1-4]\.[A-Z]+\.[A-Z]\.\d+(?:\.[a-z])?)\]\(', section, re.M)
+        for goal, section in re.findall(r'^## (G\d{2,})\. [^\n]+(.*?)(?=^## |\Z)', text, re.M | re.S):
+            codes = re.findall(r'^\| \[((?:[K1-8]\.|HS[NAFGS]-)[A-Z]+\.[A-Z]\.\d+(?:\.[a-z])?)\]\(', section, re.M)
             require(len(codes) == len(set(codes)), f'{goal}: duplicate standard')
             assignments.extend(codes)
-            evidence = {code[0] for code in codes}
+            evidence = {'HS' if code.startswith('HS') else code[0] for code in codes}
             require(len(evidence) == 1 and goal not in grades, f'{path.name}: {goal} grade evidence')
             grade = evidence.pop()
-            title = 'Kindergarten' if grade == 'K' else 'Grade ' + grade
+            title = {'K': 'Kindergarten', 'HS': 'High school'}.get(grade, 'Grade ' + grade)
             require(text.startswith('# ' + title), f'{goal}: inconsistent contract grade')
             grades[goal] = grade
-    require(set(grades) == {f'G{i:02}' for i in range(1, 62)}, 'Incomplete goal contracts')
-    require(len(assignments) == 152 and len(set(assignments)) == 151, 'Incomplete standards coverage')
+    require(set(grades) == {f'G{i:02}' for i in range(1, 177)}, 'Incomplete goal contracts')
+    require(set(assignments) == set(standard_urls()), 'Incomplete standards coverage')
     return grades
 
 
@@ -61,7 +61,7 @@ def unique_object(pairs):
     return result
 
 
-def normalize_headings(blocks, aliases):
+def normalize_headings(blocks, aliases, named=()):
     """Put historical targets on the heading itself and keep its readable slug."""
     remaining = aliases.copy()
     output = []
@@ -75,15 +75,17 @@ def normalize_headings(blocks, aliases):
             anchor = ElementTree.fromstring(''.join(n['c'][1] for n in raw))
             pending = anchor.get('name')
             require(anchor.tag == 'a' and set(anchor.attrib) == {'name'} and not len(anchor)
-                    and not anchor.text and pending in remaining, 'Unreviewed heading anchor')
+                    and not anchor.text and (pending in remaining or pending in named), 'Unreviewed heading anchor')
             continue
         if pending is not None:
             require(block['t'] == 'Header', f'Detached anchor {pending}')
             _, attr, content = block['c']
             slug = attr[0]
-            require(slug == remaining.pop(pending), f'{pending}: wrong heading {slug}')
+            if pending in remaining:
+                require(slug == remaining.pop(pending), f'{pending}: wrong heading {slug}')
             attr[0] = pending
-            content.insert(0, {'t': 'Span', 'c': [[slug, [], []], []]})
+            if slug != pending:
+                content.insert(0, {'t': 'Span', 'c': [[slug, [], []], []]})
             pending = None
         output.append(block)
     require(pending is None and not remaining, 'Missing historical heading')
@@ -96,7 +98,13 @@ def course_inventory(grades):
     mapping = json.loads((ROOT / 'goals/worked-evidence.json').read_text(encoding='utf-8'),
                          object_pairs_hook=unique_object)
     records = {p.relative_to(ROOT).as_posix() for p in (ROOT / 'examples').rglob('*.md') if p.name != 'README.md'}
-    require(len(records) == 53 and set(mapping) == records, 'Incomplete worked evidence')
+    require(set(mapping) == records, 'Incomplete worked evidence')
+    named = defaultdict(set)
+    for lesson in read_json(ROOT / 'lessons/manifest.json'):
+        if grades[lesson['goal']] in {'5', '6', '7', '8', 'HS'}:
+            for ref in lesson['sources'].values():
+                path, heading = ref.split('#')
+                named[path].add(heading)
     for collection in COLLECTIONS:
         for path in sorted((ROOT / collection).rglob('*.md')):
             src = path.relative_to(ROOT).as_posix()
@@ -107,17 +115,17 @@ def course_inventory(grades):
             slices = assignment if isinstance(assignment, dict) else {}
             goal = assignment if isinstance(assignment, str) else None
             if src in records:
-                grade = re.search(r'^(Kindergarten|Grade [1-4]) · ', path.read_text(encoding='utf-8'), re.M)
+                grade = re.search(r'^(Kindergarten|High school|Grade [1-8]) · ', path.read_text(encoding='utf-8'), re.M)
                 assigned = set(slices.values()) if slices else {goal}
                 require(grade, f'{src}: missing worked grade')
-                label = 'K' if grade[1] == 'Kindergarten' else grade[1][-1]
+                label = {'Kindergarten': 'K', 'High school': 'HS'}.get(grade[1], grade[1][-1])
                 require(all(grades.get(g) == label for g in assigned),
                         f'{src}: worked grade disagrees with contract')
             aliases = {frag: frag.split('--', 1)[1] for frag in slices if re.match(r'g\d\d--', frag)}
             if src == 'examples/README.md':
                 aliases = {'foundational-examples': 'worked-examples', 'grade-4-foundation': 'grade-4',
                            'grade-4-pilot': 'more-grade-4-examples'}
-            ast['blocks'] = normalize_headings(ast['blocks'], aliases)
+            ast['blocks'] = normalize_headings(ast['blocks'], aliases, named[src])
             sections[src] = passages(src, ast)
             seen_slices = set()
             parents = []
@@ -215,7 +223,7 @@ def resolve_standards(inventory, docs, evidence, links, grades, catalog):
                 if level == 1:
                     titles[src] = labels[location]
             for node in nodes(block):
-                if node['t'] == 'Link' and '/Math/Content/' in node['c'][-1][0]:
+                if node['t'] == 'Link' and citation_link(node['c'][-1][0]):
                     code = inline_text(node['c'][1])
                     require(src.startswith('examples/') and node['c'][-1][0] == urls.get(code),
                             f'{src}: incorrect reference {code}')
@@ -223,28 +231,38 @@ def resolve_standards(inventory, docs, evidence, links, grades, catalog):
 
     by_source = {d['url'].replace('.html#', '.md#'): d for d in catalog['destinations']}
     result = {}
+    extra = {}
     for code, row in rows.items():
-        parts = code.split('.')
+        parts = code.replace('-', '.', 1).split('.')
+        if parts[0].startswith('HS'):
+            parts[0] = 'HS'
         grade = row['grade']
         require(row['url'] == urls[code] and grade == parts[0] and row['domain'] == parts[1]
                 and row['subpart'] == (parts[4] if len(parts) > 4 else None)
-                and row['boundary'] == (code == '5.NBT.B.5'), f'{code}: identifier mismatch')
+                and row['boundary'] is False, f'{code}: identifier mismatch')
         require(sorted(citations[code]) == sorted(row['citations']), f'{code}: citation headings')
         physical = []
         for target in dict.fromkeys(row['citations']):
             record = titles[target.split('#')[0]]
-            physical.append(dict(record=record, heading=labels[target]))
+            citation = dict(record=record, heading=labels[target])
+            if grade == "5":
+                citation["grade"] = grades[evidence[tuple(target.split("#"))]]
+            physical.append(citation)
         worked = []
         for target in row['worked']:
             key = tuple(target.split('#'))
             require(target in labels and key in evidence and
                     grades[evidence[key]] == ('4' if row['boundary'] else grade),
                     f'{code}: incorrect worked grade or section {target}')
-            if target in by_source and not row['boundary']:
+            if target in by_source:
                 card = by_source[target]
                 require(card['type'] == 'example' and any(c['grade'] == grade for c in card['claims']),
                         f'{code}: worked card grade')
-                worked.append(card['id'])
+            else:
+                # A reviewed example need not have a classroom vocabulary claim.
+                # Keep the exact heading until all routed examples are available.
+                extra[reader_url(target)] = (target, labels[target])
+            worked.append(reader_url(target))
         teaching = []
         for join in row['teaching']:
             card = by_source[join['source']]
@@ -262,7 +280,56 @@ def resolve_standards(inventory, docs, evidence, links, grades, catalog):
         require(phrase.strip().lower() == phrase and len({m['code'] for m in matches}) == len(matches)
                 and all(m['code'] in rows and m['provenance'] in {'numbered', 'cluster', 'strategy', 'worked'}
                         for m in matches), f'Invalid phrase associations: {phrase}')
-    return result
+    return result, extra
+
+
+def standard_passages(catalog, inventory, lessons, grades, extra):
+    """Bind code-only examples and individual lesson steps without changing keyword rankings."""
+    projection = catalog['projection']['destinations']
+    examples = {d['url']: d['id'] for d in [*projection, *catalog['destinations']] if d['type'] == 'example'}
+    catalog['standardExamples'] = []
+    previews = inventory['workedPreviews']
+    for url, (target, title) in extra.items():
+        if url not in examples:
+            path, heading = url.split('#')
+            ident = f'worked-{Path(path).stem}--{heading}'
+            preview = previews.get(target)
+            require(isinstance(preview, str) and preview.strip(), f'{target}: missing worked preview')
+            catalog['standardExamples'].append(dict(id=ident, type='example', url=url,
+                                                    title=title, preview=preview))
+            examples[url] = ident
+
+    lesson_cards = {d['url']: d for d in projection if d['type'] == 'lesson'}
+    by_slug = {lesson['id']: lesson for lesson in lessons}
+    steps = {}
+    for code, record in inventory['standards'].items():
+        row = catalog['standards'][code]
+        row['worked'] = [examples[url] for url in row['worked']]
+        early = record['grade'] in {'K', '1', '2', '3', '4'}
+        targets = []
+        for target in record['lessons']:
+            slug, block_id = target.split('#')
+            lesson = by_slug[slug]
+            block = next(b for b in lesson['blocks'] if b['id'] == block_id)
+            source = lesson['sources'][block['source']]
+            url = f'lessons/{slug}.html#{block_id}'
+            require(grades[lesson['goal']] == record['grade'] and 'feedback' not in block
+                    and 'summary' not in block and block_id not in {'parent', 'standard', 'standards'},
+                    f'{code}: target outside visible instruction at {target}')
+            if not early:
+                card = lesson_cards.get(url)
+                require(card and source in record['worked']
+                        and all(c['grade'] == record['grade'] for c in card['claims']),
+                        f'{code}: lesson target needs visible same-grade worked evidence at {target}')
+            label = block.get('title') or inventory['stepNames'][target]
+            steps[url] = dict(title=lesson['title'], step=label)
+            targets.append(url)
+        require((early or targets) and len(targets) == len(set(targets)),
+                f'{code}: missing or duplicate lesson targets')
+        row['lessons'] = targets
+        if record['grade'] == 'HS':
+            row.update(domain=code[:3], advanced=code in ADVANCED, modeling=code in MODELING)
+    catalog['standardSteps'] = steps
 
 
 def reader_url(source):
@@ -369,7 +436,13 @@ def route_vocabulary(catalog, data, projected):
 
     def normalize(label):
         require(isinstance(label, str) and label.strip(), 'Empty search vocabulary')
-        words = re.findall(r'[^\W_]+', unicodedata.normalize('NFKC', label).lower())
+        # Match the browser's atomic treatment of mathematical notation.
+        value = unicodedata.normalize('NFKC', label.replace('²', '^2')).lower().strip()
+        value = ''.join('-' if unicodedata.category(c) == 'Pd' else c for c in value)
+        if re.search(r'[+=*×⋅·÷%√^/⁄−]|-\s*\d|[^\W_]\s*\(', value):
+            formula = ''.join(value.split()).replace('−', '-').replace('⁄', '/')
+            return re.sub('[×⋅·]', '*', formula)
+        words = re.findall(r'[^\W_]+', value)
         require(words, f'No words in vocabulary: {label}')
         return ' '.join(plurals.get(word, word) for word in words)
 
@@ -572,6 +645,8 @@ def compile_routes(out, catalog, lessons, grades, evidence, sections):
                 f'{code}: unsupported standards card copy')
     return {key: data[key] for key in ('variants', 'pluralPairs', 'ambiguity', 'standardReasons')} | {
         'destinations': projected, 'fallbacks': fallbacks,
+        'lessonHomes': {f'lessons/{slug}.html': lesson['sources'][lesson['home']].replace('.md#', '.html#')
+                        for slug, lesson in manifest.items()},
     }
 
 
@@ -653,12 +728,47 @@ def render_blocks(src, blocks, dest, local, *, docs, targets, out):
     return re.sub(r'<table(?=[ >])', '<div class="table-scroll"><table', html).replace('</table>', '</table></div>')
 
 
-def render(out):
+def standalone_parts(lessons, grades, sections, render):
+    """Include each question and separate its solution even on direct reader visits."""
+    before, after = defaultdict(list), defaultdict(list)
+
+    def html(value):
+        return {'t': 'RawBlock', 'c': ['html', value]}
+
+    for lesson in lessons:
+        grade = grades[lesson['goal']]
+        practice = next(b for b in lesson['blocks'] if 'feedback' in b)
+        src, heading = lesson['sources'][practice['source']].split('#')
+        # Only the secondary readers borrow the opening question from a chapter.
+        if grade in {'6', '7', '8', 'HS'}:
+            dest = src[:-3] + '.html'
+            chapter, home = lesson['sources']['chapter'].split('#')
+            opening = sections[chapter][home, lesson['blocks'][0]['part']]
+            question = render(chapter, opening, dest, {})
+            first = sections[src][heading, None][0]
+            require(id(first) not in before, f'{src}#{heading}: shared opening')
+            before[id(first)].append(html(f'<div class="reader-question">{question}</div>'))
+        # Early readers can share a heading. Mark each named task at its own
+        # first block. Grade 5 already has labels in the authored text.
+        if grade != '5':
+            task = sections[src][heading, practice['part']]
+            label = 'Practice' if grade in {'K', '1', '2', '3', '4'} else 'Try it'
+            before[id(task[0])].append(html(f'<p><strong>{label} · {escape(practice["title"])}</strong></p>'))
+        feedback = practice['feedback']
+        answer = sections[src][heading, feedback['part']]
+        require(id(answer[0]) not in before, f'{src}#{heading}: repeated feedback')
+        summary = escape(feedback['summary'])
+        before[id(answer[0])].append(html(f'<details><summary>{summary}</summary>'))
+        after[id(answer[-1])].append(html('</details>'))
+    return before, after
+
+
+def write_course(out):
     grades = goal_grades()
     docs, headings, evidence, links, sections = course_inventory(grades)
     catalog = public_catalog(headings, evidence, links, grades)
-    inventory = load_standards()
-    catalog['standards'] = resolve_standards(inventory, docs, evidence, links, grades, catalog)
+    inventory = read_json(SEARCH / 'standards.json')
+    catalog['standards'], extra = resolve_standards(inventory, docs, evidence, links, grades, catalog)
     catalog['phrases'] = inventory['phrases']
     for src, ast in docs.items():
         reader_citations(src, ast['blocks'])
@@ -670,13 +780,16 @@ def render(out):
     lessons = json.loads((ROOT / 'lessons/manifest.json').read_text(encoding='utf-8'), object_pairs_hook=unique_object)
     entries = render_lessons(out, lessons, sections, evidence, links, render_selection, reader_navigation)
     render_browse(out, docs, lessons, grades, inline_text, reader_navigation)
+    before, after = standalone_parts(lessons, grades, sections, render_selection)
     for src, ast in docs.items():
         dest = src[:-3] + '.html'
         page = out / dest
         page.parent.mkdir(parents=True, exist_ok=True)
         blocks = []
         for block in ast['blocks']:
+            blocks.extend(before.get(id(block), ()))
             blocks.append(block)
+            blocks.extend(after.get(id(block), ()))
             if block['t'] == 'Header':
                 for entry in entries.get((src, block['c'][1][0]), []):
                     blocks.append({'t': 'RawBlock', 'c': ['html', entry]})
@@ -703,7 +816,12 @@ def render(out):
     for asset in ('index.html', 'style.css', 'search.js', 'browse.js'):
         shutil.copyfile(SEARCH / asset, out / asset)
     catalog['projection'] = compile_routes(out, catalog, lessons, grades, evidence, sections)
+    standard_passages(catalog, inventory, lessons, grades, extra)
     (out / 'index.json').write_text(json.dumps(catalog, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+
+
+def render(out):
+    write_course(out)
     return check_site(out)
 
 
