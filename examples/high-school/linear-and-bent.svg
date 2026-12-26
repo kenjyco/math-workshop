@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 512" width="720" height="1024" role="img" aria-labelledby="title desc">
+  <title id="title">Two patterns with different correlations</title>
+  <desc id="desc">The upper points follow an increasing trend. The lower set rises from one to nine then returns to one, with zero correlation.</desc>
+  <rect width="360" height="512" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="26" fill="#223950" text-anchor="middle">Sales (L)</text>
+    <text x="180" y="242" fill="#223950" text-anchor="middle">Sunshine (hours)</text>
+    <line x1="54.0" y1="48" x2="54.0" y2="187" stroke="#223950" stroke-width="1.5"/>
+    <text x="54.0" y="213" fill="#223950" text-anchor="middle">0</text>
+    <line x1="121.5" y1="48" x2="121.5" y2="187" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="121.5" y="213" fill="#223950" text-anchor="middle">1</text>
+    <line x1="189.0" y1="48" x2="189.0" y2="187" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="189.0" y="213" fill="#223950" text-anchor="middle">2</text>
+    <line x1="256.5" y1="48" x2="256.5" y2="187" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="256.5" y="213" fill="#223950" text-anchor="middle">3</text>
+    <line x1="324.0" y1="48" x2="324.0" y2="187" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="324.0" y="213" fill="#223950" text-anchor="middle">4</text>
+    <line x1="54" y1="187.0" x2="324" y2="187.0" stroke="#223950" stroke-width="1.5"/>
+    <text x="38" y="192.0" fill="#223950" text-anchor="end">0</text>
+    <line x1="54" y1="152.25" x2="324" y2="152.25" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="157.25" fill="#223950" text-anchor="end">4</text>
+    <line x1="54" y1="117.5" x2="324" y2="117.5" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="122.5" fill="#223950" text-anchor="end">8</text>
+    <line x1="54" y1="82.75" x2="324" y2="82.75" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="87.75" fill="#223950" text-anchor="end">12</text>
+    <line x1="54" y1="48.0" x2="324" y2="48.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="53.0" fill="#223950" text-anchor="end">16</text>
+    <circle cx="54.0" cy="134.875" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="121.5" cy="134.875" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="189.0" cy="117.5" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="256.5" cy="82.75" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="324.0" cy="74.0625" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="271" fill="#223950" text-anchor="middle">Height (m)</text>
+    <text x="180" y="487" fill="#223950" text-anchor="middle">Position (m)</text>
+    <line x1="54.0" y1="293" x2="54.0" y2="432" stroke="#223950" stroke-width="1.5"/>
+    <text x="54.0" y="458" fill="#223950" text-anchor="middle">0</text>
+    <line x1="121.5" y1="293" x2="121.5" y2="432" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="121.5" y="458" fill="#223950" text-anchor="middle">1</text>
+    <line x1="189.0" y1="293" x2="189.0" y2="432" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="189.0" y="458" fill="#223950" text-anchor="middle">2</text>
+    <line x1="256.5" y1="293" x2="256.5" y2="432" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="256.5" y="458" fill="#223950" text-anchor="middle">3</text>
+    <line x1="324.0" y1="293" x2="324.0" y2="432" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="324.0" y="458" fill="#223950" text-anchor="middle">4</text>
+    <line x1="54" y1="432.0" x2="324" y2="432.0" stroke="#223950" stroke-width="1.5"/>
+    <text x="38" y="437.0" fill="#223950" text-anchor="end">0</text>
+    <line x1="54" y1="397.25" x2="324" y2="397.25" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="402.25" fill="#223950" text-anchor="end">4</text>
+    <line x1="54" y1="362.5" x2="324" y2="362.5" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="367.5" fill="#223950" text-anchor="end">8</text>
+    <line x1="54" y1="327.75" x2="324" y2="327.75" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="332.75" fill="#223950" text-anchor="end">12</text>
+    <line x1="54" y1="293.0" x2="324" y2="293.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="298.0" fill="#223950" text-anchor="end">16</text>
+    <circle cx="54.0" cy="423.3125" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="121.5" cy="371.1875" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="189.0" cy="353.8125" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="256.5" cy="371.1875" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="324.0" cy="423.3125" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+  </g>
+</svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 438" width="720" height="876" role="img" aria-labelledby="title desc">
+  <title id="title">Wait times on one scale</title>
+  <desc id="desc">Two rows show eight dots each. Boxes have width two minutes with medians at four and five. The second upper whisker extends to nineteen.</desc>
+  <rect width="360" height="438" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="28" fill="#223950" text-anchor="middle">Counter A</text>
+    <line x1="30" y1="153" x2="330" y2="153" stroke="#223950" stroke-width="2"/>
+    <line x1="30" y1="153" x2="30" y2="159" stroke="#223950" stroke-width="2"/>
+    <text x="30" y="180" fill="#223950" text-anchor="middle">0</text>
+    <line x1="60" y1="153" x2="60" y2="159" stroke="#223950" stroke-width="2"/>
+    <text x="60" y="180" fill="#223950" text-anchor="middle">2</text>
+    <line x1="90" y1="153" x2="90" y2="159" stroke="#223950" stroke-width="2"/>
+    <text x="90" y="180" fill="#223950" text-anchor="middle">4</text>
+    <line x1="120" y1="153" x2="120" y2="159" stroke="#223950" stroke-width="2"/>
+    <text x="120" y="180" fill="#223950" text-anchor="middle">6</text>
+    <line x1="150" y1="153" x2="150" y2="159" stroke="#223950" stroke-width="2"/>
+    <text x="150" y="180" fill="#223950" text-anchor="middle">8</text>
+    <line x1="180" y1="153" x2="180" y2="159" stroke="#223950" stroke-width="2"/>
+    <text x="180" y="180" fill="#223950" text-anchor="middle">10</text>
+    <line x1="210" y1="153" x2="210" y2="159" stroke="#223950" stroke-width="2"/>
+    <text x="210" y="180" fill="#223950" text-anchor="middle">12</text>
+    <line x1="240" y1="153" x2="240" y2="159" stroke="#223950" stroke-width="2"/>
+    <text x="240" y="180" fill="#223950" text-anchor="middle">14</text>
+    <line x1="270" y1="153" x2="270" y2="159" stroke="#223950" stroke-width="2"/>
+    <text x="270" y="180" fill="#223950" text-anchor="middle">16</text>
+    <line x1="300" y1="153" x2="300" y2="159" stroke="#223950" stroke-width="2"/>
+    <text x="300" y="180" fill="#223950" text-anchor="middle">18</text>
+    <line x1="330" y1="153" x2="330" y2="159" stroke="#223950" stroke-width="2"/>
+    <text x="330" y="180" fill="#223950" text-anchor="middle">20</text>
+    <circle cx="60" cy="139" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="75" cy="139" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="75" cy="124" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="90" cy="139" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="90" cy="124" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="105" cy="139" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="105" cy="124" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="120" cy="139" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <line x1="60" y1="73" x2="120" y2="73" stroke="#223950" stroke-width="2"/>
+    <rect x="75" y="57" width="30" height="32" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <line x1="60" y1="57" x2="60" y2="89" stroke="#223950" stroke-width="2"/>
+    <line x1="90" y1="57" x2="90" y2="89" stroke="#223950" stroke-width="2"/>
+    <line x1="120" y1="57" x2="120" y2="89" stroke="#223950" stroke-width="2"/>
+    <text x="180" y="228" fill="#223950" text-anchor="middle">Counter B</text>
+    <line x1="30" y1="353" x2="330" y2="353" stroke="#223950" stroke-width="2"/>
+    <line x1="30" y1="353" x2="30" y2="359" stroke="#223950" stroke-width="2"/>
+    <text x="30" y="380" fill="#223950" text-anchor="middle">0</text>
+    <line x1="60" y1="353" x2="60" y2="359" stroke="#223950" stroke-width="2"/>
+    <text x="60" y="380" fill="#223950" text-anchor="middle">2</text>
+    <line x1="90" y1="353" x2="90" y2="359" stroke="#223950" stroke-width="2"/>
+    <text x="90" y="380" fill="#223950" text-anchor="middle">4</text>
+    <line x1="120" y1="353" x2="120" y2="359" stroke="#223950" stroke-width="2"/>
+    <text x="120" y="380" fill="#223950" text-anchor="middle">6</text>
+    <line x1="150" y1="353" x2="150" y2="359" stroke="#223950" stroke-width="2"/>
+    <text x="150" y="380" fill="#223950" text-anchor="middle">8</text>
+    <line x1="180" y1="353" x2="180" y2="359" stroke="#223950" stroke-width="2"/>
+    <text x="180" y="380" fill="#223950" text-anchor="middle">10</text>
+    <line x1="210" y1="353" x2="210" y2="359" stroke="#223950" stroke-width="2"/>
+    <text x="210" y="380" fill="#223950" text-anchor="middle">12</text>
+    <line x1="240" y1="353" x2="240" y2="359" stroke="#223950" stroke-width="2"/>
+    <text x="240" y="380" fill="#223950" text-anchor="middle">14</text>
+    <line x1="270" y1="353" x2="270" y2="359" stroke="#223950" stroke-width="2"/>
+    <text x="270" y="380" fill="#223950" text-anchor="middle">16</text>
+    <line x1="300" y1="353" x2="300" y2="359" stroke="#223950" stroke-width="2"/>
+    <text x="300" y="380" fill="#223950" text-anchor="middle">18</text>
+    <line x1="330" y1="353" x2="330" y2="359" stroke="#223950" stroke-width="2"/>
+    <text x="330" y="380" fill="#223950" text-anchor="middle">20</text>
+    <circle cx="75" cy="339" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="90" cy="339" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="90" cy="324" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="105" cy="339" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="105" cy="324" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="120" cy="339" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="120" cy="324" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="315" cy="339" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <line x1="75" y1="273" x2="315" y2="273" stroke="#223950" stroke-width="2"/>
+    <rect x="90" y="257" width="30" height="32" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <line x1="75" y1="257" x2="75" y2="289" stroke="#223950" stroke-width="2"/>
+    <line x1="105" y1="257" x2="105" y2="289" stroke="#223950" stroke-width="2"/>
+    <line x1="315" y1="257" x2="315" y2="289" stroke="#223950" stroke-width="2"/>
+    <text x="180" y="417" fill="#223950" text-anchor="middle">Wait (minutes)</text>
+  </g>
+</svg>

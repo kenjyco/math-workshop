@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 295" width="720" height="590" role="img" aria-labelledby="title desc">
+  <title id="title">The overlap of two events</title>
+  <desc id="desc">Even tickets are shaded and multiples of three circled. Six and twelve have both markings.</desc>
+  <rect width="360" height="295" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="23" fill="#223950" text-anchor="middle">Even · shaded</text>
+    <text x="180" y="51" fill="#223950" text-anchor="middle">Multiple of 3 · circled</text>
+    <rect x="29" y="73" width="62" height="58" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <text x="60" y="108" fill="#223950" text-anchor="middle">1</text>
+    <rect x="109" y="73" width="62" height="58" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <text x="140" y="108" fill="#223950" text-anchor="middle">2</text>
+    <rect x="189" y="73" width="62" height="58" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <text x="220" y="108" fill="#223950" text-anchor="middle">3</text>
+    <circle cx="220" cy="102" r="21" fill="none" stroke="#944714" stroke-width="3"/>
+    <rect x="269" y="73" width="62" height="58" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <text x="300" y="108" fill="#223950" text-anchor="middle">4</text>
+    <rect x="29" y="144" width="62" height="58" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <text x="60" y="179" fill="#223950" text-anchor="middle">5</text>
+    <rect x="109" y="144" width="62" height="58" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <text x="140" y="179" fill="#223950" text-anchor="middle">6</text>
+    <circle cx="140" cy="173" r="21" fill="none" stroke="#944714" stroke-width="3"/>
+    <rect x="189" y="144" width="62" height="58" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <text x="220" y="179" fill="#223950" text-anchor="middle">7</text>
+    <rect x="269" y="144" width="62" height="58" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <text x="300" y="179" fill="#223950" text-anchor="middle">8</text>
+    <rect x="29" y="215" width="62" height="58" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <text x="60" y="250" fill="#223950" text-anchor="middle">9</text>
+    <circle cx="60" cy="244" r="21" fill="none" stroke="#944714" stroke-width="3"/>
+    <rect x="109" y="215" width="62" height="58" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <text x="140" y="250" fill="#223950" text-anchor="middle">10</text>
+    <rect x="189" y="215" width="62" height="58" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <text x="220" y="250" fill="#223950" text-anchor="middle">11</text>
+    <rect x="269" y="215" width="62" height="58" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <text x="300" y="250" fill="#223950" text-anchor="middle">12</text>
+    <circle cx="300" cy="244" r="21" fill="none" stroke="#944714" stroke-width="3"/>
+  </g>
+</svg>

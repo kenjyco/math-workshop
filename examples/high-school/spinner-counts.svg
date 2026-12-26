@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 346" width="720" height="692" role="img" aria-labelledby="title desc">
+  <title id="title">Blues in ten spins</title>
+  <desc id="desc">At zero, one, nine and ten, the frequencies are three, eighteen, twenty-one and two. Five blues is most common.</desc>
+  <rect width="360" height="346" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="186" y="25" fill="#223950" text-anchor="middle">Trials out of 2,000</text>
+    <text x="45" y="268.0" fill="#223950" text-anchor="end">0</text>
+    <line x1="53" y1="263.0" x2="331" y2="263.0" stroke="#223950" stroke-width="1.5"/>
+    <text x="45" y="226.0" fill="#223950" text-anchor="end">100</text>
+    <line x1="53" y1="221.0" x2="331" y2="221.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="45" y="184.0" fill="#223950" text-anchor="end">200</text>
+    <line x1="53" y1="179.0" x2="331" y2="179.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="45" y="142.0" fill="#223950" text-anchor="end">300</text>
+    <line x1="53" y1="137.0" x2="331" y2="137.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="45" y="100.0" fill="#223950" text-anchor="end">400</text>
+    <line x1="53" y1="95.0" x2="331" y2="95.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="45" y="58.0" fill="#223950" text-anchor="end">500</text>
+    <line x1="53" y1="53.0" x2="331" y2="53.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <rect x="56.27272727272728" y="261.74" width="18.727272727272727" height="1.259999999999991" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="65.63636363636364" y="290" fill="#223950" text-anchor="middle">0</text>
+    <rect x="81.54545454545455" y="255.44" width="18.727272727272727" height="7.560000000000002" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <rect x="106.81818181818183" y="223.1" width="18.727272727272727" height="39.900000000000006" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <text x="116.18181818181819" y="290" fill="#223950" text-anchor="middle">2</text>
+    <rect x="132.09090909090907" y="160.51999999999998" width="18.727272727272727" height="102.48000000000002" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="157.36363636363637" y="101.72" width="18.727272727272727" height="161.28" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <text x="166.72727272727275" y="290" fill="#223950" text-anchor="middle">4</text>
+    <rect x="182.63636363636363" y="58.46000000000001" width="18.727272727272727" height="204.54" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="207.9090909090909" y="92.47999999999999" width="18.727272727272727" height="170.52" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <text x="217.27272727272728" y="290" fill="#223950" text-anchor="middle">6</text>
+    <rect x="233.18181818181816" y="158.84" width="18.727272727272727" height="104.16" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="258.45454545454544" y="224.36" width="18.727272727272727" height="38.639999999999986" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <text x="267.8181818181818" y="290" fill="#223950" text-anchor="middle">8</text>
+    <rect x="283.72727272727275" y="254.18" width="18.727272727272727" height="8.819999999999993" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <rect x="309.0" y="262.16" width="18.727272727272727" height="0.839999999999975" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="318.3636363636364" y="290" fill="#223950" text-anchor="middle">10</text>
+    <text x="180" y="324" fill="#223950" text-anchor="middle">Blues in ten spins</text>
+  </g>
+</svg>

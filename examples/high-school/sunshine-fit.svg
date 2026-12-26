@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 357" width="720" height="714" role="img" aria-labelledby="title desc">
+  <title id="title">The least-squares line</title>
+  <desc id="desc">Five shifts. Sales from six to thirteen liters lie within one liter of the prediction five plus twice the hours of sunshine.</desc>
+  <rect width="360" height="357" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="23" fill="#223950" text-anchor="middle">Sales (L)</text>
+    <text x="180" y="335" fill="#223950" text-anchor="middle">Sunshine (hours)</text>
+    <line x1="54.0" y1="45" x2="54.0" y2="280" stroke="#223950" stroke-width="1.5"/>
+    <text x="54.0" y="306" fill="#223950" text-anchor="middle">0</text>
+    <line x1="121.5" y1="45" x2="121.5" y2="280" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="121.5" y="306" fill="#223950" text-anchor="middle">1</text>
+    <line x1="189.0" y1="45" x2="189.0" y2="280" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="189.0" y="306" fill="#223950" text-anchor="middle">2</text>
+    <line x1="256.5" y1="45" x2="256.5" y2="280" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="256.5" y="306" fill="#223950" text-anchor="middle">3</text>
+    <line x1="324.0" y1="45" x2="324.0" y2="280" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="324.0" y="306" fill="#223950" text-anchor="middle">4</text>
+    <line x1="54" y1="280.0" x2="324" y2="280.0" stroke="#223950" stroke-width="1.5"/>
+    <text x="38" y="285.0" fill="#223950" text-anchor="end">0</text>
+    <line x1="54" y1="221.25" x2="324" y2="221.25" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="226.25" fill="#223950" text-anchor="end">4</text>
+    <line x1="54" y1="162.5" x2="324" y2="162.5" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="167.5" fill="#223950" text-anchor="end">8</text>
+    <line x1="54" y1="103.75" x2="324" y2="103.75" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="108.75" fill="#223950" text-anchor="end">12</text>
+    <line x1="54" y1="45.0" x2="324" y2="45.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="50.0" fill="#223950" text-anchor="end">16</text>
+    <path d="M54.0000 206.5625 L324.0000 89.0625" fill="none" stroke="#08656b" stroke-width="3"/>
+    <line x1="54.0" y1="191.875" x2="54.0" y2="206.5625" stroke="#944714" stroke-width="4"/>
+    <line x1="121.5" y1="191.875" x2="121.5" y2="177.1875" stroke="#944714" stroke-width="4"/>
+    <line x1="189.0" y1="162.5" x2="189.0" y2="147.8125" stroke="#944714" stroke-width="4"/>
+    <line x1="256.5" y1="103.75" x2="256.5" y2="118.4375" stroke="#944714" stroke-width="4"/>
+    <line x1="324.0" y1="89.0625" x2="324.0" y2="89.0625" stroke="#944714" stroke-width="4"/>
+    <circle cx="54.0" cy="191.875" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="121.5" cy="191.875" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="189.0" cy="162.5" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="256.5" cy="103.75" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="324.0" cy="89.0625" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+  </g>
+</svg>

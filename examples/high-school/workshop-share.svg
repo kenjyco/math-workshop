@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 256" width="720" height="512" role="img" aria-labelledby="title desc">
+  <title id="title">Shares within each visit group</title>
+  <desc id="desc">Both bars represent one hundred percent. Clay receives forty-five percent of the morning responses and sixty percent of the afternoon responses.</desc>
+  <rect width="360" height="256" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="33" fill="#223950" text-anchor="middle">Morning · 40 people</text>
+    <rect x="30" y="55" width="135" height="52" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="165" y="55" width="165" height="52" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="97.5" y="87" fill="#223950" text-anchor="middle">Clay 45%</text>
+    <text x="247.5" y="87" fill="#223950" text-anchor="middle">Weave 55%</text>
+    <text x="180" y="155" fill="#223950" text-anchor="middle">Afternoon · 20 people</text>
+    <rect x="30" y="177" width="180" height="52" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="210" y="177" width="120" height="52" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="120.0" y="209" fill="#223950" text-anchor="middle">Clay 60%</text>
+    <text x="270.0" y="209" fill="#223950" text-anchor="middle">Weave 40%</text>
+  </g>
+</svg>

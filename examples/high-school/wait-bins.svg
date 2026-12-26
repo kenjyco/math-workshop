@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 506" width="720" height="1012" role="img" aria-labelledby="title desc">
+  <title id="title">Four-minute intervals</title>
+  <desc id="desc">Three of eight at A waited under four minutes versus one of eight at B. One wait in B lies in the sixteen to under twenty interval.</desc>
+  <rect width="360" height="506" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="26" fill="#223950" text-anchor="middle">Counter A · count</text>
+    <text x="180" y="237" fill="#223950" text-anchor="middle">Wait (minutes)</text>
+    <line x1="54.0" y1="48" x2="54.0" y2="182" stroke="#223950" stroke-width="1.5"/>
+    <text x="54.0" y="208" fill="#223950" text-anchor="middle">0</text>
+    <line x1="108.0" y1="48" x2="108.0" y2="182" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="108.0" y="208" fill="#223950" text-anchor="middle">4</text>
+    <line x1="162.0" y1="48" x2="162.0" y2="182" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="162.0" y="208" fill="#223950" text-anchor="middle">8</text>
+    <line x1="216.0" y1="48" x2="216.0" y2="182" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="216.0" y="208" fill="#223950" text-anchor="middle">12</text>
+    <line x1="270.0" y1="48" x2="270.0" y2="182" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="270.0" y="208" fill="#223950" text-anchor="middle">16</text>
+    <line x1="324.0" y1="48" x2="324.0" y2="182" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="324.0" y="208" fill="#223950" text-anchor="middle">20</text>
+    <line x1="54" y1="182.0" x2="324" y2="182.0" stroke="#223950" stroke-width="1.5"/>
+    <text x="38" y="187.0" fill="#223950" text-anchor="end">0</text>
+    <line x1="54" y1="137.33333333333331" x2="324" y2="137.33333333333331" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="142.33333333333331" fill="#223950" text-anchor="end">2</text>
+    <line x1="54" y1="92.66666666666666" x2="324" y2="92.66666666666666" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="97.66666666666666" fill="#223950" text-anchor="end">4</text>
+    <line x1="54" y1="48.0" x2="324" y2="48.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="53.0" fill="#223950" text-anchor="end">6</text>
+    <rect x="54.0" y="115.0" width="54" height="67.0" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="108.0" y="70.33333333333333" width="54" height="111.66666666666667" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="271" fill="#223950" text-anchor="middle">Counter B · count</text>
+    <text x="180" y="482" fill="#223950" text-anchor="middle">Wait (minutes)</text>
+    <line x1="54.0" y1="293" x2="54.0" y2="427" stroke="#223950" stroke-width="1.5"/>
+    <text x="54.0" y="453" fill="#223950" text-anchor="middle">0</text>
+    <line x1="108.0" y1="293" x2="108.0" y2="427" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="108.0" y="453" fill="#223950" text-anchor="middle">4</text>
+    <line x1="162.0" y1="293" x2="162.0" y2="427" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="162.0" y="453" fill="#223950" text-anchor="middle">8</text>
+    <line x1="216.0" y1="293" x2="216.0" y2="427" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="216.0" y="453" fill="#223950" text-anchor="middle">12</text>
+    <line x1="270.0" y1="293" x2="270.0" y2="427" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="270.0" y="453" fill="#223950" text-anchor="middle">16</text>
+    <line x1="324.0" y1="293" x2="324.0" y2="427" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="324.0" y="453" fill="#223950" text-anchor="middle">20</text>
+    <line x1="54" y1="427.0" x2="324" y2="427.0" stroke="#223950" stroke-width="1.5"/>
+    <text x="38" y="432.0" fill="#223950" text-anchor="end">0</text>
+    <line x1="54" y1="382.3333333333333" x2="324" y2="382.3333333333333" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="387.3333333333333" fill="#223950" text-anchor="end">2</text>
+    <line x1="54" y1="337.6666666666667" x2="324" y2="337.6666666666667" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="342.6666666666667" fill="#223950" text-anchor="end">4</text>
+    <line x1="54" y1="293.0" x2="324" y2="293.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="298.0" fill="#223950" text-anchor="end">6</text>
+    <rect x="54.0" y="404.6666666666667" width="54" height="22.333333333333314" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="108.0" y="293.0" width="54" height="134.0" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="270.0" y="404.6666666666667" width="54" height="22.333333333333314" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+  </g>
+</svg>
