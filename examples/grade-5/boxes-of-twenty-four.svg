@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="454" height="167" viewBox="0 0 454 167" role="img" aria-labelledby="title desc">
+  <title id="title">Credited boxes and unboxed counters</title>
+  <desc id="desc">One column counts one box of 24 counters. The first 100 columns use 2400 counters. Two more columns use 48. Eleven counters remain outside the boxes.</desc>
+  <rect width="100%" height="100%" fill="white"/>
+  <g fill="#253641" font-family="Arial, sans-serif">
+  <rect x="20" y="46" width="350" height="84" fill="#d8e3e5" stroke="#253641" stroke-width="1"/>
+  <rect x="370" y="46" width="7" height="84" fill="#e9dfc9" stroke="#253641" stroke-width="1"/>
+  <path d="M55 46 L55 130" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M90 46 L90 130" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M125 46 L125 130" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M160 46 L160 130" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M195 46 L195 130" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M230 46 L230 130" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M265 46 L265 130" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M300 46 L300 130" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M335 46 L335 130" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M373.5 46 L373.5 130" fill="none" stroke="#253641" stroke-width="1"/>
+  <text x="22" y="29" text-anchor="start" font-size="15">100 boxes × 24 counters</text>
+  <text x="352" y="28" text-anchor="start" font-size="13">2 boxes</text>
+  <text x="22" y="155" text-anchor="start" font-size="15">Outside the boxes:</text>
+  <rect x="165" y="145" width="7" height="7" fill="#e9dfc9" stroke="#253641" stroke-width="1"/>
+  <rect x="174" y="145" width="7" height="7" fill="#e9dfc9" stroke="#253641" stroke-width="1"/>
+  <rect x="183" y="145" width="7" height="7" fill="#e9dfc9" stroke="#253641" stroke-width="1"/>
+  <rect x="192" y="145" width="7" height="7" fill="#e9dfc9" stroke="#253641" stroke-width="1"/>
+  <rect x="201" y="145" width="7" height="7" fill="#e9dfc9" stroke="#253641" stroke-width="1"/>
+  <rect x="210" y="145" width="7" height="7" fill="#e9dfc9" stroke="#253641" stroke-width="1"/>
+  <rect x="219" y="145" width="7" height="7" fill="#e9dfc9" stroke="#253641" stroke-width="1"/>
+  <rect x="228" y="145" width="7" height="7" fill="#e9dfc9" stroke="#253641" stroke-width="1"/>
+  <rect x="237" y="145" width="7" height="7" fill="#e9dfc9" stroke="#253641" stroke-width="1"/>
+  <rect x="246" y="145" width="7" height="7" fill="#e9dfc9" stroke="#253641" stroke-width="1"/>
+  <rect x="255" y="145" width="7" height="7" fill="#e9dfc9" stroke="#253641" stroke-width="1"/>
+  </g>
+</svg>

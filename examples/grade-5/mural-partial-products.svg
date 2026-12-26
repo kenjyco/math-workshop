@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="208" viewBox="0 0 480 208" role="img" aria-labelledby="title desc">
+  <title id="title">The six parts of the mural</title>
+  <desc id="desc">The width splits into 200, 30 and 6, and the height into 40 and 7. The 40-row band has areas 8000, 1200 and 240. The 7-row band has areas 1400, 210 and 42.</desc>
+  <rect width="100%" height="100%" fill="white"/>
+  <g fill="#253641" font-family="Arial, sans-serif">
+  <rect x="28" y="38" width="360" height="72" fill="#d8e3e5" stroke="#253641" stroke-width="1"/>
+  <rect x="388" y="38" width="54" height="72" fill="#d8e3e5" stroke="#253641" stroke-width="1"/>
+  <rect x="442" y="38" width="10.8" height="72" fill="#d8e3e5" stroke="#253641" stroke-width="1"/>
+  <rect x="28" y="110" width="360" height="12.6" fill="#e9dfc9" stroke="#253641" stroke-width="1"/>
+  <rect x="388" y="110" width="54" height="12.6" fill="#e9dfc9" stroke="#253641" stroke-width="1"/>
+  <rect x="442" y="110" width="10.8" height="12.6" fill="#e9dfc9" stroke="#253641" stroke-width="1"/>
+  <text x="28" y="26" text-anchor="start" font-size="15">Widths: 200 + 30 + 6 = 236 tiles</text>
+  <text x="34" y="154" text-anchor="start" font-size="15">40 rows: 8,000 + 1,200 + 240 = 9,440 tiles</text>
+  <text x="34" y="181" text-anchor="start" font-size="15">7 rows: 1,400 + 210 + 42 = 1,652 tiles</text>
+  </g>
+</svg>

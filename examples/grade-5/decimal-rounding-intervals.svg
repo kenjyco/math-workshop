@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="291" viewBox="0 0 460 291" role="img" aria-labelledby="title desc">
+  <title id="title">Nearest mark at each scale</title>
+  <desc id="desc">Five separately enlarged intervals show the two adjacent rounding marks, their midpoint and the reading. In the hundredth interval 6.285 is exactly halfway.</desc>
+  <rect width="100%" height="100%" fill="white"/>
+  <g fill="#253641" font-family="Arial, sans-serif">
+  <path d="M45 40 L413 40" fill="none" stroke="#253641" stroke-width="2"/>
+  <path d="M45 37 L45 43" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M81.8 37 L81.8 43" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M118.6 37 L118.6 43" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M155.4 37 L155.4 43" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M192.2 37 L192.2 43" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M229 37 L229 47" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M265.8 37 L265.8 43" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M302.6 37 L302.6 43" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M339.4 37 L339.4 43" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M376.2 37 L376.2 43" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M413 37 L413 43" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M229 27 L229 40" fill="none" stroke="#36576c" stroke-width="3"/>
+  <text x="229" y="24" text-anchor="middle" font-size="13">6.285 m</text>
+  <text x="45" y="58" text-anchor="middle" font-size="13">6.28 m</text>
+  <text x="413" y="58" text-anchor="middle" font-size="13">6.29 m</text>
+  <path d="M45 93 L413 93" fill="none" stroke="#253641" stroke-width="2"/>
+  <path d="M45 90 L45 96" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M81.8 90 L81.8 96" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M118.6 90 L118.6 96" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M155.4 90 L155.4 96" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M192.2 90 L192.2 96" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M229 90 L229 100" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M265.8 90 L265.8 96" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M302.6 90 L302.6 96" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M339.4 90 L339.4 96" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M376.2 90 L376.2 96" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M413 90 L413 96" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M357.8 80 L357.8 93" fill="none" stroke="#36576c" stroke-width="3"/>
+  <text x="357.8" y="77" text-anchor="middle" font-size="13">6.285 m</text>
+  <text x="45" y="111" text-anchor="middle" font-size="13">6.2 m</text>
+  <text x="413" y="111" text-anchor="middle" font-size="13">6.3 m</text>
+  <path d="M45 146 L413 146" fill="none" stroke="#253641" stroke-width="2"/>
+  <path d="M45 143 L45 149" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M81.8 143 L81.8 149" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M118.6 143 L118.6 149" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M155.4 143 L155.4 149" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M192.2 143 L192.2 149" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M229 143 L229 153" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M265.8 143 L265.8 149" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M302.6 143 L302.6 149" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M339.4 143 L339.4 149" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M376.2 143 L376.2 149" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M413 143 L413 149" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M149.88 133 L149.88 146" fill="none" stroke="#36576c" stroke-width="3"/>
+  <text x="149.88" y="130" text-anchor="middle" font-size="13">6.285 m</text>
+  <text x="45" y="164" text-anchor="middle" font-size="13">6 m</text>
+  <text x="413" y="164" text-anchor="middle" font-size="13">7 m</text>
+  <path d="M45 199 L413 199" fill="none" stroke="#253641" stroke-width="2"/>
+  <path d="M45 196 L45 202" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M81.8 196 L81.8 202" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M118.6 196 L118.6 202" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M155.4 196 L155.4 202" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M192.2 196 L192.2 202" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M229 196 L229 206" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M265.8 196 L265.8 202" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M302.6 196 L302.6 202" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M339.4 196 L339.4 202" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M376.2 196 L376.2 202" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M413 196 L413 202" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M265.8 186 L265.8 199" fill="none" stroke="#36576c" stroke-width="3"/>
+  <text x="265.8" y="183" text-anchor="middle" font-size="13">9.996 m</text>
+  <text x="45" y="217" text-anchor="middle" font-size="13">9.99 m</text>
+  <text x="413" y="217" text-anchor="middle" font-size="13">10.00 m</text>
+  <path d="M45 252 L413 252" fill="none" stroke="#253641" stroke-width="2"/>
+  <path d="M45 249 L45 255" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M81.8 249 L81.8 255" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M118.6 249 L118.6 255" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M155.4 249 L155.4 255" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M192.2 249 L192.2 255" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M229 249 L229 259" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M265.8 249 L265.8 255" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M302.6 249 L302.6 255" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M339.4 249 L339.4 255" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M376.2 249 L376.2 255" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M413 249 L413 255" fill="none" stroke="#253641" stroke-width="1"/>
+  <path d="M276.288 239 L276.288 252" fill="none" stroke="#36576c" stroke-width="3"/>
+  <text x="276.288" y="236" text-anchor="middle" font-size="13">6.285 m</text>
+  <text x="45" y="270" text-anchor="middle" font-size="13">0 m</text>
+  <text x="413" y="270" text-anchor="middle" font-size="13">10 m</text>
+  </g>
+</svg>
