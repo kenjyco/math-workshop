@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" width="720" height="360" role="img" aria-labelledby="title desc">
+  <title id="title">The middle half of the waits</title>
+  <desc id="desc">In minutes the minimum is two, the quartiles are three and five, the median is four and the maximum is six.</desc>
+  <rect width="360" height="180" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <line x1="108" y1="61" x2="252" y2="61" stroke="#223950" stroke-width="2"/>
+    <line x1="108" y1="49" x2="108" y2="73" stroke="#223950" stroke-width="2"/>
+    <line x1="252" y1="49" x2="252" y2="73" stroke="#223950" stroke-width="2"/>
+    <rect x="144" y="40" width="72" height="42" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <line x1="180" y1="40" x2="180" y2="82" stroke="#944714" stroke-width="4"/>
+    <line x1="36" y1="105" x2="324" y2="105" stroke="#223950" stroke-width="2"/>
+    <line x1="36" y1="105" x2="36" y2="112" stroke="#223950" stroke-width="2"/>
+    <text x="36" y="131" fill="#223950" text-anchor="middle">0</text>
+    <line x1="72" y1="105" x2="72" y2="112" stroke="#223950" stroke-width="2"/>
+    <text x="72" y="131" fill="#223950" text-anchor="middle">1</text>
+    <line x1="108" y1="105" x2="108" y2="112" stroke="#223950" stroke-width="2"/>
+    <text x="108" y="131" fill="#223950" text-anchor="middle">2</text>
+    <line x1="144" y1="105" x2="144" y2="112" stroke="#223950" stroke-width="2"/>
+    <text x="144" y="131" fill="#223950" text-anchor="middle">3</text>
+    <line x1="180" y1="105" x2="180" y2="112" stroke="#223950" stroke-width="2"/>
+    <text x="180" y="131" fill="#223950" text-anchor="middle">4</text>
+    <line x1="216" y1="105" x2="216" y2="112" stroke="#223950" stroke-width="2"/>
+    <text x="216" y="131" fill="#223950" text-anchor="middle">5</text>
+    <line x1="252" y1="105" x2="252" y2="112" stroke="#223950" stroke-width="2"/>
+    <text x="252" y="131" fill="#223950" text-anchor="middle">6</text>
+    <line x1="288" y1="105" x2="288" y2="112" stroke="#223950" stroke-width="2"/>
+    <text x="288" y="131" fill="#223950" text-anchor="middle">7</text>
+    <line x1="324" y1="105" x2="324" y2="112" stroke="#223950" stroke-width="2"/>
+    <text x="324" y="131" fill="#223950" text-anchor="middle">8</text>
+    <text x="180" y="162" fill="#223950" text-anchor="middle">Wait (min)</text>
+    <text x="180" y="24" fill="#223950" text-anchor="middle">Median 4</text>
+  </g>
+</svg>

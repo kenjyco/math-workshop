@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 197" width="720" height="394" role="img" aria-labelledby="title desc">
+  <title id="title">Five chances on a number line</title>
+  <desc id="desc">From impossible to certain, five events lie a quarter unit apart. Zero for Z, one fourth for B, one half for B or D, three fourths for anything except A and one for any token.</desc>
+  <rect width="360" height="197" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="25" fill="#223950" text-anchor="middle">One draw from A, B, C, D</text>
+    <line x1="34" y1="105" x2="326" y2="105" stroke="#223950" stroke-width="2"/>
+    <text x="34" y="75" fill="#223950" text-anchor="middle">Z</text>
+    <circle cx="34" cy="105" r="6" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="34" y="142" fill="#223950" text-anchor="middle">0</text>
+    <text x="107" y="75" fill="#223950" text-anchor="middle">B</text>
+    <circle cx="107" cy="105" r="6" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="107" y="142" fill="#223950" text-anchor="middle">¼</text>
+    <text x="180" y="75" fill="#223950" text-anchor="middle">B or D</text>
+    <circle cx="180" cy="105" r="6" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="142" fill="#223950" text-anchor="middle">½</text>
+    <text x="253" y="75" fill="#223950" text-anchor="middle">Except A</text>
+    <circle cx="253" cy="105" r="6" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="253" y="142" fill="#223950" text-anchor="middle">¾</text>
+    <text x="326" y="75" fill="#223950" text-anchor="middle">Any</text>
+    <circle cx="326" cy="105" r="6" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="326" y="142" fill="#223950" text-anchor="middle">1</text>
+    <text x="13" y="181" fill="#223950" text-anchor="start">Impossible</text>
+    <text x="347" y="181" fill="#223950" text-anchor="end">Certain</text>
+  </g>
+</svg>

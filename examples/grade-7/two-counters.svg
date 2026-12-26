@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 346" width="720" height="692" role="img" aria-labelledby="title desc">
+  <title id="title">Two lunch samples on the same scale</title>
+  <desc id="desc">The South dots are shifted two minutes to the right of North. Both rows have dots at nine minutes. Dashed lines mark the means.</desc>
+  <rect width="360" height="346" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <line x1="36" y1="110" x2="324" y2="110" stroke="#223950" stroke-width="2"/>
+    <text x="180" y="27" fill="#08656b" text-anchor="middle">North · mean 8 min</text>
+    <line x1="36" y1="110" x2="36" y2="117" stroke="#223950" stroke-width="2"/>
+    <text x="36" y="137" fill="#223950" text-anchor="middle">6</text>
+    <line x1="84" y1="110" x2="84" y2="117" stroke="#223950" stroke-width="2"/>
+    <text x="84" y="137" fill="#223950" text-anchor="middle">7</text>
+    <line x1="132" y1="110" x2="132" y2="117" stroke="#223950" stroke-width="2"/>
+    <text x="132" y="137" fill="#223950" text-anchor="middle">8</text>
+    <line x1="180" y1="110" x2="180" y2="117" stroke="#223950" stroke-width="2"/>
+    <text x="180" y="137" fill="#223950" text-anchor="middle">9</text>
+    <line x1="228" y1="110" x2="228" y2="117" stroke="#223950" stroke-width="2"/>
+    <text x="228" y="137" fill="#223950" text-anchor="middle">10</text>
+    <line x1="276" y1="110" x2="276" y2="117" stroke="#223950" stroke-width="2"/>
+    <text x="276" y="137" fill="#223950" text-anchor="middle">11</text>
+    <line x1="324" y1="110" x2="324" y2="117" stroke="#223950" stroke-width="2"/>
+    <text x="324" y="137" fill="#223950" text-anchor="middle">12</text>
+    <circle cx="36" cy="94" r="9" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="84" cy="94" r="9" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="84" cy="71" r="9" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="180" cy="94" r="9" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="180" cy="71" r="9" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="228" cy="94" r="9" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <line x1="132" y1="50" x2="132" y2="110" stroke="#08656b" stroke-width="2" stroke-dasharray="5 4"/>
+    <line x1="36" y1="267" x2="324" y2="267" stroke="#223950" stroke-width="2"/>
+    <text x="180" y="184" fill="#944714" text-anchor="middle">South · mean 10 min</text>
+    <line x1="36" y1="267" x2="36" y2="274" stroke="#223950" stroke-width="2"/>
+    <text x="36" y="294" fill="#223950" text-anchor="middle">6</text>
+    <line x1="84" y1="267" x2="84" y2="274" stroke="#223950" stroke-width="2"/>
+    <text x="84" y="294" fill="#223950" text-anchor="middle">7</text>
+    <line x1="132" y1="267" x2="132" y2="274" stroke="#223950" stroke-width="2"/>
+    <text x="132" y="294" fill="#223950" text-anchor="middle">8</text>
+    <line x1="180" y1="267" x2="180" y2="274" stroke="#223950" stroke-width="2"/>
+    <text x="180" y="294" fill="#223950" text-anchor="middle">9</text>
+    <line x1="228" y1="267" x2="228" y2="274" stroke="#223950" stroke-width="2"/>
+    <text x="228" y="294" fill="#223950" text-anchor="middle">10</text>
+    <line x1="276" y1="267" x2="276" y2="274" stroke="#223950" stroke-width="2"/>
+    <text x="276" y="294" fill="#223950" text-anchor="middle">11</text>
+    <line x1="324" y1="267" x2="324" y2="274" stroke="#223950" stroke-width="2"/>
+    <text x="324" y="294" fill="#223950" text-anchor="middle">12</text>
+    <circle cx="132" cy="251" r="9" fill="#944714" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="180" cy="251" r="9" fill="#944714" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="180" cy="228" r="9" fill="#944714" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="276" cy="251" r="9" fill="#944714" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="276" cy="228" r="9" fill="#944714" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="324" cy="251" r="9" fill="#944714" stroke="#223950" stroke-width="1.5"/>
+    <line x1="228" y1="207" x2="228" y2="267" stroke="#944714" stroke-width="2" stroke-dasharray="5 4"/>
+    <text x="180" y="327" fill="#223950" text-anchor="middle">Wait in minutes</text>
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 182" width="720" height="364" role="img" aria-labelledby="title desc">
+  <title id="title">One mean per sample</title>
+  <desc id="desc">Each interval of one minute has six parts. Three means span ten parts, or one and two thirds minutes.</desc>
+  <rect width="360" height="182" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="24" fill="#223950" text-anchor="middle">Mean wait in each sample</text>
+    <line x1="36" y1="99" x2="324" y2="99" stroke="#223950" stroke-width="2"/>
+    <line x1="36" y1="99" x2="36" y2="110" stroke="#223950" stroke-width="2"/>
+    <text x="36" y="131" fill="#223950" text-anchor="middle">6</text>
+    <line x1="52" y1="99" x2="52" y2="104" stroke="#223950" stroke-width="2"/>
+    <line x1="68" y1="99" x2="68" y2="104" stroke="#223950" stroke-width="2"/>
+    <line x1="84" y1="99" x2="84" y2="104" stroke="#223950" stroke-width="2"/>
+    <line x1="100" y1="99" x2="100" y2="104" stroke="#223950" stroke-width="2"/>
+    <line x1="116" y1="99" x2="116" y2="104" stroke="#223950" stroke-width="2"/>
+    <line x1="132" y1="99" x2="132" y2="110" stroke="#223950" stroke-width="2"/>
+    <text x="132" y="131" fill="#223950" text-anchor="middle">7</text>
+    <line x1="148" y1="99" x2="148" y2="104" stroke="#223950" stroke-width="2"/>
+    <line x1="164" y1="99" x2="164" y2="104" stroke="#223950" stroke-width="2"/>
+    <line x1="180" y1="99" x2="180" y2="104" stroke="#223950" stroke-width="2"/>
+    <line x1="196" y1="99" x2="196" y2="104" stroke="#223950" stroke-width="2"/>
+    <line x1="212" y1="99" x2="212" y2="104" stroke="#223950" stroke-width="2"/>
+    <line x1="228" y1="99" x2="228" y2="110" stroke="#223950" stroke-width="2"/>
+    <text x="228" y="131" fill="#223950" text-anchor="middle">8</text>
+    <line x1="244" y1="99" x2="244" y2="104" stroke="#223950" stroke-width="2"/>
+    <line x1="260" y1="99" x2="260" y2="104" stroke="#223950" stroke-width="2"/>
+    <line x1="276" y1="99" x2="276" y2="104" stroke="#223950" stroke-width="2"/>
+    <line x1="292" y1="99" x2="292" y2="104" stroke="#223950" stroke-width="2"/>
+    <line x1="308" y1="99" x2="308" y2="104" stroke="#223950" stroke-width="2"/>
+    <line x1="324" y1="99" x2="324" y2="110" stroke="#223950" stroke-width="2"/>
+    <text x="324" y="131" fill="#223950" text-anchor="middle">9</text>
+    <text x="116" y="63" fill="#223950" text-anchor="middle">6⅚</text>
+    <line x1="116" y1="80" x2="116" y2="99" stroke="#08656b" stroke-width="2"/>
+    <circle cx="116" cy="80" r="6" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="164" y="63" fill="#223950" text-anchor="middle">7⅓</text>
+    <line x1="164" y1="80" x2="164" y2="99" stroke="#08656b" stroke-width="2"/>
+    <circle cx="164" cy="80" r="6" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="276" y="63" fill="#223950" text-anchor="middle">8½</text>
+    <line x1="276" y1="80" x2="276" y2="99" stroke="#08656b" stroke-width="2"/>
+    <circle cx="276" cy="80" r="6" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="162" fill="#223950" text-anchor="middle">Minutes · ticks in sixths</text>
+  </g>
+</svg>
