@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 263" width="720" height="526" role="img" aria-labelledby="title desc">
+  <title id="title">Two bills on one dollar scale</title>
+  <desc id="desc">The upper strip ends at nineteen dollars, with four dollars for the fee. The lower strip ends at twenty-five dollars, with four extra hours costing ten dollars.</desc>
+  <rect width="360" height="263" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="25" fill="#223950" text-anchor="middle">$19 including the fee</text>
+    <rect x="30" y="41" width="180" height="38" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="210" y="41" width="48" height="38" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="120" y="66" fill="#223950" text-anchor="middle">Hours × $2.50</text>
+    <text x="234" y="66" fill="#223950" text-anchor="middle">$4</text>
+    <text x="180" y="126" fill="#223950" text-anchor="middle">$25 including extra hours</text>
+    <rect x="30" y="143" width="30" height="38" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="60" y="143" width="30" height="38" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="90" y="143" width="30" height="38" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="120" y="143" width="30" height="38" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="150" y="143" width="30" height="38" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="180" y="143" width="30" height="38" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="210" y="143" width="30" height="38" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <rect x="240" y="143" width="30" height="38" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <rect x="270" y="143" width="30" height="38" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <rect x="300" y="143" width="30" height="38" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="120" y="205" fill="#223950" text-anchor="middle">Regular</text>
+    <text x="270" y="205" fill="#223950" text-anchor="middle">4 extra</text>
+    <text x="180" y="244" fill="#223950" text-anchor="middle">Each lower cell costs $2.50</text>
+  </g>
+</svg>

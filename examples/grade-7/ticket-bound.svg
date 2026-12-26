@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 225" width="720" height="450" role="img" aria-labelledby="title desc">
+  <title id="title">A ray and six whole numbers</title>
+  <desc id="desc">An open circle one third of the way from five to six starts a ray pointing left. The accepted counts are zero through five.</desc>
+  <rect width="360" height="225" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="24" fill="#223950" text-anchor="middle">n &lt; 5⅓</text>
+    <line x1="41" y1="61" x2="319" y2="61" stroke="#223950" stroke-width="2"/>
+    <line x1="54" y1="54" x2="54" y2="68" stroke="#223950" stroke-width="2"/>
+    <text x="54" y="90" fill="#223950" text-anchor="middle">0</text>
+    <line x1="96" y1="54" x2="96" y2="68" stroke="#223950" stroke-width="2"/>
+    <text x="96" y="90" fill="#223950" text-anchor="middle">1</text>
+    <line x1="138" y1="54" x2="138" y2="68" stroke="#223950" stroke-width="2"/>
+    <text x="138" y="90" fill="#223950" text-anchor="middle">2</text>
+    <line x1="180" y1="54" x2="180" y2="68" stroke="#223950" stroke-width="2"/>
+    <text x="180" y="90" fill="#223950" text-anchor="middle">3</text>
+    <line x1="222" y1="54" x2="222" y2="68" stroke="#223950" stroke-width="2"/>
+    <text x="222" y="90" fill="#223950" text-anchor="middle">4</text>
+    <line x1="264" y1="54" x2="264" y2="68" stroke="#223950" stroke-width="2"/>
+    <text x="264" y="90" fill="#223950" text-anchor="middle">5</text>
+    <line x1="306" y1="54" x2="306" y2="68" stroke="#223950" stroke-width="2"/>
+    <text x="306" y="90" fill="#223950" text-anchor="middle">6</text>
+    <line x1="278.0" y1="61" x2="42" y2="61" stroke="#08656b" stroke-width="5"/>
+    <line x1="42" y1="61" x2="53" y2="54" stroke="#08656b" stroke-width="4"/>
+    <line x1="42" y1="61" x2="53" y2="68" stroke="#08656b" stroke-width="4"/>
+    <circle cx="278.0" cy="61" r="8" fill="white" stroke="#08656b" stroke-width="3"/>
+    <text x="180" y="141" fill="#223950" text-anchor="middle">Allowed ticket counts</text>
+    <line x1="41" y1="179" x2="319" y2="179" stroke="#223950" stroke-width="2"/>
+    <line x1="54" y1="172" x2="54" y2="186" stroke="#223950" stroke-width="2"/>
+    <text x="54" y="208" fill="#223950" text-anchor="middle">0</text>
+    <line x1="96" y1="172" x2="96" y2="186" stroke="#223950" stroke-width="2"/>
+    <text x="96" y="208" fill="#223950" text-anchor="middle">1</text>
+    <line x1="138" y1="172" x2="138" y2="186" stroke="#223950" stroke-width="2"/>
+    <text x="138" y="208" fill="#223950" text-anchor="middle">2</text>
+    <line x1="180" y1="172" x2="180" y2="186" stroke="#223950" stroke-width="2"/>
+    <text x="180" y="208" fill="#223950" text-anchor="middle">3</text>
+    <line x1="222" y1="172" x2="222" y2="186" stroke="#223950" stroke-width="2"/>
+    <text x="222" y="208" fill="#223950" text-anchor="middle">4</text>
+    <line x1="264" y1="172" x2="264" y2="186" stroke="#223950" stroke-width="2"/>
+    <text x="264" y="208" fill="#223950" text-anchor="middle">5</text>
+    <line x1="306" y1="172" x2="306" y2="186" stroke="#223950" stroke-width="2"/>
+    <text x="306" y="208" fill="#223950" text-anchor="middle">6</text>
+    <circle cx="54" cy="179" r="7" fill="#944714" stroke="white"/>
+    <circle cx="96" cy="179" r="7" fill="#944714" stroke="white"/>
+    <circle cx="138" cy="179" r="7" fill="#944714" stroke="white"/>
+    <circle cx="180" cy="179" r="7" fill="#944714" stroke="white"/>
+    <circle cx="222" cy="179" r="7" fill="#944714" stroke="white"/>
+    <circle cx="264" cy="179" r="7" fill="#944714" stroke="white"/>
+  </g>
+</svg>
