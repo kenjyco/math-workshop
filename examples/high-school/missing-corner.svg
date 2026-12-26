@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 355" width="720" height="710" role="img" aria-labelledby="title desc">
+  <title id="title">Complete a square</title>
+  <desc id="desc">An example with x drawn as five units. A three-unit strip on each of two adjacent sides leaves an unfilled three by three corner.</desc>
+  <rect width="360" height="355" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="23" fill="#223950" text-anchor="middle">One square and two strips</text>
+    <rect x="52" y="46" width="160" height="160" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="212" y="46" width="96" height="160" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <rect x="52" y="206" width="160" height="96" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <rect x="212" y="206" width="96" height="96" fill="white" stroke="#08656b" stroke-width="1.5"/>
+    <text x="132" y="132" fill="#223950" text-anchor="middle">x²</text>
+    <text x="260" y="132" fill="#223950" text-anchor="middle">3x</text>
+    <text x="132" y="260" fill="#223950" text-anchor="middle">3x</text>
+    <text x="260" y="260" fill="#223950" text-anchor="middle">3 × 3</text>
+    <text x="180" y="334" fill="#223950" text-anchor="middle">Completed side x + 3</text>
+  </g>
+</svg>

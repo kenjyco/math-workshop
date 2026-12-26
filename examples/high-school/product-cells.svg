@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 221" width="720" height="442" role="img" aria-labelledby="title desc">
+  <title id="title">Signed products</title>
+  <desc id="desc">Two rows and two columns show the products before collecting powers. Position identifies factors, not magnitude.</desc>
+  <rect width="360" height="221" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="25" fill="#223950" text-anchor="middle">Multiply the row by the column</text>
+    <text x="140" y="64" fill="#223950" text-anchor="middle">x</text>
+    <text x="263" y="64" fill="#223950" text-anchor="middle">−4</text>
+    <text x="40" y="113" fill="#223950" text-anchor="middle">2x²</text>
+    <rect x="79" y="79" width="123" height="57" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <text x="140" y="113" fill="#223950" text-anchor="middle">2x³</text>
+    <rect x="202" y="79" width="123" height="57" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="263" y="113" fill="#223950" text-anchor="middle">−8x²</text>
+    <text x="40" y="170" fill="#223950" text-anchor="middle">−3</text>
+    <rect x="79" y="136" width="123" height="57" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="140" y="170" fill="#223950" text-anchor="middle">−3x</text>
+    <rect x="202" y="136" width="123" height="57" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <text x="263" y="170" fill="#223950" text-anchor="middle">12</text>
+  </g>
+</svg>

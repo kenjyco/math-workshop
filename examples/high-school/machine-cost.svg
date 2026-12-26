@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 383" width="720" height="766" role="img" aria-labelledby="title desc">
+  <title id="title">Two machines</title>
+  <desc id="desc">A is a parabola with minimum five dollars at three. B is a line from zero comma seven to six comma thirteen.</desc>
+  <rect width="360" height="383" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="26" fill="#223950" text-anchor="middle">Daily cost ($)</text>
+    <text x="180" y="327" fill="#223950" text-anchor="middle">Setting</text>
+    <line x1="54.0" y1="48" x2="54.0" y2="272" stroke="#223950" stroke-width="1.5"/>
+    <text x="54.0" y="298" fill="#223950" text-anchor="middle">0</text>
+    <line x1="99.0" y1="48" x2="99.0" y2="272" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="99.0" y="298" fill="#223950" text-anchor="middle">1</text>
+    <line x1="144.0" y1="48" x2="144.0" y2="272" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="144.0" y="298" fill="#223950" text-anchor="middle">2</text>
+    <line x1="189.0" y1="48" x2="189.0" y2="272" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="189.0" y="298" fill="#223950" text-anchor="middle">3</text>
+    <line x1="234.0" y1="48" x2="234.0" y2="272" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="234.0" y="298" fill="#223950" text-anchor="middle">4</text>
+    <line x1="279.0" y1="48" x2="279.0" y2="272" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="279.0" y="298" fill="#223950" text-anchor="middle">5</text>
+    <line x1="324.0" y1="48" x2="324.0" y2="272" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="324.0" y="298" fill="#223950" text-anchor="middle">6</text>
+    <line x1="54" y1="272.0" x2="324" y2="272.0" stroke="#223950" stroke-width="1.5"/>
+    <text x="38" y="277.0" fill="#223950" text-anchor="end">0</text>
+    <line x1="54" y1="240.0" x2="324" y2="240.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="245.0" fill="#223950" text-anchor="end">2</text>
+    <line x1="54" y1="208.0" x2="324" y2="208.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="213.0" fill="#223950" text-anchor="end">4</text>
+    <line x1="54" y1="176.0" x2="324" y2="176.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="181.0" fill="#223950" text-anchor="end">6</text>
+    <line x1="54" y1="144.0" x2="324" y2="144.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="149.0" fill="#223950" text-anchor="end">8</text>
+    <line x1="54" y1="112.0" x2="324" y2="112.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="117.0" fill="#223950" text-anchor="end">10</text>
+    <line x1="54" y1="80.0" x2="324" y2="80.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="85.0" fill="#223950" text-anchor="end">12</text>
+    <line x1="54" y1="48.0" x2="324" y2="48.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="53.0" fill="#223950" text-anchor="end">14</text>
+    <path d="M54 48 Q189 336 324 48" fill="none" stroke="#08656b" stroke-width="3"/>
+    <line x1="54.0" y1="160.0" x2="324.0" y2="64.0" stroke="#944714" stroke-width="3" stroke-dasharray="5 4"/>
+    <circle cx="54.0" cy="48.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="189.0" cy="192.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="324.0" cy="48.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="54.0" cy="160.0" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="324.0" cy="64.0" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <line x1="36" y1="358" x2="79" y2="358" stroke="#08656b" stroke-width="3"/>
+    <text x="122" y="363" fill="#223950" text-anchor="middle">A</text>
+    <line x1="180" y1="358" x2="223" y2="358" stroke="#944714" stroke-width="3" stroke-dasharray="5 4"/>
+    <text x="267" y="363" fill="#223950" text-anchor="middle">B</text>
+  </g>
+</svg>

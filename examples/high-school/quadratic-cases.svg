@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 425" width="720" height="850" role="img" aria-labelledby="title desc">
+  <title id="title">Same shape, different root counts</title>
+  <desc id="desc">Each curve is the square of x minus two, plus a height. At height negative four the roots are zero and four. At zero the root is two. At height nine there are no real roots.</desc>
+  <rect width="360" height="425" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="26" fill="#223950" text-anchor="middle">Output</text>
+    <text x="180" y="367" fill="#223950" text-anchor="middle">Input</text>
+    <line x1="54.0" y1="48" x2="54.0" y2="312" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="54.0" y="338" fill="#223950" text-anchor="middle">−1</text>
+    <line x1="99.0" y1="48" x2="99.0" y2="312" stroke="#223950" stroke-width="1.5"/>
+    <text x="99.0" y="338" fill="#223950" text-anchor="middle">0</text>
+    <line x1="144.0" y1="48" x2="144.0" y2="312" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="144.0" y="338" fill="#223950" text-anchor="middle">1</text>
+    <line x1="189.0" y1="48" x2="189.0" y2="312" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="189.0" y="338" fill="#223950" text-anchor="middle">2</text>
+    <line x1="234.0" y1="48" x2="234.0" y2="312" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="234.0" y="338" fill="#223950" text-anchor="middle">3</text>
+    <line x1="279.0" y1="48" x2="279.0" y2="312" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="279.0" y="338" fill="#223950" text-anchor="middle">4</text>
+    <line x1="324.0" y1="48" x2="324.0" y2="312" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="324.0" y="338" fill="#223950" text-anchor="middle">5</text>
+    <line x1="54" y1="312.0" x2="324" y2="312.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="317.0" fill="#223950" text-anchor="end">−4</text>
+    <line x1="54" y1="268.0" x2="324" y2="268.0" stroke="#223950" stroke-width="1.5"/>
+    <text x="38" y="273.0" fill="#223950" text-anchor="end">0</text>
+    <line x1="54" y1="224.0" x2="324" y2="224.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="229.0" fill="#223950" text-anchor="end">4</text>
+    <line x1="54" y1="180.0" x2="324" y2="180.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="185.0" fill="#223950" text-anchor="end">8</text>
+    <line x1="54" y1="136.0" x2="324" y2="136.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="141.0" fill="#223950" text-anchor="end">12</text>
+    <line x1="54" y1="92.0" x2="324" y2="92.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="97.0" fill="#223950" text-anchor="end">16</text>
+    <line x1="54" y1="48.0" x2="324" y2="48.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="53.0" fill="#223950" text-anchor="end">20</text>
+    <path d="M54 213.0 Q189 411.0 324 213.0" fill="none" stroke="#08656b" stroke-width="3"/>
+    <circle cx="189.0" cy="312.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <path d="M54 169.0 Q189 367.0 324 169.0" fill="none" stroke="#223950" stroke-width="3" stroke-dasharray="5 4"/>
+    <circle cx="189.0" cy="268.0" r="5" fill="#223950" stroke="#223950" stroke-width="1.5"/>
+    <path d="M54 70.0 Q189 268.0 324 70.0" fill="none" stroke="#944714" stroke-width="3"/>
+    <circle cx="189.0" cy="169.0" r="5" fill="#944714" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="99.0" cy="268.0" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="279.0" cy="268.0" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="406" fill="#223950" text-anchor="middle">Vertex heights −4, 0 and 9</text>
+  </g>
+</svg>

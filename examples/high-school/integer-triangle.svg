@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 266" width="720" height="532" role="img" aria-labelledby="title desc">
+  <title id="title">A triple from three and two</title>
+  <desc id="desc">Legs of five and twelve perpendicular units meet at the lower left. The opposite side is thirteen units long.</desc>
+  <rect width="360" height="266" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="25" fill="#223950" text-anchor="middle">m = 3, n = 2</text>
+    <polygon points="46.000,72.000 46.000,182.000 310.000,182.000" fill="#d3ede9" stroke="#223950" stroke-width="1.6"/>
+    <path d="M46 167 h15 v15" fill="none" stroke="#223950" stroke-width="2"/>
+    <text x="25" y="132" fill="#223950" text-anchor="middle">5</text>
+    <text x="178" y="207" fill="#223950" text-anchor="middle">12</text>
+    <text x="182" y="112" fill="#223950" text-anchor="middle">13</text>
+    <text x="180" y="246" fill="#223950" text-anchor="middle">5² + 12² = 13²</text>
+  </g>
+</svg>
