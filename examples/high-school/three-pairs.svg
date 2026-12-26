@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 435" width="720" height="870" role="img" aria-labelledby="title desc">
+  <title id="title">Three combinations of the pair totals</title>
+  <desc id="desc">The signed sums ten eight six are twice the desired masses. Halving gives five four three kilograms.</desc>
+  <rect width="360" height="435" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="27" fill="#223950" text-anchor="middle">Twice the inverse × totals</text>
+    <path d="M24 65 h-6 v108 h6 M144 65 h6 v108 h-6" fill="none" stroke="#223950" stroke-width="2"/>
+    <rect x="25" y="69" width="38" height="32" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="44" y="91" fill="#223950" text-anchor="middle">1</text>
+    <rect x="65" y="69" width="38" height="32" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="84" y="91" fill="#223950" text-anchor="middle">−1</text>
+    <rect x="105" y="69" width="38" height="32" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="124" y="91" fill="#223950" text-anchor="middle">1</text>
+    <text x="44" y="125" fill="#223950" text-anchor="middle">1</text>
+    <text x="84" y="125" fill="#223950" text-anchor="middle">1</text>
+    <text x="124" y="125" fill="#223950" text-anchor="middle">−1</text>
+    <text x="44" y="159" fill="#223950" text-anchor="middle">−1</text>
+    <text x="84" y="159" fill="#223950" text-anchor="middle">1</text>
+    <text x="124" y="159" fill="#223950" text-anchor="middle">1</text>
+    <path d="M197 65 h-6 v108 h6 M237 65 h6 v108 h-6" fill="none" stroke="#223950" stroke-width="2"/>
+    <text x="217" y="91" fill="#223950" text-anchor="middle">9</text>
+    <text x="217" y="125" fill="#223950" text-anchor="middle">7</text>
+    <text x="217" y="159" fill="#223950" text-anchor="middle">8</text>
+    <path d="M297 65 h-6 v108 h6 M337 65 h6 v108 h-6" fill="none" stroke="#223950" stroke-width="2"/>
+    <rect x="298" y="69" width="38" height="32" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="317" y="91" fill="#223950" text-anchor="middle">10</text>
+    <text x="317" y="125" fill="#223950" text-anchor="middle">8</text>
+    <text x="317" y="159" fill="#223950" text-anchor="middle">6</text>
+    <text x="170" y="125" fill="#223950" text-anchor="middle">×</text>
+    <text x="267" y="125" fill="#223950" text-anchor="middle">=</text>
+    <text x="180" y="218" fill="#223950" text-anchor="middle">9 − 7 + 8 = 10</text>
+    <text x="180" y="261" fill="#223950" text-anchor="middle">Divide every entry by 2</text>
+    <path d="M160 296 h-6 v108 h6 M200 296 h6 v108 h-6" fill="none" stroke="#223950" stroke-width="2"/>
+    <rect x="161" y="300" width="38" height="32" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="322" fill="#223950" text-anchor="middle">5</text>
+    <text x="180" y="356" fill="#223950" text-anchor="middle">4</text>
+    <text x="180" y="390" fill="#223950" text-anchor="middle">3</text>
+  </g>
+</svg>

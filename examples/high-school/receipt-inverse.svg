@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 364" width="720" height="728" role="img" aria-labelledby="title desc">
+  <title id="title">Recover the two prices</title>
+  <desc id="desc">The price column x y gives the receipt column eleven thirteen. One fifth of the matrix with rows three negative one and negative one two takes those totals back to four and three.</desc>
+  <rect width="360" height="364" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="27" fill="#223950" text-anchor="middle">Counts × prices = totals</text>
+    <path d="M45 57 h-6 v74 h6 M125 57 h6 v74 h-6" fill="none" stroke="#223950" stroke-width="2"/>
+    <rect x="46" y="61" width="38" height="32" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="65" y="83" fill="#223950" text-anchor="middle">2</text>
+    <rect x="86" y="61" width="38" height="32" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="105" y="83" fill="#223950" text-anchor="middle">1</text>
+    <text x="65" y="117" fill="#223950" text-anchor="middle">1</text>
+    <text x="105" y="117" fill="#223950" text-anchor="middle">3</text>
+    <path d="M176 57 h-6 v74 h6 M216 57 h6 v74 h-6" fill="none" stroke="#223950" stroke-width="2"/>
+    <text x="196" y="83" fill="#223950" text-anchor="middle">x</text>
+    <text x="196" y="117" fill="#223950" text-anchor="middle">y</text>
+    <path d="M284 57 h-6 v74 h6 M324 57 h6 v74 h-6" fill="none" stroke="#223950" stroke-width="2"/>
+    <rect x="285" y="61" width="38" height="32" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="304" y="83" fill="#223950" text-anchor="middle">11</text>
+    <text x="304" y="117" fill="#223950" text-anchor="middle">13</text>
+    <text x="151" y="100" fill="#223950" text-anchor="middle">×</text>
+    <text x="250" y="100" fill="#223950" text-anchor="middle">=</text>
+    <text x="180" y="187" fill="#223950" text-anchor="middle">Inverse × totals = prices</text>
+    <text x="23" y="267" fill="#223950" text-anchor="middle">1/5</text>
+    <path d="M58 224 h-6 v74 h6 M138 224 h6 v74 h-6" fill="none" stroke="#223950" stroke-width="2"/>
+    <rect x="59" y="228" width="38" height="32" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="78" y="250" fill="#223950" text-anchor="middle">3</text>
+    <rect x="99" y="228" width="38" height="32" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="118" y="250" fill="#223950" text-anchor="middle">−1</text>
+    <text x="78" y="284" fill="#223950" text-anchor="middle">−1</text>
+    <text x="118" y="284" fill="#223950" text-anchor="middle">2</text>
+    <path d="M191 224 h-6 v74 h6 M231 224 h6 v74 h-6" fill="none" stroke="#223950" stroke-width="2"/>
+    <text x="211" y="250" fill="#223950" text-anchor="middle">11</text>
+    <text x="211" y="284" fill="#223950" text-anchor="middle">13</text>
+    <path d="M299 224 h-6 v74 h6 M339 224 h6 v74 h-6" fill="none" stroke="#223950" stroke-width="2"/>
+    <rect x="300" y="228" width="38" height="32" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="319" y="250" fill="#223950" text-anchor="middle">4</text>
+    <text x="319" y="284" fill="#223950" text-anchor="middle">3</text>
+    <text x="166" y="267" fill="#223950" text-anchor="middle">×</text>
+    <text x="264" y="267" fill="#223950" text-anchor="middle">=</text>
+    <text x="180" y="343" fill="#223950" text-anchor="middle">(3 × 11 − 13) / 5 = 4</text>
+  </g>
+</svg>

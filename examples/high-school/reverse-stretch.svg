@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 350" width="720" height="700" role="img" aria-labelledby="title desc">
+  <title id="title">Reverse and lengthen</title>
+  <desc id="desc">Two arrows share the origin. The first reaches four three. Its negative one and a half multiple reaches minus six minus four and a half.</desc>
+  <rect width="360" height="350" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="180" y="26" fill="#223950" text-anchor="middle">North (km)</text>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="180" y="328" fill="#223950" text-anchor="middle">East (km)</text>
+    <line x1="54.0" y1="48" x2="54.0" y2="273" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="54.0" y="299" fill="#223950" text-anchor="middle">−6</text>
+    <line x1="99.0" y1="48" x2="99.0" y2="273" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="99.0" y="299" fill="#223950" text-anchor="middle">−4</text>
+    <line x1="144.0" y1="48" x2="144.0" y2="273" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="144.0" y="299" fill="#223950" text-anchor="middle">−2</text>
+    <line x1="189.0" y1="48" x2="189.0" y2="273" stroke="#223950" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="189.0" y="299" fill="#223950" text-anchor="middle">0</text>
+    <line x1="234.0" y1="48" x2="234.0" y2="273" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="234.0" y="299" fill="#223950" text-anchor="middle">2</text>
+    <line x1="279.0" y1="48" x2="279.0" y2="273" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="279.0" y="299" fill="#223950" text-anchor="middle">4</text>
+    <line x1="324.0" y1="48" x2="324.0" y2="273" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="324.0" y="299" fill="#223950" text-anchor="middle">6</text>
+    <line x1="54" y1="273.0" x2="324" y2="273.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="38" y="278.0" fill="#223950" text-anchor="end">−5</text>
+    <line x1="54" y1="250.5" x2="324" y2="250.5" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="38" y="255.5" fill="#223950" text-anchor="end">−4</text>
+    <line x1="54" y1="228.0" x2="324" y2="228.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="38" y="233.0" fill="#223950" text-anchor="end">−3</text>
+    <line x1="54" y1="205.5" x2="324" y2="205.5" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="38" y="210.5" fill="#223950" text-anchor="end">−2</text>
+    <line x1="54" y1="183.0" x2="324" y2="183.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="38" y="188.0" fill="#223950" text-anchor="end">−1</text>
+    <line x1="54" y1="160.5" x2="324" y2="160.5" stroke="#223950" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="38" y="165.5" fill="#223950" text-anchor="end">0</text>
+    <line x1="54" y1="138.0" x2="324" y2="138.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="38" y="143.0" fill="#223950" text-anchor="end">1</text>
+    <line x1="54" y1="115.5" x2="324" y2="115.5" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="38" y="120.5" fill="#223950" text-anchor="end">2</text>
+    <line x1="54" y1="93.0" x2="324" y2="93.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="38" y="98.0" fill="#223950" text-anchor="end">3</text>
+    <line x1="54" y1="70.5" x2="324" y2="70.5" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="38" y="75.5" fill="#223950" text-anchor="end">4</text>
+    <line x1="54" y1="48.0" x2="324" y2="48.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="38" y="53.0" fill="#223950" text-anchor="end">5</text>
+    <line x1="189.0" y1="160.5" x2="279.0" y2="93.0" stroke="#08656b" stroke-width="3"/>
+    <path d="M273.7017 103.7670 L279.0000 93.0000 L267.1802 95.0716" fill="none" stroke="#08656b" stroke-width="3"/>
+    <line x1="189.0" y1="160.5" x2="54.0" y2="261.75" stroke="#944714" stroke-width="3"/>
+    <path d="M59.2983 250.9830 L54.0000 261.7500 L65.8198 259.6784" fill="none" stroke="#944714" stroke-width="3"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="279.0" y="83.0" fill="#223950" text-anchor="middle">v</text>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="99.0" y="210.0" fill="#223950" text-anchor="middle">−1.5v</text>
+  </g>
+</svg>

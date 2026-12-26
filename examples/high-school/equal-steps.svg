@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 328" width="720" height="656" role="img" aria-labelledby="title desc">
+  <title id="title">Equal displacements</title>
+  <desc id="desc">The first directed segment starts at minus two minus one and ends at two two. Its translate starts at the origin and ends at four three.</desc>
+  <rect width="360" height="328" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="26" fill="#223950" text-anchor="middle">North (km)</text>
+    <text x="180" y="305.5" fill="#223950" text-anchor="middle">East (km)</text>
+    <line x1="54.0" y1="48" x2="54.0" y2="250.5" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="54.0" y="276.5" fill="#223950" text-anchor="middle">−3</text>
+    <line x1="87.75" y1="48" x2="87.75" y2="250.5" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="87.75" y="276.5" fill="#223950" text-anchor="middle">−2</text>
+    <line x1="121.5" y1="48" x2="121.5" y2="250.5" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="121.5" y="276.5" fill="#223950" text-anchor="middle">−1</text>
+    <line x1="155.25" y1="48" x2="155.25" y2="250.5" stroke="#223950" stroke-width="1.5"/>
+    <text x="155.25" y="276.5" fill="#223950" text-anchor="middle">0</text>
+    <line x1="189.0" y1="48" x2="189.0" y2="250.5" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="189.0" y="276.5" fill="#223950" text-anchor="middle">1</text>
+    <line x1="222.75" y1="48" x2="222.75" y2="250.5" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="222.75" y="276.5" fill="#223950" text-anchor="middle">2</text>
+    <line x1="256.5" y1="48" x2="256.5" y2="250.5" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="256.5" y="276.5" fill="#223950" text-anchor="middle">3</text>
+    <line x1="290.25" y1="48" x2="290.25" y2="250.5" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="290.25" y="276.5" fill="#223950" text-anchor="middle">4</text>
+    <line x1="324.0" y1="48" x2="324.0" y2="250.5" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="324.0" y="276.5" fill="#223950" text-anchor="middle">5</text>
+    <line x1="54" y1="250.5" x2="324" y2="250.5" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="255.5" fill="#223950" text-anchor="end">−2</text>
+    <line x1="54" y1="216.75" x2="324" y2="216.75" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="221.75" fill="#223950" text-anchor="end">−1</text>
+    <line x1="54" y1="183.0" x2="324" y2="183.0" stroke="#223950" stroke-width="1.5"/>
+    <text x="38" y="188.0" fill="#223950" text-anchor="end">0</text>
+    <line x1="54" y1="149.25" x2="324" y2="149.25" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="154.25" fill="#223950" text-anchor="end">1</text>
+    <line x1="54" y1="115.5" x2="324" y2="115.5" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="120.5" fill="#223950" text-anchor="end">2</text>
+    <line x1="54" y1="81.75" x2="324" y2="81.75" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="86.75" fill="#223950" text-anchor="end">3</text>
+    <line x1="54" y1="48.0" x2="324" y2="48.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="53.0" fill="#223950" text-anchor="end">4</text>
+    <path d="M87.7500 216.7500 L222.7500 216.7500 L222.7500 115.5000" fill="none" stroke="#944714" stroke-width="2" stroke-dasharray="5 4"/>
+    <line x1="87.75" y1="216.75" x2="222.75" y2="115.5" stroke="#08656b" stroke-width="3"/>
+    <path d="M217.4517 126.2670 L222.7500 115.5000 L210.9302 117.5716" fill="none" stroke="#08656b" stroke-width="3"/>
+    <line x1="155.25" y1="183.0" x2="290.25" y2="81.75" stroke="#08656b" stroke-width="3"/>
+    <path d="M284.9517 92.5170 L290.2500 81.7500 L278.4302 83.8216" fill="none" stroke="#08656b" stroke-width="3"/>
+    <circle cx="87.75" cy="216.75" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="155.25" cy="183.0" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="73.75" y="210.75" fill="#223950" text-anchor="middle">A</text>
+    <text x="210.75" y="104.5" fill="#223950" text-anchor="middle">B</text>
+  </g>
+</svg>

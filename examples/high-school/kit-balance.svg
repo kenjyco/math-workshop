@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 402" width="720" height="804" role="img" aria-labelledby="title desc">
+  <title id="title">Compare the South rows</title>
+  <desc id="desc">From four two six and two eight zero subtract three two three and three four one respectively. The last row of the balance is negative one, four, negative one.</desc>
+  <rect width="360" height="402" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="26" fill="#223950" text-anchor="middle">Shipment 2A</text>
+    <path d="M120 44 h-6 v74 h6 M240 44 h6 v74 h-6" fill="none" stroke="#223950" stroke-width="2"/>
+    <text x="140" y="70" fill="#223950" text-anchor="middle">4</text>
+    <text x="180" y="70" fill="#223950" text-anchor="middle">2</text>
+    <text x="220" y="70" fill="#223950" text-anchor="middle">6</text>
+    <rect x="121" y="82" width="38" height="32" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="140" y="104" fill="#223950" text-anchor="middle">2</text>
+    <rect x="161" y="82" width="38" height="32" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="104" fill="#223950" text-anchor="middle">8</text>
+    <rect x="201" y="82" width="38" height="32" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="220" y="104" fill="#223950" text-anchor="middle">0</text>
+    <text x="66" y="70" fill="#223950" text-anchor="middle">North</text>
+    <text x="66" y="104" fill="#223950" text-anchor="middle">South</text>
+    <text x="180" y="157" fill="#223950" text-anchor="middle">Demand A + B</text>
+    <path d="M120 175 h-6 v74 h6 M240 175 h6 v74 h-6" fill="none" stroke="#223950" stroke-width="2"/>
+    <text x="140" y="201" fill="#223950" text-anchor="middle">3</text>
+    <text x="180" y="201" fill="#223950" text-anchor="middle">2</text>
+    <text x="220" y="201" fill="#223950" text-anchor="middle">3</text>
+    <rect x="121" y="213" width="38" height="32" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="140" y="235" fill="#223950" text-anchor="middle">3</text>
+    <rect x="161" y="213" width="38" height="32" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="235" fill="#223950" text-anchor="middle">4</text>
+    <rect x="201" y="213" width="38" height="32" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="220" y="235" fill="#223950" text-anchor="middle">1</text>
+    <text x="66" y="201" fill="#223950" text-anchor="middle">North</text>
+    <text x="66" y="235" fill="#223950" text-anchor="middle">South</text>
+    <text x="180" y="288" fill="#223950" text-anchor="middle">Balance A − B</text>
+    <path d="M120 306 h-6 v74 h6 M240 306 h6 v74 h-6" fill="none" stroke="#223950" stroke-width="2"/>
+    <text x="140" y="332" fill="#223950" text-anchor="middle">1</text>
+    <text x="180" y="332" fill="#223950" text-anchor="middle">0</text>
+    <text x="220" y="332" fill="#223950" text-anchor="middle">3</text>
+    <rect x="121" y="344" width="38" height="32" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="140" y="366" fill="#223950" text-anchor="middle">−1</text>
+    <rect x="161" y="344" width="38" height="32" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="366" fill="#223950" text-anchor="middle">4</text>
+    <rect x="201" y="344" width="38" height="32" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="220" y="366" fill="#223950" text-anchor="middle">−1</text>
+    <text x="66" y="332" fill="#223950" text-anchor="middle">North</text>
+    <text x="66" y="366" fill="#223950" text-anchor="middle">South</text>
+  </g>
+</svg>

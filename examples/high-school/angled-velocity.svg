@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 395" width="720" height="790" role="img" aria-labelledby="title desc">
+  <title id="title">Two angled velocities</title>
+  <desc id="desc">From the origin the longer velocity heads northwest and the shorter one northeast. Their sum points a little west of north.</desc>
+  <rect width="360" height="395" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="26" fill="#223950" text-anchor="middle">North (m/s)</text>
+    <text x="180" y="373.0" fill="#223950" text-anchor="middle">East (m/s)</text>
+    <line x1="54.0" y1="48" x2="54.0" y2="318.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="54.0" y="344.0" fill="#223950" text-anchor="middle">−5</text>
+    <line x1="87.75" y1="48" x2="87.75" y2="318.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="87.75" y="344.0" fill="#223950" text-anchor="middle">−4</text>
+    <line x1="121.5" y1="48" x2="121.5" y2="318.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="121.5" y="344.0" fill="#223950" text-anchor="middle">−3</text>
+    <line x1="155.25" y1="48" x2="155.25" y2="318.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="155.25" y="344.0" fill="#223950" text-anchor="middle">−2</text>
+    <line x1="189.0" y1="48" x2="189.0" y2="318.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="189.0" y="344.0" fill="#223950" text-anchor="middle">−1</text>
+    <line x1="222.75" y1="48" x2="222.75" y2="318.0" stroke="#223950" stroke-width="1.5"/>
+    <text x="222.75" y="344.0" fill="#223950" text-anchor="middle">0</text>
+    <line x1="256.5" y1="48" x2="256.5" y2="318.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="256.5" y="344.0" fill="#223950" text-anchor="middle">1</text>
+    <line x1="290.25" y1="48" x2="290.25" y2="318.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="290.25" y="344.0" fill="#223950" text-anchor="middle">2</text>
+    <line x1="324.0" y1="48" x2="324.0" y2="318.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="324.0" y="344.0" fill="#223950" text-anchor="middle">3</text>
+    <line x1="54" y1="318.0" x2="324" y2="318.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="323.0" fill="#223950" text-anchor="end">−1</text>
+    <line x1="54" y1="284.25" x2="324" y2="284.25" stroke="#223950" stroke-width="1.5"/>
+    <text x="38" y="289.25" fill="#223950" text-anchor="end">0</text>
+    <line x1="54" y1="250.5" x2="324" y2="250.5" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="255.5" fill="#223950" text-anchor="end">1</text>
+    <line x1="54" y1="216.75" x2="324" y2="216.75" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="221.75" fill="#223950" text-anchor="end">2</text>
+    <line x1="54" y1="183.0" x2="324" y2="183.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="188.0" fill="#223950" text-anchor="end">3</text>
+    <line x1="54" y1="149.25" x2="324" y2="149.25" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="154.25" fill="#223950" text-anchor="end">4</text>
+    <line x1="54" y1="115.5" x2="324" y2="115.5" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="120.5" fill="#223950" text-anchor="end">5</text>
+    <line x1="54" y1="81.75" x2="324" y2="81.75" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="86.75" fill="#223950" text-anchor="end">6</text>
+    <line x1="54" y1="48.0" x2="324" y2="48.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="53.0" fill="#223950" text-anchor="end">7</text>
+    <line x1="222.75" y1="284.25" x2="121.5" y2="108.87985573365117" stroke="#08656b" stroke-width="3"/>
+    <path d="M131.5559 115.4280 L121.5000 108.8799 L122.1429 120.8626" fill="none" stroke="#08656b" stroke-width="3"/>
+    <line x1="222.75" y1="284.25" x2="281.2067147554496" y2="250.5" stroke="#08656b" stroke-width="3"/>
+    <path d="M274.6586 260.5559 L281.2067 250.5000 L269.2239 251.1429" fill="none" stroke="#08656b" stroke-width="3"/>
+    <line x1="121.5" y1="108.87985573365117" x2="179.9567147554496" y2="75.12985573365117" stroke="#223950" stroke-width="2" stroke-dasharray="5 4"/>
+    <path d="M173.4086 85.1858 L179.9567 75.1299 L167.9739 75.7727" fill="none" stroke="#223950" stroke-width="2"/>
+    <line x1="281.2067147554496" y1="250.5" x2="179.9567147554496" y2="75.12985573365117" stroke="#223950" stroke-width="2" stroke-dasharray="5 4"/>
+    <path d="M190.0127 81.6780 L179.9567 75.1299 L180.5996 87.1126" fill="none" stroke="#223950" stroke-width="2"/>
+    <line x1="222.75" y1="284.25" x2="179.9567147554496" y2="75.12985573365117" stroke="#944714" stroke-width="4"/>
+    <path d="M187.4259 84.5219 L179.9567 75.1299 L176.7773 86.7010" fill="none" stroke="#944714" stroke-width="4"/>
+  </g>
+</svg>

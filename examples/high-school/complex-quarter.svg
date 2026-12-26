@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 390" width="720" height="780" role="img" aria-labelledby="title desc">
+  <title id="title">Multiply by two i</title>
+  <desc id="desc">Turn from (1,1) to (−1,1), then stretch by a factor of two to (−2,2).</desc>
+  <rect width="360" height="390" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="180" y="28" fill="#223950" text-anchor="middle">Imaginary coefficient</text>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="180" y="375" fill="#223950" text-anchor="middle">Real part</text>
+    <line x1="54.0" y1="50" x2="54.0" y2="320" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="54.0" y="346" fill="#223950" text-anchor="middle">−3</text>
+    <line x1="99.0" y1="50" x2="99.0" y2="320" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="99.0" y="346" fill="#223950" text-anchor="middle">−2</text>
+    <line x1="144.0" y1="50" x2="144.0" y2="320" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="144.0" y="346" fill="#223950" text-anchor="middle">−1</text>
+    <line x1="189.0" y1="50" x2="189.0" y2="320" stroke="#223950" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="189.0" y="346" fill="#223950" text-anchor="middle">0</text>
+    <line x1="234.0" y1="50" x2="234.0" y2="320" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="234.0" y="346" fill="#223950" text-anchor="middle">1</text>
+    <line x1="279.0" y1="50" x2="279.0" y2="320" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="279.0" y="346" fill="#223950" text-anchor="middle">2</text>
+    <line x1="324.0" y1="50" x2="324.0" y2="320" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="324.0" y="346" fill="#223950" text-anchor="middle">3</text>
+    <line x1="54" y1="320.0" x2="324" y2="320.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="38" y="325.0" fill="#223950" text-anchor="end">−3</text>
+    <line x1="54" y1="275.0" x2="324" y2="275.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="38" y="280.0" fill="#223950" text-anchor="end">−2</text>
+    <line x1="54" y1="230.0" x2="324" y2="230.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="38" y="235.0" fill="#223950" text-anchor="end">−1</text>
+    <line x1="54" y1="185.0" x2="324" y2="185.0" stroke="#223950" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="38" y="190.0" fill="#223950" text-anchor="end">0</text>
+    <line x1="54" y1="140.0" x2="324" y2="140.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="38" y="145.0" fill="#223950" text-anchor="end">1</text>
+    <line x1="54" y1="95.0" x2="324" y2="95.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="38" y="100.0" fill="#223950" text-anchor="end">2</text>
+    <line x1="54" y1="50.0" x2="324" y2="50.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="38" y="55.0" fill="#223950" text-anchor="end">3</text>
+    <path d="M234.0000 140.0000 L189.0000 185.0000 L99.0000 95.0000" fill="none" stroke="#08656b" stroke-width="3"/>
+    <path d="M234.0000 140.0000 L233.2876 139.2987 L232.5643 138.6087 L231.8303 137.9302 L231.0856 137.2632 L230.3306 136.6081 L229.5654 135.9648 L228.7902 135.3337 L228.0052 134.7148 L227.2105 134.1084 L226.4064 133.5145 L225.5931 132.9333 L224.7708 132.3649 L223.9396 131.8095 L223.0998 131.2673 L222.2516 130.7383 L221.3952 130.2227 L220.5308 129.7206 L219.6586 129.2322 L218.7789 128.7575 L217.8918 128.2967 L216.9976 127.8499 L216.0964 127.4172 L215.1886 126.9987 L214.2743 126.5945 L213.3538 126.2047 L212.4273 125.8294 L211.4950 125.4687 L210.5571 125.1227 L209.6140 124.7915 L208.6657 124.4751 L207.7126 124.1737 L206.7549 123.8873 L205.7928 123.6159 L204.8265 123.3597 L203.8564 123.1188 L202.8826 122.8930 L201.9053 122.6826 L200.9249 122.4876 L199.9415 122.3080 L198.9554 122.1439 L197.9669 121.9953 L196.9762 121.8622 L195.9834 121.7447 L194.9890 121.6428 L193.9931 121.5566 L192.9960 121.4860 L191.9978 121.4310 L190.9990 121.3918 L189.9996 121.3682 L189.0000 121.3604 L188.0004 121.3682 L187.0010 121.3918 L186.0022 121.4310 L185.0040 121.4860 L184.0069 121.5566 L183.0110 121.6428 L182.0166 121.7447 L181.0238 121.8622 L180.0331 121.9953 L179.0446 122.1439 L178.0585 122.3080 L177.0751 122.4876 L176.0947 122.6826 L175.1174 122.8930 L174.1436 123.1188 L173.1735 123.3597 L172.2072 123.6159 L171.2451 123.8873 L170.2874 124.1737 L169.3343 124.4751 L168.3860 124.7915 L167.4429 125.1227 L166.5050 125.4687 L165.5727 125.8294 L164.6462 126.2047 L163.7257 126.5945 L162.8114 126.9987 L161.9036 127.4172 L161.0024 127.8499 L160.1082 128.2967 L159.2211 128.7575 L158.3414 129.2322 L157.4692 129.7206 L156.6048 130.2227 L155.7484 130.7383 L154.9002 131.2673 L154.0604 131.8095 L153.2292 132.3649 L152.4069 132.9333 L151.5936 133.5145 L150.7895 134.1084 L149.9948 134.7148 L149.2098 135.3337 L148.4346 135.9648 L147.6694 136.6081 L146.9144 137.2632 L146.1697 137.9302 L145.4357 138.6087 L144.7124 139.2987 L144.0000 140.0000" fill="none" stroke="#944714" stroke-width="3"/>
+    <circle cx="234.0" cy="140.0" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="144.0" cy="140.0" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="99.0" cy="95.0" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="260" y="125" fill="#223950" text-anchor="middle">z</text>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="115" y="125" fill="#223950" text-anchor="middle">iz</text>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="81" y="80" fill="#223950" text-anchor="middle">2iz</text>
+    <text paint-order="stroke" stroke="white" stroke-width="3" x="190" y="93" fill="#223950" text-anchor="middle">90°</text>
+  </g>
+</svg>

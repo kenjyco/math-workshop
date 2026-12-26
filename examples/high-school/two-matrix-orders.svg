@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 352" width="720" height="704" role="img" aria-labelledby="title desc">
+  <title id="title">Reverse the factors</title>
+  <desc id="desc">The upper path sends three and one through Q then P to seven and one. The lower path uses P then Q to reach eight and one.</desc>
+  <rect width="360" height="352" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="25" fill="#223950" text-anchor="middle">Start with the same column</text>
+    <path d="M24 69 h-6 v74 h6 M64 69 h6 v74 h-6" fill="none" stroke="#223950" stroke-width="2"/>
+    <text x="44" y="95" fill="#223950" text-anchor="middle">3</text>
+    <text x="44" y="129" fill="#223950" text-anchor="middle">1</text>
+    <line x1="83" y1="106" x2="141" y2="106" stroke="#08656b" stroke-width="2.5"/>
+    <path d="M128 99 l13 7 l-13 7" fill="none" stroke="#08656b" stroke-width="2.5"/>
+    <text x="112" y="91" fill="#223950" text-anchor="middle">Q</text>
+    <path d="M160 69 h-6 v74 h6 M200 69 h6 v74 h-6" fill="none" stroke="#223950" stroke-width="2"/>
+    <text x="180" y="95" fill="#223950" text-anchor="middle">6</text>
+    <text x="180" y="129" fill="#223950" text-anchor="middle">1</text>
+    <line x1="219" y1="106" x2="277" y2="106" stroke="#08656b" stroke-width="2.5"/>
+    <path d="M264 99 l13 7 l-13 7" fill="none" stroke="#08656b" stroke-width="2.5"/>
+    <text x="248" y="91" fill="#223950" text-anchor="middle">P</text>
+    <path d="M296 69 h-6 v74 h6 M336 69 h6 v74 h-6" fill="none" stroke="#223950" stroke-width="2"/>
+    <text x="316" y="95" fill="#223950" text-anchor="middle">7</text>
+    <text x="316" y="129" fill="#223950" text-anchor="middle">1</text>
+    <text x="180" y="172" fill="#223950" text-anchor="middle">PQ · double first</text>
+    <path d="M24 219 h-6 v74 h6 M64 219 h6 v74 h-6" fill="none" stroke="#223950" stroke-width="2"/>
+    <text x="44" y="245" fill="#223950" text-anchor="middle">3</text>
+    <text x="44" y="279" fill="#223950" text-anchor="middle">1</text>
+    <line x1="83" y1="256" x2="141" y2="256" stroke="#08656b" stroke-width="2.5"/>
+    <path d="M128 249 l13 7 l-13 7" fill="none" stroke="#08656b" stroke-width="2.5"/>
+    <text x="112" y="241" fill="#223950" text-anchor="middle">P</text>
+    <path d="M160 219 h-6 v74 h6 M200 219 h6 v74 h-6" fill="none" stroke="#223950" stroke-width="2"/>
+    <text x="180" y="245" fill="#223950" text-anchor="middle">4</text>
+    <text x="180" y="279" fill="#223950" text-anchor="middle">1</text>
+    <line x1="219" y1="256" x2="277" y2="256" stroke="#08656b" stroke-width="2.5"/>
+    <path d="M264 249 l13 7 l-13 7" fill="none" stroke="#08656b" stroke-width="2.5"/>
+    <text x="248" y="241" fill="#223950" text-anchor="middle">Q</text>
+    <path d="M296 219 h-6 v74 h6 M336 219 h6 v74 h-6" fill="none" stroke="#223950" stroke-width="2"/>
+    <text x="316" y="245" fill="#223950" text-anchor="middle">8</text>
+    <text x="316" y="279" fill="#223950" text-anchor="middle">1</text>
+    <text x="180" y="322" fill="#223950" text-anchor="middle">QP · add first</text>
+  </g>
+</svg>

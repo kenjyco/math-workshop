@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" width="720" height="720" role="img" aria-labelledby="title desc">
+  <title id="title">Images of two unit steps</title>
+  <desc id="desc">The dashed unit square becomes a shaded parallelogram two wide and one high with upper side shifted right one. A point at one two moves to four two.</desc>
+  <rect width="360" height="360" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="26" fill="#223950" text-anchor="middle">y</text>
+    <text x="180" y="283" fill="#223950" text-anchor="middle">x</text>
+    <line x1="54.0" y1="48" x2="54.0" y2="228" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="54.0" y="254" fill="#223950" text-anchor="middle">−1</text>
+    <line x1="99.0" y1="48" x2="99.0" y2="228" stroke="#223950" stroke-width="1.5"/>
+    <text x="99.0" y="254" fill="#223950" text-anchor="middle">0</text>
+    <line x1="144.0" y1="48" x2="144.0" y2="228" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="144.0" y="254" fill="#223950" text-anchor="middle">1</text>
+    <line x1="189.0" y1="48" x2="189.0" y2="228" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="189.0" y="254" fill="#223950" text-anchor="middle">2</text>
+    <line x1="234.0" y1="48" x2="234.0" y2="228" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="234.0" y="254" fill="#223950" text-anchor="middle">3</text>
+    <line x1="279.0" y1="48" x2="279.0" y2="228" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="279.0" y="254" fill="#223950" text-anchor="middle">4</text>
+    <line x1="324.0" y1="48" x2="324.0" y2="228" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="324.0" y="254" fill="#223950" text-anchor="middle">5</text>
+    <line x1="54" y1="228.0" x2="324" y2="228.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="233.0" fill="#223950" text-anchor="end">−1</text>
+    <line x1="54" y1="183.0" x2="324" y2="183.0" stroke="#223950" stroke-width="1.5"/>
+    <text x="38" y="188.0" fill="#223950" text-anchor="end">0</text>
+    <line x1="54" y1="138.0" x2="324" y2="138.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="143.0" fill="#223950" text-anchor="end">1</text>
+    <line x1="54" y1="93.0" x2="324" y2="93.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="98.0" fill="#223950" text-anchor="end">2</text>
+    <line x1="54" y1="48.0" x2="324" y2="48.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="53.0" fill="#223950" text-anchor="end">3</text>
+    <polygon points="99.000,183.000 189.000,183.000 234.000,138.000 144.000,138.000" fill="#d3ede9" stroke="#08656b" stroke-width="1.6"/>
+    <path d="M99.0000 183.0000 L144.0000 183.0000 L144.0000 138.0000 L99.0000 138.0000 L99.0000 183.0000" fill="none" stroke="#944714" stroke-width="3" stroke-dasharray="5 4"/>
+    <path d="M144.0000 93.0000 L279.0000 93.0000" fill="none" stroke="#08656b" stroke-width="3"/>
+    <path d="M266 84 L279 93 L266 102" fill="none" stroke="#08656b" stroke-width="3"/>
+    <circle cx="144.0" cy="93.0" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="279.0" cy="93.0" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="312" fill="#223950" text-anchor="middle">Dashed · original square</text>
+    <text x="180" y="338" fill="#223950" text-anchor="middle">Shaded · image of area 2</text>
+  </g>
+</svg>

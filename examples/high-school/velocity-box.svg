@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 350" width="720" height="700" role="img" aria-labelledby="title desc">
+  <title id="title">Two orders and one diagonal</title>
+  <desc id="desc">The diagonal goes from zero to four three. Either path along two sides reaches its tip.</desc>
+  <rect width="360" height="350" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="26" fill="#223950" text-anchor="middle">North (m/s)</text>
+    <text x="180" y="328.0" fill="#223950" text-anchor="middle">East (m/s)</text>
+    <line x1="54.0" y1="48" x2="54.0" y2="273.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="54.0" y="299.0" fill="#223950" text-anchor="middle">−1</text>
+    <line x1="99.0" y1="48" x2="99.0" y2="273.0" stroke="#223950" stroke-width="1.5"/>
+    <text x="99.0" y="299.0" fill="#223950" text-anchor="middle">0</text>
+    <line x1="144.0" y1="48" x2="144.0" y2="273.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="144.0" y="299.0" fill="#223950" text-anchor="middle">1</text>
+    <line x1="189.0" y1="48" x2="189.0" y2="273.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="189.0" y="299.0" fill="#223950" text-anchor="middle">2</text>
+    <line x1="234.0" y1="48" x2="234.0" y2="273.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="234.0" y="299.0" fill="#223950" text-anchor="middle">3</text>
+    <line x1="279.0" y1="48" x2="279.0" y2="273.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="279.0" y="299.0" fill="#223950" text-anchor="middle">4</text>
+    <line x1="324.0" y1="48" x2="324.0" y2="273.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="324.0" y="299.0" fill="#223950" text-anchor="middle">5</text>
+    <line x1="54" y1="273.0" x2="324" y2="273.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="278.0" fill="#223950" text-anchor="end">−1</text>
+    <line x1="54" y1="228.0" x2="324" y2="228.0" stroke="#223950" stroke-width="1.5"/>
+    <text x="38" y="233.0" fill="#223950" text-anchor="end">0</text>
+    <line x1="54" y1="183.0" x2="324" y2="183.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="188.0" fill="#223950" text-anchor="end">1</text>
+    <line x1="54" y1="138.0" x2="324" y2="138.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="143.0" fill="#223950" text-anchor="end">2</text>
+    <line x1="54" y1="93.0" x2="324" y2="93.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="98.0" fill="#223950" text-anchor="end">3</text>
+    <line x1="54" y1="48.0" x2="324" y2="48.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="53.0" fill="#223950" text-anchor="end">4</text>
+    <line x1="99.0" y1="228.0" x2="279.0" y2="228.0" stroke="#08656b" stroke-width="3"/>
+    <path d="M268.3012 233.4346 L279.0000 228.0000 L268.3012 222.5654" fill="none" stroke="#08656b" stroke-width="3"/>
+    <line x1="99.0" y1="228.0" x2="99.0" y2="93.0" stroke="#08656b" stroke-width="3"/>
+    <path d="M104.4346 103.6988 L99.0000 93.0000 L93.5654 103.6988" fill="none" stroke="#08656b" stroke-width="3"/>
+    <line x1="279.0" y1="228.0" x2="279.0" y2="93.0" stroke="#223950" stroke-width="2" stroke-dasharray="5 4"/>
+    <path d="M284.4346 103.6988 L279.0000 93.0000 L273.5654 103.6988" fill="none" stroke="#223950" stroke-width="2"/>
+    <line x1="99.0" y1="93.0" x2="279.0" y2="93.0" stroke="#223950" stroke-width="2" stroke-dasharray="5 4"/>
+    <path d="M268.3012 98.4346 L279.0000 93.0000 L268.3012 87.5654" fill="none" stroke="#223950" stroke-width="2"/>
+    <line x1="99.0" y1="228.0" x2="279.0" y2="93.0" stroke="#944714" stroke-width="4"/>
+    <path d="M273.7017 103.7670 L279.0000 93.0000 L267.1802 95.0716" fill="none" stroke="#944714" stroke-width="4"/>
+  </g>
+</svg>
