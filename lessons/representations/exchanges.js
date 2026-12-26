@@ -748,7 +748,7 @@ function packets(ui, panel) {
     series(10, k => unit(`square-${i + 1}-${j + 1}-${k + 1}`, 0, k)))));
   const rods = groups.flat();
   const flats = series(2, i => unit(`flat-${i + 1}`, 2, i, '', rods.slice(i * 10, (i + 1) * 10)));
-  const controls = [...flats.map((_, i) => ({key: `flat-${i}`, idle: `Pack flat ${i + 1}`})),
+  const controls = [...flats.map((_, i) => ({key: `flat-${i}`, idle: `Pack ten rods into flat ${i + 1}`})),
     ...groups.map((_, i) => ({key: `packet-${i}`, idle: `Open packet ${i + 1}`}))];
   return board(ui, panel, 340, {
     initial: rods, controls, resetChanged: units => counts(units, [1])[0] !== 24,

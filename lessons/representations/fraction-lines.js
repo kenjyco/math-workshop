@@ -453,8 +453,10 @@ function compareTraces(ui, parts, presets, benchmark = false) {
   const done = () => pair().every(([, end], i) => counts[i] === end);
   function draw(positions = shown) {
     c.art.replaceChildren();
-    c.line(left, rows[0], left, rows[1] + 28, {stroke: boundary});
-    c.line(right, rows[0], right, rows[1] + 28, {stroke: boundary});
+    for (const x of [left, right]) {
+      c.line(x, rows[0], x, scaleLabelY - 15, {stroke: boundary});
+      c.line(x, scaleLabelY + 5, x, rows[1] + 28, {stroke: boundary});
+    }
     pair().forEach(([d, end], i) => {
       const y = rows[i], x = at(i, positions[i]), target = at(i, end);
       c.label(160, y - 32, `${i ? 'Bottom' : 'Top'} · ${d === 8 ? 'eighths' : d === 3 ? 'thirds' : 'fourths'}`);
@@ -468,7 +470,8 @@ function compareTraces(ui, parts, presets, benchmark = false) {
     });
     if (half) {
       const mid = left + width / 2;
-      c.guide(mid, rows[0] - 5, rows[1] + 38);
+      c.guide(mid, rows[0] - 5, scaleLabelY - 15);
+      c.guide(mid, rows[1] - 25, rows[1] + 38);
       c.label(mid, scaleLabelY, '1/2 m');
     }
     c.label(left, scaleLabelY, '0');
@@ -545,11 +548,11 @@ function changingRibbon(ui, parts) {
   function syncReset() { parts.setResetAvailable?.(length !== 4 || motion.busy || Boolean(feedback)); }
   function draw(shown = length) {
     c.art.replaceChildren();
-    const y = 111;
+    const y = 119;
     c.line(left, y, right, y);
     for (let cm = 0; cm <= 6; cm++) {
       c.line(x(cm), y - 5, x(cm), y + 5);
-      c.label(x(cm), 99, `${cm}${cm === 6 ? ' cm' : ''}`);
+      c.label(x(cm), 106, `${cm}${cm === 6 ? ' cm' : ''}`);
     }
     [6, shown].forEach((end, i) => {
       const row = i ? 184 : 31;
@@ -558,8 +561,8 @@ function changingRibbon(ui, parts) {
       c.guide(x(end / 2), row - 11, row + 34);
       c.bracket(left, x(end / 2), row + 36, Number.isInteger(end) ? `${end / 2} cm` : '');
     });
-    c.guide(x(4), 116, 181);
-    c.guide(x(6), 116, 181);
+    c.guide(x(4), 124, 181);
+    c.guide(x(6), 124, 181);
     c.dot(x(shown), 197, 6, {fill: action, stroke: paper, 'stroke-width': 1.5, 'data-ribbon-end': ''});
     c.position(handle, x(shown));
   }

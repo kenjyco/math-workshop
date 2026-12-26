@@ -62,7 +62,7 @@ export function specifications(ui) {
   // clears the transient drawing even on interruption, cancellation or resize.
   function board(parts, height, initial, render, motion) {
     const {scene, describePreview, current, equation, actions, status} = parts;
-    const {frame, art, place, point} = diagram(scene, 'angles-diagram', height);
+    const {frame, art, place, point} = diagram(parts.stage || scene, 'angles-diagram', height);
     const layer = svg(art, 'g', {});
     let state = initial, feedback = '', animation = 0, shown = initial;
     const atEntry = () => Object.keys(initial).every(key => initial[key] === state[key]);
@@ -163,9 +163,15 @@ export function specifications(ui) {
   }
 
   function protractor(parts, construct) {
-    const vertex = xy(160, 130), parked = xy(160, 245), r = 99;
+    // Leave room on the side where the handle travels. The straight edge
+    // and both scales always move about the same center.
+    const vertex = xy(construct ? 196 : 124, 179), parked = xy(vertex.x, 319), r = 116;
     const left = polar(vertex, r, 180);
-    const gripRadius = 127;
+    // Leave the marked tick visible beside the square grip, even on a diagonal.
+    const gripPoint = d => {
+      const a = radians(d);
+      return polar(vertex, r + 44 / Math.max(Math.abs(Math.cos(a)), Math.sin(a)), d);
+    };
     const initial = {docked: false, zero: null, mark: 0, drawn: false, back: false};
     const correct = construct ? 'left' : 'right';
     const max = construct ? 55 : 40;
@@ -174,23 +180,38 @@ export function specifications(ui) {
     const choose = zero => s => ({...s, zero});
     const drawRay = s => ({...s, drawn: true, mark: 55});
     const measureBack = s => ({...s, back: !s.back});
-    const boardUI = board(parts, 280, initial, (g, s) => {
-      const c = mix(parked, vertex, s.dockAmount ?? Number(s.docked));
+    const stage = element(parts.scene, 'div', 'protractor-stage');
+    const boardUI = board({...parts, stage}, 358, initial, (g, s, preview) => {
+      // Keep pointer coordinates fixed during drag previews. The button
+      // animation can use the room freed as the tool approaches the vertex.
+      const docking = s.dockAmount ?? Number(s.docked);
+      if (!preview || s.dockAmount !== undefined) stage.style.setProperty('--docking', docking);
+      const c = mix(parked, vertex, docking);
       const pose = s.pose ?? (s.back ? 125 : 0);
       const scale = svg(g, 'g', pose ? {transform: `rotate(${-pose} ${pair(vertex)})`} : {});
       path(scale, sector(c, r, 0, 180), {fill: soft, 'stroke-width': 1.4});
-      ticks(scale, c, r, 0, 180);
-      arc(scale, c, 55, 0, 180, {...dashed, 'stroke-width': 1});
+      ticks(scale, c, r, 0, 180, 14);
+      arc(scale, c, 69, 0, 180, {...dashed, 'stroke-width': 1});
       const zeroSide = (s.back || s.pose !== undefined) ? 'right' : s.zero;
+      // Put the paired end labels just below the straight edge. The two
+      // concentric rows then have room for their graduations and the rays.
+      const numbers = svg(g, 'g', {class: 'representation-clear-label'});
+      // Keep every degree tick. Leave a clear path for each ray and the
+      // moving guide, with both exact readings printed below the tool.
+      const directions = construct ? [180] : [0, 40];
+      if (s.zero) directions.push(construct ? 180 - s.mark : s.mark);
       for (let d = 0; d <= 180; d += 30) {
-        for (const [reading, radius, side] of [[d, 73, 'right'], [180 - d, 45, 'left']]) {
-          const p = add(polar(c, radius, d), xy(0, d === 0 || d === 180 ? -14 : 0));
+        const end = d === 0 || d === 180;
+        if (!end && s.docked && directions.some(ray => Math.abs(d + pose - ray) <= 18)) continue;
+        for (const [reading, radius, side] of [[d, 87, 'right'], [180 - d, 53, 'left']]) {
+          const p = end ? add(polar(c, radius + 6, d), xy(0, 19)) : polar(c, radius, d);
+          const at = pose ? polar(c, distance(p, c), angle(c, p) + pose) : p;
           if (reading === 0 && zeroSide === side) {
-            svg(scale, 'rect', {x: p.x - 11, y: p.y - 10, width: 22, height: 20,
+            stroke(numbers, at, polar(c, radius + 6, d + pose), {stroke: accent, 'stroke-width': 2});
+            svg(numbers, 'rect', {x: at.x - 13, y: at.y - 11, width: 26, height: 22,
               fill: 'var(--surface)', stroke: accent, 'stroke-width': 2});
           }
-          const text = label(scale, add(p, xy(0, 4)), `${reading}°`, 12);
-          if (pose) text.setAttribute('transform', `rotate(${pose} ${p.x} ${p.y})`);
+          label(numbers, add(at, xy(0, 4)), end ? `${reading}°` : reading, end ? 14 : 13);
         }
       }
       if (zeroSide === 'right') {
@@ -198,7 +219,7 @@ export function specifications(ui) {
         // its increasing scale faces the wedge, toward global 180°.
         stroke(scale, c, polar(c, r, 0), {stroke: accent, 'stroke-width': 3});
       } else if (zeroSide === 'left') {
-        stroke(scale, c, left, {stroke: accent, 'stroke-width': 3});
+        stroke(scale, c, left, {stroke: accent, 'stroke-width': 3, ...(!construct && dashed)});
       }
       if (!s.docked) {
         target(g, vertex, 12);
@@ -211,18 +232,26 @@ export function specifications(ui) {
       if (!construct || rayAmount > 0) arrow(g, vertex,
         polar(vertex, (r + 9) * (construct ? rayAmount : 1), construct ? 125 : 40), rayStyle, construct ? 8 * rayAmount : 8);
       circle(g, vertex, 3.5);
+      if (!s.zero || s.pose !== undefined) g.append(numbers);
       if (s.pose !== undefined) return ['The center stays fixed as the zero swings toward the other ray.'];
       if (s.zero) {
         const d = s.back ? 180 : construct ? 180 - s.mark : s.mark;
         const tick = polar(vertex, r, d);
-        if (!s.back && !s.drawn && (s.mark === max || s.mark % 30 !== 0)) {
-          const reading = construct || s.zero === 'right' ? s.mark : 180 - s.mark;
-          label(g, polar(vertex, r + 7, d + (construct ? -15 : 16)), `${reading}°`, 12);
+        if (s.back) {
+          label(g, xy(35, vertex.y - 10), '55°', 15);
+        } else {
+          const outer = construct ? 180 - s.mark : s.mark;
+          const start = construct ? 'Start ← left zero' : 'Start → right zero';
+          const readings = svg(g, 'g', {class: 'protractor-readings'});
+          svgLabel(readings, 160, 235, s.zero === correct ? start : 'Left zero is opposite the ray');
+          svgLabel(readings, 160, 257, `Outer · ${outer}° from the right`);
+          svgLabel(readings, 160, 279, `Inner · ${180 - outer}° from the left`);
         }
-        if (!s.drawn && (construct || s.mark !== 40)) {
-          stroke(g, vertex, tick, {stroke: accent, ...dashed});
-          stroke(g, tick, polar(vertex, gripRadius, d), {stroke: accent, ...dashed});
+        if (!s.drawn) {
+          if (construct || s.mark !== 40) stroke(g, vertex, tick, {stroke: accent, ...dashed});
+          stroke(g, tick, gripPoint(d), {stroke: accent, ...dashed});
         }
+        g.append(numbers);
         circle(g, tick, 5, {fill: 'var(--surface)', stroke: accent, 'stroke-width': 2.5});
       }
       if (!s.docked) return ['The starting ray points ' + correct + '. The tool is off the vertex.', 'Dock the center before choosing a zero.'];
@@ -250,11 +279,11 @@ export function specifications(ui) {
     drag('Drag the protractor center to the vertex', '⊕', s => !s.docked && parked,
       (s, p) => distance(p, vertex) <= 26 ? dock(s) : null);
     drag(construct ? 'Slide the marker toward the 55° tick' : 'Trace the guide up to the sloping ray', '↔',
-      s => ready(s) && polar(vertex, gripRadius, construct ? 180 - s.mark : s.mark), (s, p) => {
+      s => ready(s) && gripPoint(construct ? 180 - s.mark : s.mark), (s, p) => {
         const d = angle(vertex, p);
         const n = construct ? mod(192 - d, 360) - 12 : mod(d + 12, 360) - 12;
         const radius = distance(vertex, p);
-        if (radius < r - 23 || radius > gripRadius + 27 || n < -12 || n > max + 12) return null;
+        if (radius < r - 23 || radius > r + 70 || n < -12 || n > max + 12) return null;
         const mark = clamp(Math.round(n), 0, max);
         return {...s, mark};
       });
@@ -289,7 +318,7 @@ export function specifications(ui) {
     const left = xy(90, 75), right = xy(230, 75), cropL = xy(39, 75), cropR = xy(281, 75);
     const modes = [null, ['dot', 'dot'], ['dot', 'arrow'], ['arrow', 'dot'], ['arrow', 'arrow']];
     const names = ['Point A', 'Segment AB', 'Ray from A through B', 'Ray from B through A', 'Line through A and B'];
-    const counts = ['One named position; no carrier.', 'Two endpoints; stops at both.', 'One endpoint at A; continues past B.',
+    const counts = ['A marks one position.', 'Two endpoints; stops at both.', 'One endpoint at A; continues past B.',
       'One endpoint at B; continues past A.', 'No endpoints; continues both ways.'];
     const boardUI = board(parts, 111, {mode: 0}, (g, {mode}) => {
       const ends = modes[mode];
@@ -401,7 +430,7 @@ export function specifications(ui) {
       circle(g, c, 4);
       label(g, xy(58, 303), 'Radius stops', 15);
       label(g, polar(c, r + 20, -17), '0°', 14);
-      label(g, polar(c, 36, turn / 2), `${turn}°`, 14);
+      label(g, xy(248, 274), `Turn ${turn}°`, 15);
       return [`Radius ${names[size]}. The rays enclose ${turn} one-degree intervals.` +
         (size ? ' The solid arc is longer than the dashed reference arc, but both span the same turn.' : ''),
       turn === 90 ? '90° / 360° = 1/4 of either circle' : '40° / 360° = 1/9 of either circle'];
@@ -477,7 +506,7 @@ export function specifications(ui) {
       arc(g, c, story, 0, 65, {'stroke-dasharray': '2 4', 'stroke-width': 1.8});
       for (const d of [0, 25, 65]) stroke(g, polar(c, story - 6, d), polar(c, story + 6, d));
       label(g, xy(160, 299), 'Dotted story pan: 0° → 25° → 65°', 15);
-      label(g, xy(118, 177), '40°', 13);
+      label(g, xy(44, 174), '40° solid', 13);
       label(g, xy(145, 250), '0°', 13);
       label(g, xy(160, 271), `Dashed: ${s}° → ${end}°`, 15);
       stroke(g, polar(c, union + 6, end), polar(c, arm, end), dashed);
@@ -554,13 +583,13 @@ export function specifications(ui) {
         square(g, f, u, v);
         for (const t of [mid(p, f), mid(f, q)]) stroke(g, add(t, mul(u, -5)), add(t, mul(u, 5)), {'stroke-width': 2.4});
         circle(g, f, 3);
-        if (diagonal) label(g, add(f, xy(15, 16)), 'P', 14);
+        if (diagonal) label(g, add(f, xy(-17, 13)), 'P', 14);
       } else {
         for (const side of neighbors) stroke(g, p, P[side], {stroke: accent, 'stroke-width': 3.5});
         stroke(g, p, f, dashed);
         square(g, f, unit(sub(axis.b, axis.a)), unit(sub(p, f)));
         circle(g, f, 3);
-        if (diagonal) label(g, add(f, xy(15, 16)), 'P', 14);
+        if (diagonal) label(g, add(f, xy(-17, 13)), 'P', 14);
       }
       P.forEach((p, i) => {
         circle(g, p, 3.5);
@@ -596,9 +625,9 @@ export function specifications(ui) {
   }
 
   function halfTurn(parts) {
-    const c = xy(149, 163), P = rectangleAt(xy(65, 121), 42);
-    const [A, B, C, D] = P, r = 123, startAngle = angle(c, B);
-    const boardUI = board(parts, 300, {turn: 0}, (g, {turn}, preview) => {
+    const c = xy(160, 163), P = rectangleAt(xy(76, 121), 42);
+    const [A, B, C, D] = P, r = 134, startAngle = angle(c, B);
+    const boardUI = board(parts, 332, {turn: 0}, (g, {turn}, preview) => {
       polygon(g, [A, C, D], {'stroke-width': 3});
       polygon(g, [A, B, C], {...dashed});
       arc(g, c, r, startAngle, startAngle - 180, dashed);
@@ -609,11 +638,15 @@ export function specifications(ui) {
         polar(c, distance(c, p), angle(c, p) - turn));
       polygon(g, positions, {fill: soft, 'fill-opacity': .8, stroke: accent, 'stroke-width': 2.5});
       stroke(g, positions[1], polar(c, r, startAngle - turn), {stroke: accent, ...dashed});
-      P.forEach((p, i) => label(g, add(p, outside[i]), letters[i]));
-      const centroid = mul(positions.reduce(add), 1 / 3);
+      const names = [xy(-14, -9), xy(-16, -15), xy(15, 18), xy(17, 21)];
+      P.forEach((p, i) => label(g, add(p, names[i]), letters[i]));
+      // Put each moving name halfway to the incenter so it clears both sides.
+      const [a, b, d] = positions;
+      const radius = (distance(a,b) + distance(b,d) - distance(a,d)) / 2;
+      const center = add(b, mul(add(unit(sub(a,b)), unit(sub(d,b))), radius));
       positions.forEach((p, i) => {
         circle(g, p, 4);
-        label(g, add(add(p, mul(unit(sub(centroid, p)), 20)), xy(0, 5)), `${letters[i]}′`, 14);
+        label(g, add(mid(p, center), xy(0, 5)), `${letters[i]}′`, 14);
       });
       circle(g, c, 5, {fill: 'var(--surface)', stroke: ink, 'stroke-width': 2.3});
       return preview ? [`Turning ${Math.round(turn)}° around the fixed center.`] : turn ?
@@ -636,7 +669,7 @@ export function specifications(ui) {
 
   return {
     'dock-and-read-a-two-scale-protractor-opening': {title: 'Dock and read the protractor',
-      instruction: 'Why does one tick show two readings? Place the tool’s center on the vertex, choose a zero, then sweep the guide to the sloping ray.',
+      instruction: 'Why does one tick show two readings? Dock the center on the vertex. Follow the starting ray to its zero, then sweep the guide to the sloping ray.',
       setup: parts => protractor(parts, false)},
     'dock-and-read-a-two-scale-protractor-construct-and-check': {title: 'Build and check a 55° turn',
       instruction: 'Can you draw a 55° turn starting at the left ray? Dock the tool, mark the left zero and find 55°. Draw through the mark, then measure back from the new ray.',

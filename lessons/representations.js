@@ -166,10 +166,38 @@
   }
 
   let serial = 0;
+
+  function keepKeyboardFocus(panel, reset, open) {
+    // Capture the origin before an example disables its own button. Some
+    // browsers blur it immediately, others leave focus on the disabled button.
+    let origin;
+    panel.addEventListener('click', event => {
+      const button = event.target.closest('button');
+      origin = !event.detail && button === document.activeElement ? button : null;
+    }, true);
+    panel.addEventListener('click', () => {
+      if (!origin?.disabled || panel.hidden) return;
+      if (document.activeElement !== origin && document.activeElement !== document.body) return;
+      const controls = [...panel.querySelectorAll('button, select')];
+      const index = controls.indexOf(origin);
+      const available = node => node !== reset && !node.disabled &&
+        node.getAttribute('aria-disabled') !== 'true' && node.getClientRects().length;
+      const next = origin === reset ? controls.find(available) :
+        controls.slice(index + 1).find(available) || controls.slice(0, index).reverse().find(available);
+      (next || (reset.disabled ? open : reset)).focus();
+    });
+  }
+
   function mount(marker, key, spec) {
     const root = document.createElement('div');
     root.className = 'representation';
     root.dataset.representationKey = key;
+    // One press can change the action or move focus to its inverse.
+    root.addEventListener('keydown', event => {
+      if (event.repeat && event.key === 'Enter' && event.target instanceof HTMLButtonElement) {
+        event.preventDefault();
+      }
+    });
     const id = `representation-${++serial}`;
     const open = button(root, 'open', `Try: ${spec.title}`);
     open.setAttribute('aria-expanded', 'false');
@@ -193,6 +221,9 @@
     const current = element(panel, 'p', 'representation-current');
     const equation = element(panel, 'p', 'representation-equation');
     const actions = element(panel, 'div', 'representation-actions');
+    // Keep the controls next to the drawing. A longer explanation must not
+    // put a different button under a learner's finger on the next press.
+    if (!spec.feedbackFirst) preview.before(actions);
     const status = element(panel, 'p', 'visually-hidden representation-status');
     status.setAttribute('role', 'status');
     status.setAttribute('aria-atomic', 'true');
@@ -214,9 +245,12 @@
       if (panel.contains(active?.handle)) stop();
       reset();
     });
+    if (!actions.childElementCount) equation.after(actions);
     actions.append(resetButton);
+    keepKeyboardFocus(panel, resetButton, open);
     open.addEventListener('click', () => {
       if (!panel.hidden && panel.contains(active?.handle)) stop();
+      if (panel.contains(document.activeElement)) open.focus({preventScroll: true});
       panel.hidden = !panel.hidden;
       open.setAttribute('aria-expanded', String(!panel.hidden));
     });
@@ -229,7 +263,11 @@
       const mat = element(mats, 'div', 'representation-mat');
       mat.dataset.side = side.toLowerCase();
       element(mat, 'strong', '', side);
-      return {mat, counters: element(mat, 'div', 'representation-counters')};
+      // Each letter keeps its own place on either mat. When a counter
+      // crosses over, the next one must not slide into the vacated spot.
+      const cells = element(mat, 'div', 'representation-counters');
+      const slots = Array.from(alphabet.slice(0, 7), () => element(cells, 'span'));
+      return {mat, slots};
     });
     const bond = element(scene, 'div', 'representation-bond');
     bond.setAttribute('aria-hidden', 'true');
@@ -248,7 +286,7 @@
     const sideOf = (state, i) => state & (1 << i) ? 0 : 1;
     const meaning = (l, r) => `${capitalize(words[l])} on the left, ${words[r]} on the right. Seven altogether.`;
     const counters = Array.from(alphabet.slice(0, 7), (letter, i) => {
-      const counter = button(trays[sideOf(initial, i)].counters, 'counter', letter);
+      const counter = button(trays[sideOf(initial, i)].slots[i], 'counter', letter);
       counter.dataset.letter = letter;
       counter.addEventListener('click', () => move(i, true));
       const destination = event => trays.findIndex(({mat}) => contains(bounds(mat), event.clientX, event.clientY));
@@ -272,7 +310,7 @@
           const target = destination(event);
           if (moved && target === 1 - from) move(i);
           // A tap uses the native click. Moving the node before click can retarget it
-          // to a neighbor on WebKit when the remaining buttons reflow.
+          // to the origin on WebKit.
           return !moved && target === from;
         },
         clear() {
@@ -290,11 +328,8 @@
       const focused = document.activeElement;
       counters.forEach((counter, i) => {
         const side = sideOf(left, i);
-        const parent = trays[side].counters;
-        if (counter.parentNode !== parent) {
-          const next = [...parent.children].find(other => other.dataset.letter > counter.dataset.letter);
-          parent.insertBefore(counter, next || null);
-        }
+        const slot = trays[side].slots[i];
+        if (counter.parentNode !== slot) slot.append(counter);
         counter.setAttribute('aria-label', `${counter.dataset.letter}, on the ${trays[side].mat.dataset.side}. Move to the ${trays[1 - side].mat.dataset.side}.`);
       });
       if (counters.includes(focused) && focused !== document.activeElement) focused.focus({preventScroll: true});
@@ -611,12 +646,13 @@
     return Object.hasOwn(examples, example) ? examples[example] : null;
   }
 
-  function installFigureReturn(mountsReady) {
+  function installLinkReturn(mountsReady) {
     const links = [...document.querySelectorAll('main a[href]')];
-    function remember(figureReturn) {
+    function remember(position) {
       const state = {...history.state};
-      if (figureReturn) {
-        state.figureReturn = figureReturn;
+      if (position) {
+        // Share the existing one-shot entry with links below the activities.
+        state.figureReturn = position;
         // Supply the native disclosure state even if a toggle event is still queued.
         state.openDisclosures = [...document.querySelectorAll('main details[id][open]')].map(item => item.id);
       } else delete state.figureReturn;
@@ -635,8 +671,12 @@
       const target = link.target || document.querySelector('base[target]')?.target;
       if (target && target.toLowerCase() !== '_self') return;
       const url = new URL(link.href);
-      if (url.origin !== location.origin || url.protocol !== location.protocol || !url.pathname.endsWith('.svg')) return;
-      // Index disambiguates repeated links to the same drawing; href checks the match on return.
+      if (url.origin !== location.origin || url.protocol !== location.protocol) return;
+      // Late Try controls can push the Keep reading link below the viewport on Back.
+      const reading = link.matches('main > section:not([id]) a') && url.pathname.endsWith('.html')
+        && url.pathname !== location.pathname && url.hash !== '';
+      if (!reading && !url.pathname.endsWith('.svg')) return;
+      // Index disambiguates repeated links. Check the destination again on return.
       remember({page: location.href, href: link.href, index, top: bounds(link).top, y: scrollY});
     });
 
@@ -661,9 +701,8 @@
         if (event.navigationType === 'replace' && event.destination.sameDocument && event.destination.url === visit.page) return;
         cancel();
       }, options);
-      // A late mount can move Chromium's chosen scroll anchor without moving
-      // the figure link or fragment. Prevent that competing scroll rather than
-      // accepting unexplained offsets that could be a scrollbar drag.
+      // A late mount can move Chromium's scroll anchor while the link stays
+      // still. Suppress that scroll so a scrollbar drag remains recognizable.
       const style = document.scrollingElement?.style;
       if (style && 'overflowAnchor' in style) {
         const value = style.getPropertyValue('overflow-anchor');
@@ -812,5 +851,5 @@
       }));
     }
   }
-  if (markers.length) installFigureReturn(Promise.all(mounts));
+  if (markers.length) installLinkReturn(Promise.all(mounts));
 })();

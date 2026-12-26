@@ -214,7 +214,7 @@ export function specifications(ui) {
     const bagX = j => 87 + 146 * (j % 2), bagY = j => 216 + 76 * Math.floor(j / 2);
     function draw(n) {
       v.clear();
-      label(g, 160, 18, 'Bank · 24 numbered buttons');
+      label(g, 160, 18, `Bank · ${24 - 6 * n} of 24 buttons`);
       if (n < 4) rect(g, 30, bankY(n * 6) - 12, 260, 24, {rx: 8, ...accent, ...dash});
       label(g, 160, 155, deal ? 'One button per person in a round' : 'Six buttons in each full bag');
       if (deal) {
@@ -473,7 +473,10 @@ export function specifications(ui) {
     const back = v.control('Previous column', () => set(col - 1));
     const next = v.control('Next column', () => set(col + 1));
     const rowChoice = v.mode('Choose the fixed number');
-    const rows = each(3, i => v.control(`Use row ${i + 2}`, () => { row = i + 2; from = col; update(); }, rowChoice));
+    const rows = each(3, i => v.control(`Use row ${i + 2}`, () => {
+      if (row === i + 2) return;
+      row = i + 2; from = col; update();
+    }, rowChoice));
     function reset() { row = 4; from = col = 3; update(); }
     reset(); return reset;
   }
@@ -510,7 +513,9 @@ export function specifications(ui) {
       remove.disabled = groups.length === 0;
       v.resetAvailable(groups.length !== 3 || groups.some(Boolean));
       moveButtons.forEach((node, i) => {
-        node.hidden = i >= groups.length;
+        // Hold this group's place so adding a fourth cannot move Add or Remove.
+        node.disabled = i >= groups.length;
+        node.style.visibility = node.disabled ? 'hidden' : '';
         node.textContent = groups[i] ? `Bring group ${i + 1} together` : `Split group ${i + 1} into two pairs`;
       });
       const n = groups.length, moved = groups.filter(Boolean).length;

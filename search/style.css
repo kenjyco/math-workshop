@@ -152,12 +152,17 @@ form.suggestion-only { align-items: start; }
 .button-panel.bottom img { bottom: 0; }
 .lesson .practice { margin: 2rem 0 1rem; padding: 1.2rem; background: #f4f8f7; border: 1px solid var(--boundary); }
 .lesson .practice h2 { margin-top: 0; }
-.lesson summary { color: var(--action-ink); cursor: pointer; padding-block: .7rem; font-weight: 650; }
+.reader summary { color: var(--action-ink); cursor: pointer; padding-block: .7rem; font-weight: 650; }
 .lesson li { margin-block: .65rem; }
 .work-space { display: none; }
 @media (min-width: 46rem) {
   .worked-story { display: grid; grid-template-columns: 320px minmax(0, 1fr); column-gap: 2rem; align-items: start; }
   .worked-story h2 { grid-column: 1 / -1; }
+  #diameter-proof { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 1.5rem; align-items: center; }
+  #diameter-proof > * { grid-column: 1 / -1; }
+  #diameter-proof p:has(> img) { grid-column: 1; }
+  #diameter-proof p:has(> img) + p { grid-column: 2; }
+  #diameter-proof img { display: block; }
 }
 @media print {
   .lesson .reader-nav, .lesson .reader > :not(.practice), .lesson .practice details { display: none; }
@@ -195,7 +200,7 @@ form.suggestion-only { align-items: start; }
 /* Optional, in-passage manipulatives. Keep native scrolling outside the grips. */
 .representation { grid-column: 1 / -1; margin-block: 1rem; }
 .representation [hidden] { display: none; }
-.representation button { min-width: 48px; min-height: 48px; }
+.representation button { min-width: 48px; min-height: 48px; max-width: 100%; overflow-wrap: anywhere; }
 .representation-panel {
   margin-top: .75rem;
   padding: clamp(.5rem, 2vw, 1rem);
@@ -218,6 +223,45 @@ form.suggestion-only { align-items: start; }
 .representation .representation-committed-label { margin: .6rem 0 0; color: var(--muted); font-weight: 700; }
 .representation .representation-committed-label:not([hidden]) + .representation-current { margin-top: 0; }
 .representation-actions { display: flex; flex-wrap: wrap; gap: .65rem; }
+:is(.representation-scene, .representation-share-record) + .representation-actions { margin-top: .75rem; }
+/* Changing a step name must not wrap the next step or Reset into its place. */
+.representation-panel > .representation-actions > .representation-step:not([aria-pressed]),
+.representation-actions > .representation-bracket-half,
+[data-representation-key="data/match-two-category-counts"] .representation-data-action:not([aria-pressed]) {
+  flex: 1 1 10em;
+}
+/* Menus and step labels grow and shrink as tiles, groups and steps change.
+   Give each control a stable column, including disabled and undo states. */
+:is([data-representation-key="rectangles/tile-a-rectangular-region"],
+    [data-representation-key="fraction-lines/sheet-thirds-reassembly"],
+    [data-representation-key="groups/pairs-from-fours"],
+    [data-representation-key="instruments/trace-duration-across-an-hour"],
+    [data-representation-key^="common-units/"],
+    [data-representation-key="exchanges/place-unit-exchange-opening"],
+    [data-representation-key="exchanges/packet-tens-exchange"],
+    [data-representation-key="division/place-quotient-share-and-trade"],
+    [data-representation-key^="fraction-sharing/"],
+    [data-representation-key^="folding-faces/"],
+    [data-representation-key^="whole-arithmetic/"]) .representation-panel > .representation-actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11em), 1fr));
+}
+/* Undo names the previous trade. Size the two buttons together even
+   before the first trade, when Undo is just one word. */
+[data-representation-key^="decimal-trades/"] .representation-actions > .representation-actions {
+  display: grid;
+  flex: 1 1 30em;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13em), 1fr));
+  grid-auto-rows: 1fr;
+}
+[data-representation-key^="whole-arithmetic/"] .representation-actions > .representation-actions {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: min-content 1fr;
+}
+[data-representation-key="whole-arithmetic/quotient"] .representation-actions > .representation-actions button:nth-child(3) {
+  grid-column: 1 / -1;
+}
 /* A mode stays selected while the learner acts on the drawing below it. */
 .representation-scene > .representation-actions[role="group"] {
   margin-block: .35rem .75rem;
@@ -227,10 +271,12 @@ form.suggestion-only { align-items: start; }
   background: var(--surface);
   color: var(--action-ink);
 }
-.representation .representation-actions button[aria-pressed="true"]::before {
+/* Reserve the same space for the tick in both states. */
+.representation .representation-actions button[aria-pressed]::before {
   content: "✓ ";
   content: "✓ " / "";
 }
+.representation .representation-actions button[aria-pressed="false"]::before { visibility: hidden; }
 [data-representation-key="shapes/close-and-trace-polygon"] .representation-panel > .representation-actions button:enabled:not(:first-child) {
   background: var(--surface);
   color: var(--action-ink);
@@ -255,6 +301,11 @@ form.suggestion-only { align-items: start; }
 }
 .representation-mat.is-destination { border-style: dashed; border-color: var(--action); background: var(--soft); }
 .representation-counters { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; margin-top: .5rem; }
+.representation-counters > span {
+  display: grid;
+  width: max(48px, 2em);
+  height: max(48px, 2em);
+}
 .representation .representation-counter {
   position: relative;
   flex: none;
@@ -292,6 +343,29 @@ form.suggestion-only { align-items: start; }
 .representation-diagram { position: relative; width: 100%; max-width: 27rem; }
 .representation .representation-diagram > svg { display: block; width: 100%; height: auto; }
 .representation-diagram text { fill: var(--ink); font-size: 16px; font-weight: 700; text-anchor: middle; }
+/* Reserve the same height for parking and measuring. On wide panels
+   the docked view uses the full width and shows y = 21 through 297
+   of the 320 × 358 board, including the grip and reverse position. */
+[data-representation-key^="angles/dock-and-read-a-two-scale-protractor-"] .representation-scene {
+  container: protractor / inline-size;
+}
+.protractor-stage { max-width: 640px; margin-inline: auto; }
+.protractor-stage .representation-diagram { margin-inline: auto; }
+@container protractor (min-width: 480px) {
+  .protractor-stage { height: min(86.25cqi, 552px); overflow: clip; }
+  .protractor-stage .representation-diagram {
+    max-width: none;
+    width: calc(77% + 23% * var(--docking));
+    transform: translateY(calc(-21 / 358 * 100% * var(--docking)));
+  }
+  .protractor-readings text { font-size: 12px; }
+}
+.representation-clear-label {
+  paint-order: stroke;
+  stroke: var(--surface);
+  stroke-width: 3px;
+  stroke-linejoin: round;
+}
 .representation-tab {
   position: absolute;
   z-index: 1;
@@ -354,9 +428,9 @@ form.suggestion-only { align-items: start; }
     grid-template-areas:
       "title title"
       "instruction instruction"
+      "drawing actions"
       "drawing current"
       "drawing equation"
-      "drawing actions"
       "drawing .";
     column-gap: 1.25rem;
     align-items: start;
@@ -367,9 +441,9 @@ form.suggestion-only { align-items: start; }
       "title title"
       "instruction instruction"
       "drawing record"
+      "drawing actions"
       "drawing current"
-      "drawing equation"
-      "drawing actions";
+      "drawing equation";
   }
   .representation-share-record { grid-area: record; }
   .representation-title { grid-area: title; }

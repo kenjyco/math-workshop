@@ -544,7 +544,8 @@ function partWhole(ui, parts, tickets) {
     c.draw();
     c.label(160, 19, names[2]);
     c.label(160, 146, tickets ? 'One interval is one ticket.' : 'One shape is one button.', 14);
-    c.line(seam, 70, seam, 159, {stroke: accent, ...dashed});
+    c.line(seam, 70, seam, 130, {stroke: accent, ...dashed});
+    c.line(seam, 151, seam, 159, {stroke: accent, ...dashed});
     if (tickets) {
       c.strip(left, 91, values[0], unit, 34, {'data-part': 'adult'});
       c.strip(seam, 91, values[1], unit, 34, {'data-part': 'child'}, true);

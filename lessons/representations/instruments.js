@@ -282,16 +282,17 @@ export function specifications(ui) {
       dot(g, cx, cy, 95, {fill: paper, stroke: ink, 'stroke-width': 2});
       arc(g, 112, first, last, {stroke: ink, ...dash, 'data-part': 'sweep-track'});
       arc(g, 112, first, visible, {stroke: accent, 'stroke-width': 5, 'data-part': 'swept-arc'});
+      const numbers = svg(g, 'g', {class: 'representation-clear-label'});
       for (let tick = 0; tick < 60; tick += kind === 'minute' ? 1 : 5) {
         const major = tick % 5 === 0;
         const a = atMinute(major ? 82 : 88, tick), b = atMinute(94, tick);
         line(g, a.x, a.y, b.x, b.y, {'stroke-width': major ? 2.4 : 1, 'data-tick': tick});
         if (major) {
           const p = atMinute(69, tick);
-          label(g, p.x, p.y + 5, hourOnFace(tick / 5));
+          label(numbers, p.x, p.y + 5, hourOnFace(tick / 5));
           if (kind === 'five') {
             const inner = pos(53, 6 * tick + 11);
-            label(g, inner.x, inner.y + 4, tick, 13);
+            label(numbers, inner.x, inner.y + 4, tick, 13);
           }
         }
       }
@@ -300,6 +301,8 @@ export function specifications(ui) {
         line(g, cx, cy, p.x, p.y, {stroke: name === 'minute' ? accent : ink,
           'stroke-width': width, 'stroke-linecap': 'round', 'data-hand': name});
       }
+      // A hand can point at a numeral without crossing out its digits.
+      g.append(numbers);
       const tip = atMinute(97, visible), rail = atMinute(gripR, visible);
       line(g, tip.x, tip.y, rail.x, rail.y, {stroke: accent, ...dash, 'data-part': 'rim-link'});
       dot(g, cx, cy, 4.5);

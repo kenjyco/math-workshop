@@ -153,6 +153,14 @@ function corners(grid, w, h) {
   return [[0, 0], [w, 0], [w, h], [0, h]].map(([c, r]) => grid.at(c, r));
 }
 
+// The dashed outline is a menu target. It never contributes a mark or a tile.
+function outlineTarget(view, art, {x, y}, point = false) {
+  const r = point ? 21 : 27;
+  view.box(art, x - r, y - r, 2 * r, 2 * r, {
+    fill: 'none', stroke: ink, 'stroke-width': 3, 'stroke-dasharray': '6 4', rx: point ? r : 2,
+  });
+}
+
 function countLocations(ui, context) {
   const v = board(ui, context, 'locations', 508);
   const u = 66;
@@ -176,7 +184,9 @@ function countLocations(ui, context) {
   const column = v.pick('Column (left to right)');
   const modePicker = v.choices('Choose what to count');
   const passes = modes.map(() => new Set());
-  const buttons = modes.map(({name}, i) => v.act(`Count ${name.toLowerCase()}`, () => select(i), modePicker));
+  const buttons = modes.map(({name}, i) => v.act(`Count ${name.toLowerCase()}`, () => {
+    if (i !== mode) select(i);
+  }, modePicker));
   const selectedID = () => Number(row.value) * modes[mode].cols + Number(column.value);
   const mark = v.act('Mark this location', () => add([selectedID()]));
   const sweepRow = v.act('Sweep this row', () => add(idsIn('r', Number(row.value))));
@@ -189,8 +199,7 @@ function countLocations(ui, context) {
     available(clear, marked.size > 0);
     context.setResetAvailable?.(mode !== 0 || passes.some(set => set.size) || row.value !== '0' || column.value !== '0');
   }
-  row.addEventListener('change', sync);
-  column.addEventListener('change', sync);
+  for (const menu of [row, column]) menu.addEventListener('change', () => render('Target moved.'));
   function idsIn(axis, index) {
     const {cols, rows} = modes[mode];
     return positions(range(rows).map(() => cols)).flatMap(({c, r}, i) => (axis === 'r' ? r : c) === index ? [i] : []);
@@ -218,12 +227,14 @@ function countLocations(ui, context) {
       v.dot(art, p, selected ? 12 : 7, {fill: selected ? blue : ink});
       if (selected) v.dot(art, p, 15, {fill: 'none', stroke: blue, 'stroke-width': 2});
     }
+    if (marks === marked) outlineTarget(v, art, modes[mode].point(+column.value, +row.value), mode !== 0);
   }
   function render(reason) {
     show();
     const {cols, rows, item} = modes[mode];
     sync();
-    v.commit(`${marked.size} of ${rows * cols} ${item} marked.${marked.size === rows * cols ? ` All ${rows} rows of ${cols} counted.` : ''}`,
+    const target = `Row ${+row.value + 1}, column ${+column.value + 1} is ${marked.has(selectedID()) ? 'marked' : 'unmarked'}.`;
+    v.commit(`${marked.size} of ${rows * cols} ${item} marked.${marked.size === rows * cols ? ` All ${rows} rows of ${cols} counted.` : ''} ${target}`,
       marked.size === rows * cols ? `${rows} × ${cols} = ${marked.size} ${item}` :
         `${marked.size} marked + ${rows * cols - marked.size} unmarked = ${rows * cols} ${item}`, reason);
   }
@@ -347,8 +358,7 @@ function tileRegion(ui, context) {
     available(fill, range(3).some(r => slots.slice(r * 4, r * 4 + 4).every(tile => tile === null)));
     context.setResetAvailable?.(slots.some(tile => tile !== null) || chosen !== null || row.value !== '0' || col.value !== '0');
   }
-  row.addEventListener('change', sync);
-  col.addEventListener('change', sync);
+  for (const menu of [row, col]) menu.addEventListener('change', () => render('Target moved.'));
   function animateTiles(moves) {
     const previous = v.interrupted() ?? [];
     const samples = t => moves.map(({tile,from,to}) => ({tile,...mix(previous.find(p => p.tile === tile) ?? from,to,t)}));
@@ -394,6 +404,7 @@ function tileRegion(ui, context) {
       tileFace(art, spot.x, spot.y, moving, {...dash, opacity: .85});
     }
     transit.forEach(({x,y,tile}) => tileFace(art,x,y,tile));
+    if (moving === null) outlineTarget(v, art, grid.center(+col.value, +row.value));
   }
   function render(reason) {
     show();
@@ -404,7 +415,9 @@ function tileRegion(ui, context) {
     sync();
     const rows = range(3).map(r => slots.slice(4 * r, 4 * r + 4).filter(t => t !== null).length);
     const covered = 12 - supply.length;
-    v.commit(`${covered} ${covered === 1 ? 'tile' : 'tiles'} on paper; ${supply.length} in tray. ${chosen === null ? '' : `Tile ${tags[chosen]} selected. `}Tiles in each row: ${rows.join(', ')}.`,
+    const tile = slots[destination()];
+    const target = `Row ${+row.value + 1}, column ${+col.value + 1} ${tile === null ? 'is empty' : `holds tile ${tags[tile]}`}.`;
+    v.commit(`${covered} ${covered === 1 ? 'tile' : 'tiles'} on paper; ${supply.length} in tray. ${chosen === null ? '' : `Tile ${tags[chosen]} selected. `}Tiles in each row: ${rows.join(', ')}. ${target}`,
       supply.length ? `${12 - supply.length} cm² covered; ${supply.length} cm² still uncovered.` : '4 + 4 + 4 = 3 × 4 = 12 cm². The boundary adds no area.', reason);
   }
   function choose(tile) {
@@ -825,7 +838,7 @@ function shareEdging(ui, context) {
     }
     for (const id of ['A', 'C']) {
       if (!done(id) && moving !== id) segment(art, tapeParts[id], id);
-      v.label(art, middle(tapeParts[id]).x, 264, done(id) ? `${id}: set aside` : `${id}: 5 cm`);
+      v.label(art, middle(tapeParts[id]).x, 264, `${id} · 5 cm`);
     }
     if (!split() && moving !== 'fold') {
       const rest = tape(2 * w, 2 * h);
@@ -840,9 +853,9 @@ function shareEdging(ui, context) {
       for (const id of ['B', 'D']) {
         if (!done(id) && moving !== id) segment(art, tapeParts[id], id);
         const at = middle(tapeParts[id]);
-        v.label(art, at.x, at.y + 30, done(id) ? `${id}: placed` : `${id}: 3 cm`);
+        v.label(art, at.x, at.y + 31, `${id} · 3 cm`, {style:'font-size:12px'});
       }
-      for (const i of [0,1]) v.line(art, {x: tapeParts.B[i].x, y: tapeY + 16}, {x: tapeParts.D[i].x, y: 289}, {stroke: muted, ...dash});
+      for (const i of [0,1]) v.line(art, {x: tapeParts.B[i].x, y: tapeY + 38}, {x: tapeParts.D[i].x, y: 289}, {stroke: muted, ...dash});
     }
     if (moving === 'fold') {
       segment(art, tapeParts.B, 'B');
@@ -999,12 +1012,12 @@ export function specifications(ui) {
   return {
     'count-grid-locations': {
       title: 'Count inside, at corners, or on dots',
-      instruction: 'Do the interiors, crossings and separate dots have the same count? Choose one to count. Tap a location, sweep a full row or column, or use the row and column controls.',
+      instruction: 'Do the interiors, crossings and separate dots have the same count? Tap a location or sweep a full row or column. You can also choose a row and column, then mark the location inside the dashed outline.',
       setup: context => countLocations(ui, context),
     },
     'tile-a-rectangular-region': {
       title: 'Cover the paper with unit squares',
-      instruction: 'How many 1 cm² tiles cover the paper? Drag a tile into an empty cell, or tap a tile and then the cell. To return a tile, drag it home or tap it with no tray tile selected.',
+      instruction: 'How many 1 cm² tiles cover the paper? Drag a tile or tap it and then an empty cell. Drag it home or tap it with no tray tile selected to return it. You can also choose a row and column to place or return a tile in the dashed outline.',
       setup: context => tileRegion(ui, context),
     },
     'partition-a-stepped-floor': {

@@ -33,6 +33,7 @@ export function specifications(ui) {
   function label(g, [x, y], text, size = 15) {
     const node = svg(g, 'text', {x, y, 'dominant-baseline': 'central', style: `font-size:${size}px`});
     node.textContent = text;
+    return node;
   }
   const dash = {'stroke-dasharray': '5 4'};
   const guide = {stroke: blue, ...dash};
@@ -196,7 +197,10 @@ export function specifications(ui) {
         if (!closed(s) && i === nextCorner(s)) rim(g, p, 16, 16, guide);
         const radius = i === s.steps % points.length ? 6 : 3;
         rim(g, p, radius, radius, {fill: radius === 6 ? blue : ink});
-        label(g, add(p, [0, -24]), letters[i]);
+        // Keep the name outside the outline and clear of the next-corner ring.
+        const offset = s.kind ? [[-25, 0], [25, 0], [25, 0], [-25, 0]] :
+          [[-25, 0], [25, 0], [0, -26]];
+        label(g, add(p, offset[i]), letters[i]);
       });
     }, s => closed(s) ? [
       s.raised ? 'B moved up. The outline still closes at A.' : 'Back at A. The outline is closed.',
@@ -255,7 +259,7 @@ export function specifications(ui) {
       return [150 + 57 * u, 112 + 57 * v, -d];
     }
     const step = (s, d) => ({stage: s.stage + d, opposite: false});
-    const w = instrument(context, 221, start, (g, s, view) => {
+    const w = instrument(context, 242, start, (g, s, view) => {
       const stage = view?.stage ?? s.stage, pose = view?.pose ?? Number(s.opposite);
       const hingeStep = view?.hingeStep ?? Math.min(s.stage, 4);
       const faces = cubeFaces(stage).map(({name, corners}) => {
@@ -271,7 +275,11 @@ export function specifications(ui) {
           const [a, b] = hinges[hingeStep];
           line(g, p[a], p[b], {...strong, ...dash});
         }
-        if (Math.abs(cross(sub(p[1], p[0]), sub(p[3], p[0]))) > 1000) label(g, mid(p[0], p[2]), name, 13);
+        // Back slips behind Left as the belt closes. Do not show a clipped name.
+        if (name === 'Back' && stage > 1 && stage < 5) return;
+        if (Math.abs(cross(sub(p[1], p[0]), sub(p[3], p[0]))) > 1000) {
+          label(g, mid(p[0], p[2]), name, name === 'Bottom' ? 11 : 12);
+        }
       });
       function matchingEdge(name, [a,b]) {
         const p = faces.find(f => f.name === name).p;
@@ -282,7 +290,7 @@ export function specifications(ui) {
         matchingEdge('Left', [0,3]);
         matchingEdge('Back', [1,2]);
       }
-      label(g, [160, 208], stage === 5 ? 'Closed cube · 6 faces' :
+      label(g, [160, 226], stage === 5 ? 'Closed cube · 6 faces' :
         hingeStep === 2 ? 'Dashed hinge · marked edges meet' : `Dashed edge: ${facesByStep[hingeStep]} hinge`, 13);
     }, s => {
       const notes = [
@@ -345,8 +353,8 @@ export function specifications(ui) {
         line(g, [89, 129], [106, 149], {stroke: 'var(--boundary)'});
       } else label(g, add(mid(ends[0].center, ends[1].center), [0, 3]), 'Curved side', 13);
       if (!lift) {
-        label(g, [46, 190], `End ${s.flipped ? 'B' : 'A'}`, 13);
-        line(g, [81,192], [93,199], gridInk);
+        label(g, [55, 161], `End ${s.flipped ? 'B' : 'A'}`, 13);
+        line(g, [70,166], [93,199], gridInk);
       }
       const trace = (center, yScale, portion, attrs) => {
         const a = portion * 2 * Math.PI;
@@ -641,10 +649,11 @@ export function specifications(ui) {
   function rigidOutline(context, key) {
     const rule = outlines[key], n = rule.points.length;
     const start = {turned:false, vertex:rule.initial, first:1, copy:0};
-    const center = [157, 138];
+    // Keep both touch targets beyond the vertex names, even after a turn.
+    const center = [160, 213];
     const orientation = s => s.turned ? -rad(rule.turn) : 0;
     const points = s => rule.points.map(p => add(center,rotate(mul(p,rule.step),orientation(s))));
-    const arc = a => add(center,rotate([75,-75],a));
+    const arc = a => add(center,rotate([126,-126],a));
     const turnKnob = s => arc(orientation(s));
     const id = i => `V${i+1}`;
     const pick = (s, i, sign = 1) => ({...s,vertex:i,first:sign});
@@ -652,15 +661,19 @@ export function specifications(ui) {
     const sideID = s => `${id(s.vertex)}–${id(cycle(s.vertex+s.first,n))}`;
     const gaugeGrip = (pts, i) => {
       const centroid = mul(pts.reduce(add,[0,0]),1/n);
-      return add(pts[i], mul(unit(sub(pts[i], centroid)), 41));
+      const [dx, dy] = unit(sub(pts[i], centroid));
+      // The tab stays square. Give it the same clearance from the name
+      // along its nearest edge when the corner lies on a diagonal.
+      const reach = 20 + 41 / Math.max(Math.abs(dx), Math.abs(dy));
+      return [clamp(pts[i][0] + dx * reach, 32, 288), pts[i][1] + dy * reach];
     };
-    const w = instrument(context, key === 'C' ? 425 : 296, start, (g,s,preview) => {
+    const w = instrument(context, key === 'C' ? 500 : 371, start, (g,s,preview) => {
       const a = preview?.orientation ?? orientation(s);
       const pts = rule.points.map(p => add(center,rotate(mul(p,rule.step),a)));
       grid(g,center,rule.step,rule.n,a);
       const arcPoints = Array.from({length:13},(_,i) => arc(-rad(rule.turn)*i/12));
       path(g,arcPoints,guide);
-      line(g, pts[0], arc(a), guide);
+      line(g, mix(center,arc(a),.76), arc(a), guide);
       rim(g,arcPoints[0],5,5,{fill:paper}); rim(g,arcPoints[12],5,5,{fill:paper});
       const selected = s.vertex;
       const v = pts[selected], b = pts[cycle(selected+s.first,n)], c = pts[cycle(selected-s.first,n)];
@@ -692,19 +705,15 @@ export function specifications(ui) {
       pts.forEach((p,i) => {
         if (i === 0) rim(g,p,8,8,{stroke:ink});
         rim(g,p,4,4,{fill:i === selected ? blue : ink});
-        if (key === 'A' && i === 1) {
-          // Call out V2 clear of the turn grip; carry the leader with the grid.
-          const offset = rotate([17,42],a);
-          line(g,add(p,mul(offset,.16)),add(p,mul(offset,.64)),gridInk);
-          label(g,add(p,offset),id(i),13);
-        } else label(g,add(p,mul(unit(sub(p,centroid)),20)),id(i),13);
+        const offset = mul(unit(sub(p,centroid)), 20);
+        label(g,add(p,offset),id(i),13).setAttribute('class','representation-clear-label');
         if (preview?.aim && near(preview.aim,p,21)) rim(g,p,13,13,guide);
       });
-      if (key === 'A') label(g,[160,274],s.turned ? 'V1 → V2: 3 left, 4 up' : 'V1 → V2: 4 right, 3 up',14);
+      if (key === 'A') label(g,[160,349],s.turned ? 'V1 → V2: 3 left, 4 up' : 'V1 → V2: 4 right, 3 up',14);
       if (key === 'C') {
-        const base = [158,356];
+        const base = [158,431];
         const va = add(base,mul(unit(sub(b,v)),61)), vb = add(base,mul(unit(sub(c,v)),61));
-        label(g,[160,278],`${id(selected)} close-up · dashed paper corner`,14);
+        label(g,[160,353],`${id(selected)} close-up · dashed paper corner`,14);
         gauge(g,base,va,vb,57);
         path(g,[va,base,vb],{stroke:ink,'stroke-width':3.2});
         rim(g,base,4,4,{fill:blue});
@@ -741,7 +750,7 @@ export function specifications(ui) {
       const i = atVertex >= 0 ? atVertex : nearest(p,pts.map((_,i)=>gaugeGrip(pts,i)),23);
       const sign = i === s.vertex ? s.first : 1;
       const next = moved && i >= 0 ? pick(s,i,sign) : null;
-      const cursor = next ? gaugeGrip(pts,i) : [clamp(p[0],24,296),clamp(p[1],24,247)];
+      const cursor = next ? gaugeGrip(pts,i) : [clamp(p[0],24,296),clamp(p[1],24,322)];
       return {preview:next,next,aim:moved ? p : null,
         tip: moved && !next ? sub(cursor,sub(gaugeGrip(pts,s.vertex),pts[s.vertex])) : undefined,
         cursor: moved ? cursor : gaugeGrip(pts,s.vertex),

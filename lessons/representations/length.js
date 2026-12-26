@@ -202,8 +202,8 @@ function align(ui, parts, books) {
 
 function tiles(ui, parts) {
   const x0 = 40, u = 48, end = x0 + 5 * u, shift = 2 * u / 9, seam = x0 + 2 * u;
-  const edgeTrack = 211;
-  const {line, text, box, guide, bracket, group, control, handle, start} = board(ui, parts, 'tiles', 251, {mode: 0, edge: 0});
+  const edgeTrack = 232;
+  const {line, text, box, guide, bracket, group, control, handle, start} = board(ui, parts, 'tiles', 272, {mode: 0, edge: 0});
   const cases = [-1, 0, 1], names = ['Overlap', 'Touch', 'Gap'];
   const setMode = (s, mode) => ({mode, edge: mode === s.mode ? s.edge : 0});
   cases.forEach((mode, i) => control(names[i], s => setMode(s, mode), s => s.mode === mode));
@@ -212,8 +212,8 @@ function tiles(ui, parts) {
     if (s.edge + d < 0 || s.edge + d > 5) return d < 0 ? 'At the starting edge.' : 'At the sixth and final edge.';
     return {...s, edge: s.edge + d};
   });
-  const linked = handle('Slide the last three tiles', '↔', s => [seam + 1.5 * u + s.mode * shift, 68], (s, x, y) => {
-    const k = stopAt(x, y, 68, cases.map(m => seam + 1.5 * u + m * shift), 20);
+  const linked = handle('Slide the last three tiles', '↔', s => [seam + 1.5 * u + s.mode * shift, 85], (s, x, y) => {
+    const k = stopAt(x, y, 85, cases.map(m => seam + 1.5 * u + m * shift), 20);
     return k < 0 ? null : setMode(s, cases[k]);
   });
   const edges = handle('Trace the edges of the touching tiles', '↔', s => s.mode === 0 ? [x0 + u * s.edge, edgeTrack] : null,
@@ -233,29 +233,29 @@ function tiles(ui, parts) {
     const dx = s.mode * shift;
     box(x0, 34, 5 * u, 18, {fill: paper});
     text(160, 23, 'Fixed strip');
-    guide(x0, 27, 155); guide(end, 27, 155);
-    bracket(seam + dx, end + dx, 96, {transform: 'translate(0 192) scale(1 -1)'});
+    guide(x0, 27, 165); guide(end, 27, 165);
+    bracket(seam + dx, end + dx, 117, {transform: 'translate(0 234) scale(1 -1)'});
     count(5).forEach(i => {
       const x = x0 + i * u + (i < 2 ? 0 : dx);
-      group(`tile-${i}`, x, 101, () => {
-        box(x, 101, u, 29, {fill: i < 2 ? paper : soft, 'data-tile': i + 1});
-        text(x + u / 2, 121, i + 1);
+      group(`tile-${i}`, x, 122, () => {
+        box(x, 122, u, 29, {fill: i < 2 ? paper : soft, 'data-tile': i + 1});
+        text(x + u / 2, 142, i + 1);
       });
     });
-    if (dx < 0) { hatch(seam + dx, 101, -dx, 29); hatch(end + dx, 34, -dx, 18); }
+    if (dx < 0) { hatch(seam + dx, 122, -dx, 29); hatch(end + dx, 34, -dx, 18); }
     if (dx > 0) hatch(seam, 34, dx, 18);
     if (dx === 0) {
       count(6).forEach(i => {
         const x = x0 + i * u;
-        line(x, 130, x, 144, i === s.edge ? {stroke: accent, 'stroke-width': 4} : {});
-        text(x, 159, i + 1, 14);
+        line(x, 151, x, 165, i === s.edge ? {stroke: accent, 'stroke-width': 4} : {});
+        text(x, 180, i + 1, 14);
       });
       const selected = x0 + s.edge * u;
       // Leave the edge numeral above the stem and the opaque 48 CSS px tab.
-      line(selected, 168, selected, edgeTrack - 16, {stroke: accent, 'stroke-width': 2});
-      if (s.edge > 0) bracket(x0, selected, 139);
+      line(selected, 189, selected, edgeTrack - 16, {stroke: accent, 'stroke-width': 2});
+      if (s.edge > 0) bracket(x0, selected, 160);
     } else {
-      text(160, 166, s.mode < 0 ? 'Double-covered seam; bare end' : 'Bare gap; last tile overshoots', 14);
+      text(160, 187, s.mode < 0 ? 'Double-covered seam; bare end' : 'Bare gap; last tile overshoots', 14);
     }
     linked(s); edges(s);
   }, s => s.mode === 0
@@ -267,7 +267,7 @@ function tiles(ui, parts) {
 }
 
 function graduated(b, x, y, unit, n, suffix, attrs) {
-  b.box(x - 5, y, n * unit + 10, 31, attrs);
+  b.box(x - 10, y, n * unit + 20, 31, attrs);
   count(n + 1).forEach(i => {
     b.line(x + i * unit, y, x + i * unit, y + 9);
     b.text(x + i * unit, y + 24, i, 13);
@@ -295,7 +295,7 @@ function page(ui, parts) {
     b.line(x(0), 61, x(0), 100, {'stroke-width': 2});
     b.line(x(9), 61, x(9), 100, {'stroke-width': 2});
     b.guide(x(8), 50, 100);
-    b.text(104, 80, 'Page edge', 14);
+
     b.text(270, 79, '8 in est.', 13);
     b.line(x(8), 61, 270, 61, {stroke: muted, 'stroke-dasharray': '3 3'});
     b.box(40, 169, u, u, {'data-benchmark': ''});
@@ -305,6 +305,7 @@ function page(ui, parts) {
     if (s.placed) {
       b.line(x(s.mark), 49, x(s.mark), 96, {stroke: accent, 'stroke-width': 2});
     }
+    b.text(104, 80, 'Page edge', 14).setAttribute('class', 'representation-clear-label');
     cursor(s);
   }, s => !s.placed ? ['Estimate: 8 inches. The 12-inch ruler is off the page.', 'Line up zero at the page corner before reading.']
     : [`Zero lines up with the near corner. Cursor at ${s.mark} in${s.mark === 9 ? ', right at the far corner' : s.mark < 9 ? ', before the far corner' : ', past the far corner'}.`,
@@ -323,13 +324,13 @@ function iterate(ui, parts, {item, unit, total, estimate, stick}) {
     const head = done(s);
     b.box(x(0), 42, x(total) - x(0), 19, {fill: paper, 'data-item': item});
     b.text((x(0) + x(total)) / 2, 26, item === 'room' ? 'Wall to wall' : 'Shelf edge');
-    [0, total].forEach(n => b.line(x(n), 34, x(n), 82, {'stroke-width': 3}));
+    [0, total].forEach(n => b.line(x(n), 34, x(n), 70, {'stroke-width': 3}));
     b.guide(x(estimate), 34, 92);
     b.text(x(estimate), 25, `${estimate} ${unit} est.`, 13);
     count(s.used).forEach(i => {
       const a = i * stick, z = Math.min(a + stick, total);
       b.box(x(a), 43, x(z) - x(a), 17, {fill: soft, 'data-used-span': i + 1});
-      b.line(x(z), 57, x(z), 74, {'stroke-width': 2});
+      b.line(x(z), 57, x(z), 70, {'stroke-width': 2});
       b.text(x(z), 85, `${z}`, 13);
     });
     if (s.used) b.bracket(x(0), x(head), 92, {'data-measured-span': ''});
@@ -345,7 +346,7 @@ function iterate(ui, parts, {item, unit, total, estimate, stick}) {
       }
     }
     if (s.used < last) {
-      b.guide(x(head), 64, 95);
+      b.guide(x(head), 57, 70);
     }
     b.text(160, 168, `Local stick marks in ${unit}`, 14);
   }, s => {
@@ -383,7 +384,7 @@ function subdivide(ui, parts, inches) {
       b.text(x(0) + 25, y + 13, name, 13);
     });
     b.guide(x(0), 12, 111); b.guide(x(reach), 12, 111);
-    b.box(x(0) - 7, 66, 254, 44, {fill: paper, 'data-scale': ''});
+    b.box(x(0) - 13, 66, 273, 44, {fill: paper, 'data-scale': ''});
     if (s.fine) b.group('fine-marks', 40, 66, () => count(bays * factor + 1).forEach(i => {
       if (i % factor) b.line(x(i / factor), 66, x(i / factor), 76, {'data-fine-tick': ''});
     }));
@@ -392,7 +393,7 @@ function subdivide(ui, parts, inches) {
       b.text(x(i), 103, i === bays ? `${label} ${suffix}` : label, 14);
     });
     b.group('bay', x(s.bay), 65, () => {
-      b.box(x(s.bay), 65, x(1) - x(0), 46, {fill: 'none', stroke: accent, 'stroke-width': 2.5, 'data-bay': ''});
+      b.box(x(s.bay), 65, x(1) - x(0), 20, {fill: 'none', stroke: accent, 'stroke-width': 2.5, 'data-bay': ''});
       b.bracket(x(s.bay), x(s.bay + 1), 117);
       b.line(centers[s.bay], 118, centers[s.bay], 133, {stroke: accent});
     });
@@ -409,14 +410,14 @@ function subdivide(ui, parts, inches) {
 
 function translate(ui, parts) {
   const x = i => 40 + 30 * i;
-  const b = board(ui, parts, 'translate', 231, {origin: 2, trace: 'long'});
+  const b = board(ui, parts, 'translate', 258, {origin: 2, trace: 'long'});
   const spans = {short: [0, 4, 42], long: [0, 6, 94], tail: [4, 6, 94]};
   b.step('Slide both strips left 1 cm', 'origin', -1, 0, 2, 'The strips are at ruler zero.');
   b.step('Slide both strips right 1 cm', 'origin', 1, 0, 2, 'The starts are at the final stop, 2 cm.');
   [['Trace the short strip', 'short'], ['Trace the long strip', 'long'], ['Trace the extra tail', 'tail']]
     .forEach(([name, trace]) => b.control(name, s => ({...s, trace}), s => s.trace === trace));
-  const slider = b.handle('Slide the shared start along the ruler', '↔', s => [x(s.origin), 190], (s, xx, y) => {
-    const k = stopAt(xx, y, 190, [x(0), x(1), x(2)], 19);
+  const slider = b.handle('Slide the shared start along the ruler', '↔', s => [x(s.origin), 203], (s, xx, y) => {
+    const k = stopAt(xx, y, 203, [x(0), x(1), x(2)], 19);
     return k < 0 ? null : {...s, origin: k};
   });
 
@@ -426,7 +427,7 @@ function translate(ui, parts) {
     for (const [key, caption, n] of [['short', 'Short strip', 4], ['long', 'Long strip', 6]]) {
       const y = spans[key][2];
       b.group(key, x(a), y, () => {
-        b.text(x(a + n / 2), y - 9, caption, 14);
+        b.text(x(a + n / 2), y - 9, caption, 14).setAttribute('class', 'representation-clear-label');
         b.partition(x(a), x(a + n), y, 19, s.trace === key ? n : 1, {'data-strip': key});
         if (key === 'long' && s.trace === 'tail') b.partition(x(a + 4), x(a + 6), 94, 19, 2, {stroke: accent, 'data-tail': ''});
       });
@@ -438,7 +439,7 @@ function translate(ui, parts) {
     [a, a + 4, a + 6].forEach(n => b.line(x(n), 136, x(n), 147, {stroke: accent, 'stroke-width': 3}));
     b.text(268, 190, 'Ruler in cm', 14);
     const [from, to] = spans[s.trace];
-    b.group(`trace-${s.trace}`, x(a + from), 217, () => b.bracket(x(a + from), x(a + to), 217, {'data-trace': ''}));
+    b.group(`trace-${s.trace}`, x(a + from), 243, () => b.bracket(x(a + from), x(a + to), 243, {'data-trace': ''}));
     slider(s);
   }, s => {
     const a = s.origin, [from, to] = spans[s.trace];
@@ -534,7 +535,7 @@ function trip(ui, parts) {
     b.line(x(0), 100, x(6), 100);
     [{i: 0, name: 'Start'}, {i: 3, name: 'Bridge'}, {i: 5, name: 'Gate'}].forEach(({i, name}) => {
       b.line(x(i), 80, x(i), 108, {'stroke-width': 2.5, 'data-landmark': name});
-      b.text(x(i), 78, name, 14);
+      b.text(x(i), 78, name, 14).setAttribute('class', 'representation-clear-label');
     });
     count(7).forEach(i => {
       b.line(x(i), 94, x(i), 108, {'data-trip-tick': i});

@@ -128,7 +128,7 @@ export function specifications(ui) {
   function placeShares({scene, current, equation, actions, status, setResetAvailable}) {
     const {art} = diagram(scene, 'division-places', 393);
     const record = element(current.parentElement, 'div', 'representation-share-record');
-    current.before(record);
+    actions.before(record);
     record.setAttribute('role', 'group');
     record.setAttribute('aria-label', 'Place-aligned division record');
     const {art: written} = diagram(record, 'division-written-places', 179);
@@ -140,7 +140,7 @@ export function specifications(ui) {
     const history = [];
     const bankY = 184, size = 11;
     art.setAttribute('viewBox', `0 ${bankY} 320 393`);
-    const cols = [area(6,bankY,61,176), area(70,bankY,80,176), area(153,bankY,71,176), area(227,bankY,87,176)];
+    const cols = [area(2,bankY,71,176), area(76,bankY,74,176), area(153,bankY,71,176), area(227,bankY,87,176)];
     const centers = [141,184,227,270];
     const shares = area(6,367,308,206);
     const banks = ['Thousands', 'Hundreds', 'Tens', 'Ones'];
@@ -182,6 +182,8 @@ export function specifications(ui) {
       if (traded) {
         if (!packed) rect(g,area(1.6,1.6,size-3.2,size-3.2),{fill:'none','stroke-width':.55});
         label(g,size/2,8.2,source.replace('K',''),8);
+      } else {
+        dot(g, size / 2, size / 2, 2.25);
       }
     }
     function drawRecord(s) {
@@ -467,7 +469,7 @@ export function specifications(ui) {
     },
     'place-quotient-share-and-trade': {
       title: 'Share 2,436 among six',
-      instruction: 'What goes in the tens place? Open packs and share the units one step at a time. Dashed units are still waiting.',
+      instruction: 'What goes in the tens place? Open packs and share one step at a time. A dot marks an original hundred or one. Numbers and letters trace traded units to their packs or rods. Dashed edges mean the units are waiting.',
       setup: placeShares,
     },
     'seat-capacity-threshold': {

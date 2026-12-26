@@ -132,7 +132,7 @@ export function specifications(ui) {
     const namesOfUnits = builder ? units : ['bundle', 'loose stick'];
     const initial = config.initial ?? [0, 0, 0];
     const w = 304 / names.length, x = i => 8 + w * (i + .5);
-    const rowY = [25, builder ? 157 : bundled ? 151 : 111];
+    const rowY = [25, builder ? 157 : bundled ? 151 : 125];
     const modes = builder ? modeGroup(context, 'Choose a blueprint') : null;
     const {art, frame} = diagram(context.scene, 'place-stock', rowY[1] + (builder ? 111 : 71));
     const counts = rowY.map((top, row) => {
@@ -238,10 +238,12 @@ export function specifications(ui) {
     const left = i => 10 + i * 100, x = i => left(i) + 50;
     const body = places.map((name, i) => well(art, left(i), 27, 100, 225, name).box);
     places.forEach((name, i) => label(art, x(i), 20, name));
-    const upper = label(art, 160, 49), lower = label(art, 160, 222);
     const holder = svg(art, 'g', {});
     // Move the outline of the column being checked, not a detached arrow.
     const cursor = rect(art, 10, 27, 100, 225, {rx: 5, fill: 'none', stroke: action, 'stroke-width': 2.4, 'pointer-events': 'none'});
+    // Keep the moving outline behind the two tray names.
+    const backing = {'paint-order': 'stroke', stroke: surface, 'stroke-width': 4, 'stroke-linejoin': 'round'};
+    const upper = label(art, 160, 49, '', 15, backing), lower = label(art, 160, 223, '', 15, backing);
     let pair = 0, swapped = false, checked = 0;
     const motion = movement(context, art, () => pair !== 0 || swapped || checked !== 0);
     const trays = () => swapped ? [...pairs[pair]].reverse() : pairs[pair];
