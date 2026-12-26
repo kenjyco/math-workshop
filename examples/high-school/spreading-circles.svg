@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" width="720" height="560" role="img" aria-labelledby="title desc">
+  <title id="title">Three times at the same length scale</title>
+  <desc id="desc">Patch radii one, two and three centimeters at zero, two and four seconds. The corresponding areas are pi, four pi and nine pi square centimeters.</desc>
+  <rect width="360" height="280" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <circle cx="53" cy="121" r="22" fill="none" stroke="#08656b" stroke-width="2"/>
+    <line x1="53" y1="121" x2="75" y2="121" stroke="#223950" stroke-width="3"/>
+    <circle cx="53" cy="121" r="3" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="53" y="25" fill="#223950" text-anchor="middle">0 s</text>
+    <text x="53" y="223" fill="#223950" text-anchor="middle">1 cm</text>
+    <text x="53" y="259" fill="#223950" text-anchor="middle">π cm²</text>
+    <circle cx="146" cy="121" r="44" fill="none" stroke="#08656b" stroke-width="2"/>
+    <line x1="146" y1="121" x2="190" y2="121" stroke="#223950" stroke-width="3"/>
+    <circle cx="146" cy="121" r="3" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="146" y="25" fill="#223950" text-anchor="middle">2 s</text>
+    <text x="146" y="223" fill="#223950" text-anchor="middle">2 cm</text>
+    <text x="146" y="259" fill="#223950" text-anchor="middle">4π cm²</text>
+    <circle cx="272" cy="121" r="66" fill="none" stroke="#08656b" stroke-width="2"/>
+    <line x1="272" y1="121" x2="338" y2="121" stroke="#223950" stroke-width="3"/>
+    <circle cx="272" cy="121" r="3" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="272" y="25" fill="#223950" text-anchor="middle">4 s</text>
+    <text x="272" y="223" fill="#223950" text-anchor="middle">3 cm</text>
+    <text x="272" y="259" fill="#223950" text-anchor="middle">9π cm²</text>
+  </g>
+</svg>

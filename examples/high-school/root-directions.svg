@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 459" width="720" height="918" role="img" aria-labelledby="title desc">
+  <title id="title">Three pairs of roots</title>
+  <desc id="desc">For a shifted square plus nine, circles represent one plus or minus three i. For zero the root one occurs twice. For minus nine the squares mark negative two and four.</desc>
+  <rect width="360" height="459" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="25" fill="#223950" text-anchor="middle">Imaginary coefficient</text>
+    <text x="180" y="372" fill="#223950" text-anchor="middle">Real part</text>
+    <line x1="54.0" y1="47" x2="54.0" y2="317" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="54.0" y="343" fill="#223950" text-anchor="middle">−3</text>
+    <line x1="87.75" y1="47" x2="87.75" y2="317" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="87.75" y="343" fill="#223950" text-anchor="middle">−2</text>
+    <line x1="121.5" y1="47" x2="121.5" y2="317" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="121.5" y="343" fill="#223950" text-anchor="middle">−1</text>
+    <line x1="155.25" y1="47" x2="155.25" y2="317" stroke="#223950" stroke-width="1.5"/>
+    <text x="155.25" y="343" fill="#223950" text-anchor="middle">0</text>
+    <line x1="189.0" y1="47" x2="189.0" y2="317" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="189.0" y="343" fill="#223950" text-anchor="middle">1</text>
+    <line x1="222.75" y1="47" x2="222.75" y2="317" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="222.75" y="343" fill="#223950" text-anchor="middle">2</text>
+    <line x1="256.5" y1="47" x2="256.5" y2="317" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="256.5" y="343" fill="#223950" text-anchor="middle">3</text>
+    <line x1="290.25" y1="47" x2="290.25" y2="317" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="290.25" y="343" fill="#223950" text-anchor="middle">4</text>
+    <line x1="324.0" y1="47" x2="324.0" y2="317" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="324.0" y="343" fill="#223950" text-anchor="middle">5</text>
+    <line x1="54" y1="317.0" x2="324" y2="317.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="322.0" fill="#223950" text-anchor="end">−4</text>
+    <line x1="54" y1="283.25" x2="324" y2="283.25" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="288.25" fill="#223950" text-anchor="end">−3</text>
+    <line x1="54" y1="249.5" x2="324" y2="249.5" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="254.5" fill="#223950" text-anchor="end">−2</text>
+    <line x1="54" y1="215.75" x2="324" y2="215.75" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="220.75" fill="#223950" text-anchor="end">−1</text>
+    <line x1="54" y1="182.0" x2="324" y2="182.0" stroke="#223950" stroke-width="1.5"/>
+    <text x="38" y="187.0" fill="#223950" text-anchor="end">0</text>
+    <line x1="54" y1="148.25" x2="324" y2="148.25" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="153.25" fill="#223950" text-anchor="end">1</text>
+    <line x1="54" y1="114.5" x2="324" y2="114.5" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="119.5" fill="#223950" text-anchor="end">2</text>
+    <line x1="54" y1="80.75" x2="324" y2="80.75" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="85.75" fill="#223950" text-anchor="end">3</text>
+    <line x1="54" y1="47.0" x2="324" y2="47.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="52.0" fill="#223950" text-anchor="end">4</text>
+    <circle cx="189.0" cy="80.75" r="7" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="189.0" cy="283.25" r="7" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <rect x="81.75" y="176.0" width="12" height="12" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <rect x="284.25" y="176.0" width="12" height="12" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="189.0" cy="182.0" r="11" fill="none" stroke="#944714" stroke-width="2"/>
+    <circle cx="189.0" cy="182.0" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="412" fill="#223950" text-anchor="middle">Circles for +9 · squares for −9</text>
+    <text x="180" y="440" fill="#223950" text-anchor="middle">Double ring at 1 for zero</text>
+  </g>
+</svg>
