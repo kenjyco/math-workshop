@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Find help with homework · Math Workshop</title>
 <link rel="stylesheet" href="style.css">
+<style>
+  .search-page { overflow-wrap: anywhere; }
+  .search-page :is(h1, h3) { hyphens: auto; }
+  .search-page select { height: max(44px, 3.125rem); max-width: 100%; }
+  .search-page .card p > a[id] { display: block; min-height: 44px; padding-block: .65rem; }
+</style>
 <script src="search.js" defer></script>
 </head>
 <body>
@@ -17,7 +23,8 @@
  role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="suggestions">
 <ul id="suggestions" role="listbox" aria-label="Suggested searches" hidden></ul>
 </div>
-<label>Grade<select id="grade"><option value="">All grades</option><option value="K">K</option><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+<label>Grade or domain<select id="grade"><option value="">All grades</option><option value="K">K</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option value="HS">High school</option>
+<optgroup label="High school"><option value="HSN">Number and Quantity</option><option value="HSA">Algebra</option><option value="HSF">Functions</option><option value="HSG">Geometry</option><option value="HSS">Statistics and Probability</option></optgroup></select></label>
 </form>
 <p id="message">Search for a math skill or strategy to find a helpful explanation.</p>
 <p class="visually-hidden" role="status" aria-live="polite" aria-atomic="true" id="announcement"></p>
@@ -25,7 +32,7 @@
 <noscript>Enable JavaScript to search.</noscript>
 <nav class="course-browse" aria-label="Course">
 <h2 id="browse-heading"><a href="browse.html">Browse math</a></h2>
-<p>Choose a question by grade or topic. Explore it with diagrams, worked examples, and practice.</p>
+<p>Choose a question by grade or topic, or <a href="browse.html?grade=HS">explore high school by domain</a>. Explore it with diagrams, worked examples, and practice.</p>
 </nav>
 </main>
 </body>

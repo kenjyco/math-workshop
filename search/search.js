@@ -15,7 +15,13 @@ for (const word of "block rod bundle group array model product quotient fraction
 }
 const plurals = new Map(historicalPlurals);
 function normalize(text, pluralPairs = plurals) {
-  return (text.normalize("NFKC").toLowerCase().replace(/[-\p{Pd}]+/gu, " ")
+  // Keep a formula as one ordered term. Folding ² to 2 or discarding the
+  // radical, minus or parentheses would silently ask a different question.
+  const value = text.replaceAll("²", "^2").normalize("NFKC").toLowerCase().trim();
+  if (/[+=*×⋅·÷%√^/⁄−]|\p{Pd}\s*\d|[\p{L}\p{N}]\s*\(/u.test(value)) {
+    return value.replace(/\s+/gu, "").replace(/[−\p{Pd}]/gu, "-").replaceAll("⁄", "/").replace(/[×⋅·]/gu, "*");
+  }
+  return (value.replace(/[-\p{Pd}]+/gu, " ")
     .match(/[\p{L}\p{N}]+/gu) || []).map(word => pluralPairs.get(word) || word).join(" ");
 }
 const vocabulary = new Map();
@@ -23,7 +29,7 @@ const historicalVocabulary = new Map();
 const routesByOrigin = new Map();
 const historicalCards = new Map();
 const ambiguities = new Map();
-let landings, fallbacks, expanded, announceTimer;
+let landings, fallbacks, lessonHomes, expanded, announceTimer;
 
 function prepareLandings(destinations, terms, pluralPairs) {
   return destinations.flatMap(dest => {
@@ -40,6 +46,7 @@ function prepareLandings(destinations, terms, pluralPairs) {
 
 function loadVocabulary(data) {
   const projection = data.projection;
+  lessonHomes = projection?.lessonHomes || {};
   for (const [plural, singular] of Object.entries(projection?.pluralPairs || {})) plurals.set(plural, singular);
   for (const [label, choices] of Object.entries(projection?.ambiguity || {})) {
     ambiguities.set(normalize(label), choices);
@@ -49,7 +56,7 @@ function loadVocabulary(data) {
   landings = prepareLandings(routed, vocabulary, plurals);
   fallbacks = projection ? prepareLandings(historical, historicalVocabulary, historicalPlurals) : [];
   for (const dest of historical) historicalCards.set(dest.id, dest);
-  for (const {grade, claims} of landings) {
+  for (const {dest, grade, claims} of landings) {
     const byOrigin = new Map();
     for (const claim of claims) {
       for (const origin of claim.origin ? [claim.origin] : claim.replaces || []) {
@@ -60,7 +67,7 @@ function loadVocabulary(data) {
     }
     for (const [key, originClaims] of byOrigin) {
       if (!routesByOrigin.has(key)) routesByOrigin.set(key, []);
-      routesByOrigin.get(key).push(originClaims);
+      routesByOrigin.get(key).push({dest, claims: originClaims});
     }
   }
   for (const [label, term] of Object.entries(data.variants)) {
@@ -140,9 +147,49 @@ function hasHits(groups) {
   return Object.values(groups).some(hits => hits.length);
 }
 
+// Domains follow each actual worked passage, including cross-domain lessons.
+const pathway = new Map();
+function levelLabel(level, rows = []) {
+  if (level !== "HS") return "Grade " + level;
+  const domains = new Set(rows.map(r => r.domain));
+  const names = Array.from(grade.options).filter(o => domains.has(o.value)).map(o => o.text);
+  if (rows.some(r => r.advanced)) names.push("Advanced (+)");
+  if (rows.some(r => r.modeling)) names.push("Modeling");
+  return ["High school", ...names].join(" · ");
+}
+function inScope(level, selected, rows = []) {
+  return !selected || selected === level || (level === "HS" && rows.some(r => r.domain === selected));
+}
+
+// Fold only the same instructional claim at the lesson’s own chapter
+// section. A shared heading can introduce several different worked steps.
+function groupReadings(groups) {
+  const chapters = new Map(groups.chapter.map(hit => [hit.dest.url, hit]));
+  for (const lesson of groups.lesson) {
+    const home = lessonHomes[lesson.dest.url.split("#")[0]];
+    const chapter = chapters.get(home);
+    if (!chapter || lesson.dest.title !== chapter.dest.title ||
+        lesson.claims.length !== chapter.claims.length) continue;
+    const sameReading = lesson.claims.every((claim, i) => {
+      const other = chapter.claims[i];
+      return claim.grade === other.grade && claim.relation === other.relation &&
+        tier(claim) === tier(other) && claim.reason === other.reason &&
+        (claim.preview || lesson.dest.preview) === (other.preview || chapter.dest.preview);
+    });
+    if (sameReading) {
+      lesson.chapter = chapter.dest;
+      chapters.delete(home);
+    } else {
+      // Different work under the same question needs a distinct link name.
+      chapter.describeStep = true;
+    }
+  }
+  groups.chapter = [...chapters.values()];
+}
+
 function search(text, selected) {
   const groups = {lesson: [], chapter: [], example: []};
-  if (ambiguities.has(normalize(text))) return groups;
+  if (codeQuery(text) !== null || ambiguities.has(normalize(text))) return groups;
   const request = requestTerms(text);
   const winners = new Map();
   function keep(hit, dest) {
@@ -151,7 +198,7 @@ function search(text, selected) {
     if (!previous || compareHits(current, previous) < 0) winners.set(dest.id, current);
   }
   for (const {dest, grade, claims} of landings) {
-    if (selected && grade !== selected) continue;
+    if (!inScope(grade, selected, pathway.get(dest.url))) continue;
     const hit = matchGrade(request, claims);
     if (hit) keep(hit, dest);
   }
@@ -160,13 +207,17 @@ function search(text, selected) {
     // one supported landing. Check the origin and grade before deduplicating.
     const historicalRequest = requestTerms(text, historicalVocabulary, historicalPlurals);
     for (const {dest, grade, claims} of fallbacks) {
-      if (selected && grade !== selected) continue;
+      if (!inScope(grade, selected, pathway.get(dest.url))) continue;
       const hit = matchGrade(historicalRequest, claims);
       if (!hit) continue;
       const routes = routesByOrigin.get(grade + "/" + dest.id) || [];
-      const replaced = routes.some(route => {
-        const equivalent = matchGrade(request, route);
-        return equivalent && equivalent.tier <= hit.tier;
+      const replaced = routes.some(({dest: landing, claims: route}) => {
+        if (matchGrade(request, route)?.tier <= hit.tier) return true;
+        // An alias such as “fraction addition” can also match two older terms.
+        // Suppress their fallback only if the same displayed step covers both.
+        const shown = winners.get(landing.id);
+        return shown?.dest.url === landing.url && shown.claims[0].grade === grade &&
+          shown.tier <= hit.tier && matchGrade(historicalRequest, route)?.tier <= hit.tier;
       });
       if (!replaced) keep(hit, dest);
     }
@@ -174,6 +225,7 @@ function search(text, selected) {
   for (const hit of winners.values()) groups[hit.dest.type].push(hit);
   for (const list of Object.values(groups)) list.sort(compareHits);
   if (!groups.lesson.length) return groups;
+  groupReadings(groups);
   // Stable sorting preserves the preferred order among equally strong groups.
   return Object.fromEntries(Object.entries(groups).sort(([, a], [, b]) =>
     (a[0]?.tier ?? tiers.length) - (b[0]?.tier ?? tiers.length)));
@@ -190,20 +242,31 @@ function card(hit) {
   const primary = claims.find(c => tier(c) === hit.tier);
   const li = element("li", "", "card");
   const heading = element("h3");
-  const link = element("a", dest.title);
+  const preview = primary.preview || dest.preview;
+  const link = element("a", hit.describeStep ? preview : dest.title);
   link.id = dest.id;
   link.href = dest.url;
   heading.append(link);
   const reason = element("p", "", "reason");
   const label = hit.tier === 1 ? "Also called " + primary.terms.join(" or ") : tiers[hit.tier];
   reason.append(element("strong", label + " · "), [...new Set(claims.map(c => c.reason))].join(" "));
-  li.append(heading, element("p", typeNames[dest.type] + " · Grade " + primary.grade, "meta"),
-    element("p", primary.preview || dest.preview), reason);
+  li.append(heading, element("p", typeNames[dest.type] + " · " + levelLabel(primary.grade, pathway.get(dest.url)), "meta"),
+    element("p", hit.describeStep ? dest.title : preview), reason);
+  if (hit.chapter) {
+    const alternate = element("a", "Read the chapter introduction");
+    alternate.id = hit.chapter.id;
+    alternate.href = hit.chapter.url;
+    alternate.setAttribute("aria-label", alternate.textContent + " · " + hit.chapter.title);
+    const context = element("p");
+    context.append(alternate);
+    li.append(context);
+  }
   return li;
 }
 
 const listbox = document.querySelector("#suggestions");
 const byId = new Map();
+let standardSteps;
 const spellings = new Map();
 const suggestionRanks = new Map();
 let standards, phrases, standardReasons, optionLabels = [], activeOption = -1;
@@ -215,42 +278,73 @@ const urlWriteInterval = 200, urlBurstAllowance = 8 * urlWriteInterval;
 
 function loadDiscovery(data) {
   standards = data.standards;
+  standardSteps = data.standardSteps;
   standardReasons = data.projection?.standardReasons || {};
   phrases = new Map(Object.entries(data.phrases).map(([text, hits]) => [normalize(text, historicalPlurals), hits]));
-  for (const dest of data.destinations) byId.set(dest.id, dest);
+  for (const dest of data.projection.destinations) {
+    if (dest.type === "example") byId.set(dest.id, dest);
+  }
+  for (const dest of [...data.destinations, ...data.standardExamples]) byId.set(dest.id, dest);
+  pathway.clear();
+  for (const row of Object.values(standards)) {
+    if (row.grade !== "HS") continue;
+    const ids = [...row.worked, ...row.teaching.map(r => r.id)];
+    for (const url of [...row.lessons, ...ids.map(id => byId.get(id).url)]) {
+      if (!pathway.has(url)) pathway.set(url, []);
+      pathway.get(url).push(row);
+    }
+  }
 }
 
-// Codes keep every period and suffix. Phrase matching uses only the reviewed spellings.
-function standardMatches(text, selected) {
+function visibleStandard(row, selected) {
+  return inScope(row.grade, selected, [row]) || row.citations.some(c => c.grade === selected);
+}
+
+// Only remove the publisher prefix. Periods and lettered parts stay significant.
+function codeQuery(text) {
   const code = text.trim().toUpperCase();
-  if (/^[K1-5]\./.test(code)) {
+  const prefix = "CCSS.MATH.CONTENT.";
+  if (code.startsWith(prefix)) return code.slice(prefix.length);
+  return /^(?:[K1-8]\.|HS[NAFGS]-)/.test(code) ? code : null;
+}
+
+function standardMatches(text, selected) {
+  const code = codeQuery(text);
+  if (code !== null) {
     const key = Object.keys(standards).find(id => id.toUpperCase() === code);
     if (!key) return [];
     const row = standards[key];
-    return !selected || row.grade === selected || row.boundary ? [{code: key}] : [];
+    return visibleStandard(row, selected) ? [{code: key}] : [];
   }
   return (phrases.get(normalize(text, historicalPlurals)) || [])
-    .filter(({code}) => !selected || selected === standards[code].grade);
+    .filter(({code}) => inScope(standards[code].grade, selected, [standards[code]]));
 }
 
-function standardCourses(matches) {
-  const groups = {chapter: [], example: []};
+function standardCourses(matches, selected) {
+  const groups = {lesson: [], chapter: [], example: []};
   const found = new Map();
-  function add(id, code, reason) {
-    let hit = found.get(id);
+  function add(dest, code, reason) {
+    const key = dest.type === "lesson" ? dest.url.split("#")[0] : dest.url;
+    let hit = found.get(key);
     if (!hit) {
-      const dest = byId.get(id);
-      hit = {dest, grade: standards[code].grade, codes: [], reasons: []};
+      hit = {dest, grade: standards[code].grade, codes: [], reasons: [], steps: new Map()};
       groups[dest.type].push(hit);
-      found.set(id, hit);
+      found.set(key, hit);
     }
+    if (dest.type === "lesson") hit.steps.set(dest.url, dest);
     if (!hit.codes.includes(code)) hit.codes.push(code);
     if (reason && !hit.reasons.includes(reason)) hit.reasons.push(reason);
   }
   for (const {code} of matches) {
     const row = standards[code];
-    for (const id of row.worked) add(id, code);
-    for (const {id, reason} of row.teaching) add(id, code, reason);
+    if (!inScope(row.grade, selected, [row])) continue;
+    for (const url of row.lessons) {
+      const {title, step} = standardSteps[url];
+      const id = url.replace("lessons/", "lesson-").replace(".html#", "-");
+      add({id, title, type: "lesson", url, preview: step}, code);
+    }
+    for (const id of row.worked) add(byId.get(id), code);
+    for (const {id, reason} of row.teaching) add(byId.get(id), code, reason);
   }
   return groups;
 }
@@ -261,15 +355,18 @@ function standardLink(code) {
   return link;
 }
 
-function standardCourseCard({dest, grade, codes, reasons}) {
+function standardCourseCard({dest, grade, codes, reasons, steps}) {
   const display = historicalCards.get(dest.id) || dest;
   const li = element("li", "", "card");
   const heading = element("h3");
-  const link = element("a", display.title);
-  link.id = dest.id;
-  link.href = dest.url;
-  heading.append(link);
-  const relation = dest.type === "chapter" ? "Teaching explanation" : "Worked example";
+  function arrival(target, label) {
+    const link = element("a", label);
+    link.id = target.id;
+    link.href = target.url;
+    return link;
+  }
+  heading.append(steps.size > 1 ? display.title : arrival(dest, display.title));
+  const relation = {lesson: "Worked lesson", chapter: "Teaching explanation", example: "Worked example"}[dest.type];
   const reason = element("p", "", "reason");
   reason.append(element("strong", relation + " · "));
   codes.forEach((code, index) => {
@@ -288,8 +385,15 @@ function standardCourseCard({dest, grade, codes, reasons}) {
     const displayed = new Set(reasons.map(text => replacements.get(text) || text));
     reason.append(". " + [...displayed].join(" "));
   }
-  li.append(heading, element("p", typeNames[dest.type] + " · Grade " + grade, "meta"),
-    element("p", display.preview), reason);
+  li.append(heading, element("p", typeNames[dest.type] + " · " + levelLabel(grade, codes.map(code => standards[code])), "meta"));
+  if (steps.size > 1) {
+    for (const step of steps.values()) {
+      const line = element("p");
+      line.append(arrival(step, step.preview));
+      li.append(line);
+    }
+  } else li.append(element("p", display.preview));
+  li.append(reason);
   return li;
 }
 
@@ -300,25 +404,29 @@ const phraseSources = {
   worked: "A strategy demonstrated in the course"
 };
 
-function standardSection(matches, vocabularyHits) {
+function standardSection(matches, vocabularyHits, selected) {
   const section = element("section", "", "standard-results");
   section.append(element("h2", "Standards (" + matches.length + ")"));
   const list = element("ol");
   for (const {code, provenance} of matches) {
     const row = standards[code];
     const li = element("li");
-    li.append(element("p", row.boundary ? "Later-grade reference · Grade 5 fluency" : "Grade " + row.grade, "meta"));
+    const forward = !inScope(row.grade, selected, [row]);
+    li.append(element("p", forward ? "Later-grade reference · Grade " + row.grade + " fluency" : levelLabel(row.grade, [row]), "meta"));
     const ref = standardLink(code);
     ref.id = "reference-" + code;
     li.append(ref);
     if (provenance) li.append(element("p", phraseSources[provenance]));
-    const citations = new Set(row.citations.map(c => c.record + " · " + c.heading));
+    const citations = new Set(row.citations
+      .filter(c => inScope(c.grade || row.grade, selected, [row]))
+      .map(c => (c.grade && c.grade !== row.grade ? "Grade " + c.grade + " forward reference · " : "") +
+        c.record + " · " + c.heading));
     for (const place of citations) {
       const p = element("p");
       p.append(element("strong", "Cited standard · "), place);
       li.append(p);
     }
-    if (vocabularyHits) {
+    if (vocabularyHits && !forward) {
       for (const [label, ids] of [["Worked example", row.worked], ["Teaching explanation", row.teaching.map(t => t.id)]]) {
         if (!ids.length) continue;
         const p = element("p");
@@ -366,10 +474,10 @@ function clarificationChoices(typed, selected) {
 }
 
 function suggestions(text, selected) {
-  const dotted = text.trim().toUpperCase();
-  if (/^[K1-5]\./.test(dotted)) {
-    return Object.keys(standards).filter(code => code.toUpperCase().startsWith(dotted) &&
-      (!selected || standards[code].grade === selected)).sort(lexical).slice(0, 5);
+  const dotted = codeQuery(text);
+  if (dotted !== null) {
+    return Object.keys(standards).filter(code => dotted && code.toUpperCase().startsWith(dotted) &&
+      visibleStandard(standards[code], selected)).sort(lexical).slice(0, 5);
   }
   const typed = normalize(text);
   if (ambiguities.has(typed)) return clarificationChoices(typed, selected);
@@ -505,11 +613,10 @@ function draw() {
     let groups = search(query.value, grade.value);
     const matches = standardMatches(query.value, grade.value);
     const vocabularyHits = hasHits(groups);
-    if (!vocabularyHits && matches.length) groups = standardCourses(matches);
+    if (!vocabularyHits && matches.length) groups = standardCourses(matches, grade.value);
     for (const [type, hits] of Object.entries(groups)) {
-      if (type === "lesson" && !hits.length) continue;
-      counts.push(hits.length + " " + groupNames[type].toLowerCase());
       if (!hits.length) continue;
+      counts.push(hits.length + " " + (hits.length === 1 ? typeNames : groupNames)[type].toLowerCase());
       const section = element("section");
       section.append(element("h2", groupNames[type] + " (" + hits.length + ")"));
       const list = element("ol");
@@ -531,7 +638,7 @@ function draw() {
       results.append(section);
     }
     if (matches.length) {
-      const section = standardSection(matches, vocabularyHits);
+      const section = standardSection(matches, vocabularyHits, grade.value);
       results.append(section);
       counts.push(matches.length + (matches.length === 1 ? " standard" : " standards"));
     }
@@ -551,7 +658,7 @@ function draw() {
       } else if (optionLabels.length || suggestions(query.value, grade.value).length) {
         canComplete = true;
       } else {
-        status = "No matches for ‘" + query.value.trim() + "’ " + (grade.value ? "in Grade " + grade.value : "across all grades") + ". Try different words.";
+        status = "No matches for ‘" + query.value.trim() + "’ " + (grade.value ? "in " + (grade.value.startsWith("HS") ? grade.selectedOptions[0].text : "Grade " + grade.value) : "across all grades") + ". Try different words.";
         if (normalize(query.value) === "block" && hasHits(search("base-ten blocks", grade.value))) {
           status += " Did you mean base-ten blocks?";
         }
@@ -601,15 +708,23 @@ function updateInput() {
   if (document.activeElement === query) openSuggestions();
   edit(true);
 }
+function requestedSearch() {
+  const params = new URLSearchParams(location.hash.slice(1));
+  const level = params.get("grade");
+  return {
+    text: params.get("q") || "",
+    level: Array.from(grade.options).some(option => option.value === level) ? level : "",
+  };
+}
 function restore() {
   clearTimeout(urlTimer);
   urlTimer = undefined;
   composing = false;
   outsidePress = undefined;
   closeSuggestions();
-  const params = new URLSearchParams(location.hash.slice(1));
-  query.value = params.get("q") || "";
-  grade.value = ["K","1","2","3","4"].includes(params.get("grade")) ? params.get("grade") : "";
+  const requested = requestedSearch();
+  query.value = requested.text;
+  grade.value = requested.level;
   const state = history.state || {};
   expanded = new Set(state.expanded || []);
   draw();
@@ -621,19 +736,30 @@ function restore() {
 }
 document.querySelector("form").addEventListener("submit", e => e.preventDefault());
 async function start() {
+  // The fields are usable while the local index loads. A late response must
+  // never replace a learner's edits with the original bookmark.
+  const initialHash = location.hash;
+  const initial = requestedSearch();
+  if (!query.value) query.value = initial.text;
+  if (!grade.value) grade.value = initial.level;
+  message.textContent = "Loading the math index… You can type or choose a grade now.";
+  query.addEventListener("compositionstart", () => { composing = true; });
+  query.addEventListener("compositionend", () => {
+    composing = false;
+    if (renderedQuery !== undefined) updateInput();
+  });
   const response = await fetch("index.json");
   if (!response.ok) throw Error("Search index unavailable");
   const data = await response.json();
   loadDiscovery(data);
   loadVocabulary(data);
   history.scrollRestoration = "manual";
-  restore();
+  if (location.hash === initialHash &&
+      (composing || query.value !== initial.text || grade.value !== initial.level)) {
+    edit();
+    if (document.activeElement === query) openSuggestions();
+  } else restore();
   query.addEventListener("input", updateInput);
-  query.addEventListener("compositionstart", () => { composing = true; });
-  query.addEventListener("compositionend", () => {
-    composing = false;
-    updateInput();
-  });
   query.addEventListener("focus", openSuggestions);
   query.addEventListener("blur", () => {
     composing = false;
