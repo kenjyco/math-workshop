@@ -77,8 +77,10 @@ def passages(src, ast):
     return sections
 
 
-def lesson_link(ref, sections):
+def lesson_link(ref, sections, lesson_targets=()):
     src, _, heading = ref.partition('#')
+    if ref in lesson_targets:
+        return posixpath.relpath(src, 'lessons') + '#' + heading
     require((heading, None) in sections.get(src, {}), f'Missing lesson reference {ref}')
     target = PurePosixPath(src).with_suffix('.html').as_posix()
     return posixpath.relpath(target, 'lessons') + '#' + heading
@@ -154,6 +156,8 @@ def lesson_block(block, sources, sections, render):
 def render_lessons(out, lessons, sections, evidence, links, render_blocks, navigation):
     entries = defaultdict(list)
     lesson_ids = set()
+    lesson_targets = {f'lessons/{lesson["id"]}.html#{block["id"]}' for lesson in lessons
+                      for block in lesson["blocks"] if "summary" not in block}
     for lesson in lessons:
         slug = lesson['id']
         require(re.fullmatch(ID, slug) and slug not in lesson_ids, f'Duplicate or invalid lesson ID {slug}')
@@ -182,7 +186,7 @@ def render_lessons(out, lessons, sections, evidence, links, render_blocks, navig
         practice = next((b['id'] for b in lesson['blocks'] if 'feedback' in b), None)
         jump = f'<p><a href="#{practice}">Jump to practice</a></p>' if practice else ''
 
-        readings = ''.join(f'<li><a href="{escape(lesson_link(r["target"], sections))}">{escape(r["label"])}</a></li>'
+        readings = ''.join(f'<li><a href="{escape(lesson_link(r["target"], sections, lesson_targets))}">{escape(r["label"])}</a></li>'
                            for r in lesson['reading'])
         body.append('<section><h2>Keep reading</h2><ul>' + readings + '</ul></section>')
         title = escape(lesson['title'])
