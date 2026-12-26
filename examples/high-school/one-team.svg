@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 302" width="720" height="604" role="img" aria-labelledby="title desc">
+  <title id="title">One team and six assignments</title>
+  <desc id="desc">Starting with each of A B C in turn leaves two ways to order the other two people.</desc>
+  <rect width="360" height="302" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="26" fill="#223950" text-anchor="middle">One unordered team</text>
+    <rect x="120" y="45" width="120" height="49" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="76" fill="#223950" text-anchor="middle">{A, B, C}</text>
+    <line x1="180" y1="94" x2="74" y2="146" stroke="#223950" stroke-width="2"/>
+    <rect x="34" y="146" width="80" height="92" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="74" y="181" fill="#223950" text-anchor="middle">ABC</text>
+    <text x="74" y="218" fill="#223950" text-anchor="middle">ACB</text>
+    <line x1="180" y1="94" x2="180" y2="146" stroke="#223950" stroke-width="2"/>
+    <rect x="140" y="146" width="80" height="92" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="181" fill="#223950" text-anchor="middle">BAC</text>
+    <text x="180" y="218" fill="#223950" text-anchor="middle">BCA</text>
+    <line x1="180" y1="94" x2="286" y2="146" stroke="#223950" stroke-width="2"/>
+    <rect x="246" y="146" width="80" height="92" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="286" y="181" fill="#223950" text-anchor="middle">CAB</text>
+    <text x="286" y="218" fill="#223950" text-anchor="middle">CBA</text>
+    <text x="180" y="277" fill="#223950" text-anchor="middle">Six role assignments</text>
+  </g>
+</svg>

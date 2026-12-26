@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 428" width="720" height="856" role="img" aria-labelledby="title desc">
+  <title id="title">A change at forty percent</title>
+  <desc id="desc">The solid courtyard line starts at 120 and falls to 30. The dashed hall line stays at 84. They cross at a forty percent chance of rain and eighty-four expected visitors.</desc>
+  <rect width="360" height="428" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="26" fill="#223950" text-anchor="middle">Expected number served</text>
+    <line x1="60" y1="301" x2="320" y2="301" stroke="#223950" stroke-width="1.5"/>
+    <text x="34" y="306" fill="#223950" text-anchor="middle">0</text>
+    <line x1="60" y1="241" x2="320" y2="241" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="34" y="246" fill="#223950" text-anchor="middle">30</text>
+    <line x1="60" y1="181" x2="320" y2="181" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="34" y="186" fill="#223950" text-anchor="middle">60</text>
+    <line x1="60" y1="133" x2="320" y2="133" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="34" y="138" fill="#223950" text-anchor="middle">84</text>
+    <line x1="60" y1="61" x2="320" y2="61" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="34" y="66" fill="#223950" text-anchor="middle">120</text>
+    <line x1="60.0" y1="61" x2="60.0" y2="301" stroke="#223950" stroke-width="1.5"/>
+    <text x="60.0" y="326" fill="#223950" text-anchor="middle">0%</text>
+    <line x1="112.0" y1="61" x2="112.0" y2="301" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="112.0" y="326" fill="#223950" text-anchor="middle">20%</text>
+    <line x1="164.0" y1="61" x2="164.0" y2="301" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="164.0" y="326" fill="#223950" text-anchor="middle">40%</text>
+    <line x1="216.0" y1="61" x2="216.0" y2="301" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="216.0" y="326" fill="#223950" text-anchor="middle">60%</text>
+    <line x1="268.0" y1="61" x2="268.0" y2="301" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="268.0" y="326" fill="#223950" text-anchor="middle">80%</text>
+    <line x1="320.0" y1="61" x2="320.0" y2="301" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="320.0" y="326" fill="#223950" text-anchor="middle">100%</text>
+    <line x1="60" y1="61" x2="320" y2="241" stroke="#08656b" stroke-width="3"/>
+    <line x1="60" y1="133" x2="320" y2="133" stroke="#944714" stroke-width="3" stroke-dasharray="5 4"/>
+    <circle cx="164" cy="133" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <line x1="164" y1="141" x2="164" y2="301" stroke="#223950" stroke-width="1.6" stroke-dasharray="5 4"/>
+    <text x="180" y="361" fill="#223950" text-anchor="middle">Chance of rain</text>
+    <line x1="29" y1="398" x2="60" y2="398" stroke="#08656b" stroke-width="3"/>
+    <text x="114" y="403" fill="#223950" text-anchor="middle">Courtyard</text>
+    <line x1="210" y1="398" x2="241" y2="398" stroke="#944714" stroke-width="3" stroke-dasharray="5 4"/>
+    <text x="278" y="403" fill="#223950" text-anchor="middle">Hall</text>
+  </g>
+</svg>

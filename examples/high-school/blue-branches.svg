@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 421" width="720" height="842" role="img" aria-labelledby="title desc">
+  <title id="title">Two draws with no return</title>
+  <desc id="desc">After a first blue, four blue and seven other swatches remain. After a first nonblue, five blue and six others remain.</desc>
+  <rect width="360" height="421" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="27" fill="#223950" text-anchor="middle">Without replacement</text>
+    <line x1="25" y1="202" x2="137" y2="110" stroke="#08656b" stroke-width="2"/>
+    <circle cx="25" cy="202" r="4" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="63" y="134" fill="#223950" text-anchor="middle">5/12</text>
+    <text x="156" y="115" fill="#223950" text-anchor="middle">B</text>
+    <line x1="177" y1="110" x2="290" y2="58" stroke="#08656b" stroke-width="2"/>
+    <text x="311" y="64" fill="#223950" text-anchor="middle">B</text>
+    <text x="226" y="57" fill="#223950" text-anchor="middle">4/11</text>
+    <line x1="177" y1="110" x2="290" y2="162" stroke="#08656b" stroke-width="2"/>
+    <text x="311" y="168" fill="#223950" text-anchor="middle">N</text>
+    <text x="226" y="164" fill="#223950" text-anchor="middle">7/11</text>
+    <line x1="25" y1="202" x2="137" y2="294" stroke="#08656b" stroke-width="2"/>
+    <circle cx="25" cy="202" r="4" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="63" y="280" fill="#223950" text-anchor="middle">7/12</text>
+    <text x="156" y="299" fill="#223950" text-anchor="middle">N</text>
+    <line x1="177" y1="294" x2="290" y2="242" stroke="#08656b" stroke-width="2"/>
+    <text x="311" y="248" fill="#223950" text-anchor="middle">B</text>
+    <text x="226" y="241" fill="#223950" text-anchor="middle">5/11</text>
+    <line x1="177" y1="294" x2="290" y2="346" stroke="#08656b" stroke-width="2"/>
+    <text x="311" y="352" fill="#223950" text-anchor="middle">N</text>
+    <text x="226" y="348" fill="#223950" text-anchor="middle">6/11</text>
+    <text x="180" y="394" fill="#223950" text-anchor="middle">B = blue, N = not blue</text>
+  </g>
+</svg>
