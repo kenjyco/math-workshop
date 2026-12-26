@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 230" width="360" height="230" role="img" aria-labelledby="title desc">
+  <title id="title">Every name a square earns</title>
+  <desc id="desc">Trace arrows upward. Square goes to Rectangle and Rhombus. Each goes to the same Parallelogram. Parallelogram goes to Quadrilateral.</desc>
+  <rect x="0" y="0" width="360" height="230" fill="white" stroke="none" stroke-width="1.4" />
+  <g id="square-to-rectangle">
+    <line x1="180" y1="182" x2="92" y2="148" stroke="#145f70" stroke-width="2" />
+    <polyline points="97.448,153.321 92.000,148.000 99.611,147.724" fill="none" stroke="#145f70" stroke-width="2" stroke-linejoin="round" />
+  </g>
+  <g id="square-to-rhombus">
+    <line x1="180" y1="182" x2="268" y2="148" stroke="#145f70" stroke-width="2" />
+    <polyline points="260.389,147.724 268.000,148.000 262.552,153.321" fill="none" stroke="#145f70" stroke-width="2" stroke-linejoin="round" />
+  </g>
+  <g id="rectangle-to-parallelogram">
+    <line x1="92" y1="116" x2="156" y2="90" stroke="#145f70" stroke-width="2" />
+    <polyline points="148.386,89.855 156.000,90.000 150.644,95.414" fill="none" stroke="#145f70" stroke-width="2" stroke-linejoin="round" />
+  </g>
+  <g id="rhombus-to-parallelogram">
+    <line x1="268" y1="116" x2="204" y2="90" stroke="#145f70" stroke-width="2" />
+    <polyline points="209.356,95.414 204.000,90.000 211.614,89.855" fill="none" stroke="#145f70" stroke-width="2" stroke-linejoin="round" />
+  </g>
+  <g id="parallelogram-to-quadrilateral">
+    <line x1="180" y1="58" x2="180" y2="40" stroke="#145f70" stroke-width="2" />
+    <polyline points="177.000,47.000 180.000,40.000 183.000,47.000" fill="none" stroke="#145f70" stroke-width="2" stroke-linejoin="round" />
+  </g>
+  <g id="quadrilateral">
+    <rect x="118" y="8" width="124" height="32" fill="#e5f2ed" stroke="#145f70" stroke-width="1.6" rx="5" />
+    <text x="180" y="29" font-size="14" text-anchor="middle" fill="#243850" font-family="system-ui, sans-serif">Quadrilateral</text>
+  </g>
+  <g id="parallelogram">
+    <rect x="118" y="58" width="124" height="32" fill="#e5f2ed" stroke="#145f70" stroke-width="1.6" rx="5" />
+    <text x="180" y="79" font-size="14" text-anchor="middle" fill="#243850" font-family="system-ui, sans-serif">Parallelogram</text>
+  </g>
+  <g id="rectangle">
+    <rect x="30" y="116" width="124" height="32" fill="#e5f2ed" stroke="#145f70" stroke-width="1.6" rx="5" />
+    <text x="92" y="137" font-size="14" text-anchor="middle" fill="#243850" font-family="system-ui, sans-serif">Rectangle</text>
+  </g>
+  <g id="rhombus">
+    <rect x="206" y="116" width="124" height="32" fill="#e5f2ed" stroke="#145f70" stroke-width="1.6" rx="5" />
+    <text x="268" y="137" font-size="14" text-anchor="middle" fill="#243850" font-family="system-ui, sans-serif">Rhombus</text>
+  </g>
+  <g id="square">
+    <rect x="118" y="182" width="124" height="32" fill="#e5f2ed" stroke="#145f70" stroke-width="1.6" rx="5" />
+    <text x="180" y="203" font-size="14" text-anchor="middle" fill="#243850" font-family="system-ui, sans-serif">Square</text>
+  </g>
+</svg>

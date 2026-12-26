@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 149" width="350" height="149" role="img" aria-labelledby="title desc">
+  <title id="title">Three rectangle tests</title>
+  <desc id="desc">A wide rectangle has two side lengths. Each of two different squares, one tilted, has four equal sides. Every corner has a right-angle mark.</desc>
+  <rect x="0" y="0" width="350" height="149" fill="white" stroke="none" stroke-width="1.4" />
+  <g transform="translate(0 0)">
+    <polygon points="24.000,112.000 104.000,112.000 104.000,80.000 24.000,80.000" fill="#e5f2ed" stroke="#243850" stroke-width="2" stroke-linejoin="round" />
+    <polyline points="29.600,112.000 29.600,106.400 24.000,106.400" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <line x1="64.0" y1="115.0" x2="64.0" y2="109.0" stroke="#a14e20" stroke-width="1.4" />
+    <polyline points="104.000,106.400 98.400,106.400 98.400,112.000" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <line x1="107.0" y1="97.7" x2="101.0" y2="97.7" stroke="#a14e20" stroke-width="1.4" />
+    <line x1="107.0" y1="94.3" x2="101.0" y2="94.3" stroke="#a14e20" stroke-width="1.4" />
+    <polyline points="98.400,80.000 98.400,85.600 104.000,85.600" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <line x1="64.0" y1="77.0" x2="64.0" y2="83.0" stroke="#a14e20" stroke-width="1.4" />
+    <polyline points="24.000,85.600 29.600,85.600 29.600,80.000" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <line x1="21.0" y1="94.3" x2="27.0" y2="94.3" stroke="#a14e20" stroke-width="1.4" />
+    <line x1="21.0" y1="97.7" x2="27.0" y2="97.7" stroke="#a14e20" stroke-width="1.4" />
+    <text x="17" y="138" font-size="13" text-anchor="start" fill="#243850" font-family="system-ui, sans-serif">Wide rectangle</text>
+  </g>
+  <g transform="translate(112 0)">
+    <polygon points="40.000,96.000 88.000,96.000 88.000,48.000 40.000,48.000" fill="#e5f2ed" stroke="#243850" stroke-width="2" stroke-linejoin="round" />
+    <polyline points="45.600,96.000 45.600,90.400 40.000,90.400" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <line x1="64.0" y1="99.0" x2="64.0" y2="93.0" stroke="#a14e20" stroke-width="1.4" />
+    <polyline points="88.000,90.400 82.400,90.400 82.400,96.000" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <line x1="91.0" y1="72.0" x2="85.0" y2="72.0" stroke="#a14e20" stroke-width="1.4" />
+    <polyline points="82.400,48.000 82.400,53.600 88.000,53.600" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <line x1="64.0" y1="45.0" x2="64.0" y2="51.0" stroke="#a14e20" stroke-width="1.4" />
+    <polyline points="40.000,53.600 45.600,53.600 45.600,48.000" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <line x1="37.0" y1="72.0" x2="43.0" y2="72.0" stroke="#a14e20" stroke-width="1.4" />
+    <text x="17" y="138" font-size="13" text-anchor="start" fill="#243850" font-family="system-ui, sans-serif">Square</text>
+  </g>
+  <g transform="translate(235 0)">
+    <polygon points="40.000,112.000 72.000,96.000 56.000,64.000 24.000,80.000" fill="#e5f2ed" stroke="#243850" stroke-width="2" stroke-linejoin="round" />
+    <polyline points="45.009,109.496 42.504,104.487 37.496,106.991" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <line x1="57.34164078649987" y1="106.68328157299975" x2="54.65835921350013" y2="101.31671842700025" stroke="#a14e20" stroke-width="1.4" />
+    <polyline points="69.496,90.991 64.487,93.496 66.991,98.504" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <line x1="66.68328157299975" y1="78.65835921350012" x2="61.316718427000254" y2="81.34164078649988" stroke="#a14e20" stroke-width="1.4" />
+    <polyline points="50.991,66.504 53.496,71.513 58.504,69.009" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <line x1="38.65835921350013" y1="69.31671842700025" x2="41.34164078649987" y2="74.68328157299975" stroke="#a14e20" stroke-width="1.4" />
+    <polyline points="26.504,85.009 31.513,82.504 29.009,77.496" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <line x1="29.316718427000254" y1="97.34164078649988" x2="34.683281572999746" y2="94.65835921350012" stroke="#a14e20" stroke-width="1.4" />
+    <text x="17" y="138" font-size="13" text-anchor="start" fill="#243850" font-family="system-ui, sans-serif">Tilted square</text>
+  </g>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 368 390" width="368" height="390" role="img" aria-labelledby="title desc">
+  <title id="title">Five four-sided figures</title>
+  <desc id="desc">Q has neither parallel pair, P has both. R adds four right corners, H has four equal sides, and tilted S passes both tests.</desc>
+  <rect x="0" y="0" width="368" height="390" fill="white" stroke="none" stroke-width="1.4" />
+  <g transform="translate(0 0)">
+    <text x="14" y="23" font-size="14" text-anchor="start" fill="#243850" font-family="system-ui, sans-serif">Figure Q</text>
+    <polygon points="24.000,112.000 120.000,112.000 88.000,64.000 24.000,80.000" fill="#e5f2ed" stroke="#243850" stroke-width="2" stroke-linejoin="round" />
+    <polyline points="29.600,112.000 29.600,106.400 24.000,106.400" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+  </g>
+  <g transform="translate(184 0)">
+    <text x="14" y="23" font-size="14" text-anchor="start" fill="#243850" font-family="system-ui, sans-serif">Figure P</text>
+    <polygon points="24.000,112.000 104.000,112.000 136.000,64.000 56.000,64.000" fill="#e5f2ed" stroke="#243850" stroke-width="2" stroke-linejoin="round" />
+    <line x1="64.0" y1="115.0" x2="64.0" y2="109.0" stroke="#a14e20" stroke-width="1.4" />
+    <polyline points="42.800,110.000 45.800,112.000 42.800,114.000" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <line x1="121.55316054943064" y1="91.07858608905002" x2="116.56085878340359" y2="87.75038491169866" stroke="#a14e20" stroke-width="1.4" />
+    <line x1="123.43914121659641" y1="88.24961508830134" x2="118.44683945056936" y2="84.92141391094998" stroke="#a14e20" stroke-width="1.4" />
+    <polyline points="109.546,100.075 112.875,98.688 112.875,102.294" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <polyline points="111.322,97.412 114.650,96.025 114.650,99.631" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <line x1="96.0" y1="61.0" x2="96.0" y2="67.0" stroke="#a14e20" stroke-width="1.4" />
+    <polyline points="74.800,62.000 77.800,64.000 74.800,66.000" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <line x1="38.44683945056936" y1="84.92141391094998" x2="43.439141216596425" y2="88.24961508830134" stroke="#a14e20" stroke-width="1.4" />
+    <line x1="36.560858783403575" y1="87.75038491169866" x2="41.55316054943064" y2="91.07858608905002" stroke="#a14e20" stroke-width="1.4" />
+    <polyline points="29.546,100.075 32.875,98.688 32.875,102.294" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <polyline points="31.322,97.412 34.650,96.025 34.650,99.631" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+  </g>
+  <g transform="translate(0 130)">
+    <text x="14" y="23" font-size="14" text-anchor="start" fill="#243850" font-family="system-ui, sans-serif">Figure R</text>
+    <polygon points="24.000,112.000 104.000,112.000 104.000,80.000 24.000,80.000" fill="#e5f2ed" stroke="#243850" stroke-width="2" stroke-linejoin="round" />
+    <polyline points="29.600,112.000 29.600,106.400 24.000,106.400" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <line x1="64.0" y1="115.0" x2="64.0" y2="109.0" stroke="#a14e20" stroke-width="1.4" />
+    <polyline points="42.800,110.000 45.800,112.000 42.800,114.000" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <polyline points="104.000,106.400 98.400,106.400 98.400,112.000" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <line x1="107.0" y1="97.7" x2="101.0" y2="97.7" stroke="#a14e20" stroke-width="1.4" />
+    <line x1="107.0" y1="94.3" x2="101.0" y2="94.3" stroke="#a14e20" stroke-width="1.4" />
+    <polyline points="102.000,105.680 104.000,102.680 106.000,105.680" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <polyline points="102.000,102.480 104.000,99.480 106.000,102.480" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <polyline points="98.400,80.000 98.400,85.600 104.000,85.600" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <line x1="64.0" y1="77.0" x2="64.0" y2="83.0" stroke="#a14e20" stroke-width="1.4" />
+    <polyline points="42.800,78.000 45.800,80.000 42.800,82.000" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <polyline points="24.000,85.600 29.600,85.600 29.600,80.000" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <line x1="21.0" y1="94.3" x2="27.0" y2="94.3" stroke="#a14e20" stroke-width="1.4" />
+    <line x1="21.0" y1="97.7" x2="27.0" y2="97.7" stroke="#a14e20" stroke-width="1.4" />
+    <polyline points="22.000,105.680 24.000,102.680 26.000,105.680" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <polyline points="22.000,102.480 24.000,99.480 26.000,102.480" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+  </g>
+  <g transform="translate(184 130)">
+    <text x="14" y="23" font-size="14" text-anchor="start" fill="#243850" font-family="system-ui, sans-serif">Figure H</text>
+    <polygon points="24.000,112.000 72.000,96.000 88.000,48.000 40.000,64.000" fill="#e5f2ed" stroke="#243850" stroke-width="2" stroke-linejoin="round" />
+    <line x1="48.94868329805051" y1="106.84604989415155" x2="47.05131670194949" y2="101.15395010584845" stroke="#a14e20" stroke-width="1.4" />
+    <polyline points="33.950,106.575 37.429,107.524 35.215,110.370" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <line x1="82.84604989415155" y1="72.94868329805051" x2="77.15395010584845" y2="71.05131670194949" stroke="#a14e20" stroke-width="1.4" />
+    <polyline points="73.630,84.785 76.476,82.571 77.425,86.050" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <polyline points="74.642,81.749 77.488,79.536 78.437,83.014" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <line x1="63.05131670194949" y1="53.15395010584846" x2="64.94868329805051" y2="58.84604989415154" stroke="#a14e20" stroke-width="1.4" />
+    <polyline points="49.950,58.575 53.429,59.524 51.215,62.370" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <line x1="29.15395010584846" y1="87.05131670194949" x2="34.84604989415154" y2="88.94868329805051" stroke="#a14e20" stroke-width="1.4" />
+    <polyline points="25.630,100.785 28.476,98.571 29.425,102.050" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <polyline points="26.642,97.749 29.488,95.536 30.437,99.014" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+  </g>
+  <g transform="translate(0 260)">
+    <text x="14" y="23" font-size="14" text-anchor="start" fill="#243850" font-family="system-ui, sans-serif">Figure S</text>
+    <polygon points="40.000,112.000 72.000,96.000 56.000,64.000 24.000,80.000" fill="#e5f2ed" stroke="#243850" stroke-width="2" stroke-linejoin="round" />
+    <polyline points="45.009,109.496 42.504,104.487 37.496,106.991" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <line x1="57.34164078649987" y1="106.68328157299975" x2="54.65835921350013" y2="101.31671842700025" stroke="#a14e20" stroke-width="1.4" />
+    <polyline points="45.637,106.946 49.214,107.393 47.426,110.523" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <polyline points="69.496,90.991 64.487,93.496 66.991,98.504" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <line x1="66.68328157299975" y1="78.65835921350012" x2="61.316718427000254" y2="81.34164078649988" stroke="#a14e20" stroke-width="1.4" />
+    <polyline points="66.946,90.363 67.393,86.786 70.523,88.574" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <polyline points="65.514,87.501 65.962,83.923 69.092,85.712" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <polyline points="50.991,66.504 53.496,71.513 58.504,69.009" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <line x1="38.65835921350013" y1="69.31671842700025" x2="41.34164078649987" y2="74.68328157299975" stroke="#a14e20" stroke-width="1.4" />
+    <polyline points="29.637,74.946 33.214,75.393 31.426,78.523" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <polyline points="26.504,85.009 31.513,82.504 29.009,77.496" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <line x1="29.316718427000254" y1="97.34164078649988" x2="34.683281572999746" y2="94.65835921350012" stroke="#a14e20" stroke-width="1.4" />
+    <polyline points="34.946,106.363 35.393,102.786 38.523,104.574" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+    <polyline points="33.514,103.501 33.962,99.923 37.092,101.712" fill="none" stroke="#145f70" stroke-width="1.2" stroke-linejoin="round" />
+  </g>
+</svg>

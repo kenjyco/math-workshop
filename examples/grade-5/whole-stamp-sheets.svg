@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 124" width="170" height="124" role="img" aria-labelledby="title desc">
+  <title id="title">Sheets with two stamp strips</title>
+  <desc id="desc">One reference sheet and four identical packet sheets. Each strip labeled 28 is 28/17 as long as its partner labeled 17.</desc>
+  <rect x="0" y="0" width="170" height="124" fill="white" stroke="none" stroke-width="1.4" />
+  <g id="reference-sheet">
+    <rect x="18" y="10" width="56" height="12" fill="#d1e9e8" stroke="#243850" stroke-width="1.4" />
+    <rect x="74" y="10" width="34" height="12" fill="#ffe0ca" stroke="#243850" stroke-width="1.4" />
+    <text x="46" y="19.7" font-size="9" text-anchor="middle" fill="#243850" font-family="system-ui, sans-serif" font-weight="700">28</text>
+    <text x="91" y="19.7" font-size="9" text-anchor="middle" fill="#243850" font-family="system-ui, sans-serif" font-weight="700">17</text>
+    <text x="114" y="20" font-size="10" text-anchor="start" fill="#243850" font-family="system-ui, sans-serif">Reference</text>
+  </g>
+  <g id="sheet-1">
+    <rect x="18" y="36" width="56" height="12" fill="#d1e9e8" stroke="#243850" stroke-width="1.4" />
+    <rect x="74" y="36" width="34" height="12" fill="#ffe0ca" stroke="#243850" stroke-width="1.4" />
+    <text x="46" y="45.7" font-size="9" text-anchor="middle" fill="#243850" font-family="system-ui, sans-serif" font-weight="700">28</text>
+    <text x="91" y="45.7" font-size="9" text-anchor="middle" fill="#243850" font-family="system-ui, sans-serif" font-weight="700">17</text>
+    <text x="114" y="46" font-size="10" text-anchor="start" fill="#243850" font-family="system-ui, sans-serif">Copy 1</text>
+  </g>
+  <g id="sheet-2">
+    <rect x="18" y="56" width="56" height="12" fill="#d1e9e8" stroke="#243850" stroke-width="1.4" />
+    <rect x="74" y="56" width="34" height="12" fill="#ffe0ca" stroke="#243850" stroke-width="1.4" />
+    <text x="46" y="65.7" font-size="9" text-anchor="middle" fill="#243850" font-family="system-ui, sans-serif" font-weight="700">28</text>
+    <text x="91" y="65.7" font-size="9" text-anchor="middle" fill="#243850" font-family="system-ui, sans-serif" font-weight="700">17</text>
+    <text x="114" y="66" font-size="10" text-anchor="start" fill="#243850" font-family="system-ui, sans-serif">Copy 2</text>
+  </g>
+  <g id="sheet-3">
+    <rect x="18" y="76" width="56" height="12" fill="#d1e9e8" stroke="#243850" stroke-width="1.4" />
+    <rect x="74" y="76" width="34" height="12" fill="#ffe0ca" stroke="#243850" stroke-width="1.4" />
+    <text x="46" y="85.7" font-size="9" text-anchor="middle" fill="#243850" font-family="system-ui, sans-serif" font-weight="700">28</text>
+    <text x="91" y="85.7" font-size="9" text-anchor="middle" fill="#243850" font-family="system-ui, sans-serif" font-weight="700">17</text>
+    <text x="114" y="86" font-size="10" text-anchor="start" fill="#243850" font-family="system-ui, sans-serif">Copy 3</text>
+  </g>
+  <g id="sheet-4">
+    <rect x="18" y="96" width="56" height="12" fill="#d1e9e8" stroke="#243850" stroke-width="1.4" />
+    <rect x="74" y="96" width="34" height="12" fill="#ffe0ca" stroke="#243850" stroke-width="1.4" />
+    <text x="46" y="105.7" font-size="9" text-anchor="middle" fill="#243850" font-family="system-ui, sans-serif" font-weight="700">28</text>
+    <text x="91" y="105.7" font-size="9" text-anchor="middle" fill="#243850" font-family="system-ui, sans-serif" font-weight="700">17</text>
+    <text x="114" y="106" font-size="10" text-anchor="start" fill="#243850" font-family="system-ui, sans-serif">Copy 4</text>
+  </g>
+</svg>
