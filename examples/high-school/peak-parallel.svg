@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 248" width="720" height="496" role="img" aria-labelledby="title desc">
+  <title id="title">Three angles under the parallel</title>
+  <desc id="desc">A line DE through the peak C is parallel to AB. The left and right base angles reappear on either side of the angle at C.</desc>
+  <rect width="360" height="248" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <line x1="20" y1="57" x2="340" y2="57" stroke="#08656b" stroke-width="3"/>
+    <path d="M180.0000 57.0000 L118.8756 201.0000 L241.1244 201.0000 L180.0000 57.0000" fill="none" stroke="#223950" stroke-width="3"/>
+    <text x="180" y="35" fill="#223950" text-anchor="middle">C</text>
+    <text x="22" y="37" fill="#223950" text-anchor="middle">D</text>
+    <text x="338" y="37" fill="#223950" text-anchor="middle">E</text>
+    <text x="118.87562646581691" y="228" fill="#223950" text-anchor="middle">A</text>
+    <text x="241.1243735341831" y="228" fill="#223950" text-anchor="middle">B</text>
+    <text x="131" y="94" fill="#944714" text-anchor="middle">a</text>
+    <text x="180" y="114" fill="#944714" text-anchor="middle">c</text>
+    <text x="229" y="94" fill="#944714" text-anchor="middle">b</text>
+    <text x="145" y="185" fill="#944714" text-anchor="middle">a</text>
+    <text x="215" y="185" fill="#944714" text-anchor="middle">b</text>
+  </g>
+</svg>

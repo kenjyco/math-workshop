@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 365" width="720" height="730" role="img" aria-labelledby="title desc">
+  <title id="title">One vertex and two candidates</title>
+  <desc id="desc">C is above D on a line perpendicular to the shared base. E is at the same height as D but a unit to the right.</desc>
+  <rect width="360" height="365" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <line x1="48" y1="186" x2="312" y2="186" stroke="#223950" stroke-width="2"/>
+    <path d="M48 186 L136 54 L312 186" fill="none" stroke="#08656b" stroke-width="3"/>
+    <path d="M48 186 L136 318 L312 186" fill="none" stroke="#944714" stroke-width="3"/>
+    <line x1="136" y1="54" x2="136" y2="318" stroke="#223950" stroke-width="2" stroke-dasharray="5 4"/>
+    <path d="M136 170 H152 V186" fill="none" stroke="#223950" stroke-width="2"/>
+    <circle cx="48" cy="186" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="30" y="192" fill="#223950" text-anchor="middle">A</text>
+    <circle cx="312" cy="186" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="330" y="192" fill="#223950" text-anchor="middle">B</text>
+    <circle cx="136" cy="54" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="136" y="39" fill="#223950" text-anchor="middle">C</text>
+    <circle cx="136" cy="318" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="136" y="344" fill="#223950" text-anchor="middle">D</text>
+    <circle cx="180" cy="318" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="344" fill="#223950" text-anchor="middle">E</text>
+  </g>
+</svg>

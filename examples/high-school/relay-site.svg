@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 275" width="720" height="550" role="img" aria-labelledby="title desc">
+  <title id="title">A relay on the perpendicular bisector</title>
+  <desc id="desc">The stations are eight kilometers apart. The relay is three kilometers off the road above the midpoint.</desc>
+  <rect width="360" height="275" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <line x1="20" y1="215" x2="340" y2="215" stroke="#223950" stroke-width="2"/>
+    <line x1="180" y1="24" x2="180" y2="264" stroke="#08656b" stroke-width="2" stroke-dasharray="5 4"/>
+    <path d="M180 196 H199 V215" fill="none" stroke="#223950" stroke-width="2"/>
+    <path d="M44.0000 215.0000 L180.0000 113.0000 L316.0000 215.0000" fill="none" stroke="#944714" stroke-width="3"/>
+    <circle cx="44" cy="215" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="44" y="240" fill="#223950" text-anchor="middle">A</text>
+    <circle cx="316" cy="215" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="316" y="240" fill="#223950" text-anchor="middle">B</text>
+    <circle cx="180" cy="113" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="198" y="105" fill="#223950" text-anchor="middle">P</text>
+    <circle cx="180" cy="215" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="163" y="238" fill="#223950" text-anchor="middle">M</text>
+    <text x="110" y="241" fill="#223950" text-anchor="middle">4 km</text>
+    <text x="250" y="241" fill="#223950" text-anchor="middle">4 km</text>
+    <text x="213" y="180" fill="#223950" text-anchor="middle">3 km</text>
+  </g>
+</svg>

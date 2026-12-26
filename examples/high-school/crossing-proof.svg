@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 315" width="720" height="630" role="img" aria-labelledby="title desc">
+  <title id="title">Labels around two crossings</title>
+  <desc id="desc">Two horizontal parallels meet a line rising 64 degrees above horizontal. At the upper crossing a, b, c, d go clockwise starting at upper right. Below, e, f, g, h follow the same order.</desc>
+  <rect width="360" height="315" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <line x1="25" y1="90" x2="335" y2="90" stroke="#223950" stroke-width="2"/>
+    <line x1="25" y1="224" x2="335" y2="224" stroke="#223950" stroke-width="2"/>
+    <line x1="246.81936463352304" y1="20" x2="113.18063536647698" y2="294" stroke="#08656b" stroke-width="3"/>
+    <text x="249.14415156863902" y="72.21347163797219" fill="#223950" text-anchor="middle">a</text>
+    <text x="235.46461179594053" y="131.4660681347263" fill="#223950" text-anchor="middle">b</text>
+    <text x="176.21201529918642" y="117.78652836202781" fill="#223950" text-anchor="middle">c</text>
+    <text x="189.8915550718849" y="58.53393186527368" fill="#223950" text-anchor="middle">d</text>
+    <text x="183.78798470081358" y="206.2134716379722" fill="#223950" text-anchor="middle">e</text>
+    <text x="170.1084449281151" y="265.4660681347263" fill="#223950" text-anchor="middle">f</text>
+    <text x="110.85584843136097" y="251.7865283620278" fill="#223950" text-anchor="middle">g</text>
+    <text x="124.53538820405947" y="192.53393186527367" fill="#223950" text-anchor="middle">h</text>
+  </g>
+</svg>

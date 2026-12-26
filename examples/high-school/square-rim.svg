@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 326" width="720" height="652" role="img" aria-labelledby="title desc">
+  <title id="title">A square on the rim</title>
+  <desc id="desc">Two perpendicular diameters meet at O. Joining their endpoints in cyclic order makes a square.</desc>
+  <rect width="360" height="326" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <circle cx="180" cy="163" r="118" fill="none" stroke="#08656b" stroke-width="2"/>
+    <polygon points="180.000,45.000 298.000,163.000 180.000,281.000 62.000,163.000" fill="none" stroke="#223950" stroke-width="1.6"/>
+    <path d="M180.0000 163.0000 L180.0000 45.0000" fill="none" stroke="#944714" stroke-width="2.5"/>
+    <path d="M180.0000 163.0000 L298.0000 163.0000" fill="none" stroke="#944714" stroke-width="2.5"/>
+    <path d="M180.0000 163.0000 L180.0000 281.0000" fill="none" stroke="#944714" stroke-width="2.5"/>
+    <path d="M180.0000 163.0000 L62.0000 163.0000" fill="none" stroke="#944714" stroke-width="2.5"/>
+    <path d="M180 146 H197 V163" fill="none" stroke="#223950" stroke-width="2"/>
+    <circle cx="180.0" cy="45.0" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="180.0" y="28.0" fill="#223950" text-anchor="middle">J</text>
+    <circle cx="298.0" cy="163.0" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="320.0" y="168.0" fill="#223950" text-anchor="middle">K</text>
+    <circle cx="180.0" cy="281.0" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="180.0" y="308.0" fill="#223950" text-anchor="middle">L</text>
+    <circle cx="62.0" cy="163.00000000000003" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="40.0" y="168.00000000000003" fill="#223950" text-anchor="middle">M</text>
+    <circle cx="180" cy="163" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="165" y="182" fill="#223950" text-anchor="middle">O</text>
+  </g>
+</svg>

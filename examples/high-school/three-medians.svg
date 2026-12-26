@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 297" width="720" height="594" role="img" aria-labelledby="title desc">
+  <title id="title">Three paths to one point</title>
+  <desc id="desc">The three medians AE, BD and CH meet at G, two thirds of each trip from a corner to a side midpoint.</desc>
+  <rect width="360" height="297" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <polygon points="42.000,252.000 318.000,252.000 111.000,45.000" fill="none" stroke="#223950" stroke-width="1.6"/>
+    <path d="M42.0000 252.0000 L214.5000 148.5000" fill="none" stroke="#08656b" stroke-width="2.5" stroke-dasharray="5 4"/>
+    <path d="M318.0000 252.0000 L76.5000 148.5000" fill="none" stroke="#08656b" stroke-width="2.5" stroke-dasharray="5 4"/>
+    <path d="M111.0000 45.0000 L180.0000 252.0000" fill="none" stroke="#08656b" stroke-width="2.5" stroke-dasharray="5 4"/>
+    <circle cx="42" cy="252" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="28" y="272" fill="#223950" text-anchor="middle">A</text>
+    <circle cx="318" cy="252" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="332" y="272" fill="#223950" text-anchor="middle">B</text>
+    <circle cx="111" cy="45" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="111" y="28" fill="#223950" text-anchor="middle">C</text>
+    <circle cx="76.5" cy="148.5" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="57.5" y="152.5" fill="#223950" text-anchor="middle">D</text>
+    <circle cx="214.5" cy="148.5" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="230.5" y="141.5" fill="#223950" text-anchor="middle">E</text>
+    <circle cx="180" cy="252" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="277" fill="#223950" text-anchor="middle">H</text>
+    <circle cx="157" cy="183" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="133" y="189" fill="#223950" text-anchor="middle">G</text>
+  </g>
+</svg>

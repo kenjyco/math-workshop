@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 520" width="720" height="1040" role="img" aria-labelledby="title desc">
+  <title id="title">Three kinds of tiles</title>
+  <desc id="desc">Dashed mirrors cross an oblong vertically and horizontally. A slanted parallelogram with unequal adjacent sides has a center dot and no mirror. The trapezoid has a vertical mirror.</desc>
+  <rect width="360" height="520" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="25" fill="#223950" text-anchor="middle">Rectangle</text>
+    <polygon points="84.000,54.000 276.000,54.000 276.000,146.000 84.000,146.000" fill="#d3ede9" stroke="#223950" stroke-width="1.6"/>
+    <circle cx="84" cy="54" r="5" fill="#944714" stroke="#223950" stroke-width="1.5"/>
+    <line x1="180" y1="39" x2="180" y2="161" stroke="#944714" stroke-width="2" stroke-dasharray="5 4"/>
+    <line x1="65" y1="100" x2="295" y2="100" stroke="#944714" stroke-width="2" stroke-dasharray="5 4"/>
+    <text x="180" y="196" fill="#223950" text-anchor="middle">Parallelogram</text>
+    <polygon points="114.000,225.000 294.000,225.000 246.000,317.000 66.000,317.000" fill="#d3ede9" stroke="#223950" stroke-width="1.6"/>
+    <circle cx="114" cy="225" r="5" fill="#944714" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="180" cy="271" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="367" fill="#223950" text-anchor="middle">Trapezoid</text>
+    <polygon points="122.000,396.000 238.000,396.000 280.000,488.000 80.000,488.000" fill="#d3ede9" stroke="#223950" stroke-width="1.6"/>
+    <circle cx="122" cy="396" r="5" fill="#944714" stroke="#223950" stroke-width="1.5"/>
+    <line x1="180" y1="381" x2="180" y2="503" stroke="#944714" stroke-width="2" stroke-dasharray="5 4"/>
+  </g>
+</svg>

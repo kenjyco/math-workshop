@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 305" width="720" height="610" role="img" aria-labelledby="title desc">
+  <title id="title">Two equal circles</title>
+  <desc id="desc">Circles with radius AB meet at U and V. The line through the crossings bisects AB at right angles.</desc>
+  <rect width="360" height="305" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <circle cx="130.5" cy="155" r="99" fill="none" stroke="#08656b" stroke-width="2"/>
+    <circle cx="229.5" cy="155" r="99" fill="none" stroke="#944714" stroke-width="2"/>
+    <line x1="180" y1="26" x2="180" y2="284" stroke="#223950" stroke-width="2"/>
+    <line x1="130.5" y1="155" x2="229.5" y2="155" stroke="#223950" stroke-width="2"/>
+    <path d="M180 141 H194 V155" fill="none" stroke="#223950" stroke-width="2"/>
+    <circle cx="130.5" cy="155" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="118.5" y="180" fill="#223950" text-anchor="middle">A</text>
+    <circle cx="229.5" cy="155" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="241.5" y="180" fill="#223950" text-anchor="middle">B</text>
+    <circle cx="180" cy="69.26348502534059" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="197" y="54.263485025340586" fill="#223950" text-anchor="middle">U</text>
+    <circle cx="180" cy="240.73651497465943" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="197" y="266.7365149746594" fill="#223950" text-anchor="middle">V</text>
+    <circle cx="180" cy="155" r="4" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <text x="168" y="179" fill="#223950" text-anchor="middle">M</text>
+  </g>
+</svg>
