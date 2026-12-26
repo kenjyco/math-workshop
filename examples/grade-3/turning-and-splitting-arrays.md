@@ -21,15 +21,15 @@ Label the dots across the original rows A B C D, E F G H and I J K L. After the 
 
 4 + 4 + 4 and 3 + 3 + 3 + 3 both count **12 dots**. Before the turn, there are three rows with four dots in each. After the turn, there are four rows with three dots in each. The row count and the count in each row switch roles, so **3 × 4 = 4 × 3**. This is the commutative property of multiplication.
 
-<!-- /lesson-part -->
-
-Now pack two boxes with three sleeves in each and four counters in each sleeve. The top view brackets all six sleeves together. The bottom view brackets one box at a time. The counters stay in the same numbered positions.
+**Can we change the grouping too?** Pack two boxes with three sleeves in each and four counters in each sleeve. The top view brackets all six sleeves together. The bottom view brackets one box at a time. The counters stay in the same numbered positions.
 
 ![Two boxes each enclose three sleeves of four counters. The same counters, numbered 1 through 24, stay in place in both views. One long bracket spans six sleeves; two shorter brackets span twelve counters per box.](boxes-sleeves-and-counters.svg)
 
 [Open the full-size boxes, sleeves and counters](boxes-sleeves-and-counters.svg).
 
-Follow the long bracket to count six sleeves, then count four in a sleeve: (2 × 3) × 4 = 6 × 4 = 24. Follow one short bracket to count twelve counters in a box, then count both boxes: 2 × (3 × 4) = 2 × 12 = 24. Each count includes all the sleeves once.
+Follow the long bracket to count six sleeves, then count four in a sleeve: (2 × 3) × 4 = 6 × 4 = 24. Follow one short bracket to count twelve counters in a box, then count both boxes: 2 × (3 × 4) = 2 × 12 = 24. Each count includes all the sleeves once. The factors stay in the same order. The parentheses show which two you multiply first. Changing that grouping keeps the product the same. This is the **associative property**.
+
+<!-- /lesson-part -->
 
 <!-- lesson-part: split-at-a-column -->
 
@@ -73,15 +73,19 @@ Five empty bags hold 5 × 0 = 0 buttons. Sharing zero buttons among five bags gi
 
 You have nine buttons and put one button in each bag. How many bags do you fill? Draw or make the groups, then write a division equation and a multiplication equation to check the number of bags.
 
+Line those bags up in one row. Make six such rows in all. Split each row after the fifth bag. How many bags are in the six rows altogether? Check by counting the bags in each column.
+
 <!-- /lesson-part -->
 
 <!-- lesson-part: check-one-button-per-bag -->
 
-Each group uses one button. Make a new group for each button and count the nine groups. **9 ÷ 1 = 9.** You used nine buttons at one button per bag, so the answer counts bags. In the missing-factor equation □ × 1 = 9, the box counts bags. Substitute nine and check that **9 × 1 = 9**, so the nine bags use all nine buttons.
+Each group uses one button. Make a new group for each button and count the nine groups. **9 ÷ 1 = 9.** You used nine buttons at one button per bag, so the answer counts bags. In the missing-factor equation □ × 1 = 9, the box counts bags. Substitute nine and check that **9 × 1 = 9**, so the nine bags use all nine buttons. Putting all nine into one bag would also use 9 ÷ 1, but then the nine would count buttons in that bag.
+
+Each row has five bags on one side and four on the other. All six rows continue past the split. Count 6 × 5 = 30 bags and 6 × 4 = 24 more, for **54 bags**. If you added only four to 30, you counted the right side of just one row. Check the other way around. Nine columns of six bags give 9 × 6 = 54.
 
 <!-- /lesson-part -->
 
-The same division can ask a different question. Put all nine buttons into one bag. Then 9 ÷ 1 gives nine buttons per bag, and 1 × 9 gives nine buttons in all. Each division here uses a positive divisor.
+Each division here uses a positive divisor.
 
 ## The one-digit product table
 

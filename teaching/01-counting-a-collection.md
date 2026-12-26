@@ -10,7 +10,7 @@ In Kindergarten you can start with number words. The [number path to 100](../exa
 
 [Open the full-size number path](../examples/kindergarten/hundred-counting-cells.svg).
 
-Say “thirty-seven.” Can you keep going when the row runs out? At forty, move your finger to the next row and say forty-one. You can say the words even with your eyes shut. The last word in each row tells you how far ten more steps have taken you.
+Say “twenty-eight.” Can you keep going when the row runs out? At thirty, move your finger to the next row and say thirty-one. You can say the words even with your eyes shut. The last word in each row tells you how far ten more steps have taken you.
 
 Start at one and read every cell to count by ones to 100. Then read just the row ends to count by tens to the same hundred. Try the [short stretch starting at 37](../examples/kindergarten/counting.md#start-at-37) by ones.
 
@@ -38,11 +38,15 @@ The [counting record](../examples/kindergarten/counting.md#count-a-layout-or-mak
 
 Say “one” on the ringed counter at the top. Touch each neighbor clockwise, giving it the next number word. Your last touch is the counter just left of the ring. Lift your finger before you touch the start twice. Now give the ringed counter “one” again and go the other way. Your last touch is just right of the ring. Each trip gives all twenty counters one turn.
 
+You finished on a different counter. Why did the last **word** stay the same? You touched the same counters once each. Move them into a line and you still have twenty. Try this with seven buttons. Spread them farther apart and count again. Now add one new button. Only the new button needs another word, “eight.”
+
+To **count them all**, stop when every counter has had a turn. To **make a group** for someone, listen for the number they asked for. You may have to stop while some counters are still waiting.
+
 <!-- /lesson-part -->
 
 In a line the end tells you to stop. In four rows of five, finish each row before starting another. For the ten scattered counters, move each one to a dish as you say its word. An empty mat tells you you're done.
 
-What if the mat was empty to begin with? There is nothing to touch. Write **0**. A *numeral* is a written name for a number. Cover a label on the [mats from zero to twenty](../examples/kindergarten/counting.md#write-how-many) and write the total yourself. Making a collection has a different stopping signal. If someone wants twelve buttons, stop moving them on “twelve,” even with more in the dish. Check the twelve in two rows of six.
+What if the mat was empty to begin with? There is nothing to touch. Write **0**. A *numeral* is a written name for a number. Cover a label on the [mats from zero to twenty](../examples/kindergarten/counting.md#write-how-many) and write the total yourself. Making a collection has a different stopping signal. If someone wants eight buttons, stop moving them on “eight,” even with more in the dish. Check the eight in two rows of four.
 
 ## Give each spoon a partner
 
@@ -66,7 +70,7 @@ The [number cards](../examples/kindergarten/comparing-and-sorting.md#read-the-nu
 
 [Open the full-size unsorted tiles](../examples/kindergarten/unsorted-ten-tiles.svg).
 
-Give each tile one home according to its mark. Pair the three moons with the three suns. All match. The four stars would need one more partner. We use at most ten tiles of any one kind here. Three is less than four. That puts the two tied categories first when we order by count.
+Give each tile one home according to its mark. Pair each moon with one sun. Do any moons or suns need a partner? Try the same check with stars and suns. We use at most ten tiles of any one kind here. If two groups match exactly, keep them together when you order the groups by count.
 
 You can start here with objects and number words. For a later use of pairing, [find the extra objects in a story](04-additive-stories.md) uses addition and subtraction. To [turn one observation into one mark](08-observations-to-graphs.md), you'll also need to keep each kind in its own category.
 

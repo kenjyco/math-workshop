@@ -10,6 +10,8 @@ Kindergarten · Shape names, positions and attributes
 
 ![Across the top are a square on a corner, a circle, a triangle, a rectangle and a hexagon. In the middle are a smaller turned triangle and a small sideways cylinder. At the bottom the upright cylinder stands beside a cube. A cone and a sphere are farther to the right.](shapes.svg)
 
+[Open the full-size shape collection.](shapes.svg)
+
 <!-- /lesson-part -->
 
 | Flat shape | Where to find its outline | What to follow with a finger |

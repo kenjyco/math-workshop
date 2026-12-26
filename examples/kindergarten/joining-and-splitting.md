@@ -6,13 +6,13 @@ Kindergarten · Joining, separating and splitting
 
 <!-- lesson-part: cloth-prompt -->
 
-**[K.OA.A.1](https://www.thecorestandards.org/Math/Content/K/OA/A/1/) and [K.OA.A.2](https://www.thecorestandards.org/Math/Content/K/OA/A/2/).** Ten buttons were in the dish. Someone moved some onto a cloth and covered them. You see seven still in the dish. How many are under the cover? How could you put them back to check?
+**[K.OA.A.1](https://www.thecorestandards.org/Math/Content/K/OA/A/1/) and [K.OA.A.2](https://www.thecorestandards.org/Math/Content/K/OA/A/2/).** Nine buttons were in the dish. Someone moved some onto a cloth and covered them. You see five still in the dish. How many are under the cover? How could you put them back to check?
 
 <!-- /lesson-part -->
 
 <!-- lesson-part: cloth-check -->
 
-Count from seven up to ten: eight, nine, ten. Those three counts stand for the three hidden buttons. Returning them gives 7 + 3 = 10 buttons in the dish. Move the same three out again and 10 − 3 = 7 stay in the dish.
+The five in the dish are already counted. Put one new mark on your paper each time you say the next word. Say “six, seven, eight, nine.” You made **four marks**, one for each hidden button. Put those four back. Five and four make nine. Take the same four away again and five stay in the dish.
 
 <!-- /lesson-part -->
 

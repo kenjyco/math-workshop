@@ -14,6 +14,8 @@ Use one paper strip to compare a ribbon, a cord and a shelf. Choose a strip long
 
 ![The ribbon, cord and shelf end successively farther from the same start. On a different strip five touching tiles align with both ends, five gapped tiles overshoot, and five overlapping tiles fall short.](length-strips.svg)
 
+[Open the full-size length strips.](length-strips.svg)
+
 <!-- /lesson-part -->
 
 ## When five tiles measure the strip

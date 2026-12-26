@@ -21,13 +21,15 @@ Tally each letter separately. There are **8 robins, 6 finches, 4 wrens and 2 jay
 
 The picture key makes one dot worth two sightings. From top to bottom the rows give 4 × 2 = 8 robins, 3 × 2 = 6 finches, 2 × 2 = 4 wrens and 1 × 2 = 2 jays. Counting the four robin dots as four birds would lose half the robin sightings.
 
+[Open the full-size bird graphs.](bird-graphs.svg)
+
 Start at **zero sightings** on the bar graph. Each equal step in height adds two sightings. The robin bar spans four steps, finch three, wren two and jay one. The heights therefore recover the same 8, 6, 4 and 2 as the observation record.
 
 <!-- /lesson-part -->
 
 <!-- lesson-part: touch-one-pair -->
 
-**Parent bridge.** Point to one dot and find two matching letters in the observation record. On the bar graph one vertical interval represents that same pair of sightings.
+**Parent bridge.** In the first count, point to one dot and find two matching letters in the observation record. On the bar graph one vertical interval represents that same pair of sightings.
 
 <!-- /lesson-part -->
 
@@ -41,15 +43,15 @@ How many fewer jay sightings than finch sightings? The finch bar reaches 6 and t
 
 <!-- lesson-part: combine-and-compare -->
 
-Each bar starts at zero. Each block of height stands for two sightings. The letters under the bars mean robin, finch, wren and jay.
+On another day, the recorder used a new scale. Each bar starts at zero. Each block of height stands for **three sightings**. The robin bar has three blocks, the finch bar two, the wren bar four and the jay bar one.
 
 ```text
-8 | ■
-6 | ■  ■
-4 | ■  ■  ■
-2 | ■  ■  ■  ■
-0 +------------
-    R  F  W  J
+12 |       ■
+ 9 | ■     ■
+ 6 | ■  ■  ■
+ 3 | ■  ■  ■  ■
+ 0 +------------
+     R  F  W  J
 ```
 
 How many robin and wren sightings were there together? How many more is that than the finch sightings? Check your answer by counting bar intervals.
@@ -58,7 +60,9 @@ How many robin and wren sightings were there together? How many more is that tha
 
 <!-- lesson-part: check-the-combined-bars -->
 
-Adding the two bars gives 8 + 4 = 12 combined. Subtract the six finch sightings to get 12 − 6 = **6 more sightings**. Grouping heights in steps of two gives another check. Four steps plus two less three leaves three steps, or six sightings.
+Follow the marks up from zero, 3, 6, 9, 12. The robin bar reaches 9 and the wren bar reaches 12, for **21 sightings together**. The finch bar reaches 6. Subtract to get 21 − 6 = **15 more sightings**.
+
+Check in blocks. Three plus four gives seven blocks. Take away two finch blocks and five remain. Those five blocks each stand for three sightings, so the gap is 5 × 3 = 15 sightings.
 
 <!-- /lesson-part -->
 

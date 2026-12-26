@@ -22,6 +22,8 @@ Which two regions span the full width in the band that is 4 units tall? Which tw
 
 ![A 23-by-14 rectangle with a 20-unit left column and a 3-unit right column. The upper 10-unit row has areas 200 and 30. The lower 4-unit row has areas 80 and 12.](four-region-multiplication.svg)
 
+[Open the full-size 23-by-14 rectangle.](four-region-multiplication.svg)
+
 <!-- /lesson-part -->
 
 The column headings give widths in units. The row headings give heights in units. The four areas are in square units.

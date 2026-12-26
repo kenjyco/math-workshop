@@ -34,7 +34,11 @@ Starting at zero, locate **3/1** by taking three jumps of one full unit. The lan
 
 <!-- lesson-part: compare-on-the-same-whole -->
 
-Use strips of the same length for both fractions in a comparison. If the parts have the same length, the fraction with more parts reaches farther. In thirds and sixths, each third contains two sixths. Two thirds and four sixths end at the same point, so 2/3 = 4/6.
+Use strips of the same length for both fractions in a comparison. If the parts have the same length, the fraction with more parts reaches farther. One eighth stops before two eighths. Write **1/8 < 2/8**, with the pointed end facing the smaller amount.
+
+What if the counts match instead? Cut one strip in thirds and the other in fourths. More pieces must fit across the second strip, so each fourth is shorter. One third reaches farther than one fourth, **1/3 > 1/4**.
+
+In thirds and sixths, each third contains two sixths. Two thirds and four sixths end at the same point, so 2/3 = 4/6.
 
 <!-- /lesson-part -->
 
@@ -56,8 +60,8 @@ On paper, draw a line from 0 through 1 to 2. Make the distances from 0 to 1 and 
 
 Use strips of the same length to compare each pair below. Mark the equal shares and shade the amounts. Write <, = or > and use your marks to explain each sign.
 
-- 3/8 and 5/8
-- 2/3 and 2/4
+- 5/6 and 4/6
+- 3/8 and 3/4
 
 <!-- /lesson-part -->
 
@@ -65,9 +69,9 @@ Use strips of the same length to compare each pair below. Mark the equal shares 
 
 Four quarter jumps reach 1 and four more reach 2. The eight jumps make two groups of four, so **8/4 = 2**.
 
-**3/8 < 5/8.** The eighths have the same size. Five eighths reaches two eighths farther than three eighths.
+**5/6 > 4/6.** The sixths have the same size. Five sixths reaches one sixth farther than four sixths.
 
-**2/3 > 2/4.** One third is longer than one fourth of the same whole. Taking two of each keeps that order.
+**3/8 < 3/4.** Three jumps of each kind means the jump size decides. Each eighth is shorter. Check by splitting every fourth in half. Three fourths takes up six eighths, twice the length of three eighths.
 
 <!-- /lesson-part -->
 

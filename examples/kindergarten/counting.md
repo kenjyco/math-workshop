@@ -47,13 +47,13 @@ Ask your child to touch one cell for each button you hand over. At the end of ea
 
 <!-- lesson-part: cross-the-row-prompt -->
 
-**[K.CC.A.2](https://www.thecorestandards.org/Math/Content/K/CC/A/2/).** A friend stops at 37. Starting there, count through 43. Use the path, or sketch two rows of ten spaces on paper and put 37 in the seventh space of the first row. Trace one space per word. Which number ends that row, and where does your finger go next?
+**[K.CC.A.2](https://www.thecorestandards.org/Math/Content/K/CC/A/2/).** A friend stops at 37. Starting there, count through 43. Use the path, or sketch two rows of ten spaces on paper and put 37 in the seventh space of the first row. Trace one space per word. Which number ends that row, and where does your finger go next? A friend points straight down from the last space. Show where that would take you.
 
 <!-- /lesson-part -->
 
 <!-- lesson-part: cross-the-row-check -->
 
-Say **37, 38, 39, 40, 41, 42, 43**. The next word after 37 is 38. The row ending at 40 and the row starting at 41 show where the count continues. You took three steps from 37 to the row end and three more into the next row.
+Say **37, 38, 39, 40, 41, 42, 43**. The next word after 37 is 38. At 40, move to the **first** space on the next row for 41. Straight down from 40 lands on 50. That skips all the numbers from 41 through 49. You took three steps from 37 to the row end and three more into the next row.
 
 <!-- /lesson-part -->
 
@@ -113,6 +113,8 @@ Now put a new button H beside the seven. Keep the seven already counted and say 
 <!-- lesson-part: layout-picture -->
 
 ![Four counter layouts: a line of twenty, a four-by-five rectangle, a ring of twenty with the top counter marked, and ten scattered counters.](counting-layouts.svg)
+
+[Open the full-size counter layouts.](counting-layouts.svg)
 
 <!-- /lesson-part -->
 

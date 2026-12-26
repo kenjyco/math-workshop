@@ -40,13 +40,13 @@ Read the original mat from the other end. Six beside the frame and eight inside 
 
 <!-- lesson-part: nine-five-prompt -->
 
-Draw a ten-frame with nine counters inside and five beside it. Which counters will you move to fill it? Find the sum, then undo your move to show both starting groups.
+Draw a ten-frame with nine counters inside and seven beside it. How many of the seven will you move to fill it? Find the sum, then undo your move to show both starting groups.
 
 <!-- /lesson-part -->
 
 <!-- lesson-part: nine-five-check -->
 
-One space is empty. Take one of the five outside counters and put it there. Four stay outside: 5 = 1 + 4. Now 9 + 5 = (9 + 1) + 4 = 14 counters. Return that one counter from the frame to the four. The frame holds nine again and 4 + 1 = 5 are beside it. Count on five steps from nine to check: ten, eleven, twelve, thirteen, fourteen.
+One space is empty. Move one of the seven into it. Cross that counter off the outside group as you draw it inside. Six stay outside because 7 = 1 + 6. Now **9 + 7 = (9 + 1) + 6 = 16** counters. Move that same counter back. Nine are in the frame again and 6 + 1 = 7 are beside it. Count on seven steps from nine to check, ending at sixteen.
 
 <!-- /lesson-part -->
 
@@ -96,13 +96,15 @@ Have your child say “has the same value as” at the equals sign. Cover each s
 
 <!-- lesson-part: box-prompt -->
 
-**[1.OA.D.8](https://www.thecorestandards.org/Math/Content/1/OA/D/8/).** Read the role of the box before choosing a calculation. Try both equations on paper: □ − 4 = 7 and 11 − □ = 7. In each one, say what the box names. Replace each box with your number and check the two sides.
+**[1.OA.D.8](https://www.thecorestandards.org/Math/Content/1/OA/D/8/).** A box stands for a number we have to find. Try **□ − 6 = 8** and **14 − □ = 8** on paper. Which box hides the starting amount? Which hides what you take away? Replace each box with your number and check both sides.
 
 <!-- /lesson-part -->
 
 <!-- lesson-part: box-check -->
 
-In □ − 4 = 7 the box names the starting amount. Put the four back: 7 + 4 = 11. Substitution gives 11 − 4 = 7. In 11 − □ = 7 the box names the amount removed. Count back from eleven to seven in four steps. Substitute four and check: 11 − 4 = 7. Both completed equations say seven has the same value as seven.
+In **□ − 6 = 8** the box hides the start. Put the six back with the eight that stayed. That gives 8 + 6 = **14**. Check by taking six from fourteen. Eight remain.
+
+In **14 − □ = 8** you know the start. Count the steps back to eight. Four steps take fourteen to ten and two more take ten to eight. You took away **six**. Both equations now read 14 − 6 = 8, even though the two boxes needed different numbers.
 
 <!-- /lesson-part -->
 

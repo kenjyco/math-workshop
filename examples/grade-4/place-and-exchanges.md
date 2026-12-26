@@ -76,30 +76,31 @@ Rounding chooses the nearest multiple of the requested unit. At an exact halfway
 | 749 | 100 | 700 and 800 | 49 and 51 | 700 |
 | 750 | 100 | 700 and 800 | 50 and 50 | 800 |
 | 751 | 100 | 700 and 800 | 51 and 49 | 800 |
+| 999,600 | 1,000 | 999,000 and 1,000,000 | 600 and 400 | 1,000,000 |
 | 704,009 | 10,000 | 700,000 and 710,000 | 4,009 and 5,991 | 700,000 |
 | 704,090 | 100,000 | 700,000 and 800,000 | 4,090 and 95,910 | 700,000 |
 | 770 | 1,000,000 | 0 and 1,000,000 | 770 and 999,230 | 0 |
 
 <!-- lesson-part: rebuild-and-round-prompt -->
 
-Cover the worked example. On paper, rebuild both numerals from the expanded forms below.
+On paper, rebuild both numerals from the expanded forms below.
 
-1. 700,000 + 4,000 + 9
-2. 700,000 + 4,000 + 90
+1. 500,000 + 2,000 + 60
+2. 500,000 + 2,000 + 600
 
 Read each number aloud. Explain what the zeros record. Compare the two numerals with <, = or > and point to the first place from the left that decides the comparison. Find how much you must subtract from the second number to get back to the first.
 
-**Rounding transfer.** Round 999,600 to the nearest thousand. Find the neighboring thousands, find the distance to each, and check that the two distances together make one thousand.
+**Rounding transfer.** Round 999,480 to the nearest thousand. The nearer multiple wins. If the distances tie, choose the greater one. Find the neighboring thousands, find the distance to each, and check that the two distances together make one thousand.
 
 <!-- /lesson-part -->
 
 <!-- lesson-part: rebuild-and-round-check -->
 
-Both numbers have 7 hundred-thousands, 0 ten-thousands, 4 thousands and 0 hundreds. For the first number, 0 tens and 9 ones finish **704,009** (*seven hundred four thousand nine*). For the second, 9 tens and 0 ones finish **704,090** (*seven hundred four thousand ninety*). The zeros hold the positions where there are no units of that size.
+Start with 5 hundred-thousands, 0 ten-thousands and 2 thousands in each number. For 60, write 0 hundreds, 6 tens and 0 ones. That gives **502,060** (*five hundred two thousand sixty*). For 600, write 6 hundreds, 0 tens and 0 ones. That gives **502,600** (*five hundred two thousand six hundred*). A zero keeps each empty place open.
 
-Read from the left. The first four digits match and the tens are the first to differ. Zero tens are less than nine tens, so **704,009 < 704,090**. Reversing the comparison gives **704,090 > 704,009**. The larger number has 90 in its last two places and the smaller has 9. Subtract the difference of 81 from 704,090 to recover 704,009.
+Read from the left. The first three digits match. Compare the hundreds before the tens. Zero hundreds are less than six hundreds, so **502,060 < 502,600**. The change from 60 to 600 adds 600 − 60 = 540. Check by going back, 502,600 − 540 = 502,060.
 
-**Rounding transfer.** The thousands on either side of 999,600 are 999,000 and 1,000,000. From the lower end, 999,000 + 600 = 999,600. From the upper end, 1,000,000 − 400 = 999,600. The distances are 600 and 400, and 600 + 400 = 1,000. The shorter distance is 400, so the nearest thousand is **1,000,000**. Adding one thousand to 999,000 brings the count to one million.
+**Rounding transfer.** One thousand after 999,000 is 1,000,000. From 999,480 it takes 480 steps back to 999,000 or 520 steps forward to 1,000,000. Together, 480 + 520 = 1,000. The shorter walk goes back, so the nearest thousand is **999,000**. Even a number this close to a million can be closer to the thousand below it.
 
 <!-- /lesson-part -->
 
@@ -161,25 +162,7 @@ Each mark counts one unit of its column. The ring shows which packet opens next.
 
 Every row still represents 50,002. Subtract right to left: 12 − 7 = 5, 9 − 8 = 1, 9 − 4 = 5, 9 − 0 = 9, 4 − 0 = 4. The difference is **49,515**. Add back 400, then 80, then 7: 49,915 → 49,995 → 50,002.
 
-<!-- /lesson-part -->
-
-<!-- lesson-part: practice-the-incoming-unit -->
-
-Add **59,986 and 78**. The ones are aligned below. Working from the right, record the digit you write and any unit you pass to the next place.
-
-```text
-  59986
-+    78
--------
-```
-
-Check by finding how much of 78 you need to reach 60,000, then adding the rest.
-
-<!-- /lesson-part -->
-
-<!-- lesson-part: check-the-incoming-unit -->
-
-Add 59,986 and 78. Align ones under ones. Work from the right, writing the digit kept in each column and carrying the exchanged unit one column left.
+**Try the exchange in the other direction.** In addition, ten units of a place make one unit of the next place to the left. Add 59,986 and 78. Align ones under ones. Work from the right, writing the digit kept in each column and carrying the exchanged unit one column left.
 
 ```text
   59986
@@ -213,6 +196,30 @@ Check the values moved, in ones: 10 × 1 = 10, 10 × 10 = 100, 10 × 100 = 1,000
 | Hundreds | 9 + 1 = 10 hundreds | 0 hundreds | 10 hundreds = 1 thousand |
 | Thousands | 9 + 1 = 10 thousands | 0 thousands | 10 thousands = 1 ten-thousand |
 | Ten-thousands | 5 + 1 = 6 ten-thousands | 6 ten-thousands | finished |
+
+<!-- lesson-part: practice-the-incoming-unit -->
+
+Add **69,957 and 86**. The ones are aligned below. Working from the right, record the digit you write and any unit you pass to the next place.
+
+```text
+  69957
++    86
+-------
+```
+
+Check by finding how much of 86 you need to reach 70,000, then adding the rest.
+
+<!-- /lesson-part -->
+
+<!-- lesson-part: check-the-incoming-unit -->
+
+Start with 7 + 6 = 13 ones. Keep 3 and send 1 ten to join the other tens. Now 5 + 8 + 1 = 14 tens. Keep 4 and send 1 hundred. If you got 13 tens, check for the ten that just arrived.
+
+Nine hundreds plus the new hundred make 10 hundreds. Write 0 and send 1 thousand. Nine thousands plus the new thousand make 10 thousands. Write 0 again and send 1 ten-thousand. The six ten-thousands become seven, giving **70,043**.
+
+Check by splitting 86 into 43 + 43. The first 43 brings 69,957 to 70,000. The other 43 brings it to 70,043.
+
+<!-- /lesson-part -->
 
 <!-- lesson-part: explain-the-retained-nine -->
 

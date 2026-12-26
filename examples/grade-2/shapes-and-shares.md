@@ -6,7 +6,7 @@ Grade 2 · Shapes and equal-area shares
 
 <!-- lesson-part: trace-one-side-at-a-time -->
 
-An **attribute** is a feature you can check. To draw a figure with three straight sides and three corners, mark two points along a line and a third point above the line. Draw a straight segment from the first point to the second, from the second to the third and from the third back to the first. The three sides make a **triangle**. An angle is formed where two sides meet.
+An **attribute** is a feature you can check. To draw a figure with three straight sides and three corners, mark two points along a line and a third point above the line. Draw a straight segment from the first point to the second, from the second to the third and from the third back to the first. The three sides make a **triangle**. A corner is called a **vertex**. An angle is formed where two sides meet.
 
 For four sides, mark four corners around the edge of the space you want to enclose. Join neighboring marks in order, going around the outside. Close the last side back to the first corner without crossing another side. Four straight sides and four turns make a **quadrilateral**. In each sketch, the ring marks the first corner, each numeral names one side in order, and the arrow on the last side points back to the ring.
 
@@ -38,11 +38,11 @@ Draw a pentagon and a hexagon on paper. Give the pentagon five straight sides an
 
 <!-- /lesson-part -->
 
-What shape fits a request for five straight sides and five angles? Join five points around a closed outline with straight segments, turning once at each point. Trace the drawing from the marked vertex back to the start. Five turns and five sides identify the **pentagon**. The same construction with three, four or six vertices gives the other plane figures shown below. An angle is formed where two sides meet.
-
 <!-- lesson-part: check-two-outlines -->
 
-Start at the dot on the pentagon below. After the fifth straight side you are back at the dot. On the hexagon, the sixth straight side brings you back. If you stop before the gap is closed, the outline is unfinished. If you reach the dot, stop counting before you retrace your first side. Your sides can have different lengths from the pictured ones and your drawings can point a different way. Check that each straight side meets the next at a corner and that the sides never cross. Trace each side once, counting until the outline closes at your starting mark.
+Start at the dot on the **pentagon** below. Its fifth straight side brings you back to the dot. On the **hexagon**, the sixth side brings you back. Each turn gives one angle, so the pentagon has five angles and the hexagon has six.
+
+Check your own drawings. If there is a gap, you still need a side. When you reach your mark, stop before counting the first side again. Each straight side should meet the next at a corner, with no crossings. The lengths and the way your shapes point can differ from the drawing.
 
 The cube and its net are below the four outlines. In the cube sketch, the dashed edges pass behind the solid. On the flat net, follow the four side faces and then the two end faces to check that all six are accounted for.
 
@@ -96,13 +96,13 @@ Slide one middle-cut rectangle onto the other. Their edges match. In the diagona
 
 <!-- lesson-part: rebuild-thirds-and-fourths -->
 
-On paper, start with two same-size rectangular strips. Divide one strip into thirds and the other into fourths. You can work with circles instead. Draw or move the pieces to show how each whole goes back together. How many copies of one share fill the whole in each case? How can you check that the shares are equal?
+On paper, start with two same-size rectangular strips. Make thirds on one strip and fourths on the other. Cut straight across to make pieces of equal width on each strip. Or start with two same-size circles and draw matching wedges from the center. Draw or move the pieces to show how each whole goes back together. How many copies of one share fill the whole in each case? How can you check that the shares are equal?
 
 <!-- /lesson-part -->
 
 <!-- lesson-part: check-the-rebuilt-wholes -->
 
-Three thirds fill the first whole. Four fourths fill the second whole. Check the thirds by laying one strip on top of each of the other two. All four edges line up. Now put the strips side by side. Together they cover the first sheet exactly once. Check the fourths the same way on the second sheet. For a circle, turn each piece about the center into the next space. In each case the last piece closes the whole with no gap or overlap. If you counted the cuts down the strip, trace the pieces between the cuts and include both end pieces.
+Three thirds fill the first whole. Four fourths fill the second whole. Check the thirds by laying one strip on top of each of the other two. All four edges line up. Now put the strips side by side. Together they cover the first sheet exactly once. Check the fourths the same way on the second sheet. For a circle, turn each piece about the center into the next space. In each case the last piece closes the whole with no gap or overlap. If you counted only two cuts for thirds, trace the pieces instead. There is one between those cuts and one at each end. These pieces match in shape as well as area. The different halves above show why equal area alone is enough.
 
 The top row shows the rectangular and triangular halves. In each whole, the matching pieces fit together along their cut edges.
 

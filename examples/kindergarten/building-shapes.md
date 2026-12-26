@@ -12,23 +12,25 @@ A closed outline lets your finger travel around the outside and return to the st
 
 <!-- lesson-part: stick-roof-prompt -->
 
-Find two sticks of the same length and one longer stick. The long stick should be shorter than the two short sticks laid end to end. Use clay to join the sticks and make an outline like the sloping front of a roof. Put the longest stick at the bottom.
+**[K.G.B.5](https://www.thecorestandards.org/Math/Content/K/G/B/5/).** Find two sticks of the same length and one longer stick. The long stick should be shorter than the two short sticks laid end to end. Use clay to join the sticks and make an outline like the sloping front of a roof. Put the longest stick at the bottom.
 
-Draw the outline on paper. Show where the sticks meet. Can you follow your drawing all the way back to your start without lifting your finger?
+Draw the outline on paper. Show where the sticks meet. Can you follow your drawing all the way back to your start without lifting your finger? Lift one end of a stick away from its neighbor. Where does your finger have to stop now?
 
 <!-- /lesson-part -->
 
 <!-- lesson-part: stick-roof-check -->
 
-**[K.G.B.5](https://www.thecorestandards.org/Math/Content/K/G/B/5/).** The front of a roof has two sloping edges above a straight bottom edge. How can three sticks model that triangular outline?
+The front of this roof has two sloping edges above a straight bottom edge. The three edges make a triangle.
 
 Lay the longest stick across the bottom. Put the end of one shorter stick at each end of the bottom stick. Bring their free ends together above the middle and join the three touching pairs of ends with clay. Trace from the left joint up to the roof peak, down to the right joint, then along the bottom to the starting point. The path closes.
 
 To draw the model, mark a dot for each of those three joints on paper. Connect left to peak, peak to right and right to left with straight lines. Each line stands for one stick, and each corner stands for one joint. The upper drawings show the same outline at the same size.
 
-At each joint, two stick ends touch. If your finger has to jump a gap, move the sticks or fix the line in your drawing. The top row shows the sticks and their matching outline. The bottom row shows the paper pieces for the next step.
+At each joint, two stick ends touch. Pull the ends apart at one joint. Your finger stops at an end with no neighbor. Bring the ends back together to close the gap. The top row shows the sticks and their matching outline. The bottom row shows the paper pieces for the next step.
 
 ![Above, three joined sticks and their triangular outline. Below, two triangles shown apart, fitted together along AC, then traced as rectangle ABCD with four exterior sides.](building-shapes.svg)
+
+[Open the full-size sticks and paper pieces.](building-shapes.svg)
 
 <!-- /lesson-part -->
 

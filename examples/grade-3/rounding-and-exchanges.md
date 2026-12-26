@@ -110,25 +110,29 @@ All amounts count envelopes. Combine 500 + 110 = 610, then 610 + 15 = **625 enve
 
 Rounding each original count to the nearest ten gives 370 and 260. Both counts went up. The first gained 2 in the estimate and the second gained 3. So 370 + 260 = 630. The deliveries contain **about 630 envelopes**. This estimate is 5 above the exact total of 625.
 
+What if you round the amount you **take away**? Say you need to take 28 from 50. If you take 30, you have removed two too many. Return those two to get the exact count, 50 − 30 + 2 = 22. Check that 22 + 28 = 50.
+
 <!-- /lesson-part -->
 
 ## Taking envelopes from a full carton
 
+A clerk needs 178 envelopes from a carton of 602. Count by place to take them out. Removing 100 leaves 502, removing 70 leaves 432, then removing 8 leaves 424. Or take out 180 at once and put two back, 602 − 180 + 2 = 424. Both leave 424 envelopes. Adding back 178 restores 602.
+
 <!-- lesson-part: carton-prompt -->
 
-A carton holds 602 envelopes. A clerk takes 178 for a mailing. First round both numbers to the nearest ten and label your estimate of how many are left.
+A new carton holds 713 envelopes. A clerk takes 186 for a mailing. First round both numbers to the nearest ten and label your estimate of how many are left.
 
-Find the exact number left by taking out 180 first. How many of those envelopes must you put back? Check the exact answer by adding the mailing’s envelopes back to the number left in the carton.
+Find the exact number left by taking out 190 first. How many of those envelopes must you put back? Check the exact answer by adding the mailing’s envelopes back to the number left in the carton.
 
 <!-- /lesson-part -->
 
 <!-- lesson-part: carton-check -->
 
-**Estimate.** Rounding 602 to 600 and 178 to 180 gives 600 − 180 = 420. We estimate that **about 420 envelopes** are left.
+**Estimate.** Rounding 713 to 710 and 186 to 190 gives 710 − 190 = 520. We estimate that **about 520 envelopes** are left.
 
-**Exact count.** From 602, take out 100 to leave 502 and another 80 to leave 422. You took out 180, which is 2 more than the mailing needs. Put back 2 to leave **424 envelopes** and remove exactly 178.
+**Exact count.** Start again with all 713 envelopes. Take out 100 to leave 613 and another 90 to leave 523. You took out 190, which is 4 more than the mailing needs. Put back 4 to leave **527 envelopes**. That is seven above the estimate. Rounding the start lost three and rounding the mailing removed four extra.
 
-**Restore the starting count.** Add back the 178 in the mailing. Add 100 to 424 to reach 524, then 70 to reach 594, then 8 to recover 602. If you left 422 in the carton, adding 178 would recover only 600.
+**Restore the starting count.** Add 100 to 527 to reach 627, then 80 to reach 707, then 6 to recover 713. If you left 523 in the carton, adding 186 would recover only 709.
 
 <!-- /lesson-part -->
 

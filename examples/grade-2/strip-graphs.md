@@ -8,6 +8,8 @@ Grade 2 · Measurement plots and category graphs
 
 ![Seven strips A through G share a zero on a centimeter scale. Their ends are nearest the 4, 6, 6, 3, 7, 7 and 8 cm marks in order.](sample-strips.svg)
 
+[Open the full-size seven strips.](sample-strips.svg)
+
 | Strip | Material | Endpoint on the drawing | Nearest whole centimeter |
 |---|---|---:|---:|
 | A | Paper | Just past 4 cm | 4 cm |
@@ -65,21 +67,22 @@ Each cross sits over one length. Leave the crosses separate, even where two land
 
 <!-- lesson-part: read-both-displays -->
 
-Read the line plot from left to right. Say a length once for every cross. What are the seven lengths in order, in centimeters?
+Here is a **new set of seven strips**. Read the line plot from left to right. Say a length once for every cross. What are the seven lengths in order, in centimeters?
 
 ```text
-         ×  ×
-×  ×     ×  ×  ×
+      ×
+      ×        ×
+×     ×  ×     ×
 3  4  5  6  7  8  cm
 ```
 
-Now read the material bars from their common starting line. The numbers show strips. Each space between two marks on a bar stands for one strip. How many more paper strips are there than felt strips?
+Now read the material bars from their common starting line. The numbers show strips. Each space between two marks on a bar stands for one strip. How many more felt strips are there than paper strips? Can you tell whether the shortest strip is felt?
 
 ```text
       0  1  2  3
-Paper |--|--|--|
-Felt  |--|--|
-Foil  |--|
+Paper |--|
+Felt  |--|--|--|
+Foil  |--|--|
 Cork  |--|
 ```
 
@@ -87,7 +90,9 @@ Cork  |--|
 
 <!-- lesson-part: check-both-readings -->
 
-The crosses give **3, 4, 6, 6, 7, 7, 8 cm**. Skip 5 when you say the list because its stack is empty. Match two units of the paper bar to the two felt units. One paper unit extends past them, so there is **one more paper strip**.
+The crosses give **3, 5, 5, 5, 6, 8, 8 cm**. Say 5 three times for the three crosses there. Skip 4 and 7 because their stacks are empty. Match the single paper unit to the first felt unit. Two felt units extend past it, so there are **two more felt strips**.
+
+The shortest strip rounded to 3 cm. Its cross has no material label. It could be felt or paper. Swapping their lengths would leave both graphs unchanged.
 
 <!-- /lesson-part -->
 
@@ -99,6 +104,6 @@ Can you use the graphs to find the length of strip F? The plot keeps the rounded
 
 <!-- lesson-part: ask-what-survives -->
 
-**Parent bridge.** Two crosses above 6 cm mean two strips had the same rounded length. Each unit in the paper bar instead records a strip made of paper, whatever its length. Both displays account for all seven strips.
+**Parent bridge.** In the first set, two crosses above 6 cm mean two strips had the same rounded length. Each unit in the paper bar instead records a strip made of paper, whatever its length. Both displays account for all seven strips.
 
 <!-- /lesson-part -->

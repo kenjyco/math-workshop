@@ -28,7 +28,7 @@ The first pair already has the same shaded length. Split **each** third in two, 
 
 <!-- lesson-part: use-half-as-a-benchmark -->
 
-For **3/8 < 2/3**, use half a meter as a benchmark. Three eighths falls short of 4/8 = 1/2. Two thirds reaches 4/6, past 3/6 = 1/2. Check directly on the drawing without renaming either fraction: from the common left edge the 3/8 length stops well before the 2/3 length.
+Use half a meter as a *benchmark*, a length you know that can help you compare two others. Does each length fall short of halfway or pass it? Three eighths falls short of 4/8 = 1/2. Two thirds reaches 4/6, past 3/6 = 1/2. So **3/8 < 2/3**. Check directly on the drawing without renaming either fraction: from the common left edge the 3/8 length stops well before the 2/3 length.
 
 [Open the full-size half-meter benchmark](meter-half-benchmark.svg).
 
@@ -38,11 +38,13 @@ For **3/8 < 2/3**, use half a meter as a benchmark. Three eighths falls short of
 
 <!-- lesson-part: compare-in-twelfths -->
 
-Compare **3/4 meter** and **2/3 meter**. Use the same one-meter whole. On paper, draw two strips of equal length. Divide one into fourths and the other into thirds. Rename both lengths in twelfths. Which endpoint is farther from zero, and by how much? Align the left ends of your two strips and compare where the shaded lengths end.
+Both **2/3 meter** and **5/6 meter** pass the halfway mark. How can you compare them? On paper, draw two equal strips, each representing one meter. Divide one into thirds and the other into sixths. Shade the two lengths. Rename both lengths in twelfths. Which endpoint is farther from zero, and by how much? Align the left ends of your two strips and compare where the shaded lengths end.
 
 <!-- /lesson-part -->
 
 <!-- lesson-part: check-the-twelfths -->
+
+Cut each third into four twelfths and each sixth into two twelfths. Two thirds reaches 2 × 4 = 8 twelfths. Five sixths reaches 5 × 2 = 10 twelfths. So **2/3 < 5/6**. The second strip reaches **2/12 meter** farther. Check in sixths. Two thirds is four sixths, one sixth short of five sixths.
 
 For another comparison, **3/4 > 2/3**. Cut each quarter into three twelfths. Cut each third into four twelfths. Three quarters cover 9/12 and two thirds cover 8/12. The shaded part for 3/4 meter ends one twelfth of a meter beyond the shaded part for 2/3 meter. Each comparison uses the same one-meter whole. [Earlier equivalent locations](../grade-3/names-for-one-point.md)
 

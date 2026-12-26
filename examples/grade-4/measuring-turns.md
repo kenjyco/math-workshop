@@ -30,7 +30,7 @@ A **point** marks a position. A **segment** includes both endpoints and stops th
 
 ![Separate point, segment, ray and line beside a right trapezoid. A circle below shows perpendicular radii enclosing a quarter-turn arc.](lines-and-turns.svg)
 
-In the trapezoid, the four vertices are points and the edges are segments. Imagine extending AB and DC in both directions: those lines stay parallel. AD meets both at right angles. At B the two rays starting at B through A and C make an acute interior angle. At C the rays toward B and D make an obtuse interior angle. At A the angle between AB and AD is right. A right angle measures 90°, an acute angle measures more than 0° and less than 90°, and an obtuse angle measures more than 90° and less than 180°.
+In the trapezoid, the four vertices are points and the edges are segments. Imagine extending AB and DC in both directions. The lines stay the same distance apart, so they are *parallel*. AD meets both at square corners, or right angles. It is *perpendicular* to each. At B the two rays starting at B through A and C make an acute interior angle. At C the rays toward B and D make an obtuse interior angle. At A the angle between AB and AD is right. A right angle measures 90°, an acute angle measures more than 0° and less than 90°, and an obtuse angle measures more than 90° and less than 180°.
 
 <!-- /lesson-part -->
 
@@ -38,7 +38,7 @@ In the trapezoid, the four vertices are points and the edges are segments. Imagi
 
 <!-- lesson-part: count-intervals-around-the-vertex -->
 
-An **angle** is formed by two rays with a common endpoint, the vertex. Measure the chosen turn by the arc it cuts off on a circle centered there. A full turn is 360°. One of 360 equal intervals is **one degree**, or 1/360 of a full turn. In the circle the radii enclose one of four equal quarter turns. The marked quarter-circle arc therefore spans 360 ÷ 4 = **90°**. Counting 40 adjacent one-degree intervals gives 40°, regardless of circle radius or ray length.
+An **angle** is formed by two rays with a common endpoint, the vertex. Draw a circle centered there. The part of the circle you trace as you turn from one ray to the other is an *arc*. What fraction of the circle did you trace? A full turn is 360°. One of 360 equal intervals is **one degree**, or 1/360 of a full turn. In the circle the radii enclose one of four equal quarter turns. The marked quarter-circle arc therefore spans 360 ÷ 4 = **90°**. Counting 40 adjacent one-degree intervals gives 40°, regardless of circle radius or ray length.
 
 For the quarter turn shown, start on the ray pointing right and end on the ray pointing up. The center dot is the vertex. A larger circle centered at the same point makes the quarter-circle arc longer, but the arc still covers one fourth of that circle. The turn still measures 90° as long as the rays point in the same directions.
 
@@ -76,7 +76,7 @@ At E, the ray from E through H tilts up and right from the ray from E through F.
 
 ![The rightward ray points to the boxed outer zero. The sloping ray reaches 40° on that scale and 140° on the inner scale. The dot halfway along the sloping ray points to the same tick.](protractor-right-forty.svg)
 
-**Measure from the right.** Place the center mark on the vertex and the horizontal zero line along the ray pointing right. Use the outer labels, starting at 0° on the right. Each short interval is one degree. The other ray reaches the fourth long ten-degree tick, so the angle is **40°**. The other scale reads 140° at the same mark. That is the obtuse angle made by the sloping ray and the leftward baseline. The rightward baseline selects the acute turn instead.
+**Measure from the right.** Place the center mark on the vertex and the horizontal zero line along the ray pointing right. Follow the starting ray from the vertex to its zero. Which scale starts there? Use the outer labels, starting at 0° on the right. Each short interval is one degree. The other ray reaches the fourth long ten-degree tick, so the angle is **40°**. The other scale reads 140° at the same mark. That is the obtuse angle made by the sloping ray and the leftward baseline. The rightward baseline selects the acute turn. On a different tool, follow the ray again to see which scale starts at zero.
 
 <!-- /lesson-part -->
 
@@ -136,7 +136,9 @@ The other scale starts on the right. It reads **115°** at your mark because 65�
 
 In the left drawing let x be the remaining part of the right angle. The parts share a vertex and their interiors do not overlap. **32° + x = 90°**, so x = 90° − 32° = **58°**. Check by rebuilding the quarter turn: 32° + 58° = 90°.
 
-The two parts share the sloping ray between them. That ray is only their boundary, so no one-degree interval belongs to both parts.
+These are *adjacent angles*. They share a vertex and the sloping ray between them. That ray is only their boundary, so no one-degree interval belongs to both parts.
+
+In the right drawing the whole turn is 120°. The interior ray is 45° from the start. Count the remaining intervals by subtracting. 120° − 45° = 75°, and 45° + 75° restores the whole turn.
 
 <!-- /lesson-part -->
 
@@ -156,7 +158,7 @@ Trace the sequential turn from 0° to 25° and then to 65°. Next trace both arc
 
 <!-- lesson-part: find-the-missing-part-of-a-turn -->
 
-Start from a ray pointing right. Turn counterclockwise 45° to an interior ray. From the same starting ray, the ending ray is 120° counterclockwise. Use y for the turn between the interior ray and the ending ray, staying within the 120° turn.
+Start from a ray pointing right. Turn counterclockwise 37° to an interior ray. From the same starting ray, the ending ray is 120° counterclockwise. Use y for the turn between the interior ray and the ending ray, staying within the 120° turn.
 
 Sketch and label both parts if it helps. Write an equation for the full turn, find y in degrees, and check by putting the two parts back together.
 
@@ -164,9 +166,9 @@ Sketch and label both parts if it helps. Write an equation for the full turn, fi
 
 <!-- lesson-part: check-the-missing-part-of-a-turn -->
 
-In the right drawing the whole turn is 120° from the rightward ray. The first part spans 45°. The remaining part y satisfies 45° + y = 120°, so **y = 75°**. Measuring the two sloping rays from the same baseline checks the difference, 120° − 45°.
+The 120° already includes the first 37°. Only the intervals beyond 37° belong to y. That gives **37° + y = 120°**, so y = 120° − 37° = **83°**.
 
-The two readings from the common baseline are 45° and 120°. Count the intervals after 45° through 120° to get 75°. Rebuild the whole to check: **45° + 75° = 120°**.
+Check by rebuilding the turn. 37° + 83° = 120°. Compared with the 45° start in the drawing, the first part shrank by 8° and the second grew by 8°.
 
 <!-- /lesson-part -->
 

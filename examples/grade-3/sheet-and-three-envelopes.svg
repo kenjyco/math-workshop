@@ -281,7 +281,7 @@
 <rect data-empty-stamp-slot="29" x="223" y="304" width="22" height="26" rx="2" class="open"/>
 <rect data-empty-stamp-slot="30" x="247" y="304" width="22" height="26" rx="2" class="open"/>
 </g>
-<text x="10" y="365" text-anchor="start" class="heading">Used · 12 stamps on envelopes</text>
+<text x="10" y="365" text-anchor="start" class="heading">12 stamps on envelopes</text>
 <g id="envelope-a">
 <rect x="7" y="381" width="246" height="49" rx="4" fill="#f5faf8" stroke="#273835"/>
 <path d="M8 385l18 13m209 0l17-13" class="line"/>

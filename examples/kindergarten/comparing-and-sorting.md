@@ -41,7 +41,7 @@ Bring two more cups and give each leftover spoon its own cup. There are six pair
 
 <!-- lesson-part: tiles-prompt -->
 
-**[K.MD.B.3](https://www.thecorestandards.org/Math/Content/K/MD/B/3/).** Each tile is stamped with exactly one mark. Sort by that mark into the supplied categories star, moon and sun. Which categories occur least often? Here is the handful in the order it came out of the bag.
+**[K.MD.B.3](https://www.thecorestandards.org/Math/Content/K/MD/B/3/).** Each tile is stamped with exactly one mark. Make three groups, one for each mark. Each group is a **category**. Put stars with stars, moons with moons and suns with suns. Which categories occur least often? Here is the handful in the order it came out of the bag.
 
 [![Read across each row. Moon, star, sun, star, moon. Sun, star, sun, moon, star.](unsorted-ten-tiles.svg)](unsorted-ten-tiles.svg)
 

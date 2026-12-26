@@ -36,17 +36,19 @@ Each new placement begins exactly where the last one ends. A gap skips part of t
 
 <!-- lesson-part: estimate-the-curved-trim -->
 
-The trim on a bag curves from one seam to another. It looks about as long as three 10-centimeter strips. Estimate the length of the trim in centimeters. Which measuring tool would follow the curve? Where would you put its zero?
+The trim on a new bag curves from one seam to another. It looks about as long as four 10-centimeter strips. Estimate the length of the trim in centimeters. Which measuring tool would follow the curve? Where would you put its zero?
 
-The measured length along the curve is **28 centimeters**. Is the trim longer or shorter than you estimated, and by how many centimeters? Use addition to check your answer.
+The measured length along the curve is **43 centimeters**. Is the trim longer or shorter than you estimated, and by how many centimeters? Use addition to check your answer.
 
 <!-- /lesson-part -->
 
 <!-- lesson-part: measure-the-curved-trim -->
 
-Three lengths of 10 centimeters give an estimate of **30 centimeters**. Put the zero of a flexible measuring tape at the first seam and lay the tape along the curve to the other seam. The tape reads **28 centimeters** there. A straight ruler would leave the curved path.
+Four lengths of 10 centimeters give an estimate of **40 centimeters**. Put the zero of a flexible measuring tape at the first seam. Lay the tape along the curve to the other seam. A straight line between the seams would cut across the bend.
 
-30 cm − 28 cm = **2 cm**, so the measured length is **2 centimeters shorter** than the estimate. Add the difference back to the measured length to recover the estimate, 28 cm + 2 cm = 30 cm.
+The tape reaches 43 cm, three steps past 40 cm. The trim is **3 centimeters longer** than the estimate. Check by adding, 40 cm + 3 cm = 43 cm.
+
+Compare the smaller bag below. Here three 10-centimeter strips gave an estimate of 30 cm and the tape stopped at 28 cm. This time the measurement fell 2 cm short, since 28 cm + 2 cm = 30 cm.
 
 [Open the full-size curved-tape measurement](tape-along-trim.svg).
 
@@ -64,7 +66,7 @@ Three lengths of 10 centimeters give an estimate of **30 centimeters**. Put the 
 |---|---|---|---|
 | Short edge of a page, compared with a 1-inch tile | 8 inches | Set a ruler's zero at one corner and read 9 inches at the other. | 9 inches measured, 1 inch longer than estimated. |
 | Straight shelf, compared with a 1-foot ruler | 5 feet | Place a yardstick along the edge. Mark its far end at 3 feet, then start its zero there and read 1 more foot. | 4 feet measured, 1 foot shorter than estimated. |
-| Curved trim on a bag, compared with a 10-centimeter strip | 30 centimeters | Bend a measuring tape along the trim from zero to the far seam. The end meets 28 centimeters. | 28 centimeters measured, 2 centimeters shorter than estimated. |
+| Curved trim on the smaller bag, compared with a 10-centimeter strip | 30 centimeters | Bend a measuring tape along the trim from zero to the far seam. The end meets 28 centimeters. | 28 centimeters measured, 2 centimeters shorter than estimated. |
 | Length of a room, compared with a 1-meter stride | 6 meters | Lay a meter stick along the floor starting at the wall. Move its zero to the last endpoint at each placement. Five lengths reach the other wall. | 5 meters measured, 1 meter shorter than estimated. |
 
 The ruler fits the page in one reading. The yardstick and meter stick cover longer straight spans in fewer placements. The tape follows the curve all the way around the trim. Every reading uses adjacent intervals from one endpoint to the other.
@@ -74,6 +76,8 @@ The ruler fits the page in one reading. The yardstick and meter stick cover long
 **[2.MD.A.2](https://www.thecorestandards.org/Math/Content/2/MD/A/2/).** The two scales in the upper drawing run along the same strip. Both share the same zero and end guide. Count the spaces between marks to see how 6 centimeters and 60 millimeters cover the same strip. Read its scales at any display size.
 
 ![A fixed strip runs from zero to six centimeters or sixty millimeters. Below, strips share a start at 2 cm and end at 6 and 8 cm.](ruler-spans.svg)
+
+[Open the full-size ruler scales.](ruler-spans.svg)
 
 Count the six centimeter intervals. Within each, ten smaller millimeter intervals cover exactly the same distance. Counting them by tens reaches 10, 20, 30, 40, 50, **60 millimeters**. The strip is also **6 centimeters** long. A smaller unit takes more copies because the endpoints stay fixed.
 

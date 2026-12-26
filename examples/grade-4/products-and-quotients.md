@@ -153,23 +153,23 @@ Both paths give **21 groups** and zero remaining. At 20 groups the check 4 × 20
 
 <!-- lesson-part: resume-from-eighty-seven -->
 
-You are dividing **2,487 items into groups of 6**. So far the record shows 400 groups credited, 2,400 items accounted for and 87 items left.
+You are dividing **2,939 items into groups of 7**. So far the record shows 400 groups credited, 2,800 items accounted for and 139 items left.
 
-Continue from 87. For each new step, write the groups credited, the items removed, the total groups so far and the items left. Finish when fewer than six items remain. State the total groups and the remainder, then multiply and add to rebuild 2,487. Why does the check 6 × 400 + 87 = 2,487 let you trust the paused row without showing that the division is finished?
+Continue from 139. For each new step, write the groups credited, the items removed, the total groups so far and the items left. Finish when fewer than seven items remain. State the total groups and the remainder, then multiply and add to rebuild 2,939. Why does the check 7 × 400 + 139 = 2,939 let you trust the paused row without showing that the division is finished?
 
 <!-- /lesson-part -->
 
 <!-- lesson-part: check-the-last-complete-group -->
 
-One way to continue is to credit 10 more groups. They use 60 items, leaving 410 groups so far and 27 items left. Check 6 × 410 + 27 = 2,460 + 27 = 2,487. Credit 4 more groups. They use 24 items, leaving 414 groups so far and 3 items left.
+Credit 10 more groups. They use 70 items, giving 410 groups so far and 139 − 70 = 69 items left. Check 7 × 410 + 69 = 2,870 + 69 = 2,939. Another ten groups would need 70 items. Credit 9 instead. They use 63 items, giving 419 groups and 6 items left.
 
-You can also credit 14 groups at once. They use 84 items and leave 3. That brings the total to 400 + 14 = 414 groups.
+You can also credit 19 groups at once. Twenty groups would use 140 items, one too many. One fewer group uses 140 − 7 = 133 items, leaving 139 − 133 = 6.
 
-Both paths give **414 R3**. Check 6 × 414 + 3 = 2,484 + 3 = 2,487 and 0 ≤ 3 < 6. The paused row also rebuilds 2,487. At that pause, the 87 items left still contain complete groups of six. The final 3 items are too few to make another group.
+Both paths give **419 R6**. Check 7 × 419 + 6 = 2,933 + 6 = 2,939 and 0 ≤ 6 < 7. The paused row accounted for every item, but its 139 items still held whole groups of seven. The final six cannot fill another group.
 
 <!-- /lesson-part -->
 
-For 2,487 ÷ 6 start again with zero groups. Each row removes six items for each new group. The last column adds the remaining items back to all items accounted for.
+For a different division, 2,487 ÷ 6, start again with zero groups. Each row removes six items for each new group. The last column adds the remaining items back to all items accounted for.
 
 | Groups this step | Items removed | Groups so far | Items left | Rebuild 2,487 |
 |---:|---:|---:|---:|---|
@@ -274,17 +274,36 @@ If you copy 406 as 46, it is below 400 and 6 × 46 = 276. If you copy it as 460,
 
 <!-- lesson-part: share-twelve-hundred-five -->
 
-Share **1,205 items equally among 4 shares**. Set up a place-aligned division record. Write the quotient and remainder, explain what each share gets in the tens place, and state what is left at the end. Check your result by multiplying the quotient by 4 and adding the remainder. Check that the remainder is small enough.
+Share **1,618 items equally among 4 shares**. Set up a place-aligned division record. Write the quotient and remainder, explain what each share gets in the tens place, and state what is left at the end. Check your result by multiplying the quotient by 4 and adding the remainder. Check that the remainder is small enough.
 
 <!-- /lesson-part -->
 
 <!-- lesson-part: check-twelve-hundred-five -->
 
-Exchange 1 thousand for 10 hundreds. Include the 2 hundreds to make 12 hundreds. Shared four ways, each share gets 3 hundreds and zero hundreds remain.
+Exchange the thousand and include the six hundreds. Sixteen hundreds give each share **4 hundreds**. No hundreds are left. Bring down the 1 in the tens place. One ten cannot give a whole ten to each of four shares. Write **0** above that 1 and keep the ten for the next trade.
+
+```text
+     404
+    ----
+4 ) 1618
+   -16
+    --
+     01
+     -0
+     --
+      18
+     -16
+      --
+       2
+```
+
+Open the ten into ten ones and bring in the eight ones. Eighteen ones give each share four, with two left. Check **404 R2** by rebuilding 4 × 404 + 2 = 1,616 + 2 = 1,618. Two is less than four. If you used only the last eight ones, the check would be short by ten.
+
+**Compare with 1,205 ÷ 4.** Here the zero in the quotient comes from an empty tens place in the starting amount. Exchange 1 thousand for 10 hundreds. Include the 2 hundreds to make 12 hundreds. Shared four ways, each share gets 3 hundreds and zero hundreds remain.
 
 There are zero tens from the hundreds step and zero tens in 1,205. Each share gets 0 tens. Write 0 above the dividend's tens digit. The zero holds the tens place between the 3 hundreds and the ones digit. There are still zero tens to exchange. Include the 5 ones and give 1 one to each share, leaving 1 one.
 
-Each numbered row in the drawing is one share. A filled square counts one hundred in the hundreds column or one item in the ones column. The dashed tens boxes are empty; the fifth one sits outside the rows.
+Each numbered row in the drawing is one share. A filled square counts one hundred in the hundreds column or one item in the ones column. The dashed tens boxes are empty. The fifth one sits outside the rows.
 
 ![Four shares each hold three hundreds, zero tens and one one. A fifth one is set aside as the remainder.](four-shares-of-1205.svg)
 

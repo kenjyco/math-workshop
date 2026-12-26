@@ -12,6 +12,8 @@ The rectangle is drawn to scale, 4 units across and 2 units tall. Its corners ar
 
 ![A 4-by-2 rectangle with two dashed midlines and a solid diagonal AC. Folding along the diagonal sends B to a point outside the rectangle. The construction is described below.](rectangle-reflection.svg)
 
+[Open the full-size fold lines.](rectangle-reflection.svg)
+
 ## Test the folds
 
 <!-- lesson-part: match-the-two-midlines -->

@@ -64,6 +64,7 @@ Length (inches)
 1. Write the list of all seven lengths in inches. Repeat a length for every X above its tick.
 2. Draw a second line plot in your work space. Give it the same five equally spaced ticks, labeled from 1 to 2 inches by quarters. Use your list to put one X above its length for each strip.
 3. Compare the stacks above all five ticks, including any empty tick.
+4. Suppose one strip recorded at 1¾ inches should have been at 1¼ inches. Which mark would you move? Check that you still have seven strips.
 
 <!-- /lesson-part -->
 
@@ -72,6 +73,8 @@ Length (inches)
 The seven lengths in order are **1, 1, 1½, 1¾, 1¾, 1¾ and 2 inches**.
 
 In the new plot, two strips go at 1 inch, none at 1¼ inches, one at 1½ inches, three at 1¾ inches and one at 2 inches. The stacks must match in that order. They contain **2 + 0 + 1 + 3 + 1 = 7** crosses. Leave the tick at 1¼ inches in place to keep the spacing, even though there is no cross above it.
+
+To correct the record, move one X from 1¾ to 1¼. That is two ticks left. The stacks now have 2, 1, 1, 2 and 1 marks. The total is still seven because you moved an existing mark. Adding an X without removing one would count the same strip twice.
 
 <!-- /lesson-part -->
 

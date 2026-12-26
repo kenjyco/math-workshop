@@ -10,7 +10,7 @@ Use [intervals](05-measuring-length.md) to picture the [Grade 3 rounding lines](
 
 [Open the full-size walks to 90 and 100](../examples/grade-3/nearest-ten-from-both-sides.svg).
 
-Count the gaps, not the marks, from 94 toward each end. The shorter walk is to 90. From 96 it is to 100. At 95 both walks take five steps. For a halfway whole number here choose the greater multiple. Ninety already sits on a ten. On the hundreds line, 249 and 251 sit on opposite sides of the 250 tie.
+Count the gaps, not the marks, from 94 toward each end. The shorter walk is to 90. From 96 it is to 100. At 95 both walks take five steps. For a halfway whole number here choose the greater multiple. Ninety already sits on a ten. From 300 to 400, the midpoint is 350. A start at 346 is four steps to its left and 354 is four to its right.
 
 In the [two deliveries](../examples/grade-3/rounding-and-exchanges.md#two-ways-to-count-a-delivery), the top strips show the same envelopes at each step. The enlarged boundary shows how many move from the second pile to the first. The separate bottom strip shows an estimate from the two original counts.
 

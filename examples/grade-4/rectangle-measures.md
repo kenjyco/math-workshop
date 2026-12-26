@@ -32,13 +32,15 @@ Independently count 6 + 6 + 6 + 6 = 24 tile interiors. Trace the outside, includ
 
 <!-- lesson-part: use-the-garden-perimeter -->
 
-A different rectangular garden has a perimeter of **22 m** and a length of **7 m**. Sketch its four sides. What is its width? Explain which sides share the length left after you subtract the long sides. Check by walking all four sides.
+A different rectangular garden has a perimeter of **26 m** and a length of **8 m**. Sketch its four sides. What is its width? Explain which sides share the length left after you subtract the long sides. Check by walking all four sides.
 
 <!-- /lesson-part -->
 
 <!-- lesson-part: check-the-garden-perimeter -->
 
-Remove the two long sides: 22 − 2 × 7 = 8 m. Two equal widths share that 8 m, so each is **4 m**. In the drawing, A, B, C and D name the same edges on the garden and on the straightened strip. The bottom strip groups the two long edges first.
+Two long sides use 2 × 8 = 16 m of edging. That leaves 26 − 16 = 10 m for **both** widths. Each width is 10 ÷ 2 = **5 m**. Walk the four sides to check. 8 + 5 + 8 + 5 = 26 m.
+
+Compare your sketch with the drawing of a smaller garden. Its 22 m of edging includes two 7 m sides. That leaves 22 − 2 × 7 = 8 m for two equal widths of 4 m each. In the drawing, A, B, C and D name the same edges on the garden and on the straightened strip. The bottom strip groups the two long edges first.
 
 ![The 7 m by 4 m outline straightens into a 22 m strip in walking order: 7, 4, 7, 4. Grouping the long sides sets aside 14 m and leaves 8 m split between the two equal widths.](straighten-the-garden-edging.svg)
 

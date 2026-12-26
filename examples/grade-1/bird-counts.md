@@ -56,20 +56,21 @@ The robin marks for visits 6 and 9 have no partners. That gives **two more robin
 
 <!-- lesson-part: match-wrens-and-finches -->
 
-Here are the visits in two columns of the feeder display. Match one wren visit to one finch visit in the same row. Which kind has more visits? Which visit numbers have no partner, and how many is that?
+A new watch begins. These are the visit numbers for the only two kinds of birds that came. Match one wren visit to one finch visit in the same row. Which kind has more visits? Which visit numbers have no partner, and how many is that?
 
 | Wren | Finch |
 |:---:|:---:|
-| 2 | 3 |
-| 7 | 5 |
-|   | 8 |
-|   | 10 |
+| 1 | 2 |
+| 3 | 4 |
+| 5 |   |
+| 6 |   |
+| 7 |   |
 
 <!-- /lesson-part -->
 
 <!-- lesson-part: check-the-unpaired-visits -->
 
-Visit 2 pairs with 3 and visit 7 pairs with 5. Finch visits 8 and 10 have no wren partners. That makes two more finch visits than wren visits.
+Visit 1 pairs with 2 and visit 3 pairs with 4. Wren visits 5, 6 and 7 have no finch partners. Count the three unpaired marks. The 7 names the last visit. There were five wren visits and two finch visits, so there were **three more wren visits**. Check that two pairs and three singles account for all seven visits.
 
 <!-- /lesson-part -->
 

@@ -8,6 +8,8 @@ A flat paper rectangle has a **boundary**, the line around its outside, and a **
 
 ![A centimeter square beside a grid four centimeters wide and three high. A heavy line divides one column from three. Two drawings of the same step-shaped floor show different seams.](tiles-and-floor.svg)
 
+[Open the full-size tile drawings.](tiles-and-floor.svg)
+
 Place four such squares edge to edge along the top of the paper. Fit two more identical rows underneath. The outer edges reach every paper edge. Neighboring squares meet along lines and each interior belongs to just one square. Counting the interiors by rows gives 4 + 4 + 4 = **12 cm²**. The outline itself takes no tiles.
 
 ## What changes with the tile?
@@ -36,13 +38,13 @@ To start from the product, draw **3 × 4** as three rows of four unit squares. S
 
 <!-- lesson-part: patio-prompt -->
 
-A rectangular patio is 2 m deep and 3 m wide. Sketch the patio. How much surface does it cover? Label your answer with its unit and check by counting your covering another way.
+A new rectangular patio is 3 m deep and 5 m wide. Sketch the patio. How much surface does it cover? Label your answer with its unit and check by counting your covering another way.
 
 <!-- /lesson-part -->
 
 <!-- lesson-part: patio-check -->
 
-Use squares that measure one meter along each edge. Across the width, three squares fit in a row. Two such rows cover the patio: 3 + 3 = 6. Count down the three columns instead: 2 + 2 + 2 = 6. Both counts give **6 square meters** (6 m²). Each number counts whole square-meter tiles covering the patio once.
+Use squares that measure one meter along each edge. Across the width, five squares fit in a row. Three such rows cover the patio, 5 + 5 + 5 = 15. Count down the five columns instead, 3 + 3 + 3 + 3 + 3 = 15. Both counts give **15 square meters** (15 m²). Each number counts whole square-meter tiles covering the patio once.
 
 <!-- /lesson-part -->
 
@@ -56,7 +58,7 @@ On the paper, trace one centimeter along the top and one centimeter down the sid
 
 <!-- lesson-part: read-the-stepped-floor -->
 
-Compare the two cuts of the stepped floor in the next section.
+Can a new cut change the number of square tiles on the stepped floor?
 
 Each tile in the floor plan is 1 foot on a side. Start with a room 4 feet wide and 3 feet deep. Join a 2-by-2-foot alcove on the right, aligned at the bottom. The two pieces meet along the lower two feet of the room's right edge. That seam is a line with no area.
 

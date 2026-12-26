@@ -65,17 +65,21 @@ Six counts Jo’s whole collection. Two counts only the extra buttons: 6 − 4 =
 
 <!-- lesson-part: row-prompt -->
 
-Draw one row for May’s eight buttons and another for Teo’s five. Match them. How many more does May have? Now cover Teo’s row. Use May’s eight and the difference you found to recover Teo’s count. What does each answer count?
+Draw one row for May’s nine buttons and another for Teo’s four. Match them. How many more does May have? Cover Teo’s row and use the difference to recover his count.
+
+Now May hands Teo one button. Draw the new rows. How many more does May have now?
 
 <!-- /lesson-part -->
 
 <!-- lesson-part: row-check -->
 
-The lines match five of May’s buttons with all five of Teo’s. The bracket marks only the extras in May’s row.
+Four pairs leave **five extra** buttons for May. Cover those five extras in the row of nine. The four that still show tell you Teo has **four buttons**. Check that 4 + 5 = 9.
+
+After the handoff May has eight and Teo has five. Find the new pair in the fifth column. The bracket marks only the extras in May’s row.
 
 [![May’s eight are lined up above Teo’s five. Lines connect the first five pairs. A bracket spans only May’s three extra buttons.](eight-and-five-button-rows.svg)](eight-and-five-button-rows.svg)
 
-Trace the five pairs, then count the three in the bracket: 8 − 5 = 3 more buttons for May. With Teo’s row covered, set aside the three extra from May’s eight: 8 − 3 = 5 buttons for Teo. Uncover the row and match again: 5 + 3 = 8.
+Count the three in the bracket. Now May has **8 − 5 = 3 more**. Why did the difference shrink by two? One button left May’s row and one more of her buttons got a partner.
 
 <!-- /lesson-part -->
 

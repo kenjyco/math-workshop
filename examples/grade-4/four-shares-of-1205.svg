@@ -6,10 +6,10 @@
     <text x="144" y="25" font-size="20" font-weight="700" text-anchor="middle">Share 1,205 four ways</text>
     <rect x="8" y="38" width="272" height="228" fill="white" stroke="#536b70" rx="6"/>
     <text x="144" y="62" font-size="18" font-weight="700" text-anchor="middle">12 hundreds · 0 tens · 5 ones</text>
-    <text x="37" y="93" font-size="18" font-weight="700" text-anchor="middle">Share</text>
-    <text x="106" y="93" font-size="18" font-weight="700" text-anchor="middle">Hundreds</text>
-    <text x="190" y="93" font-size="18" font-weight="700" text-anchor="middle">Tens</text>
-    <text x="245" y="93" font-size="18" font-weight="700" text-anchor="middle">Ones</text>
+    <text x="37" y="93" font-size="16" font-weight="700" text-anchor="middle">Share</text>
+    <text x="106" y="93" font-size="16" font-weight="700" text-anchor="middle">Hundreds</text>
+    <text x="190" y="93" font-size="16" font-weight="700" text-anchor="middle">Tens</text>
+    <text x="245" y="93" font-size="16" font-weight="700" text-anchor="middle">Ones</text>
     <g data-share="1">
     <rect x="17" y="105" width="254" height="34" fill="none" stroke="#536b70" rx="3"/>
     <text x="36" y="128" font-size="18" font-weight="700" text-anchor="middle">1</text>

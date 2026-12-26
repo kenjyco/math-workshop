@@ -36,15 +36,19 @@ These strategies support fluency within 100. A learner's fluency needs evidence 
 
 <!-- lesson-part: ticket-prompt -->
 
-**[2.NBT.B.6](https://www.thecorestandards.org/Math/Content/2/NBT/B/6/) · [2.NBT.B.9](https://www.thecorestandards.org/Math/Content/2/NBT/B/9/).** Four ticket packets contain 24, 37, 16 and 23 tickets. How many tickets in all? Open every packet and separate tens from loose tickets. Find the partial sum of the tens and the partial sum of the ones. Combine them. Then pair whole packets a different way. How can you tell that both methods count every ticket once?
+**[2.NBT.B.6](https://www.thecorestandards.org/Math/Content/2/NBT/B/6/) · [2.NBT.B.9](https://www.thecorestandards.org/Math/Content/2/NBT/B/9/).** Four ticket packets contain 26, 35, 14 and 18 tickets. How many tickets in all? Separate the tens from the loose tickets in each packet. Add just the tens. That gives a **partial sum**, the total for one part of the count. Find the partial sum for the ones too. Combine the two sums. Then pair whole packets a different way. How can you tell that both methods count every ticket once?
 
 <!-- /lesson-part -->
 
 <!-- lesson-part: ticket-check -->
 
-Each **partial sum** collects one place from every packet. Addition lets us change the order and grouping of parts. Every ticket still occurs once. The tens give 20 + 30 + 10 + 20 = 80 and the ones give 4 + 7 + 6 + 3 = 20. Combine the two partial sums to get **100 tickets**. Check by grouping whole packets instead. 24 + 16 = 40 and 37 + 23 = 60. The two packet pairs give 100. Remove the packets in reverse order to check the original count. From 100 take 23 to reach 77, then take 16 to reach 61, then 37 to reach 24. The last 24 empties the tray.
+The tens give 20 + 30 + 10 + 10 = 70 tickets. The ones give 6 + 5 + 4 + 8 = 23. Pack twenty of those loose tickets into two tens. Now there are nine tens and three ones, **93 tickets**.
+
+Pair the first packet with the third, 26 + 14 = 40. The other two give 35 + 18 = 53. Each packet appears once, so 40 + 53 gives the same 93 tickets. Check by taking the packets back off the tray. Subtract 18 to get 75, then 14 to get 61, then 35 to get 26. The last packet empties the tray.
 
 <!-- /lesson-part -->
+
+For comparison, here are four **different** packets. This time the ones pack into exactly two tens with none left loose. With the eight tens already bundled, that makes ten tens, or 100 tickets.
 
 | Packet | Tens contribution | Ones contribution |
 |---:|---:|---:|

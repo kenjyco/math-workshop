@@ -86,7 +86,7 @@ To build **60**, take six bundles and leave the loose-stick space empty. Check t
 
 <!-- lesson-part: tray-prompt -->
 
-**[1.NBT.B.3](https://www.thecorestandards.org/Math/Content/1/NBT/B/3/).** Match tens first. With equal tens, match loose sticks. Read each comparison from left to right.
+**[1.NBT.B.3](https://www.thecorestandards.org/Math/Content/1/NBT/B/3/).** Match tens first. With equal tens, match loose sticks. Read the signs from left to right. **>** says “is greater than,” **<** says “is less than,” and **=** says “is equal to.” The wide end of either pointed sign faces the larger count.
 
 Draw a tray for 40 and one for 39. Which holds more? Then compare 42 with 45. Write a comparison sign for each pair. Name the unit that decides each comparison and show how you checked.
 

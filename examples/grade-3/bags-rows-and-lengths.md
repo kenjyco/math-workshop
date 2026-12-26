@@ -70,15 +70,15 @@ On the ribbon, each space between consecutive labels is one 6 cm piece. Five pi
 
 <!-- lesson-part: ribbon-question -->
 
-You have a ribbon 30 cm long. You cut it into pieces that are each 6 cm long. How many pieces do you get? Give your answer with its unit. Multiply to check that your pieces use the whole ribbon.
+You have a new ribbon 32 cm long. You cut it into pieces that are each 4 cm long. How many pieces do you get? Give your answer with its unit. Multiply to check that your pieces use the whole ribbon.
 
 <!-- /lesson-part -->
 
 <!-- lesson-part: ribbon-check -->
 
-Count the spaces between marks at 0, 6, 12, 18, 24 and 30 cm. Each interval is one piece. The five intervals give 30 ÷ 6 = **5 pieces**. If you wrote “5 cm,” point to one piece. Its length is already 6 cm. Your five counts how many of those lengths fit.
+Mark 0, 4, 8, 12, 16, 20, 24, 28 and 32 cm. There are nine marks, but the first only shows where to start. Count the spaces. The eight intervals give 32 ÷ 4 = **8 pieces**. If you wrote “8 cm,” point to one piece. Its length is already 4 cm. Your eight counts how many of those lengths fit.
 
-**Check.** 5 pieces × 6 cm per piece = 30 cm.
+**Check.** 8 pieces × 4 cm per piece = 32 cm.
 
 <!-- /lesson-part -->
 
@@ -90,6 +90,6 @@ There are 42 shells on six equal trays. In 42 ÷ 6, **42 is the dividend**, the 
 
 [Open the full-size six-tray diagram](six-trays-of-shells.svg).
 
-Count five original shells on each tray: those use 30. Trace the two added shells on each tray: those use the remaining 12. All 42 are placed, so 42 ÷ 6 = 7. The **quotient** counts **7 shells per tray**. Multiply back by counting seven lots of six to reach 6, 12, 18, 24, 30, 36, 42.
+Count five original shells on each tray: those use 30. Trace the two added shells on each tray: those use the remaining 12. All 42 are placed, so 42 ÷ 6 = 7. The **quotient** counts **7 shells per tray**. Put 7 in the box to check. Count one tray at a time to reach 7, 14, 21, 28, 35, 42. Six trays of seven use every shell.
 
 Standards · [3.OA.A.1](https://www.thecorestandards.org/Math/Content/3/OA/A/1/), [3.OA.A.2](https://www.thecorestandards.org/Math/Content/3/OA/A/2/), [3.OA.A.3](https://www.thecorestandards.org/Math/Content/3/OA/A/3/), [3.OA.A.4](https://www.thecorestandards.org/Math/Content/3/OA/A/4/), [3.OA.B.6](https://www.thecorestandards.org/Math/Content/3/OA/B/6/)

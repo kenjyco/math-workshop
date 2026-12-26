@@ -84,15 +84,15 @@ Keep the unit beside each amount before and after the operation.
 
 <!-- lesson-part: share-water-among-cans -->
 
-Share **12 liters of water** equally among **three cans**. How much goes in each can? Name the unit and what it measures. In your work space, draw the cans or write a calculation, then combine the equal shares to check that they account for all the water.
+Share **15 liters of water** equally among **three cans**. How much goes in each can? Name the unit and what it measures. In your work space, draw the cans or write a calculation, then combine the equal shares to check that they account for all the water.
 
 <!-- /lesson-part -->
 
 <!-- lesson-part: check-the-equal-shares -->
 
-Give 1 L to each of the three cans in a round. Each round uses 3 L. Four rounds use all 12 L, giving **4 L in each can**. The liters measure liquid volume.
+Give 1 L to each of the three cans in a round. Each round uses 3 L. After four rounds you have used 12 L. There are 3 L left for one more round. Five rounds use all 15 L, giving **5 L in each can**. The liters measure liquid volume.
 
-Check by putting the equal shares back together. **4 L + 4 L + 4 L = 12 L**, the starting amount. Three counts the cans, so it has a different role from four, which tells how many liters go in each can.
+Check by putting the equal shares back together. **5 L + 5 L + 5 L = 15 L**, the starting amount. Three counts the cans, so it has a different role from five, which tells how many liters go in each can.
 
 <!-- /lesson-part -->
 

@@ -40,7 +40,7 @@ For weight, use an equal-arm pan balance that sits level when empty. Center one 
 
 <!-- lesson-part: compare-the-strips -->
 
-**[K.MD.A.2](https://www.thecorestandards.org/Math/Content/K/MD/A/2/).** A straight felt strip and a straight card strip lie flat side by side. Both point the same way and their starting ends are lined up. Their far ends meet. Someone places the strips in separate pans of a balance that is level when empty. After the balance settles, the card pan hangs lower.
+**[K.MD.A.2](https://www.thecorestandards.org/Math/Content/K/MD/A/2/).** A straight felt strip and a straight card strip lie flat side by side. Both point the same way and their starting ends are lined up. Their far ends meet. Someone places the strips in separate pans of an equal-arm balance that is level when empty. After the balance settles, the card pan hangs lower.
 
 What can you say about the lengths of the strips? Which strip is heavier? Tell which observation helped you answer each question. How could you check the length comparison in a new spot?
 

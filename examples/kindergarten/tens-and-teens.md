@@ -53,7 +53,7 @@ Bring in an empty ten-frame. Move the extra counter from the dashed starting spo
 
 <!-- lesson-part: sixteen-prompt -->
 
-There are sixteen loose counters. Draw two rows of five spaces for your frame. Fill the top row and then the bottom row with one counter per space. Put the counters left over beside the frame. How many extra ones are there? Cover the full frame, then uncover it and count on to rebuild sixteen.
+There are sixteen loose counters. Draw two rows of five spaces for your frame. Fill the top row and then the bottom row with one counter per space. Put the counters left over beside the frame. How many extra ones are there? Cover the full frame, then uncover it and count on to rebuild sixteen. Now slide two of the extras off the tray. How many counters are still on the tray?
 
 <!-- /lesson-part -->
 
@@ -64,6 +64,8 @@ The frame holds ten individual ones, with a counter in every cell. The two short
 [![All ten cells of a two-by-five frame are occupied. Two rows of three loose counters outside the frame make six extra ones.](sixteen-with-six-extras.svg)](sixteen-with-six-extras.svg)
 
 Touch the two full rows of five, then count the two short rows of three. Taking sixteen apart gives **16 = 10 + 6**. To build sixteen again, keep the ten visible and count on through 11, 12, 13, 14, 15, 16, touching one extra at each word.
+
+Slide two counters from a short row off the tray. One row still has three and the other has one. The full ten and those four extras make **fourteen**. Put the two back and count “fifteen, sixteen” to check.
 
 <!-- /lesson-part -->
 

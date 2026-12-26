@@ -54,13 +54,15 @@ Beyond these columns, eleven fours split into 22 + 22 = 44. The same split works
 
 <!-- lesson-part: extend-the-product-row -->
 
-In the multiplication table, row 4 ends at 16. What product belongs immediately to its right if the table continues? Explain what group the next column adds and how that group changes the total.
+In the multiplication table, row 3 ends at 12. What product belongs immediately to its right if the table continues? Explain what group the next column adds. How many ones would that new total represent if each counter stood for a ten?
 
 <!-- /lesson-part -->
 
 <!-- lesson-part: check-the-next-product -->
 
-Four groups of four make 16. Moving right to column 5 adds one more group of four, so the next entry is **16 + 4 = 20**. Check by counting five groups of four. The totals are 4, 8, 12, 16 and 20.
+Four groups of three make 12. Adding just one would give 13, as if we were stepping along an addition row. Moving right to column 5 adds a whole group of three, so the next entry is **12 + 3 = 15**. Check by counting 3, 6, 9, 12, 15.
+
+If each counter stands for a ten, the 15 counters stand for 15 tens. Ten tens make a hundred and five more tens make fifty, giving **150 ones**.
 
 <!-- /lesson-part -->
 

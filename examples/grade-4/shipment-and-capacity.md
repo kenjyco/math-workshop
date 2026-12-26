@@ -55,29 +55,27 @@ Count the eight hatched ends, one per pad. You can also subtract the prices firs
 
 <!-- lesson-part: compare-pad-counts-for-an-equal-budget -->
 
-The same shops still charge $9 and $6 for the same pad. Now you have $36 to spend at either shop. What stays fixed this time? How many more pads can you buy at the lower price? Show both purchases and use multiplication to check that each uses the full budget.
+The same shops still charge $9 and $6 for the same pad. Now you have $90 to spend at either shop. What stays fixed this time? How many more pads can you buy at the lower price? Show both purchases and use multiplication to check that each uses the full budget.
 
 <!-- /lesson-part -->
 
 <!-- lesson-part: rebuild-the-two-equal-bills -->
 
-The $36 budget stays fixed. At $9 per pad, $36 ÷ $9 per pad gives 4 pads. At $6 per pad, $36 ÷ $6 per pad gives 6 pads. Let D count how many more pads the lower-priced shop sells you. D = 6 − 4 = **2 more pads**.
+The $90 budget stays fixed. At $9 per pad, $90 buys 90 ÷ 9 = 10 pads. At $6 per pad, $90 buys 90 ÷ 6 = 15 pads. Let D count how many more pads the lower-priced shop sells you. D = 15 − 10 = **5 more pads**.
 
-Check both bills. 4 × $9 = $36 and 6 × $6 = $36. Holding the number of pads fixed gave a difference in dollars. Holding the amount spent fixed gives a difference in pads.
+Check both bills. 10 × $9 = $90 and 15 × $6 = $90. If you subtracted the prices and got 3, that measures dollars saved per pad. Here we need to compare how many pads the same budget buys.
 
 <!-- /lesson-part -->
 
-In this purchase the difference of 2 pads is smaller than either purchase count, 4 pads or 6 pads.
-
 <!-- lesson-part: say-same-amount-of-what -->
 
-**For parents.** Ask “Same amount of what?” before choosing the operations. With eight pads, multiply to find each bill. With $36 to spend, divide by the price of one pad to find each count.
+**For parents.** Ask “Same amount of what?” before choosing the operations. With eight pads, multiply to find each bill. With a fixed budget, divide by the price of one pad to find each count.
 
 <!-- /lesson-part -->
 
 <!-- lesson-part: find-the-table-rental-cost -->
 
-**Table rental.** Twenty guests arrive on one bus and twelve on another. They sit four guests per table. Each table costs $7 to rent. How much does it cost to rent the tables for everyone?
+**Table rental.** Twenty guests arrive on one bus and sixteen on another. They sit four guests per table. Each table costs $7 to rent. How much does it cost to rent the tables for everyone?
 
 Label each intermediate answer with what it counts. Check how many guests the tables seat and the charge per table.
 
@@ -85,11 +83,11 @@ Label each intermediate answer with what it counts. Check how many guests the ta
 
 <!-- lesson-part: reverse-the-table-rental -->
 
-1. 20 + 12 = **32 guests** altogether.
-2. 32 guests ÷ 4 guests per table = **8 tables**.
-3. Let T be the total cost. T = 8 × $7 = **$56 for the rental**.
+1. 20 + 16 = **36 guests** altogether.
+2. 36 guests ÷ 4 guests per table = **9 tables**.
+3. Let T be the total cost. T = 9 × $7 = **$63 for the rental**.
 
-Check the seats with 8 × 4 = 32 guests. Divide $56 among the 8 tables to recover the rate of $7 per table. At $10 per table the bill would be $80, so the actual bill should be lower. Eight answers how many tables are needed. The question asks for the bill.
+Check the seats with 9 × 4 = 36 guests. Divide $63 among the 9 tables to recover the rate of $7 per table. At $10 per table the bill would be $90, so the actual bill should be lower. Nine answers how many tables are needed. The question asks for the bill.
 
 <!-- /lesson-part -->
 
@@ -117,23 +115,23 @@ Now one rider cancels. With **1,204 riders**, 301 vehicles with four passenger s
 
 <!-- /lesson-part -->
 
+For 247 jars in cases of six, estimate with 240 or 300 jars. Those would fill 40 or 50 cases. The first estimate misses by only 7 jars and the second by 53. Even 41 cases hold only 246 jars, so the last jar needs a place in case 42.
+
 <!-- lesson-part: find-the-least-number-of-cases -->
 
-**Packing estimate.** A shipment has 247 jars. Each case has six places for jars. What is the fewest cases needed? Show the capacity of your proposed order and of one case fewer. How many cases would be enough for exactly 246 jars?
+**Packing estimate.** A new shipment has 287 jars. Each case has six places for jars. What is the fewest cases needed? Show the capacity of your proposed order and of one case fewer. How many cases would be enough for exactly 282 jars?
 
-Estimate using 240 jars and again using 300 jars. Which input is closer to 247? Explain why you still need an exact capacity check.
+Estimate using 240 jars and again using 300 jars. Which input is closer to 287? Explain why you still need an exact capacity check.
 
 <!-- /lesson-part -->
 
 <!-- lesson-part: check-the-neighboring-case-capacities -->
 
-Forty-one cases have 41 × 6 = 246 places, so one jar still needs a place. Forty-two cases have 42 × 6 = 252 places and hold all 247 jars. **42 cases are the fewest that work.** The last case holds the one leftover jar and has 252 − 247 = 5 empty places. For exactly 246 jars, 41 cases fit them all. Forty cases have only 240 places.
+Forty-seven cases have 47 × 6 = 282 places. Five jars still need a place. All five fit in **one** more case. Let B count the cases needed. B = 47 + 1 = **48 cases**. Check that 48 × 6 = 288 places, one more than needed. For exactly 282 jars, 47 cases are enough. One fewer would hold only 276.
 
-For the estimates, 240 ÷ 6 gives 40 cases and 300 ÷ 6 gives 50. The first input misses by 247 − 240 = 7 jars. The second misses by 300 − 247 = 53 jars. The closer estimate is too small to fit all the jars, and the larger estimate gives more cases than needed. Testing the two neighboring exact capacities shows the least order that works.
+For the estimates, 240 ÷ 6 gives 40 cases and 300 ÷ 6 gives 50. The first input misses by 287 − 240 = 47 jars. The second misses by 300 − 287 = 13 jars. The closer estimate would hold everything but would order two extra cases. Testing the neighboring capacities establishes the least order that works.
 
 <!-- /lesson-part -->
-
-Let B be the least number of cases needed. The 41 full cases and the case for the last jar give B = 41 + 1 = 42 cases.
 
 <!-- lesson-part: spot-the-zero-remainder -->
 
@@ -141,4 +139,4 @@ Let B be the least number of cases needed. The 41 full cases and the case for th
 
 <!-- /lesson-part -->
 
-**Parent bridge.** Label 24 “clips in one carton,” 3 “dollars per pad,” and 8 “tables” before reading the final totals. In the vehicle count, the leftover one names a rider. Seating that rider changes the number of vehicles.
+**Parent bridge.** Ask what each subtotal counts. The 24 counts clips in one carton, the $3 measures the price difference per pad, and dividing guests by seats per table gives the number of tables. In the vehicle count, the leftover one names a rider. Seating that rider changes the number of vehicles.

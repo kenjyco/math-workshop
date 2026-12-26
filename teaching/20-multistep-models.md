@@ -18,7 +18,7 @@ In the [four garden beds](../examples/grade-3/two-step-stories.md#seeds-for-four
 
 [Open the full-size four seed beds](../examples/grade-3/peas-and-beans-in-four-beds.svg).
 
-Count eight peas and three beans inside one bed. Then touch each of the four ringed beans. The estimate of forty, based on ten per bed, misses just one seed per bed, giving 44 altogether. For the [cards on one table](../examples/grade-3/two-step-stories.md#cards-for-a-table), first share 36 among six tables. Then give the two spares to the specified table. Its eight cards can be checked by setting two aside and repeating the original six-card share six times. These two-step problems use whole-number answers. Use [the role of an unknown](04-additive-stories.md), [equal groups](09-equal-groups.md) and [rounding for estimates](11-rounding-and-columns.md) to choose and check the operations.
+Count eight peas and three beans inside one bed. Then touch each of the four ringed beans. The estimate of forty, based on ten per bed, misses just one seed per bed, giving 44 altogether. Before trying the [cards on one table](../examples/grade-3/two-step-stories.md#cards-for-a-table), imagine sharing 35 cards equally among five tables. Each gets seven. Give one table three spares and it has ten. Set the spares aside and repeat the original seven-card share five times to recover 35. These two-step problems use whole-number answers. Use [the role of an unknown](04-additive-stories.md), [equal groups](09-equal-groups.md) and [rounding for estimates](11-rounding-and-columns.md) to choose and check the operations.
 
 ## Read the unit after the subtotal
 

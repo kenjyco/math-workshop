@@ -60,18 +60,19 @@ Two copies of 1,000 m give 2,000 m, so 2 km = 2,000 m. Five copies give 5,000 m,
 
 <!-- lesson-part: complete-the-five-pound-row -->
 
-One pound equals 16 ounces. Complete the row for **5 pounds**. Show how you built it from the one-pound row. Group your ounce count back into groups of 16 to check that you recover 5 pounds.
+One pound equals 16 ounces. Build the row for **5 pounds** from the one-pound row. Then use it to complete a new row for **7 pounds**. Regroup the last ounce count into groups of 16 to check it.
 
 | Pounds | Ounces |
 |---:|---:|
 | 1 | 16 |
 | 5 | ? |
+| 7 | ? |
 
 <!-- /lesson-part -->
 
 <!-- lesson-part: regroup-the-ounces -->
 
-Five pounds contain five groups of 16 ounces. **5 × 16 = 80**, so the row reads **5 pounds = 80 ounces**. Regroup 80 ounces into five groups of 16 ounces. Each group is one pound, so the five groups restore the original 5 pounds.
+Five pounds contain five groups of 16 ounces. **5 × 16 = 80**, so the row reads **5 pounds = 80 ounces**. Two more pounds add two groups of 16 ounces. Add 32 ounces to 80 ounces to get **7 pounds = 112 ounces**. Check by regrouping. The first 80 ounces make five groups of 16 and the last 32 make two more, seven pounds in all.
 
 <!-- /lesson-part -->
 
@@ -157,11 +158,13 @@ Read the scale from start to gate. Five half-kilometers make 2 1/2 km, and five 
 
 <!-- /lesson-part -->
 
-The diagram places the start, bridge and gate at horizontal coordinates 56, 272 and 416. A half-kilometer spans 72 drawing units. The measured spans of 216 and 144 recover both legs.
+Check the drawing by comparing spans. Three equal steps reach the bridge and two more reach the gate. The first leg is one half-kilometer longer than the second.
+
+**Time.** In a one-hour rehearsal, an 18-minute warmup leaves 60 − 18 = 42 minutes. Check that 18 + 42 fills the whole hour.
 
 <!-- lesson-part: find-the-minutes-remaining -->
 
-**Time.** A rehearsal lasts one hour. After 18 minutes of warmup, how many minutes remain?
+A rehearsal lasts **1 hour and 15 minutes**. After 23 minutes of warmup, how many minutes remain?
 
 Use **1 hour = 60 minutes**. Write the calculation and label the answer in minutes. Check by putting the warmup time and the remaining time together.
 
@@ -169,7 +172,7 @@ Use **1 hour = 60 minutes**. Write the calculation and label the answer in minut
 
 <!-- lesson-part: restore-the-rehearsal-hour -->
 
-1 hour = 60 minutes. Subtract the elapsed interval: 60 − 18 = **42 minutes**. Joining 18 and 42 minutes fills exactly one hour. In minutes the check is 18 + 42 = 60.
+The whole rehearsal lasts 60 + 15 = 75 minutes. The warmup has used 23 of those minutes. That leaves 75 − 23 = **52 minutes**. Check by adding the two parts. In minutes, 23 + 52 = 75, a full hour and 15 minutes.
 
 <!-- /lesson-part -->
 
@@ -233,15 +236,17 @@ Find each cross and trace its matching ribbon. Count four eighths along A and fo
 
 <!-- lesson-part: compare-the-extreme-ribbons -->
 
-How much longer is the longest ribbon than the shortest? Read the extreme occupied ticks, the leftmost and rightmost ones with a cross. Write each length in eighths of a yard, then find the difference. Count intervals on the plot and check that the shorter length plus your difference equals the longer length.
+Make a new line plot for ribbons measuring **1/4, 3/8, 3/8 and 7/8 yard**. Use equal eighth-yard intervals from 0 to 1 yard. Place a cross for each ribbon.
 
-On the plot, each cross stands for one ribbon. The scale runs from 0 to 1 yard in equal eighth-yard intervals. There is one cross at 3/8, two at 4/8 and one at 6/8. All other ticks are empty. You can sketch the scale and mark those crosses to count the intervals.
+How much longer is the longest ribbon than the shortest? Find the leftmost and rightmost ticks with a cross. Count the intervals between them, then check by adding the difference to the shorter length.
 
 <!-- /lesson-part -->
 
 <!-- lesson-part: count-and-restore-the-difference -->
 
-The shortest ribbon is at 3/8 and the longest at 6/8, the leftmost and rightmost occupied ticks. The difference is 6/8 − 3/8 = **3/8 yard**. Count the three intervals from 3/8 to 6/8 as a check. The intervals run from 3/8 to 4/8, 4/8 to 5/8 and 5/8 to 6/8. Add the difference back to check. **3/8 + 3/8 = 6/8 yard**, the longest ribbon.
+One quarter covers two eighths. Place one cross at 2/8, two at 3/8 and one at 7/8. The tallest stack tells you which length occurs twice. Look farther right for the longest ribbon.
+
+From 2/8 to 7/8 there are five intervals, so 7/8 − 2/8 = **5/8 yard**. Check the length by adding back. 2/8 + 5/8 = 7/8 yard.
 
 <!-- /lesson-part -->
 

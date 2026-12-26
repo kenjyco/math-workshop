@@ -49,13 +49,15 @@ The four flats give four hundreds, the empty space gives zero tens and the six s
 
 <!-- lesson-part: hundred-prompt -->
 
-**[2.NBT.A.1.b](https://www.thecorestandards.org/Math/Content/2/NBT/A/1/b/).** Rebuild seven hundred using only hundred-flats. Draw the tray with places for hundreds, tens and ones. Write its numeral. What does each zero tell you? Exchange your flats for rods to check your total.
+**[2.NBT.A.1.b](https://www.thecorestandards.org/Math/Content/2/NBT/A/1/b/).** Rebuild seven hundred using only hundred-flats. Draw the tray with places for hundreds, tens and ones. Write its numeral. What does each zero tell you? Trade just two flats for rods. How many flats and how many rods are on the tray now? Does the numeral change? Check by trading the rest for rods.
 
 <!-- /lesson-part -->
 
 <!-- lesson-part: hundred-check -->
 
-Write **700**. Seven flats fill the hundreds place. The first zero counts loose rods in the tens place. The last zero counts loose ones. Both places are empty. Exchange each flat for ten rods. Seven groups of ten rods make seventy rods, worth 700 ones. Group the rods by tens again to recover the seven flats.
+Write **700**. Seven flats fill the hundreds place. There are zero loose tens and zero loose ones.
+
+Each flat trades for ten rods. After two trades the tray holds **five flats and twenty rods**. Those rods still hold two hundreds, so the total is 500 + 200 = 700. The numeral stays the same. Trading the last five flats gives fifty more rods. Group all seventy rods by tens again to recover the seven flats.
 
 <!-- /lesson-part -->
 
@@ -73,7 +75,7 @@ How would a tray look with only flats? Read each row both ways. Going from the n
 | □ □ □ □ □ □ □ □ | 8 | 0 | 0 | 800 |
 | □ □ □ □ □ □ □ □ □ | 9 | 0 | 0 | 900 |
 
-For example, rebuild 700 as seven flats. Replacing each with ten rods gives seventy rods. Counting those by tens returns 700 ones. Adding one flat moves down one row of the table, adding exactly 100 ones.
+For example, rebuild 400 as four flats. Replacing each with ten rods gives forty rods. Counting those by tens returns 400 ones. Adding one flat moves down one row of the table, adding exactly 100 ones.
 
 ## Counting across a hundred
 

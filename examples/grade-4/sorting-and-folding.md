@@ -62,7 +62,7 @@ Make one list for outlines with parallel sides and one for outlines with perpend
 
 Only the third outline goes on the **parallel** list. A to B and D to C run the same way. So do B to C and A to D. Each pair follows separate lines. In each of the triangles every pair of sides meets at a vertex.
 
-The **perpendicular** list contains the first and third outlines. In the first, two right and one up turns a quarter turn to one left and two up, so AB and AC meet at a right angle. The other two angles of this right triangle are acute. In the third, the direction from A to B turns a quarter turn to the direction from B to C. The opposite sides are parallel, giving a right angle at every corner. The perpendicular pairs are AB and BC, BC and CD, CD and DA, and DA and AB.
+The **perpendicular** list contains the first and third outlines. In the first, two right and one up turns a quarter turn to one left and two up, so AB and AC meet at a right angle. The other two angles of this right triangle are acute. In the third, turn the move from A to B a quarter turn clockwise. Four right and two up becomes two right and four down. From B to C you go one right and two down, half as far in that same direction. The opposite sides are parallel, giving a right angle at every corner. The perpendicular pairs are AB and BC, BC and CD, CD and DA, and DA and AB.
 
 In the second outline the angle at A fits inside a paper corner. From A the paper corner that starts one right and two up reaches toward two left and one up. The side toward C stays inside that turn because it goes less far left and farther up. At B and C each sloping side stays inside the paper corner between the level side and a grid line straight down. All three angles are acute. This outline goes on neither list.
 
@@ -94,7 +94,7 @@ Start with the [4-by-2 rectangle and its diagonal test](../rectangle-reflection.
 
 ![The 4-by-2 rectangle matches across both midlines. On diagonal AC, A and C stay fixed, but B reflects to a point below the rectangle.](../rectangle-reflection.svg)
 
-Across the horizontal midline the top and bottom corners are each 1 unit from the fold. Across the vertical midline the left and right corners are each 2 units from it. Each edge lands on the segment joining its reflected endpoints, so both midlines work. The equal-area halves along diagonal AC each contain 4 square units. Yet reflecting B across AC lands outside the rectangle. To check the picture, use its drawing coordinates: B is (322, 80), the perpendicular foot is (274, 176), and the reflected point is (226, 272), below the bottom at 200. Each half of that trip moves 48 left and 96 down. A diagonal step of two right and one down turns a quarter turn to one left and two down. Equal areas alone do not make the boundaries coincide. The two long edges must map to long edges. Their midpoints must either stay fixed or swap, leaving just the two midlines as possible axes.
+Across the horizontal midline the top and bottom corners are each 1 unit from the fold. Across the vertical midline the left and right corners are each 2 units from it. Each edge lands on the segment joining its reflected endpoints, so both midlines work. The equal-area halves along diagonal AC each contain 4 square units. Yet reflecting B across AC lands outside the rectangle. Trace the dotted line from B to the crease. Check the square corner with a piece of paper. Continue just as far in the same direction to the reflected point. The two matching tick marks show the equal distances. Equal areas alone do not make the boundaries coincide. The two long edges must map to long edges. Their midpoints must either stay fixed or swap, leaving just the two midlines as possible axes.
 
 <!-- lesson-part: draw-and-test-two-folds -->
 
@@ -104,6 +104,8 @@ Draw these two outlines on square grid paper. Use a grid square's side for one l
 2. **Triangle.** Draw a level base four units long. From the right end draw a side straight up for three units. Join its top to the left end of the base. The sloping side measures five units on the same scale.
 
 Draw every line of symmetry you can find. For each line, show where the corners and sides land. Explain how you know your list is complete for each outline.
+
+Now change each figure. Mark **only corner A** of the square with a dot. Which folds still match the outline and the dot? Extend the triangle’s base four more units to the right. Join that new end to the top and erase the old upright side. How many folds match the new triangle? Explain how the two sloping sides help you decide.
 
 <!-- /lesson-part -->
 
@@ -121,8 +123,10 @@ To finish the search, notice that a fold has to keep opposite corners opposite. 
 
 **Triangle.** The sides of this triangle measure three, four and five units. A triangle with all different side lengths is **scalene**. A fold that matches this triangle to itself has to send each side onto itself because each length appears just once. Each corner, where two of those sides meet, then has to land on itself. A corner can stay put only on the crease. No straight line runs through all three corners, so the triangle has **zero lines of symmetry**.
 
-<!-- /lesson-part -->
+**After the changes.** The dot must stay at A. Of the square’s four folds, only **diagonal AC** passes through A. The other three move the dot to an unmarked corner.
 
-The triangle is drawn at 30 drawing units per length unit. The sloping side spans 120 drawing units across and 90 up, for a length of 150 drawing units, or 5 on the same scale.
+The new triangle has an eight-unit base. Fold on the old upright line. The base ends each lie four units from it, so they swap. The top stays fixed and the sloping sides match. Each is five units long. The eight-unit edge has to land on itself. Folding along it would send the top below the base, so its ends must swap. Only the line through the top and the middle of the base does that. There is **one line of symmetry**.
+
+<!-- /lesson-part -->
 
 **Parent bridge.** The rectangle diagonal divides the inside evenly. Follow just the off-axis corner through a fold and see where its two edges land. A true fold matches the outline as well as the area.

@@ -50,6 +50,8 @@ Eight pairs use sixteen counters, leaving one of the seventeen without a partner
 
 ![One row of five dots, three rows of four, the same array turned into four rows of three, a rectangle partitioned into twelve square cells, and five rows of five counters.](arrays-and-cells.svg)
 
+[Open the full-size arrays and cells.](arrays-and-cells.svg)
+
 | Array | Count by complete rows | Check another way |
 |---|---|---|
 | One row of five | 5 = 5. The row supplies a single addend. | Count the individual dots from one to five. |

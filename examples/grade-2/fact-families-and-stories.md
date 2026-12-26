@@ -74,13 +74,13 @@ Lower    [24 matched tickets]
 
 <!-- lesson-part: tray-start-prompt -->
 
-At a single window, a clerk takes nine tickets off a tray. Twenty-four tickets are still on the tray. How many tickets were on it just before the clerk took the nine? Write an equation with the starting count hidden. Check your answer by acting out the removal.
+At a single window, a clerk takes seven tickets off a tray. Twenty-eight tickets are still on the tray. How many were there just before the clerk took the seven? Write an equation with the starting count hidden. Check your answer by acting out the removal.
 
 <!-- /lesson-part -->
 
 <!-- lesson-part: tray-start-check -->
 
-The twenty-four tickets are the ones that stayed. The starting tray also held the nine taken away. Write □ − 9 = 24. Put the nine back: 24 + 6 + 3 = 33 tickets at first. Remove the nine again: 33 − 3 − 6 = 24 tickets left on the tray.
+The 28 tickets are the ones that stayed. Taking seven from those would make the tray smaller still. The starting tray held both the 28 and the seven taken away. Write □ − 7 = 28. Put back two to reach 30, then the other five to get **35 tickets at first**. Remove the seven again in two steps, 35 − 5 − 2 = 28 tickets left on the tray.
 
 <!-- /lesson-part -->
 

@@ -10,6 +10,8 @@ A gardener fences the edge of a rectangular bed. The **perimeter** is the length
 
 ![Three garden beds on a meter grid, four by three, five by two and six by two. A dot marks the starting corner on the first outline.](garden-beds.svg)
 
+[Open the full-size garden beds.](garden-beds.svg)
+
 Each small square measures one meter on a side. Trace the heavy outside line once for the fence. Count each square inside once for the covering.
 
 <!-- /lesson-part -->
@@ -34,7 +36,7 @@ A and B use equal lengths of fence. A needs two more square meters of covering. 
 
 <!-- lesson-part: compare-the-coverings -->
 
-**Bed A is 4 m by 3 m. Bed C is 6 m by 2 m.** Sketch both on squared paper with one meter along each square's edge. Count the covering in each bed. Then walk the four sides of each sketch and add the lengths.
+**Try two new beds. One is 4 m by 4 m. The other is 8 m by 2 m.** Sketch both on squared paper with one meter along each square's edge. Count the covering in each bed. Then walk the four sides of each sketch and add the lengths.
 
 Can two beds have equal areas and different perimeters? Use your measurements to explain.
 
@@ -42,9 +44,11 @@ Can two beds have equal areas and different perimeters? Use your measurements to
 
 <!-- lesson-part: check-the-coverings -->
 
-Bed A covers **12 m²** in three rows of four. Bed C also covers **12 m²**, in two rows of six. Counting by columns checks the totals: four threes make 12 and six twos make 12.
+Four rows of four squares cover **16 m²**. Two rows of eight squares also cover **16 m²**. Putting two rows of four end to end makes one row of eight. All sixteen squares are still there.
 
-Bed A uses 4 + 3 + 4 + 3 = **14 m** of fence. Bed C uses 6 + 2 + 6 + 2 = **16 m**. The coverings are equal and C needs two more meters of fence.
+Trace just the outside. The square bed uses 4 + 4 + 4 + 4 = **16 m** of fence. The long bed uses 8 + 2 + 8 + 2 = **20 m**. The coverings are equal, but the long bed needs four more meters of fence. In the square bed the two counts of sixteen measure different things, edges in meters and tiles in square meters.
+
+Check the same idea in the drawing above. Beds A and C each cover 12 m². Bed A needs 14 m of fence and C needs 6 + 2 + 6 + 2 = 16 m.
 
 <!-- /lesson-part -->
 

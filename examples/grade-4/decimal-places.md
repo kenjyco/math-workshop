@@ -72,13 +72,15 @@ On the same line from 0 to 1, start at zero for both amounts. Seven hundredth-st
 
 <!-- lesson-part: compare-seventy-and-sixty-eight -->
 
-On one line from 0 to 1, compare **0.70 and 0.68**. Read them both in hundredths of that whole. Write <, = or > and say how many hundredth-steps separate the two points.
+On one line from 0 to 1, compare **0.56 and 0.6**. Read them both in hundredths of that whole. Write <, = or > and say how many hundredth-steps separate the two points.
 
 <!-- /lesson-part -->
 
 <!-- lesson-part: check-seventy-and-sixty-eight -->
 
-0.70 names 70 hundredths. 0.68 names 68 hundredths. The point at 0.70 is two hundredth-steps farther from zero, so **0.70 > 0.68**.
+Six tenths is six groups of ten hundredths. Write 0.6 as 0.60. Now compare 56 hundredths with 60 hundredths. It takes **four hundredth-steps** to get from 0.56 to 0.60, so **0.56 < 0.6**.
+
+Check the same idea in the drawing below. Here 0.70 names 70 hundredths and 0.68 names 68 hundredths. The point at 0.70 is two hundredth-steps farther from zero, so **0.70 > 0.68**.
 
 Reading the digit strings “7” and “68” as whole numbers would reverse the comparison of 0.7 and 0.68. Count hundredths of the same whole to compare the two decimal amounts.
 

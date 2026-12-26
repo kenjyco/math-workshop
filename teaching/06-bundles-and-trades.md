@@ -18,7 +18,7 @@ Count sticks A through J, then follow the same sticks into the tied group. One *
 
 Count by tens to 40 in the top panel, then touch the two singles. In the lower panel, count the original two and the ten inside the dashed outline. The two arrangements name the same total: 40 + 2 = 30 + 12 = 42. In the [teen trays](../examples/grade-1/bundles-and-counting.md#keeping-one-ten-in-every-teen) the bundle stays tied while the loose count runs from one to nine. In the [exact tens](../examples/grade-1/bundles-and-counting.md#exact-tens-and-an-empty-ones-place), zero keeps the empty ones place visible. Sixty has six bundles.
 
-When [comparing trays](../examples/grade-1/bundles-and-counting.md#comparing-two-trays), match tens first. Forty has a whole bundle to match the last nine sticks of 39 and still has one to spare. Record 40 > 39. With equal tens, compare loose ones: 42 < 45. Matching every stick gives 23 = 23. The [chart to 120](../examples/grade-1/bundles-and-counting.md#counting-from-97-to-120) shows where 99, 100 and 101 fall in rows of ten.
+When [comparing trays](../examples/grade-1/bundles-and-counting.md#comparing-two-trays), match tens first. Fifty has a whole bundle to match the last nine sticks of 49 and still has one to spare. Record 50 > 49. With equal tens, compare loose ones. Two loose sticks are fewer than five, so 52 < 55. Matching every stick gives 23 = 23. The [chart to 120](../examples/grade-1/bundles-and-counting.md#counting-from-97-to-120) shows where 99, 100 and 101 fall in rows of ten.
 
 ![A 120 chart has twelve ten-cell rows. The 99 and 100 cells end one row and 101 starts the next. A larger detail repeats the last two rows.](../examples/grade-1/twelve-rows-of-ten.svg)
 
@@ -34,7 +34,7 @@ In the [addition trays](../examples/grade-1/bundle-arithmetic.md#three-ways-to-a
 
 [Open the full-size trade of ten loose sticks](../examples/grade-1/tie-ten-of-thirteen.svg).
 
-Tie the ten selected sticks. The small 1 you can write in the tens column counts **one new ten**. Three old tens plus that ten and three ones make 43. The written parts 30 and 13 are *partial sums*, totals for selected places. Grade 1 adds within 100. In the [mental ten changes](../examples/grade-1/bundle-arithmetic.md#ten-more-and-ten-less-in-your-head), one bundle added to or removed from 56 leaves the six ones alone. In [90 minus 30](../examples/grade-1/bundle-arithmetic.md#taking-away-whole-bundles), remove three whole bundles. Six remain. These exact tens lie between 10 and 90.
+Tie the ten selected sticks. The small 1 you can write in the tens column counts **one new ten**. Three old tens plus that ten and three ones make 43. The written parts 30 and 13 are *partial sums*, totals for selected places. Grade 1 adds within 100. In the [mental ten changes](../examples/grade-1/bundle-arithmetic.md#ten-more-and-ten-less-in-your-head), one bundle added to or removed from 32 leaves the two ones alone. The new count is 42 or 22. In [90 minus 30](../examples/grade-1/bundle-arithmetic.md#taking-away-whole-bundles), remove three whole bundles. Six remain. These exact tens lie between 10 and 90.
 
 Grade 2 makes [a hundred from ten rods](../examples/grade-2/hundreds.md#ten-rods-fit-on-one-flat).
 

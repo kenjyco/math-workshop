@@ -20,6 +20,8 @@ Inez has four beads. Her four are the **reference amount**, the amount we compar
 
 ![Three aligned bars show four reference beads, three copies of four, and four with three single beads added.](bead-bars.svg)
 
+[Open the full-size bead bars.](bead-bars.svg)
+
 Read the bars in bead units. From the common origin the first ends at 4, the second at 12 and the third at 7. The extra length in the second is 12 − 4 = 8 beads. The additive difference in the third is 7 − 4 = 3 beads.
 
 Start with the equation 12 = 3 × 4 and use four beads as the reference. Read it as “Sol's bead count is three times Inez's.” Translating those words back gives three groups of four beads.
@@ -119,17 +121,17 @@ A **prime** number has exactly two distinct positive factors. A **composite** nu
 
 <!-- lesson-part: search-seventeen-and-classify-one -->
 
-Find every factor pair of 17. Show which smaller sides you tried and where you can stop. Is 17 prime or composite?
-
-Now list the distinct positive factors of 1. Can you call 1 prime or composite? Use the number of distinct factors to explain.
+Find every factor pair of 23 and of 25. Show which smaller sides you tried and where you can stop for each number. Both numbers are odd. Is each number prime or composite? Explain using its distinct positive factors.
 
 <!-- /lesson-part -->
 
 <!-- lesson-part: check-seventeen-and-one -->
 
-For 17, only the smaller side **1** fits exactly: 1 × 17 = 17. Trying 2 gives 2 × 8 + 1 = 17. Trying 3 gives 3 × 5 + 2 = 17. Trying 4 gives 4 × 4 + 1 = 17. The next possible smaller side is 5, and 5 × 5 = 25 is already too large. The only pair is **1 and 17**, so 17 is prime because it has exactly two distinct positive factors.
+For **23**, start with 1 × 23. Trying 2, 3 and 4 leaves remainders of 1, 2 and 3, respectively. Check that 2 × 11 + 1, 3 × 7 + 2 and 4 × 5 + 3 all give 23. Stop before 5 because 5 × 5 = 25 exceeds 23. Its only positive factors are 1 and 23, so **23 is prime**.
 
-For 1, **1 × 1 = 1** and any larger side paired with a positive side would give more than 1. Both sides of the one-square rectangle give the same factor, so the only distinct positive factor is 1. The number 1 is neither prime nor composite.
+For **25**, start with 1 × 25. Rows of 2, 3 or 4 each leave one tile because 24 = 2 × 12 = 3 × 8 = 4 × 6. This time 5 × 5 fits exactly. Record that pair once. Stop before 6 because 6 × 6 = 36 exceeds 25. The distinct factors are 1, 5 and 25, so **25 is composite**. Stopping before the square that equals the target would miss the 5.
+
+A special case is **1**. Here **1 × 1 = 1** and any larger side paired with a positive side would give more than 1. Both sides of the one-square rectangle give the same factor, so the only distinct positive factor is 1. The number 1 is neither prime nor composite.
 
 <!-- /lesson-part -->
 
@@ -189,15 +191,15 @@ A shape strip has a related rule: start with one square and append a block of th
 
 <!-- lesson-part: predict-two-terms-after-sixteen -->
 
-Start with 16 counters and keep adding 3. Write the next two terms. For each new term, say whether it is odd or even and explain what happens to the single counter from the three you add.
+Start a new pattern with 25 counters and keep adding 3. Write the next two terms. For each new term, say whether it is odd or even and explain what happens to the single counter from the three you add.
 
 <!-- /lesson-part -->
 
 <!-- lesson-part: check-both-new-terms -->
 
-Start with 16 counters in eight pairs. Add a pair and a single. Now there are nine pairs and one leftover: **16 + 3 = 19**, which is odd.
+Start with 25 counters in twelve pairs and one leftover. Add a pair and a single. The new single joins the old leftover, so you gain two pairs. Fourteen pairs and no leftover give **25 + 3 = 28**, which is even.
 
-Add another pair and single. The new single joins the old leftover to make a pair. The nine old pairs, the pair just added and the pair made from the two singles give eleven pairs: **19 + 3 = 22**, which is even.
+Add another pair and single. Now the single has no partner. Fifteen pairs and one leftover give **28 + 3 = 31**, which is odd. Subtract three twice to return to 25.
 
 <!-- /lesson-part -->
 
