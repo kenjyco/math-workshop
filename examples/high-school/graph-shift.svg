@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 434" width="720" height="868" role="img" aria-labelledby="title desc">
+  <title id="title">An inside shift</title>
+  <desc id="desc">Corresponding vertices keep their heights and slide left two units. The peak moves from the vertical axis to input negative two.</desc>
+  <rect width="360" height="434" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="26" fill="#223950" text-anchor="middle">Output</text>
+    <text x="180" y="373" fill="#223950" text-anchor="middle">Input</text>
+    <line x1="54.0" y1="48" x2="54.0" y2="318" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="54.0" y="344" fill="#223950" text-anchor="middle">−4</text>
+    <line x1="87.75" y1="48" x2="87.75" y2="318" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="87.75" y="344" fill="#223950" text-anchor="middle">−3</text>
+    <line x1="121.5" y1="48" x2="121.5" y2="318" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="121.5" y="344" fill="#223950" text-anchor="middle">−2</text>
+    <line x1="155.25" y1="48" x2="155.25" y2="318" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="155.25" y="344" fill="#223950" text-anchor="middle">−1</text>
+    <line x1="189.0" y1="48" x2="189.0" y2="318" stroke="#223950" stroke-width="1.5"/>
+    <text x="189.0" y="344" fill="#223950" text-anchor="middle">0</text>
+    <line x1="222.75" y1="48" x2="222.75" y2="318" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="222.75" y="344" fill="#223950" text-anchor="middle">1</text>
+    <line x1="256.5" y1="48" x2="256.5" y2="318" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="256.5" y="344" fill="#223950" text-anchor="middle">2</text>
+    <line x1="290.25" y1="48" x2="290.25" y2="318" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="290.25" y="344" fill="#223950" text-anchor="middle">3</text>
+    <line x1="324.0" y1="48" x2="324.0" y2="318" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="324.0" y="344" fill="#223950" text-anchor="middle">4</text>
+    <line x1="54" y1="318.0" x2="324" y2="318.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="323.0" fill="#223950" text-anchor="end">−4</text>
+    <line x1="54" y1="284.25" x2="324" y2="284.25" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="289.25" fill="#223950" text-anchor="end">−3</text>
+    <line x1="54" y1="250.5" x2="324" y2="250.5" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="255.5" fill="#223950" text-anchor="end">−2</text>
+    <line x1="54" y1="216.75" x2="324" y2="216.75" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="221.75" fill="#223950" text-anchor="end">−1</text>
+    <line x1="54" y1="183.0" x2="324" y2="183.0" stroke="#223950" stroke-width="1.5"/>
+    <text x="38" y="188.0" fill="#223950" text-anchor="end">0</text>
+    <line x1="54" y1="149.25" x2="324" y2="149.25" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="154.25" fill="#223950" text-anchor="end">1</text>
+    <line x1="54" y1="115.5" x2="324" y2="115.5" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="120.5" fill="#223950" text-anchor="end">2</text>
+    <line x1="54" y1="81.75" x2="324" y2="81.75" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="86.75" fill="#223950" text-anchor="end">3</text>
+    <line x1="54" y1="48.0" x2="324" y2="48.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="53.0" fill="#223950" text-anchor="end">4</text>
+    <path d="M121.5000 183.0000 L189.0000 115.5000 L222.7500 216.7500 L256.5000 183.0000" fill="none" stroke="#223950" stroke-width="2.5" stroke-dasharray="5 4"/>
+    <path d="M54.0000 183.0000 L121.5000 115.5000 L155.2500 216.7500 L189.0000 183.0000" fill="none" stroke="#08656b" stroke-width="3"/>
+    <circle cx="54.0" cy="183.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="121.5" cy="115.5" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="155.25" cy="216.75" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="189.0" cy="183.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="155.25" cy="216.75" r="7" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <line x1="35" y1="406" x2="79" y2="406" stroke="#223950" stroke-width="2.5" stroke-dasharray="5 4"/>
+    <text x="126" y="411" fill="#223950" text-anchor="middle">f(x)</text>
+    <line x1="178" y1="406" x2="222" y2="406" stroke="#08656b" stroke-width="3"/>
+    <text x="283" y="411" fill="#223950" text-anchor="middle">f(x + 2)</text>
+  </g>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 527" width="720" height="1054" role="img" aria-labelledby="title desc">
+  <title id="title">Jump or corner</title>
+  <desc id="desc">A one-kilogram parcel costs four dollars. Just above one kilogram it costs seven. Distance to the target has no jump and vanishes at one.</desc>
+  <rect width="360" height="527" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="26" fill="#223950" text-anchor="middle">Fee ($)</text>
+    <text x="180" y="283" fill="#223950" text-anchor="middle">Mass (kg)</text>
+    <line x1="54.0" y1="48" x2="54.0" y2="228" stroke="#223950" stroke-width="1.5"/>
+    <text x="54.0" y="254" fill="#223950" text-anchor="middle">0</text>
+    <line x1="144.0" y1="48" x2="144.0" y2="228" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="144.0" y="254" fill="#223950" text-anchor="middle">1</text>
+    <line x1="234.0" y1="48" x2="234.0" y2="228" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="234.0" y="254" fill="#223950" text-anchor="middle">2</text>
+    <line x1="324.0" y1="48" x2="324.0" y2="228" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="324.0" y="254" fill="#223950" text-anchor="middle">3</text>
+    <line x1="54" y1="228.0" x2="324" y2="228.0" stroke="#223950" stroke-width="1.5"/>
+    <text x="38" y="233.0" fill="#223950" text-anchor="end">0</text>
+    <line x1="54" y1="208.0" x2="324" y2="208.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="213.0" fill="#223950" text-anchor="end">1</text>
+    <line x1="54" y1="188.0" x2="324" y2="188.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="193.0" fill="#223950" text-anchor="end">2</text>
+    <line x1="54" y1="168.0" x2="324" y2="168.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="173.0" fill="#223950" text-anchor="end">3</text>
+    <line x1="54" y1="148.0" x2="324" y2="148.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="153.0" fill="#223950" text-anchor="end">4</text>
+    <line x1="54" y1="128.0" x2="324" y2="128.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="133.0" fill="#223950" text-anchor="end">5</text>
+    <line x1="54" y1="108.0" x2="324" y2="108.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="113.0" fill="#223950" text-anchor="end">6</text>
+    <line x1="54" y1="88.0" x2="324" y2="88.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="93.0" fill="#223950" text-anchor="end">7</text>
+    <line x1="54" y1="68.0" x2="324" y2="68.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="73.0" fill="#223950" text-anchor="end">8</text>
+    <line x1="54" y1="48.0" x2="324" y2="48.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="53.0" fill="#223950" text-anchor="end">9</text>
+    <line x1="54.0" y1="148.0" x2="144.0" y2="148.0" stroke="#08656b" stroke-width="3"/>
+    <circle cx="54.0" cy="148.0" r="6" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="144.0" cy="148.0" r="6" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <line x1="144.0" y1="88.0" x2="234.0" y2="88.0" stroke="#08656b" stroke-width="3"/>
+    <circle cx="144.0" cy="88.0" r="6" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="234.0" cy="88.0" r="6" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <line x1="234.0" y1="48.0" x2="324.0" y2="48.0" stroke="#08656b" stroke-width="3"/>
+    <circle cx="234.0" cy="48.0" r="6" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="324.0" cy="48.0" r="6" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="316" fill="#223950" text-anchor="middle">Distance from 1 kg (kg)</text>
+    <text x="180" y="503" fill="#223950" text-anchor="middle">Mass (kg)</text>
+    <line x1="54.0" y1="338" x2="54.0" y2="448" stroke="#223950" stroke-width="1.5"/>
+    <text x="54.0" y="474" fill="#223950" text-anchor="middle">0</text>
+    <line x1="144.0" y1="338" x2="144.0" y2="448" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="144.0" y="474" fill="#223950" text-anchor="middle">1</text>
+    <line x1="234.0" y1="338" x2="234.0" y2="448" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="234.0" y="474" fill="#223950" text-anchor="middle">2</text>
+    <line x1="324.0" y1="338" x2="324.0" y2="448" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="324.0" y="474" fill="#223950" text-anchor="middle">3</text>
+    <line x1="54" y1="448.0" x2="324" y2="448.0" stroke="#223950" stroke-width="1.5"/>
+    <text x="38" y="453.0" fill="#223950" text-anchor="end">0</text>
+    <line x1="54" y1="393.0" x2="324" y2="393.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="398.0" fill="#223950" text-anchor="end">1</text>
+    <line x1="54" y1="338.0" x2="324" y2="338.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="343.0" fill="#223950" text-anchor="end">2</text>
+    <path d="M54.0000 393.0000 L144.0000 448.0000 L324.0000 338.0000" fill="none" stroke="#08656b" stroke-width="3"/>
+    <circle cx="144.0" cy="448.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="324.0" cy="338.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="54.0" cy="393.0" r="6" fill="white" stroke="#223950" stroke-width="1.5"/>
+  </g>
+</svg>

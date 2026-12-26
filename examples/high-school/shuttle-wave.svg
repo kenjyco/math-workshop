@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 307" width="720" height="614" role="img" aria-labelledby="title desc">
+  <title id="title">Two identical trips</title>
+  <desc id="desc">A continuous zigzag with zeros at zero, eight, sixteen, twenty-four and thirty-two minutes. The peaks are at position two, the valleys at negative two.</desc>
+  <rect width="360" height="307" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="26" fill="#223950" text-anchor="middle">Position (km east)</text>
+    <text x="180" y="287" fill="#223950" text-anchor="middle">Time (min)</text>
+    <line x1="54.0" y1="48" x2="54.0" y2="232" stroke="#223950" stroke-width="1.5"/>
+    <text x="54.0" y="258" fill="#223950" text-anchor="middle">0</text>
+    <line x1="87.75" y1="48" x2="87.75" y2="232" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="87.75" y="258" fill="#223950" text-anchor="middle">4</text>
+    <line x1="121.5" y1="48" x2="121.5" y2="232" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="121.5" y="258" fill="#223950" text-anchor="middle">8</text>
+    <line x1="155.25" y1="48" x2="155.25" y2="232" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="155.25" y="258" fill="#223950" text-anchor="middle">12</text>
+    <line x1="189.0" y1="48" x2="189.0" y2="232" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="189.0" y="258" fill="#223950" text-anchor="middle">16</text>
+    <line x1="222.75" y1="48" x2="222.75" y2="232" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="222.75" y="258" fill="#223950" text-anchor="middle">20</text>
+    <line x1="256.5" y1="48" x2="256.5" y2="232" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="256.5" y="258" fill="#223950" text-anchor="middle">24</text>
+    <line x1="290.25" y1="48" x2="290.25" y2="232" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="290.25" y="258" fill="#223950" text-anchor="middle">28</text>
+    <line x1="324.0" y1="48" x2="324.0" y2="232" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="324.0" y="258" fill="#223950" text-anchor="middle">32</text>
+    <line x1="54" y1="232.0" x2="324" y2="232.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="237.0" fill="#223950" text-anchor="end">−2</text>
+    <line x1="54" y1="186.0" x2="324" y2="186.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="191.0" fill="#223950" text-anchor="end">−1</text>
+    <line x1="54" y1="140.0" x2="324" y2="140.0" stroke="#223950" stroke-width="1.5"/>
+    <text x="38" y="145.0" fill="#223950" text-anchor="end">0</text>
+    <line x1="54" y1="94.0" x2="324" y2="94.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="99.0" fill="#223950" text-anchor="end">1</text>
+    <line x1="54" y1="48.0" x2="324" y2="48.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="53.0" fill="#223950" text-anchor="end">2</text>
+    <path d="M54.0000 140.0000 L87.7500 48.0000 L121.5000 140.0000 L155.2500 232.0000 L189.0000 140.0000 L222.7500 48.0000 L256.5000 140.0000 L290.2500 232.0000 L324.0000 140.0000" fill="none" stroke="#08656b" stroke-width="3"/>
+    <circle cx="54.0" cy="140.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="87.75" cy="48.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="121.5" cy="140.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="155.25" cy="232.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="189.0" cy="140.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="222.75" cy="48.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="256.5" cy="140.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="290.25" cy="232.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="324.0" cy="140.0" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 362" width="720" height="724" role="img" aria-labelledby="title desc">
+  <title id="title">Curved graph and straight comparison</title>
+  <desc id="desc">Distance is the square of elapsed seconds. The secant gains eight meters between one and three seconds.</desc>
+  <rect width="360" height="362" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <text x="180" y="26" fill="#223950" text-anchor="middle">Distance (m)</text>
+    <text x="180" y="343" fill="#223950" text-anchor="middle">Time (s)</text>
+    <line x1="54.0" y1="48" x2="54.0" y2="288" stroke="#223950" stroke-width="1.5"/>
+    <text x="54.0" y="314" fill="#223950" text-anchor="middle">0</text>
+    <line x1="121.5" y1="48" x2="121.5" y2="288" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="121.5" y="314" fill="#223950" text-anchor="middle">1</text>
+    <line x1="189.0" y1="48" x2="189.0" y2="288" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="189.0" y="314" fill="#223950" text-anchor="middle">2</text>
+    <line x1="256.5" y1="48" x2="256.5" y2="288" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="256.5" y="314" fill="#223950" text-anchor="middle">3</text>
+    <line x1="324.0" y1="48" x2="324.0" y2="288" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="324.0" y="314" fill="#223950" text-anchor="middle">4</text>
+    <line x1="54" y1="288.0" x2="324" y2="288.0" stroke="#223950" stroke-width="1.5"/>
+    <text x="38" y="293.0" fill="#223950" text-anchor="end">0</text>
+    <line x1="54" y1="258.0" x2="324" y2="258.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="263.0" fill="#223950" text-anchor="end">2</text>
+    <line x1="54" y1="228.0" x2="324" y2="228.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="233.0" fill="#223950" text-anchor="end">4</text>
+    <line x1="54" y1="198.0" x2="324" y2="198.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="203.0" fill="#223950" text-anchor="end">6</text>
+    <line x1="54" y1="168.0" x2="324" y2="168.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="173.0" fill="#223950" text-anchor="end">8</text>
+    <line x1="54" y1="138.0" x2="324" y2="138.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="143.0" fill="#223950" text-anchor="end">10</text>
+    <line x1="54" y1="108.0" x2="324" y2="108.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="113.0" fill="#223950" text-anchor="end">12</text>
+    <line x1="54" y1="78.0" x2="324" y2="78.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="83.0" fill="#223950" text-anchor="end">14</text>
+    <line x1="54" y1="48.0" x2="324" y2="48.0" stroke="#bbcbd4" stroke-width="1.5"/>
+    <text x="38" y="53.0" fill="#223950" text-anchor="end">16</text>
+    <path d="M54 288 Q189 288 324 48" fill="none" stroke="#08656b" stroke-width="3"/>
+    <line x1="121.5" y1="273.0" x2="256.5" y2="153.0" stroke="#944714" stroke-width="3" stroke-dasharray="5 4"/>
+    <circle cx="121.5" cy="273.0" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="256.5" cy="153.0" r="5" fill="#ffe0bc" stroke="#223950" stroke-width="1.5"/>
+  </g>
+</svg>
