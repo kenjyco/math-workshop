@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 134" width="448" height="134" role="img" aria-labelledby="title desc">
+<title id="title">Three 35-centimeter cuts</title>
+<desc id="desc">The three cuts mark 35, 70 and 105 cm. The roll ends at 240 cm, leaving the 135 cm span beyond the last cut.</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="30" y="20" style="fill:#233d4a;font:500 15px system-ui,sans-serif;text-anchor:start">2.4 m roll · find the length left in cm</text>
+<rect x="30" y="42" width="384" height="26" fill="#e7f2f4" stroke="#233d4a"/>
+<line x1="30" y1="36" x2="30" y2="42" stroke="#233d4a" stroke-width="1" />
+<text x="30" y="35" style="fill:#233d4a;font:500 11px system-ui,sans-serif;text-anchor:middle">0 m</text>
+<line x1="190" y1="36" x2="190" y2="42" stroke="#233d4a" stroke-width="1" />
+<text x="190" y="35" style="fill:#233d4a;font:500 11px system-ui,sans-serif;text-anchor:middle">1 m</text>
+<line x1="350" y1="36" x2="350" y2="42" stroke="#233d4a" stroke-width="1" />
+<text x="350" y="35" style="fill:#233d4a;font:500 11px system-ui,sans-serif;text-anchor:middle">2 m</text>
+<text x="414" y="84" style="fill:#233d4a;font:500 12px system-ui,sans-serif;text-anchor:end">240 cm</text>
+<g data-measure-id="cut-0" data-x="86" data-y="42" data-sign="" transform="translate(86 42)">
+<line x1="0" y1="-2" x2="0" y2="26" stroke="#233d4a" stroke-width="2" />
+<text x="-28" y="18" style="fill:#233d4a;font:500 12px system-ui,sans-serif;text-anchor:middle">35 cm</text>
+</g>
+<g data-measure-id="cut-1" data-x="142" data-y="42" data-sign="" transform="translate(142 42)">
+<line x1="0" y1="-2" x2="0" y2="26" stroke="#233d4a" stroke-width="2" />
+<text x="-28" y="18" style="fill:#233d4a;font:500 12px system-ui,sans-serif;text-anchor:middle">35 cm</text>
+</g>
+<g data-measure-id="cut-2" data-x="198" data-y="42" data-sign="" transform="translate(198 42)">
+<line x1="0" y1="-2" x2="0" y2="26" stroke="#233d4a" stroke-width="2" />
+<text x="-28" y="18" style="fill:#233d4a;font:500 12px system-ui,sans-serif;text-anchor:middle">35 cm</text>
+</g>
+<line x1="30" y1="96" x2="198" y2="96" stroke="#233d4a" stroke-width="1" />
+<line x1="30" y1="92" x2="30" y2="100" stroke="#233d4a" stroke-width="1" />
+<line x1="198" y1="92" x2="198" y2="100" stroke="#233d4a" stroke-width="1" />
+<text x="114" y="116" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:middle">cut · 105 cm</text>
+<line x1="198" y1="96" x2="414" y2="96" stroke="#233d4a" stroke-width="1" />
+<line x1="198" y1="92" x2="198" y2="100" stroke="#233d4a" stroke-width="1" />
+<line x1="414" y1="92" x2="414" y2="100" stroke="#233d4a" stroke-width="1" />
+<text x="306" y="116" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:middle">left · 135 cm</text>
+</svg>

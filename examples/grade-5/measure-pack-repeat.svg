@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" width="320" height="230" role="img" aria-labelledby="title desc">
+<title id="title">Testing a repeated position</title>
+<desc id="desc">A dashed footprint at E is already occupied. F remains outside. One back-right cell still needs a cube.</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g transform="translate(32 90)">
+<polygon points="0,0 90,0 114,-18 24,-18" fill="#fff" stroke="#233d4a" stroke-width="1"/>
+<line x1="72" y1="-37" x2="102" y2="-37" stroke="#233d4a" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="102" y1="-37" x2="114" y2="-46" stroke="#233d4a" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="114" y1="-46" x2="84" y2="-46" stroke="#233d4a" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="84" y1="-46" x2="72" y2="-37" stroke="#233d4a" stroke-width="1" stroke-dasharray="4 3"/>
+<g data-measure-id="pack-D" data-x="12" data-y="-9" data-sign="plain" transform="translate(12 -9)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#a9c1cc" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#ccdee5" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#edf4f6" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="pack-A" data-x="0" data-y="0" data-sign="plain" transform="translate(0 0)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#a9c1cc" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#ccdee5" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#edf4f6" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="pack-E" data-x="42" data-y="-9" data-sign="plain" transform="translate(42 -9)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#a9c1cc" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#ccdee5" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#edf4f6" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="pack-B" data-x="30" data-y="0" data-sign="plain" transform="translate(30 0)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#a9c1cc" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#ccdee5" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#edf4f6" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="pack-C" data-x="60" data-y="0" data-sign="plain" transform="translate(60 0)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#a9c1cc" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#ccdee5" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#edf4f6" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="pack-F" data-x="150" data-y="0" data-sign="selected" transform="translate(150 0)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#bd9146" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e3b66d" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f9dfae" stroke="#233d4a" stroke-width="1"/>
+</g>
+<text x="168" y="19" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:middle">F · waiting</text>
+<text x="54" y="21" style="fill:#233d4a;font:500 14px system-ui,sans-serif;text-anchor:middle">3 × 2 × 1 cm</text>
+</g>
+<text x="38" y="150" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:start">From above</text>
+<rect x="38" y="186" width="27" height="27" fill="#e7f2f4" stroke="#233d4a"/>
+<text x="51.5" y="203.5" style="fill:#233d4a;font:500 12px system-ui,sans-serif;text-anchor:middle">A</text>
+<rect x="65" y="186" width="27" height="27" fill="#e7f2f4" stroke="#233d4a"/>
+<text x="78.5" y="203.5" style="fill:#233d4a;font:500 12px system-ui,sans-serif;text-anchor:middle">B</text>
+<rect x="92" y="186" width="27" height="27" fill="#e7f2f4" stroke="#233d4a"/>
+<text x="105.5" y="203.5" style="fill:#233d4a;font:500 12px system-ui,sans-serif;text-anchor:middle">C</text>
+<rect x="38" y="159" width="27" height="27" fill="#e7f2f4" stroke="#233d4a"/>
+<text x="51.5" y="176.5" style="fill:#233d4a;font:500 12px system-ui,sans-serif;text-anchor:middle">D</text>
+<rect x="65" y="159" width="27" height="27" fill="#e7f2f4" stroke="#233d4a"/>
+<text x="78.5" y="176.5" style="fill:#233d4a;font:500 12px system-ui,sans-serif;text-anchor:middle">E</text>
+<rect x="92" y="159" width="27" height="27" fill="#fff" stroke="#233d4a"/>
+<text x="105.5" y="176.5" style="fill:#233d4a;font:500 12px system-ui,sans-serif;text-anchor:middle">·</text>
+<rect x="68" y="162" width="21" height="21" fill="none" stroke="#233d4a" stroke-width="2" stroke-dasharray="4 2"/>
+<text x="140" y="179" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:start">F’s proposed cell</text>
+<text x="140" y="200" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:start">E already fills it.</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 266" width="320" height="266" role="img" aria-labelledby="title desc">
+<title id="title">Estimate the drawer before measuring</title>
+<desc id="desc">The unnumbered plan and front elevation use the same scale. Compare the horizontal length, front-to-back depth and upright height with the one-centimeter reference.</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="25" y="22" style="fill:#233d4a;font:500 14px system-ui,sans-serif;text-anchor:start">From above</text>
+<rect x="25" y="32" width="120" height="72" fill="#cbe5e9" stroke="#233d4a"/>
+<text x="25" y="134" style="fill:#233d4a;font:500 14px system-ui,sans-serif;text-anchor:start">From the front</text>
+<rect x="25" y="144" width="120" height="96" fill="#edf4f6" stroke="#233d4a"/>
+<line x1="178" y1="64" x2="202" y2="64" stroke="#233d4a" stroke-width="1" />
+<line x1="178" y1="60" x2="178" y2="68" stroke="#233d4a" stroke-width="1" />
+<line x1="202" y1="60" x2="202" y2="68" stroke="#233d4a" stroke-width="1" />
+<text x="190" y="88" style="fill:#233d4a;font:500 14px system-ui,sans-serif;text-anchor:middle">1 cm</text>
+<text x="178" y="118" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:start">Use this span</text>
+<text x="178" y="139" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:start">in either view.</text>
+</svg>

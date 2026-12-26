@@ -1,0 +1,232 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 460" width="320" height="460" role="img" aria-labelledby="title desc">
+<title id="title">3 cm high, counted by slices</title>
+<desc id="desc">The same 4 by 3 by 3 prism has four slices. Each 3 by 3 grid shows all 9 cube positions in one slice, including covered cubes.</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g transform="translate(34 151)">
+<g data-measure-id="cube-0-2-0" data-x="24" data-y="-18" data-sign="counted" transform="translate(24 -18)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#6b9da6" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#a1cdd4" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#cbe5e9" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-0-1-0" data-x="12" data-y="-9" data-sign="counted" transform="translate(12 -9)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#6b9da6" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#a1cdd4" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#cbe5e9" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-1-2-0" data-x="54" data-y="-18" data-sign="counted" transform="translate(54 -18)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#6b9da6" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#a1cdd4" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#cbe5e9" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-0-2-1" data-x="24" data-y="-46" data-sign="counted" transform="translate(24 -46)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#6b9da6" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#a1cdd4" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#cbe5e9" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-0-0-0" data-x="0" data-y="0" data-sign="counted" transform="translate(0 0)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#6b9da6" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#a1cdd4" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#cbe5e9" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-1-1-0" data-x="42" data-y="-9" data-sign="counted" transform="translate(42 -9)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#6b9da6" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#a1cdd4" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#cbe5e9" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-2-2-0" data-x="84" data-y="-18" data-sign="counted" transform="translate(84 -18)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#6b9da6" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#a1cdd4" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#cbe5e9" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-0-1-1" data-x="12" data-y="-37" data-sign="counted" transform="translate(12 -37)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#6b9da6" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#a1cdd4" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#cbe5e9" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-1-2-1" data-x="54" data-y="-46" data-sign="counted" transform="translate(54 -46)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#6b9da6" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#a1cdd4" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#cbe5e9" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-0-2-2" data-x="24" data-y="-74" data-sign="counted" transform="translate(24 -74)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#6b9da6" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#a1cdd4" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#cbe5e9" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-1-0-0" data-x="30" data-y="0" data-sign="counted" transform="translate(30 0)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#6b9da6" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#a1cdd4" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#cbe5e9" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-2-1-0" data-x="72" data-y="-9" data-sign="counted" transform="translate(72 -9)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#6b9da6" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#a1cdd4" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#cbe5e9" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-3-2-0" data-x="114" data-y="-18" data-sign="selected" transform="translate(114 -18)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#bd9146" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e3b66d" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f9dfae" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-0-0-1" data-x="0" data-y="-28" data-sign="counted" transform="translate(0 -28)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#6b9da6" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#a1cdd4" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#cbe5e9" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-1-1-1" data-x="42" data-y="-37" data-sign="counted" transform="translate(42 -37)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#6b9da6" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#a1cdd4" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#cbe5e9" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-2-2-1" data-x="84" data-y="-46" data-sign="counted" transform="translate(84 -46)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#6b9da6" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#a1cdd4" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#cbe5e9" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-0-1-2" data-x="12" data-y="-65" data-sign="counted" transform="translate(12 -65)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#6b9da6" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#a1cdd4" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#cbe5e9" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-1-2-2" data-x="54" data-y="-74" data-sign="counted" transform="translate(54 -74)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#6b9da6" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#a1cdd4" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#cbe5e9" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-2-0-0" data-x="60" data-y="0" data-sign="counted" transform="translate(60 0)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#6b9da6" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#a1cdd4" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#cbe5e9" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-3-1-0" data-x="102" data-y="-9" data-sign="selected" transform="translate(102 -9)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#bd9146" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e3b66d" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f9dfae" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-1-0-1" data-x="30" data-y="-28" data-sign="counted" transform="translate(30 -28)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#6b9da6" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#a1cdd4" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#cbe5e9" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-2-1-1" data-x="72" data-y="-37" data-sign="counted" transform="translate(72 -37)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#6b9da6" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#a1cdd4" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#cbe5e9" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-3-2-1" data-x="114" data-y="-46" data-sign="selected" transform="translate(114 -46)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#bd9146" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e3b66d" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f9dfae" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-0-0-2" data-x="0" data-y="-56" data-sign="counted" transform="translate(0 -56)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#6b9da6" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#a1cdd4" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#cbe5e9" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-1-1-2" data-x="42" data-y="-65" data-sign="counted" transform="translate(42 -65)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#6b9da6" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#a1cdd4" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#cbe5e9" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-2-2-2" data-x="84" data-y="-74" data-sign="counted" transform="translate(84 -74)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#6b9da6" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#a1cdd4" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#cbe5e9" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-3-0-0" data-x="90" data-y="0" data-sign="selected" transform="translate(90 0)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#bd9146" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e3b66d" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f9dfae" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-2-0-1" data-x="60" data-y="-28" data-sign="counted" transform="translate(60 -28)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#6b9da6" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#a1cdd4" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#cbe5e9" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-3-1-1" data-x="102" data-y="-37" data-sign="selected" transform="translate(102 -37)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#bd9146" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e3b66d" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f9dfae" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-1-0-2" data-x="30" data-y="-56" data-sign="counted" transform="translate(30 -56)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#6b9da6" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#a1cdd4" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#cbe5e9" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-2-1-2" data-x="72" data-y="-65" data-sign="counted" transform="translate(72 -65)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#6b9da6" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#a1cdd4" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#cbe5e9" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-3-2-2" data-x="114" data-y="-74" data-sign="selected" transform="translate(114 -74)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#bd9146" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e3b66d" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f9dfae" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-3-0-1" data-x="90" data-y="-28" data-sign="selected" transform="translate(90 -28)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#bd9146" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e3b66d" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f9dfae" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-2-0-2" data-x="60" data-y="-56" data-sign="counted" transform="translate(60 -56)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#6b9da6" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#a1cdd4" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#cbe5e9" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-3-1-2" data-x="102" data-y="-65" data-sign="selected" transform="translate(102 -65)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#bd9146" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e3b66d" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f9dfae" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-3-0-2" data-x="90" data-y="-56" data-sign="selected" transform="translate(90 -56)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#bd9146" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e3b66d" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f9dfae" stroke="#233d4a" stroke-width="1"/>
+</g>
+</g>
+<text x="34" y="180" style="fill:#233d4a;font:500 15px system-ui,sans-serif;text-anchor:start">4 cm long · 3 cm deep · 3 cm high</text>
+<text x="32" y="221" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:start">x = 0–1 cm</text>
+<rect x="32" y="278" width="24" height="24" fill="#92d5df" stroke="#233d4a"/>
+<rect x="56" y="278" width="24" height="24" fill="#92d5df" stroke="#233d4a"/>
+<rect x="80" y="278" width="24" height="24" fill="#92d5df" stroke="#233d4a"/>
+<rect x="32" y="254" width="24" height="24" fill="#92d5df" stroke="#233d4a"/>
+<rect x="56" y="254" width="24" height="24" fill="#92d5df" stroke="#233d4a"/>
+<rect x="80" y="254" width="24" height="24" fill="#92d5df" stroke="#233d4a"/>
+<rect x="32" y="230" width="24" height="24" fill="#92d5df" stroke="#233d4a"/>
+<rect x="56" y="230" width="24" height="24" fill="#92d5df" stroke="#233d4a"/>
+<rect x="80" y="230" width="24" height="24" fill="#92d5df" stroke="#233d4a"/>
+<text x="32" y="319" style="fill:#233d4a;font:500 12px system-ui,sans-serif;text-anchor:start">counted · 9 cubes</text>
+<text x="182" y="221" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:start">x = 1–2 cm</text>
+<rect x="182" y="278" width="24" height="24" fill="#92d5df" stroke="#233d4a"/>
+<rect x="206" y="278" width="24" height="24" fill="#92d5df" stroke="#233d4a"/>
+<rect x="230" y="278" width="24" height="24" fill="#92d5df" stroke="#233d4a"/>
+<rect x="182" y="254" width="24" height="24" fill="#92d5df" stroke="#233d4a"/>
+<rect x="206" y="254" width="24" height="24" fill="#92d5df" stroke="#233d4a"/>
+<rect x="230" y="254" width="24" height="24" fill="#92d5df" stroke="#233d4a"/>
+<rect x="182" y="230" width="24" height="24" fill="#92d5df" stroke="#233d4a"/>
+<rect x="206" y="230" width="24" height="24" fill="#92d5df" stroke="#233d4a"/>
+<rect x="230" y="230" width="24" height="24" fill="#92d5df" stroke="#233d4a"/>
+<text x="182" y="319" style="fill:#233d4a;font:500 12px system-ui,sans-serif;text-anchor:start">counted · 9 cubes</text>
+<text x="32" y="346" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:start">x = 2–3 cm</text>
+<rect x="32" y="403" width="24" height="24" fill="#92d5df" stroke="#233d4a"/>
+<rect x="56" y="403" width="24" height="24" fill="#92d5df" stroke="#233d4a"/>
+<rect x="80" y="403" width="24" height="24" fill="#92d5df" stroke="#233d4a"/>
+<rect x="32" y="379" width="24" height="24" fill="#92d5df" stroke="#233d4a"/>
+<rect x="56" y="379" width="24" height="24" fill="#92d5df" stroke="#233d4a"/>
+<rect x="80" y="379" width="24" height="24" fill="#92d5df" stroke="#233d4a"/>
+<rect x="32" y="355" width="24" height="24" fill="#92d5df" stroke="#233d4a"/>
+<rect x="56" y="355" width="24" height="24" fill="#92d5df" stroke="#233d4a"/>
+<rect x="80" y="355" width="24" height="24" fill="#92d5df" stroke="#233d4a"/>
+<text x="32" y="444" style="fill:#233d4a;font:500 12px system-ui,sans-serif;text-anchor:start">counted · 9 cubes</text>
+<text x="182" y="346" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:start">x = 3–4 cm</text>
+<rect x="182" y="403" width="24" height="24" fill="#f4d28b" stroke="#233d4a"/>
+<rect x="206" y="403" width="24" height="24" fill="#f4d28b" stroke="#233d4a"/>
+<rect x="230" y="403" width="24" height="24" fill="#f4d28b" stroke="#233d4a"/>
+<rect x="182" y="379" width="24" height="24" fill="#f4d28b" stroke="#233d4a"/>
+<rect x="206" y="379" width="24" height="24" fill="#f4d28b" stroke="#233d4a"/>
+<rect x="230" y="379" width="24" height="24" fill="#f4d28b" stroke="#233d4a"/>
+<rect x="182" y="355" width="24" height="24" fill="#f4d28b" stroke="#233d4a"/>
+<rect x="206" y="355" width="24" height="24" fill="#f4d28b" stroke="#233d4a"/>
+<rect x="230" y="355" width="24" height="24" fill="#f4d28b" stroke="#233d4a"/>
+<text x="182" y="444" style="fill:#233d4a;font:500 12px system-ui,sans-serif;text-anchor:start">counted · 9 cubes</text>
+</svg>

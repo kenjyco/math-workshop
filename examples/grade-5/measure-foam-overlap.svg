@@ -1,0 +1,322 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 420" width="320" height="420" role="img" aria-labelledby="title desc">
+<title id="title">Foam step · overlapping proposal</title>
+<desc id="desc">The full bottom and the tall left include the same 2 by 3 by 2 region. The shaded, hatched twelve cubes would be counted twice.</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g transform="translate(32 161)">
+<g data-measure-id="cube-0-2-0" data-x="24" data-y="-18" data-sign="overlap" transform="translate(24 -18)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#b27c73" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e1b3a8" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f1d3c8" stroke="#233d4a" stroke-width="1"/>
+<line x1="0" y1="0" x2="30" y2="-28" stroke="#233d4a" stroke-width="2" />
+<line x1="0" y1="-28" x2="42" y2="-37" stroke="#233d4a" stroke-width="2" />
+</g>
+<g data-measure-id="cube-0-1-0" data-x="12" data-y="-9" data-sign="overlap" transform="translate(12 -9)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#b27c73" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e1b3a8" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f1d3c8" stroke="#233d4a" stroke-width="1"/>
+<line x1="0" y1="0" x2="30" y2="-28" stroke="#233d4a" stroke-width="2" />
+<line x1="0" y1="-28" x2="42" y2="-37" stroke="#233d4a" stroke-width="2" />
+</g>
+<g data-measure-id="cube-1-2-0" data-x="54" data-y="-18" data-sign="overlap" transform="translate(54 -18)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#b27c73" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e1b3a8" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f1d3c8" stroke="#233d4a" stroke-width="1"/>
+<line x1="0" y1="0" x2="30" y2="-28" stroke="#233d4a" stroke-width="2" />
+<line x1="0" y1="-28" x2="42" y2="-37" stroke="#233d4a" stroke-width="2" />
+</g>
+<g data-measure-id="cube-0-2-1" data-x="24" data-y="-46" data-sign="overlap" transform="translate(24 -46)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#b27c73" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e1b3a8" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f1d3c8" stroke="#233d4a" stroke-width="1"/>
+<line x1="0" y1="0" x2="30" y2="-28" stroke="#233d4a" stroke-width="2" />
+<line x1="0" y1="-28" x2="42" y2="-37" stroke="#233d4a" stroke-width="2" />
+</g>
+<g data-measure-id="cube-0-0-0" data-x="0" data-y="0" data-sign="overlap" transform="translate(0 0)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#b27c73" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e1b3a8" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f1d3c8" stroke="#233d4a" stroke-width="1"/>
+<line x1="0" y1="0" x2="30" y2="-28" stroke="#233d4a" stroke-width="2" />
+<line x1="0" y1="-28" x2="42" y2="-37" stroke="#233d4a" stroke-width="2" />
+</g>
+<g data-measure-id="cube-1-1-0" data-x="42" data-y="-9" data-sign="overlap" transform="translate(42 -9)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#b27c73" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e1b3a8" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f1d3c8" stroke="#233d4a" stroke-width="1"/>
+<line x1="0" y1="0" x2="30" y2="-28" stroke="#233d4a" stroke-width="2" />
+<line x1="0" y1="-28" x2="42" y2="-37" stroke="#233d4a" stroke-width="2" />
+</g>
+<g data-measure-id="cube-2-2-0" data-x="84" data-y="-18" data-sign="plain" transform="translate(84 -18)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#a9c1cc" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#ccdee5" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#edf4f6" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-0-1-1" data-x="12" data-y="-37" data-sign="overlap" transform="translate(12 -37)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#b27c73" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e1b3a8" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f1d3c8" stroke="#233d4a" stroke-width="1"/>
+<line x1="0" y1="0" x2="30" y2="-28" stroke="#233d4a" stroke-width="2" />
+<line x1="0" y1="-28" x2="42" y2="-37" stroke="#233d4a" stroke-width="2" />
+</g>
+<g data-measure-id="cube-1-2-1" data-x="54" data-y="-46" data-sign="overlap" transform="translate(54 -46)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#b27c73" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e1b3a8" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f1d3c8" stroke="#233d4a" stroke-width="1"/>
+<line x1="0" y1="0" x2="30" y2="-28" stroke="#233d4a" stroke-width="2" />
+<line x1="0" y1="-28" x2="42" y2="-37" stroke="#233d4a" stroke-width="2" />
+</g>
+<g data-measure-id="cube-0-2-2" data-x="24" data-y="-74" data-sign="selected" transform="translate(24 -74)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#bd9146" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e3b66d" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f9dfae" stroke="#233d4a" stroke-width="1"/>
+<line x1="0" y1="-14.56" x2="14.399999999999999" y2="-28" stroke="#233d4a" stroke-width="1" />
+</g>
+<g data-measure-id="cube-1-0-0" data-x="30" data-y="0" data-sign="overlap" transform="translate(30 0)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#b27c73" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e1b3a8" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f1d3c8" stroke="#233d4a" stroke-width="1"/>
+<line x1="0" y1="0" x2="30" y2="-28" stroke="#233d4a" stroke-width="2" />
+<line x1="0" y1="-28" x2="42" y2="-37" stroke="#233d4a" stroke-width="2" />
+</g>
+<g data-measure-id="cube-2-1-0" data-x="72" data-y="-9" data-sign="plain" transform="translate(72 -9)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#a9c1cc" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#ccdee5" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#edf4f6" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-3-2-0" data-x="114" data-y="-18" data-sign="plain" transform="translate(114 -18)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#a9c1cc" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#ccdee5" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#edf4f6" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-0-0-1" data-x="0" data-y="-28" data-sign="overlap" transform="translate(0 -28)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#b27c73" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e1b3a8" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f1d3c8" stroke="#233d4a" stroke-width="1"/>
+<line x1="0" y1="0" x2="30" y2="-28" stroke="#233d4a" stroke-width="2" />
+<line x1="0" y1="-28" x2="42" y2="-37" stroke="#233d4a" stroke-width="2" />
+</g>
+<g data-measure-id="cube-1-1-1" data-x="42" data-y="-37" data-sign="overlap" transform="translate(42 -37)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#b27c73" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e1b3a8" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f1d3c8" stroke="#233d4a" stroke-width="1"/>
+<line x1="0" y1="0" x2="30" y2="-28" stroke="#233d4a" stroke-width="2" />
+<line x1="0" y1="-28" x2="42" y2="-37" stroke="#233d4a" stroke-width="2" />
+</g>
+<g data-measure-id="cube-2-2-1" data-x="84" data-y="-46" data-sign="plain" transform="translate(84 -46)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#a9c1cc" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#ccdee5" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#edf4f6" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-0-1-2" data-x="12" data-y="-65" data-sign="selected" transform="translate(12 -65)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#bd9146" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e3b66d" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f9dfae" stroke="#233d4a" stroke-width="1"/>
+<line x1="0" y1="-14.56" x2="14.399999999999999" y2="-28" stroke="#233d4a" stroke-width="1" />
+</g>
+<g data-measure-id="cube-1-2-2" data-x="54" data-y="-74" data-sign="selected" transform="translate(54 -74)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#bd9146" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e3b66d" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f9dfae" stroke="#233d4a" stroke-width="1"/>
+<line x1="0" y1="-14.56" x2="14.399999999999999" y2="-28" stroke="#233d4a" stroke-width="1" />
+</g>
+<g data-measure-id="cube-0-2-3" data-x="24" data-y="-102" data-sign="selected" transform="translate(24 -102)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#bd9146" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e3b66d" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f9dfae" stroke="#233d4a" stroke-width="1"/>
+<line x1="0" y1="-14.56" x2="14.399999999999999" y2="-28" stroke="#233d4a" stroke-width="1" />
+</g>
+<g data-measure-id="cube-2-0-0" data-x="60" data-y="0" data-sign="plain" transform="translate(60 0)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#a9c1cc" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#ccdee5" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#edf4f6" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-3-1-0" data-x="102" data-y="-9" data-sign="plain" transform="translate(102 -9)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#a9c1cc" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#ccdee5" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#edf4f6" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-4-2-0" data-x="144" data-y="-18" data-sign="plain" transform="translate(144 -18)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#a9c1cc" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#ccdee5" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#edf4f6" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-1-0-1" data-x="30" data-y="-28" data-sign="overlap" transform="translate(30 -28)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#b27c73" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e1b3a8" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f1d3c8" stroke="#233d4a" stroke-width="1"/>
+<line x1="0" y1="0" x2="30" y2="-28" stroke="#233d4a" stroke-width="2" />
+<line x1="0" y1="-28" x2="42" y2="-37" stroke="#233d4a" stroke-width="2" />
+</g>
+<g data-measure-id="cube-2-1-1" data-x="72" data-y="-37" data-sign="plain" transform="translate(72 -37)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#a9c1cc" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#ccdee5" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#edf4f6" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-3-2-1" data-x="114" data-y="-46" data-sign="plain" transform="translate(114 -46)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#a9c1cc" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#ccdee5" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#edf4f6" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-0-0-2" data-x="0" data-y="-56" data-sign="selected" transform="translate(0 -56)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#bd9146" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e3b66d" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f9dfae" stroke="#233d4a" stroke-width="1"/>
+<line x1="0" y1="-14.56" x2="14.399999999999999" y2="-28" stroke="#233d4a" stroke-width="1" />
+</g>
+<g data-measure-id="cube-1-1-2" data-x="42" data-y="-65" data-sign="selected" transform="translate(42 -65)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#bd9146" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e3b66d" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f9dfae" stroke="#233d4a" stroke-width="1"/>
+<line x1="0" y1="-14.56" x2="14.399999999999999" y2="-28" stroke="#233d4a" stroke-width="1" />
+</g>
+<g data-measure-id="cube-0-1-3" data-x="12" data-y="-93" data-sign="selected" transform="translate(12 -93)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#bd9146" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e3b66d" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f9dfae" stroke="#233d4a" stroke-width="1"/>
+<line x1="0" y1="-14.56" x2="14.399999999999999" y2="-28" stroke="#233d4a" stroke-width="1" />
+</g>
+<g data-measure-id="cube-1-2-3" data-x="54" data-y="-102" data-sign="selected" transform="translate(54 -102)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#bd9146" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e3b66d" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f9dfae" stroke="#233d4a" stroke-width="1"/>
+<line x1="0" y1="-14.56" x2="14.399999999999999" y2="-28" stroke="#233d4a" stroke-width="1" />
+</g>
+<g data-measure-id="cube-3-0-0" data-x="90" data-y="0" data-sign="plain" transform="translate(90 0)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#a9c1cc" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#ccdee5" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#edf4f6" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-4-1-0" data-x="132" data-y="-9" data-sign="plain" transform="translate(132 -9)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#a9c1cc" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#ccdee5" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#edf4f6" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-5-2-0" data-x="174" data-y="-18" data-sign="plain" transform="translate(174 -18)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#a9c1cc" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#ccdee5" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#edf4f6" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-2-0-1" data-x="60" data-y="-28" data-sign="plain" transform="translate(60 -28)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#a9c1cc" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#ccdee5" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#edf4f6" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-3-1-1" data-x="102" data-y="-37" data-sign="plain" transform="translate(102 -37)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#a9c1cc" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#ccdee5" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#edf4f6" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-4-2-1" data-x="144" data-y="-46" data-sign="plain" transform="translate(144 -46)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#a9c1cc" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#ccdee5" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#edf4f6" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-1-0-2" data-x="30" data-y="-56" data-sign="selected" transform="translate(30 -56)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#bd9146" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e3b66d" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f9dfae" stroke="#233d4a" stroke-width="1"/>
+<line x1="0" y1="-14.56" x2="14.399999999999999" y2="-28" stroke="#233d4a" stroke-width="1" />
+</g>
+<g data-measure-id="cube-0-0-3" data-x="0" data-y="-84" data-sign="selected" transform="translate(0 -84)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#bd9146" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e3b66d" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f9dfae" stroke="#233d4a" stroke-width="1"/>
+<line x1="0" y1="-14.56" x2="14.399999999999999" y2="-28" stroke="#233d4a" stroke-width="1" />
+</g>
+<g data-measure-id="cube-1-1-3" data-x="42" data-y="-93" data-sign="selected" transform="translate(42 -93)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#bd9146" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e3b66d" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f9dfae" stroke="#233d4a" stroke-width="1"/>
+<line x1="0" y1="-14.56" x2="14.399999999999999" y2="-28" stroke="#233d4a" stroke-width="1" />
+</g>
+<g data-measure-id="cube-4-0-0" data-x="120" data-y="0" data-sign="plain" transform="translate(120 0)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#a9c1cc" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#ccdee5" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#edf4f6" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-5-1-0" data-x="162" data-y="-9" data-sign="plain" transform="translate(162 -9)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#a9c1cc" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#ccdee5" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#edf4f6" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-3-0-1" data-x="90" data-y="-28" data-sign="plain" transform="translate(90 -28)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#a9c1cc" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#ccdee5" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#edf4f6" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-4-1-1" data-x="132" data-y="-37" data-sign="plain" transform="translate(132 -37)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#a9c1cc" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#ccdee5" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#edf4f6" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-5-2-1" data-x="174" data-y="-46" data-sign="plain" transform="translate(174 -46)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#a9c1cc" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#ccdee5" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#edf4f6" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-1-0-3" data-x="30" data-y="-84" data-sign="selected" transform="translate(30 -84)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#bd9146" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#e3b66d" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#f9dfae" stroke="#233d4a" stroke-width="1"/>
+<line x1="0" y1="-14.56" x2="14.399999999999999" y2="-28" stroke="#233d4a" stroke-width="1" />
+</g>
+<g data-measure-id="cube-5-0-0" data-x="150" data-y="0" data-sign="plain" transform="translate(150 0)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#a9c1cc" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#ccdee5" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#edf4f6" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-4-0-1" data-x="120" data-y="-28" data-sign="plain" transform="translate(120 -28)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#a9c1cc" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#ccdee5" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#edf4f6" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-5-1-1" data-x="162" data-y="-37" data-sign="plain" transform="translate(162 -37)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#a9c1cc" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#ccdee5" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#edf4f6" stroke="#233d4a" stroke-width="1"/>
+</g>
+<g data-measure-id="cube-5-0-1" data-x="150" data-y="-28" data-sign="plain" transform="translate(150 -28)">
+<polygon points="30,0 42,-9 42,-37 30,-28" fill="#a9c1cc" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,0 30,0 30,-28 0,-28" fill="#ccdee5" stroke="#233d4a" stroke-width="1"/>
+<polygon points="0,-28 30,-28 42,-37 12,-37" fill="#edf4f6" stroke="#233d4a" stroke-width="1"/>
+</g>
+<line x1="0" y1="-56" x2="60" y2="-56" stroke="#233d4a" stroke-width="3" />
+<line x1="60" y1="0" x2="60" y2="-56" stroke="#233d4a" stroke-width="3" />
+</g>
+<text x="32" y="186" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:start">Length 6 in · depth 3 in · lower height 2 in</text>
+<text x="32" y="226" style="fill:#233d4a;font:500 14px system-ui,sans-serif;text-anchor:start">Front view · left height 4 in</text>
+<rect x="32" y="329" width="28" height="28" fill="#e1b3a8" stroke="#233d4a"/>
+<line x1="32" y1="357" x2="60" y2="329" stroke="#233d4a" stroke-width="2" />
+<rect x="60" y="329" width="28" height="28" fill="#e1b3a8" stroke="#233d4a"/>
+<line x1="60" y1="357" x2="88" y2="329" stroke="#233d4a" stroke-width="2" />
+<rect x="88" y="329" width="28" height="28" fill="#ccdee5" stroke="#233d4a"/>
+<rect x="116" y="329" width="28" height="28" fill="#ccdee5" stroke="#233d4a"/>
+<rect x="144" y="329" width="28" height="28" fill="#ccdee5" stroke="#233d4a"/>
+<rect x="172" y="329" width="28" height="28" fill="#ccdee5" stroke="#233d4a"/>
+<rect x="32" y="301" width="28" height="28" fill="#e1b3a8" stroke="#233d4a"/>
+<line x1="32" y1="329" x2="60" y2="301" stroke="#233d4a" stroke-width="2" />
+<rect x="60" y="301" width="28" height="28" fill="#e1b3a8" stroke="#233d4a"/>
+<line x1="60" y1="329" x2="88" y2="301" stroke="#233d4a" stroke-width="2" />
+<rect x="88" y="301" width="28" height="28" fill="#ccdee5" stroke="#233d4a"/>
+<rect x="116" y="301" width="28" height="28" fill="#ccdee5" stroke="#233d4a"/>
+<rect x="144" y="301" width="28" height="28" fill="#ccdee5" stroke="#233d4a"/>
+<rect x="172" y="301" width="28" height="28" fill="#ccdee5" stroke="#233d4a"/>
+<rect x="32" y="273" width="28" height="28" fill="#e3b66d" stroke="#233d4a"/>
+<line x1="32" y1="286.44" x2="45.44" y2="273" stroke="#233d4a" stroke-width="1" />
+<rect x="60" y="273" width="28" height="28" fill="#e3b66d" stroke="#233d4a"/>
+<line x1="60" y1="286.44" x2="73.44" y2="273" stroke="#233d4a" stroke-width="1" />
+<rect x="32" y="245" width="28" height="28" fill="#e3b66d" stroke="#233d4a"/>
+<line x1="32" y1="258.44" x2="45.44" y2="245" stroke="#233d4a" stroke-width="1" />
+<rect x="60" y="245" width="28" height="28" fill="#e3b66d" stroke="#233d4a"/>
+<line x1="60" y1="258.44" x2="73.44" y2="245" stroke="#233d4a" stroke-width="1" />
+<line x1="32" y1="301" x2="88" y2="301" stroke="#233d4a" stroke-width="4" />
+<line x1="88" y1="357" x2="88" y2="301" stroke="#233d4a" stroke-width="4" />
+<line x1="32" y1="365" x2="88" y2="365" stroke="#233d4a" stroke-width="1" />
+<line x1="32" y1="361" x2="32" y2="369" stroke="#233d4a" stroke-width="1" />
+<line x1="88" y1="361" x2="88" y2="369" stroke="#233d4a" stroke-width="1" />
+<line x1="88" y1="365" x2="200" y2="365" stroke="#233d4a" stroke-width="1" />
+<line x1="88" y1="361" x2="88" y2="369" stroke="#233d4a" stroke-width="1" />
+<line x1="200" y1="361" x2="200" y2="369" stroke="#233d4a" stroke-width="1" />
+<text x="60" y="381" style="fill:#233d4a;font:500 12px system-ui,sans-serif;text-anchor:middle">2 in</text>
+<text x="144" y="381" style="fill:#233d4a;font:500 12px system-ui,sans-serif;text-anchor:middle">4 in</text>
+<text x="32" y="406" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:start">Hatching · the same 12 cubes counted twice</text>
+</svg>

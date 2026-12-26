@@ -1,0 +1,277 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 464 307" width="464" height="307" role="img" aria-labelledby="title desc">
+<title id="title">One meter, two ribbons</title>
+<desc id="desc">The longer ribbon ends at 35 cm or 0.35 m. The shorter ribbon ends at 8 cm or 0.08 m. Both begin at zero.</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g data-measure-id="ribbon-strip" data-x="32" data-y="26" data-sign="" transform="translate(32 26)">
+<rect x="0" y="0" width="140" height="9" fill="#f4d28b" stroke="#233d4a"/>
+</g>
+<line x1="32" y1="60" x2="432" y2="60" stroke="#233d4a" stroke-width="2" />
+<g data-measure-id="ribbon-end" data-x="172" data-y="26" data-sign="" transform="translate(172 26)">
+<line x1="0" y1="0" x2="0" y2="34" stroke="#233d4a" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="0" cy="34" r="3" fill="#233d4a"/>
+</g>
+<text x="32" y="17" style="fill:#233d4a;font:500 15px system-ui,sans-serif;text-anchor:start">Ribbon · 35 cm</text>
+<line x1="32" y1="46" x2="32" y2="60" stroke="#233d4a" stroke-width="1" />
+<text x="32" y="78" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:middle">0</text>
+<text x="32" y="100" style="fill:#233d4a;font:500 11px system-ui,sans-serif;text-anchor:middle">0.00</text>
+<line x1="36" y1="56" x2="36" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="40" y1="56" x2="40" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="44" y1="56" x2="44" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="48" y1="56" x2="48" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="52" y1="51" x2="52" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="56" y1="56" x2="56" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="60" y1="56" x2="60" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="64" y1="56" x2="64" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="68" y1="56" x2="68" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="72" y1="46" x2="72" y2="60" stroke="#233d4a" stroke-width="1" />
+<text x="72" y="78" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:middle">10</text>
+<text x="72" y="100" style="fill:#233d4a;font:500 11px system-ui,sans-serif;text-anchor:middle">0.10</text>
+<line x1="76" y1="56" x2="76" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="80" y1="56" x2="80" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="84" y1="56" x2="84" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="88" y1="56" x2="88" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="92" y1="51" x2="92" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="96" y1="56" x2="96" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="100" y1="56" x2="100" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="104" y1="56" x2="104" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="108" y1="56" x2="108" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="112" y1="46" x2="112" y2="60" stroke="#233d4a" stroke-width="1" />
+<text x="112" y="78" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:middle">20</text>
+<text x="112" y="100" style="fill:#233d4a;font:500 11px system-ui,sans-serif;text-anchor:middle">0.20</text>
+<line x1="116" y1="56" x2="116" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="120" y1="56" x2="120" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="124" y1="56" x2="124" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="128" y1="56" x2="128" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="132" y1="51" x2="132" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="136" y1="56" x2="136" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="140" y1="56" x2="140" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="144" y1="56" x2="144" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="148" y1="56" x2="148" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="152" y1="46" x2="152" y2="60" stroke="#233d4a" stroke-width="1" />
+<text x="152" y="78" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:middle">30</text>
+<text x="152" y="100" style="fill:#233d4a;font:500 11px system-ui,sans-serif;text-anchor:middle">0.30</text>
+<line x1="156" y1="56" x2="156" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="160" y1="56" x2="160" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="164" y1="56" x2="164" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="168" y1="56" x2="168" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="172" y1="51" x2="172" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="176" y1="56" x2="176" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="180" y1="56" x2="180" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="184" y1="56" x2="184" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="188" y1="56" x2="188" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="192" y1="46" x2="192" y2="60" stroke="#233d4a" stroke-width="1" />
+<text x="192" y="78" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:middle">40</text>
+<text x="192" y="100" style="fill:#233d4a;font:500 11px system-ui,sans-serif;text-anchor:middle">0.40</text>
+<line x1="196" y1="56" x2="196" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="200" y1="56" x2="200" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="204" y1="56" x2="204" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="208" y1="56" x2="208" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="212" y1="51" x2="212" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="216" y1="56" x2="216" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="220" y1="56" x2="220" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="224" y1="56" x2="224" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="228" y1="56" x2="228" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="232" y1="46" x2="232" y2="60" stroke="#233d4a" stroke-width="1" />
+<text x="232" y="78" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:middle">50</text>
+<text x="232" y="100" style="fill:#233d4a;font:500 11px system-ui,sans-serif;text-anchor:middle">0.50</text>
+<line x1="236" y1="56" x2="236" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="240" y1="56" x2="240" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="244" y1="56" x2="244" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="248" y1="56" x2="248" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="252" y1="51" x2="252" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="256" y1="56" x2="256" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="260" y1="56" x2="260" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="264" y1="56" x2="264" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="268" y1="56" x2="268" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="272" y1="46" x2="272" y2="60" stroke="#233d4a" stroke-width="1" />
+<text x="272" y="78" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:middle">60</text>
+<text x="272" y="100" style="fill:#233d4a;font:500 11px system-ui,sans-serif;text-anchor:middle">0.60</text>
+<line x1="276" y1="56" x2="276" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="280" y1="56" x2="280" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="284" y1="56" x2="284" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="288" y1="56" x2="288" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="292" y1="51" x2="292" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="296" y1="56" x2="296" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="300" y1="56" x2="300" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="304" y1="56" x2="304" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="308" y1="56" x2="308" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="312" y1="46" x2="312" y2="60" stroke="#233d4a" stroke-width="1" />
+<text x="312" y="78" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:middle">70</text>
+<text x="312" y="100" style="fill:#233d4a;font:500 11px system-ui,sans-serif;text-anchor:middle">0.70</text>
+<line x1="316" y1="56" x2="316" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="320" y1="56" x2="320" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="324" y1="56" x2="324" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="328" y1="56" x2="328" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="332" y1="51" x2="332" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="336" y1="56" x2="336" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="340" y1="56" x2="340" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="344" y1="56" x2="344" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="348" y1="56" x2="348" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="352" y1="46" x2="352" y2="60" stroke="#233d4a" stroke-width="1" />
+<text x="352" y="78" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:middle">80</text>
+<text x="352" y="100" style="fill:#233d4a;font:500 11px system-ui,sans-serif;text-anchor:middle">0.80</text>
+<line x1="356" y1="56" x2="356" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="360" y1="56" x2="360" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="364" y1="56" x2="364" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="368" y1="56" x2="368" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="372" y1="51" x2="372" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="376" y1="56" x2="376" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="380" y1="56" x2="380" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="384" y1="56" x2="384" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="388" y1="56" x2="388" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="392" y1="46" x2="392" y2="60" stroke="#233d4a" stroke-width="1" />
+<text x="392" y="78" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:middle">90</text>
+<text x="392" y="100" style="fill:#233d4a;font:500 11px system-ui,sans-serif;text-anchor:middle">0.90</text>
+<line x1="396" y1="56" x2="396" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="400" y1="56" x2="400" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="404" y1="56" x2="404" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="408" y1="56" x2="408" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="412" y1="51" x2="412" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="416" y1="56" x2="416" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="420" y1="56" x2="420" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="424" y1="56" x2="424" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="428" y1="56" x2="428" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="432" y1="46" x2="432" y2="60" stroke="#233d4a" stroke-width="1" />
+<text x="432" y="78" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:middle">100</text>
+<text x="432" y="100" style="fill:#233d4a;font:500 11px system-ui,sans-serif;text-anchor:middle">1.00</text>
+<text x="5" y="78" style="fill:#233d4a;font:500 11px system-ui,sans-serif;text-anchor:start">cm</text>
+<text x="6" y="100" style="fill:#233d4a;font:500 12px system-ui,sans-serif;text-anchor:start">m</text>
+<text x="232" y="133" style="fill:#233d4a;font:500 14px system-ui,sans-serif;text-anchor:middle">35 cm = 0.35 m</text>
+<g transform="translate(0 157)">
+<g data-measure-id="ribbon-strip" data-x="32" data-y="26" data-sign="" transform="translate(32 26)">
+<rect x="0" y="0" width="32" height="9" fill="#f4d28b" stroke="#233d4a"/>
+</g>
+<line x1="32" y1="60" x2="432" y2="60" stroke="#233d4a" stroke-width="2" />
+<g data-measure-id="ribbon-end" data-x="64" data-y="26" data-sign="" transform="translate(64 26)">
+<line x1="0" y1="0" x2="0" y2="34" stroke="#233d4a" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="0" cy="34" r="3" fill="#233d4a"/>
+</g>
+<text x="32" y="17" style="fill:#233d4a;font:500 15px system-ui,sans-serif;text-anchor:start">Ribbon · 0.08 m</text>
+<line x1="32" y1="46" x2="32" y2="60" stroke="#233d4a" stroke-width="1" />
+<text x="32" y="78" style="fill:#233d4a;font:500 11px system-ui,sans-serif;text-anchor:middle">0</text>
+<text x="32" y="100" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:middle">0.00</text>
+<line x1="36" y1="56" x2="36" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="40" y1="56" x2="40" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="44" y1="56" x2="44" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="48" y1="56" x2="48" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="52" y1="51" x2="52" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="56" y1="56" x2="56" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="60" y1="56" x2="60" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="64" y1="56" x2="64" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="68" y1="56" x2="68" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="72" y1="46" x2="72" y2="60" stroke="#233d4a" stroke-width="1" />
+<text x="72" y="78" style="fill:#233d4a;font:500 11px system-ui,sans-serif;text-anchor:middle">10</text>
+<text x="72" y="100" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:middle">0.10</text>
+<line x1="76" y1="56" x2="76" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="80" y1="56" x2="80" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="84" y1="56" x2="84" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="88" y1="56" x2="88" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="92" y1="51" x2="92" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="96" y1="56" x2="96" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="100" y1="56" x2="100" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="104" y1="56" x2="104" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="108" y1="56" x2="108" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="112" y1="46" x2="112" y2="60" stroke="#233d4a" stroke-width="1" />
+<text x="112" y="78" style="fill:#233d4a;font:500 11px system-ui,sans-serif;text-anchor:middle">20</text>
+<text x="112" y="100" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:middle">0.20</text>
+<line x1="116" y1="56" x2="116" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="120" y1="56" x2="120" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="124" y1="56" x2="124" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="128" y1="56" x2="128" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="132" y1="51" x2="132" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="136" y1="56" x2="136" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="140" y1="56" x2="140" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="144" y1="56" x2="144" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="148" y1="56" x2="148" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="152" y1="46" x2="152" y2="60" stroke="#233d4a" stroke-width="1" />
+<text x="152" y="78" style="fill:#233d4a;font:500 11px system-ui,sans-serif;text-anchor:middle">30</text>
+<text x="152" y="100" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:middle">0.30</text>
+<line x1="156" y1="56" x2="156" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="160" y1="56" x2="160" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="164" y1="56" x2="164" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="168" y1="56" x2="168" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="172" y1="51" x2="172" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="176" y1="56" x2="176" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="180" y1="56" x2="180" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="184" y1="56" x2="184" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="188" y1="56" x2="188" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="192" y1="46" x2="192" y2="60" stroke="#233d4a" stroke-width="1" />
+<text x="192" y="78" style="fill:#233d4a;font:500 11px system-ui,sans-serif;text-anchor:middle">40</text>
+<text x="192" y="100" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:middle">0.40</text>
+<line x1="196" y1="56" x2="196" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="200" y1="56" x2="200" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="204" y1="56" x2="204" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="208" y1="56" x2="208" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="212" y1="51" x2="212" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="216" y1="56" x2="216" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="220" y1="56" x2="220" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="224" y1="56" x2="224" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="228" y1="56" x2="228" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="232" y1="46" x2="232" y2="60" stroke="#233d4a" stroke-width="1" />
+<text x="232" y="78" style="fill:#233d4a;font:500 11px system-ui,sans-serif;text-anchor:middle">50</text>
+<text x="232" y="100" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:middle">0.50</text>
+<line x1="236" y1="56" x2="236" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="240" y1="56" x2="240" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="244" y1="56" x2="244" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="248" y1="56" x2="248" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="252" y1="51" x2="252" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="256" y1="56" x2="256" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="260" y1="56" x2="260" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="264" y1="56" x2="264" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="268" y1="56" x2="268" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="272" y1="46" x2="272" y2="60" stroke="#233d4a" stroke-width="1" />
+<text x="272" y="78" style="fill:#233d4a;font:500 11px system-ui,sans-serif;text-anchor:middle">60</text>
+<text x="272" y="100" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:middle">0.60</text>
+<line x1="276" y1="56" x2="276" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="280" y1="56" x2="280" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="284" y1="56" x2="284" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="288" y1="56" x2="288" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="292" y1="51" x2="292" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="296" y1="56" x2="296" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="300" y1="56" x2="300" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="304" y1="56" x2="304" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="308" y1="56" x2="308" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="312" y1="46" x2="312" y2="60" stroke="#233d4a" stroke-width="1" />
+<text x="312" y="78" style="fill:#233d4a;font:500 11px system-ui,sans-serif;text-anchor:middle">70</text>
+<text x="312" y="100" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:middle">0.70</text>
+<line x1="316" y1="56" x2="316" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="320" y1="56" x2="320" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="324" y1="56" x2="324" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="328" y1="56" x2="328" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="332" y1="51" x2="332" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="336" y1="56" x2="336" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="340" y1="56" x2="340" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="344" y1="56" x2="344" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="348" y1="56" x2="348" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="352" y1="46" x2="352" y2="60" stroke="#233d4a" stroke-width="1" />
+<text x="352" y="78" style="fill:#233d4a;font:500 11px system-ui,sans-serif;text-anchor:middle">80</text>
+<text x="352" y="100" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:middle">0.80</text>
+<line x1="356" y1="56" x2="356" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="360" y1="56" x2="360" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="364" y1="56" x2="364" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="368" y1="56" x2="368" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="372" y1="51" x2="372" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="376" y1="56" x2="376" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="380" y1="56" x2="380" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="384" y1="56" x2="384" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="388" y1="56" x2="388" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="392" y1="46" x2="392" y2="60" stroke="#233d4a" stroke-width="1" />
+<text x="392" y="78" style="fill:#233d4a;font:500 11px system-ui,sans-serif;text-anchor:middle">90</text>
+<text x="392" y="100" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:middle">0.90</text>
+<line x1="396" y1="56" x2="396" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="400" y1="56" x2="400" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="404" y1="56" x2="404" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="408" y1="56" x2="408" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="412" y1="51" x2="412" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="416" y1="56" x2="416" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="420" y1="56" x2="420" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="424" y1="56" x2="424" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="428" y1="56" x2="428" y2="60" stroke="#233d4a" stroke-width="1" />
+<line x1="432" y1="46" x2="432" y2="60" stroke="#233d4a" stroke-width="1" />
+<text x="432" y="78" style="fill:#233d4a;font:500 11px system-ui,sans-serif;text-anchor:middle">100</text>
+<text x="432" y="100" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:middle">1.00</text>
+<text x="5" y="78" style="fill:#233d4a;font:500 11px system-ui,sans-serif;text-anchor:start">cm</text>
+<text x="6" y="100" style="fill:#233d4a;font:500 12px system-ui,sans-serif;text-anchor:start">m</text>
+<text x="232" y="133" style="fill:#233d4a;font:500 14px system-ui,sans-serif;text-anchor:middle">8 cm = 0.08 m</text>
+</g>
+</svg>

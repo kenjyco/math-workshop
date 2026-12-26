@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 150" width="384" height="150" role="img" aria-labelledby="title desc">
+<title id="title">An empty line plot measured in eighth-liters</title>
+<desc id="desc">From zero to one liter, the axis has eight equal intervals. Place your own marks above the ticks.</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<line x1="32" y1="84" x2="352" y2="84" stroke="#233d4a" stroke-width="2" />
+<line x1="32" y1="79" x2="32" y2="89" stroke="#233d4a" stroke-width="1" />
+<text x="32" y="106" style="fill:#233d4a;font:500 12px system-ui,sans-serif;text-anchor:middle">0</text>
+<line x1="72" y1="79" x2="72" y2="89" stroke="#233d4a" stroke-width="1" />
+<text x="72" y="106" style="fill:#233d4a;font:500 12px system-ui,sans-serif;text-anchor:middle">1/8</text>
+<line x1="112" y1="79" x2="112" y2="89" stroke="#233d4a" stroke-width="1" />
+<text x="112" y="106" style="fill:#233d4a;font:500 12px system-ui,sans-serif;text-anchor:middle">2/8</text>
+<text x="112" y="123" style="fill:#233d4a;font:500 12px system-ui,sans-serif;text-anchor:middle">1/4</text>
+<line x1="152" y1="79" x2="152" y2="89" stroke="#233d4a" stroke-width="1" />
+<text x="152" y="106" style="fill:#233d4a;font:500 12px system-ui,sans-serif;text-anchor:middle">3/8</text>
+<line x1="192" y1="79" x2="192" y2="89" stroke="#233d4a" stroke-width="1" />
+<text x="192" y="106" style="fill:#233d4a;font:500 12px system-ui,sans-serif;text-anchor:middle">4/8</text>
+<text x="192" y="123" style="fill:#233d4a;font:500 12px system-ui,sans-serif;text-anchor:middle">1/2</text>
+<line x1="232" y1="79" x2="232" y2="89" stroke="#233d4a" stroke-width="1" />
+<text x="232" y="106" style="fill:#233d4a;font:500 12px system-ui,sans-serif;text-anchor:middle">5/8</text>
+<line x1="272" y1="79" x2="272" y2="89" stroke="#233d4a" stroke-width="1" />
+<text x="272" y="106" style="fill:#233d4a;font:500 12px system-ui,sans-serif;text-anchor:middle">6/8</text>
+<text x="272" y="123" style="fill:#233d4a;font:500 12px system-ui,sans-serif;text-anchor:middle">3/4</text>
+<line x1="312" y1="79" x2="312" y2="89" stroke="#233d4a" stroke-width="1" />
+<text x="312" y="106" style="fill:#233d4a;font:500 12px system-ui,sans-serif;text-anchor:middle">7/8</text>
+<line x1="352" y1="79" x2="352" y2="89" stroke="#233d4a" stroke-width="1" />
+<text x="352" y="106" style="fill:#233d4a;font:500 12px system-ui,sans-serif;text-anchor:middle">8/8</text>
+<text x="352" y="123" style="fill:#233d4a;font:500 12px system-ui,sans-serif;text-anchor:middle">1</text>
+<text x="192" y="144" style="fill:#233d4a;font:500 13px system-ui,sans-serif;text-anchor:middle">Water in one beaker (L)</text>
+</svg>
