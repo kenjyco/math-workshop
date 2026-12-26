@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 328" width="720" height="656" role="img" aria-labelledby="title desc">
+  <title id="title">Across a rectangular route</title>
+  <desc id="desc">The diagonal from negative two, negative one to four, three crosses six grid spaces horizontally and four vertically.</desc>
+  <rect width="360" height="328" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <line x1="53" y1="248" x2="53" y2="44" stroke="#b9ccd5" stroke-width="1"/>
+    <text x="53" y="273" fill="#223950" text-anchor="middle">−3</text>
+    <line x1="87" y1="248" x2="87" y2="44" stroke="#b9ccd5" stroke-width="1"/>
+    <text x="87" y="273" fill="#223950" text-anchor="middle">−2</text>
+    <line x1="121" y1="248" x2="121" y2="44" stroke="#b9ccd5" stroke-width="1"/>
+    <text x="121" y="273" fill="#223950" text-anchor="middle">−1</text>
+    <line x1="155" y1="248" x2="155" y2="44" stroke="#223950" stroke-width="2"/>
+    <text x="155" y="273" fill="#223950" text-anchor="middle">0</text>
+    <line x1="189" y1="248" x2="189" y2="44" stroke="#b9ccd5" stroke-width="1"/>
+    <text x="189" y="273" fill="#223950" text-anchor="middle">1</text>
+    <line x1="223" y1="248" x2="223" y2="44" stroke="#b9ccd5" stroke-width="1"/>
+    <text x="223" y="273" fill="#223950" text-anchor="middle">2</text>
+    <line x1="257" y1="248" x2="257" y2="44" stroke="#b9ccd5" stroke-width="1"/>
+    <text x="257" y="273" fill="#223950" text-anchor="middle">3</text>
+    <line x1="291" y1="248" x2="291" y2="44" stroke="#b9ccd5" stroke-width="1"/>
+    <text x="291" y="273" fill="#223950" text-anchor="middle">4</text>
+    <line x1="325" y1="248" x2="325" y2="44" stroke="#b9ccd5" stroke-width="1"/>
+    <text x="325" y="273" fill="#223950" text-anchor="middle">5</text>
+    <line x1="53" y1="248" x2="325" y2="248" stroke="#b9ccd5" stroke-width="1"/>
+    <text x="31" y="253" fill="#223950" text-anchor="middle">−2</text>
+    <line x1="53" y1="214" x2="325" y2="214" stroke="#b9ccd5" stroke-width="1"/>
+    <text x="31" y="219" fill="#223950" text-anchor="middle">−1</text>
+    <line x1="53" y1="180" x2="325" y2="180" stroke="#223950" stroke-width="2"/>
+    <text x="31" y="185" fill="#223950" text-anchor="middle">0</text>
+    <line x1="53" y1="146" x2="325" y2="146" stroke="#b9ccd5" stroke-width="1"/>
+    <text x="31" y="151" fill="#223950" text-anchor="middle">1</text>
+    <line x1="53" y1="112" x2="325" y2="112" stroke="#b9ccd5" stroke-width="1"/>
+    <text x="31" y="117" fill="#223950" text-anchor="middle">2</text>
+    <line x1="53" y1="78" x2="325" y2="78" stroke="#b9ccd5" stroke-width="1"/>
+    <text x="31" y="83" fill="#223950" text-anchor="middle">3</text>
+    <line x1="53" y1="44" x2="325" y2="44" stroke="#b9ccd5" stroke-width="1"/>
+    <text x="31" y="49" fill="#223950" text-anchor="middle">4</text>
+    <line x1="87" y1="214" x2="291" y2="214" stroke="#944714" stroke-width="3"/>
+    <line x1="291" y1="214" x2="291" y2="78" stroke="#944714" stroke-width="3"/>
+    <path d="M 278 214 v -13 h 13" fill="none" stroke="#223950" stroke-width="2"/>
+    <line x1="87" y1="214" x2="291" y2="78" stroke="#08656b" stroke-width="3"/>
+    <circle cx="87" cy="214" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="291" cy="78" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="102" y="238" fill="#223950" text-anchor="middle">(−2, −1)</text>
+    <text x="281" y="62" fill="#223950" text-anchor="middle">(4, 3)</text>
+    <text x="191" y="239" fill="#223950" text-anchor="middle">6 m</text>
+    <text x="313" y="143" fill="#223950" text-anchor="middle">4 m</text>
+    <text x="155" y="25" fill="#223950" text-anchor="middle">y</text>
+    <text x="345" y="185" fill="#223950" text-anchor="middle">x</text>
+    <text x="180" y="308" fill="#223950" text-anchor="middle">One grid step is 1 m</text>
+  </g>
+</svg>

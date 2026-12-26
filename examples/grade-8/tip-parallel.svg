@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 301" width="720" height="602" role="img" aria-labelledby="title desc">
+  <title id="title">A straight angle at the tip</title>
+  <desc id="desc">Solid and dashed arcs show corresponding copies of the fifty and sixty degree angles. The middle opening completes a straight angle. At B the exterior angle fills the turn from the extension to BC.</desc>
+  <rect width="360" height="301" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <polygon points="43.000,212.000 245.000,212.000 162.664,69.390" fill="#d3ede9" stroke="#223950" stroke-width="1.6"/>
+    <line x1="18" y1="69.38994372644206" x2="340" y2="69.38994372644206" stroke="#223950" stroke-width="2"/>
+    <line x1="245" y1="212" x2="339" y2="212" stroke="#223950" stroke-width="2"/>
+    <path d="M 77.0 212.0 A 34 34 0 0 0 64.85477872934234 185.95448893395474" fill="none" stroke="#944714" stroke-width="3"/>
+    <path d="M 228.0 182.55513627132908 A 34 34 0 0 0 211.0 212.0" fill="none" stroke="#08656b" stroke-width="3" stroke-dasharray="5 4"/>
+    <path d="M 120.66404562131362 69.38994372644206 A 42 42 0 0 0 135.66696601447896 101.56381033743912" fill="none" stroke="#944714" stroke-width="3"/>
+    <path d="M 183.66404562131362 105.76301068538848 A 42 42 0 0 0 204.66404562131362 69.38994372644207" fill="none" stroke="#08656b" stroke-width="3" stroke-dasharray="5 4"/>
+    <path d="M 290.0 212.0 A 45 45 0 0 0 222.5 173.02885682970026" fill="none" stroke="#223950" stroke-width="3"/>
+    <text x="43" y="238" fill="#223950" text-anchor="middle">A</text>
+    <text x="245" y="238" fill="#223950" text-anchor="middle">B</text>
+    <text x="162.66404562131362" y="55.389943726442056" fill="#223950" text-anchor="middle">C</text>
+    <text x="101" y="197" fill="#223950" text-anchor="middle">50°</text>
+    <text x="196" y="194" fill="#223950" text-anchor="middle">60°</text>
+    <text x="96" y="95.38994372644206" fill="#223950" text-anchor="middle">50°</text>
+    <text x="228.66404562131362" y="101.38994372644206" fill="#223950" text-anchor="middle">60°</text>
+    <text x="168.66404562131362" y="131.38994372644206" fill="#223950" text-anchor="middle">?</text>
+    <text x="301" y="164" fill="#223950" text-anchor="middle">Outside</text>
+    <text x="180" y="283" fill="#223950" text-anchor="middle">Line through C parallel to AB</text>
+  </g>
+</svg>

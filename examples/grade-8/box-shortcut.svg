@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 447" width="720" height="894" role="img" aria-labelledby="title desc">
+  <title id="title">Two triangles in a rectangular box</title>
+  <desc id="desc">The 3 by 4 floor has a diagonal of five. A segment to the top of a twelve-centimeter vertical edge crosses the box from the same start.</desc>
+  <rect width="360" height="447" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <line x1="95" y1="363" x2="164" y2="363" stroke="#223950" stroke-width="2"/>
+    <line x1="164" y1="363" x2="224" y2="331" stroke="#223950" stroke-width="2"/>
+    <line x1="224" y1="331" x2="155" y2="331" stroke="#223950" stroke-width="2" stroke-dasharray="5 4"/>
+    <line x1="155" y1="331" x2="95" y2="363" stroke="#223950" stroke-width="2" stroke-dasharray="5 4"/>
+    <line x1="95" y1="87" x2="164" y2="87" stroke="#223950" stroke-width="2"/>
+    <line x1="164" y1="87" x2="224" y2="55" stroke="#223950" stroke-width="2"/>
+    <line x1="224" y1="55" x2="155" y2="55" stroke="#223950" stroke-width="2"/>
+    <line x1="155" y1="55" x2="95" y2="87" stroke="#223950" stroke-width="2"/>
+    <line x1="95" y1="363" x2="95" y2="87" stroke="#223950" stroke-width="2"/>
+    <line x1="164" y1="363" x2="164" y2="87" stroke="#223950" stroke-width="2"/>
+    <line x1="155" y1="331" x2="155" y2="55" stroke="#223950" stroke-width="2" stroke-dasharray="5 4"/>
+    <line x1="224" y1="331" x2="224" y2="55" stroke="#223950" stroke-width="2"/>
+    <line x1="95" y1="363" x2="224" y2="331" stroke="#944714" stroke-width="3" stroke-dasharray="5 4"/>
+    <line x1="95" y1="363" x2="224" y2="55" stroke="#08656b" stroke-width="3" stroke-dasharray="5 4"/>
+    <circle cx="95" cy="363" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <circle cx="224" cy="55" r="5" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="130" y="389" fill="#223950" text-anchor="middle">3 cm</text>
+    <text x="222" y="369" fill="#223950" text-anchor="middle">4 cm</text>
+    <text x="266" y="196" fill="#223950" text-anchor="middle">12 cm</text>
+    <text x="180" y="25" fill="#223950" text-anchor="middle">Depth shortened</text>
+    <text x="180" y="426" fill="#223950" text-anchor="middle">Dashed paths inside the box</text>
+  </g>
+</svg>

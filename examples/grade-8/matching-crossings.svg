@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 346" width="720" height="692" role="img" aria-labelledby="title desc">
+  <title id="title">A transversal through two parallels</title>
+  <desc id="desc">At each crossing a solid arc marks sixty degrees on the upper right. The dashed arc at the top crossing marks its opposite.</desc>
+  <rect width="360" height="346" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <line x1="16" y1="94" x2="344" y2="94" stroke="#223950" stroke-width="2"/>
+    <text x="195.52776749732567" y="78" fill="#223950" text-anchor="middle">U</text>
+    <path d="M 250.52776749732567 94.0 A 33 33 0 0 0 234.02776749732567 65.42116167511352" fill="none" stroke="#944714" stroke-width="3"/>
+    <text x="277.52776749732567" y="73" fill="#223950" text-anchor="middle">60°</text>
+    <path d="M 184.52776749732567 94.0 A 33 33 0 0 0 201.02776749732567 122.57883832488646" fill="none" stroke="#08656b" stroke-width="3" stroke-dasharray="5 4"/>
+    <line x1="16" y1="224" x2="344" y2="224" stroke="#223950" stroke-width="2"/>
+    <text x="120.47223250267433" y="208" fill="#223950" text-anchor="middle">V</text>
+    <path d="M 175.47223250267433 224.0 A 33 33 0 0 0 158.97223250267433 195.42116167511352" fill="none" stroke="#944714" stroke-width="3"/>
+    <text x="202.47223250267433" y="203" fill="#223950" text-anchor="middle">60°</text>
+    <line x1="261.5" y1="17.837859183136516" x2="98.49999999999993" y2="300.1621408168635" stroke="#223950" stroke-width="2"/>
+    <text x="180" y="324" fill="#223950" text-anchor="middle">Horizontal lines are parallel</text>
+  </g>
+</svg>

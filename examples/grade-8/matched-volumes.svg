@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 353" width="720" height="706" role="img" aria-labelledby="title desc">
+  <title id="title">Two solids on matching circular bases</title>
+  <desc id="desc">In the angled view circles appear as ovals. Each base radius is three centimeters and each vertical dashed height is eight centimeters.</desc>
+  <rect width="360" height="353" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <ellipse cx="86" cy="242" rx="60" ry="17" fill="#d3ede9" stroke="#223950" stroke-width="2"/>
+    <ellipse cx="86" cy="82" rx="60" ry="17" fill="white" stroke="#223950" stroke-width="2"/>
+    <line x1="26" y1="82" x2="26" y2="242" stroke="#223950" stroke-width="2"/>
+    <line x1="146" y1="82" x2="146" y2="242" stroke="#223950" stroke-width="2"/>
+    <line x1="86" y1="82" x2="86" y2="242" stroke="#08656b" stroke-width="2" stroke-dasharray="5 4"/>
+    <line x1="86" y1="242" x2="146" y2="242" stroke="#944714" stroke-width="3"/>
+    <path d="M 86 232 h 10 v 10" fill="none" stroke="#223950" stroke-width="2"/>
+    <text x="86" y="35" fill="#223950" text-anchor="middle">Cylinder</text>
+    <text x="86" y="291" fill="#223950" text-anchor="middle">r = 3 cm</text>
+    <ellipse cx="274" cy="242" rx="60" ry="17" fill="#d3ede9" stroke="#223950" stroke-width="2"/>
+    <line x1="214" y1="242" x2="274" y2="82" stroke="#223950" stroke-width="2"/>
+    <line x1="334" y1="242" x2="274" y2="82" stroke="#223950" stroke-width="2"/>
+    <line x1="274" y1="82" x2="274" y2="242" stroke="#08656b" stroke-width="2" stroke-dasharray="5 4"/>
+    <line x1="274" y1="242" x2="334" y2="242" stroke="#944714" stroke-width="3"/>
+    <path d="M 274 232 h 10 v 10" fill="none" stroke="#223950" stroke-width="2"/>
+    <text x="274" y="35" fill="#223950" text-anchor="middle">Cone</text>
+    <text x="274" y="291" fill="#223950" text-anchor="middle">r = 3 cm</text>
+    <text x="180" y="332" fill="#223950" text-anchor="middle">Both heights are 8 cm</text>
+  </g>
+</svg>

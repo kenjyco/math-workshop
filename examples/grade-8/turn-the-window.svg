@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 295" width="720" height="590" role="img" aria-labelledby="title desc">
+  <title id="title">Rotating a window</title>
+  <desc id="desc">A quarter turn counterclockwise sends A at one, one to negative one, one. AB and DC are horizontal and their images lie on parallel vertical lines.</desc>
+  <rect width="360" height="295" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <line x1="30" y1="215" x2="30" y2="35" stroke="#bdccd7" stroke-width="1"/>
+    <line x1="60" y1="215" x2="60" y2="35" stroke="#bdccd7" stroke-width="1"/>
+    <text x="60" y="239" fill="#223950" text-anchor="middle">−4</text>
+    <line x1="90" y1="215" x2="90" y2="35" stroke="#bdccd7" stroke-width="1"/>
+    <line x1="120" y1="215" x2="120" y2="35" stroke="#bdccd7" stroke-width="1"/>
+    <text x="120" y="239" fill="#223950" text-anchor="middle">−2</text>
+    <line x1="150" y1="215" x2="150" y2="35" stroke="#bdccd7" stroke-width="1"/>
+    <line x1="180" y1="215" x2="180" y2="35" stroke="#223950" stroke-width="2"/>
+    <text x="180" y="239" fill="#223950" text-anchor="middle">0</text>
+    <line x1="210" y1="215" x2="210" y2="35" stroke="#bdccd7" stroke-width="1"/>
+    <line x1="240" y1="215" x2="240" y2="35" stroke="#bdccd7" stroke-width="1"/>
+    <text x="240" y="239" fill="#223950" text-anchor="middle">2</text>
+    <line x1="270" y1="215" x2="270" y2="35" stroke="#bdccd7" stroke-width="1"/>
+    <line x1="300" y1="215" x2="300" y2="35" stroke="#bdccd7" stroke-width="1"/>
+    <text x="300" y="239" fill="#223950" text-anchor="middle">4</text>
+    <line x1="330" y1="215" x2="330" y2="35" stroke="#bdccd7" stroke-width="1"/>
+    <line x1="30" y1="215" x2="330" y2="215" stroke="#bdccd7" stroke-width="1"/>
+    <line x1="30" y1="185" x2="330" y2="185" stroke="#223950" stroke-width="2"/>
+    <text x="13" y="190" fill="#223950" text-anchor="middle">0</text>
+    <line x1="30" y1="155" x2="330" y2="155" stroke="#bdccd7" stroke-width="1"/>
+    <line x1="30" y1="125" x2="330" y2="125" stroke="#bdccd7" stroke-width="1"/>
+    <text x="13" y="130" fill="#223950" text-anchor="middle">2</text>
+    <line x1="30" y1="95" x2="330" y2="95" stroke="#bdccd7" stroke-width="1"/>
+    <line x1="30" y1="65" x2="330" y2="65" stroke="#bdccd7" stroke-width="1"/>
+    <text x="13" y="70" fill="#223950" text-anchor="middle">4</text>
+    <line x1="30" y1="35" x2="330" y2="35" stroke="#bdccd7" stroke-width="1"/>
+    <text x="345" y="190" fill="#223950" text-anchor="middle">x</text>
+    <text x="180" y="22" fill="#223950" text-anchor="middle">y</text>
+    <line x1="30" y1="155" x2="330" y2="155" stroke="#08656b" stroke-width="1.8" stroke-dasharray="5 4"/>
+    <line x1="30" y1="95" x2="330" y2="95" stroke="#08656b" stroke-width="1.8" stroke-dasharray="5 4"/>
+    <polygon points="210.000,155.000 300.000,155.000 270.000,95.000 210.000,95.000" fill="#d3ede9" stroke="#08656b" stroke-width="1.6"/>
+    <circle cx="210" cy="155" r="3" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="210" y="175" fill="#223950" text-anchor="middle">A</text>
+    <circle cx="300" cy="155" r="3" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="311" y="174" fill="#223950" text-anchor="middle">B</text>
+    <circle cx="270" cy="95" r="3" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="279" y="86" fill="#223950" text-anchor="middle">C</text>
+    <circle cx="210" cy="95" r="3" fill="#08656b" stroke="#223950" stroke-width="1.5"/>
+    <text x="210" y="86" fill="#223950" text-anchor="middle">D</text>
+    <line x1="150" y1="215" x2="150" y2="35" stroke="#944714" stroke-width="1.8" stroke-dasharray="5 4"/>
+    <line x1="90" y1="215" x2="90" y2="35" stroke="#944714" stroke-width="1.8" stroke-dasharray="5 4"/>
+    <polygon points="150.000,155.000 150.000,65.000 90.000,95.000 90.000,155.000" fill="#ffe0bc" stroke="#944714" stroke-width="1.6"/>
+    <circle cx="150" cy="155" r="3" fill="#944714" stroke="#223950" stroke-width="1.5"/>
+    <text x="161" y="175" fill="#223950" text-anchor="middle">A′</text>
+    <circle cx="150" cy="65" r="3" fill="#944714" stroke="#223950" stroke-width="1.5"/>
+    <text x="162" y="58" fill="#223950" text-anchor="middle">B′</text>
+    <circle cx="90" cy="95" r="3" fill="#944714" stroke="#223950" stroke-width="1.5"/>
+    <text x="77" y="87" fill="#223950" text-anchor="middle">C′</text>
+    <circle cx="90" cy="155" r="3" fill="#944714" stroke="#223950" stroke-width="1.5"/>
+    <text x="76" y="174" fill="#223950" text-anchor="middle">D′</text>
+    <text x="180" y="275" fill="#223950" text-anchor="middle">Quarter turn about (0, 0)</text>
+  </g>
+</svg>

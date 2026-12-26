@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 284" width="720" height="568" role="img" aria-labelledby="title desc">
+  <title id="title">Two rounded ends</title>
+  <desc id="desc">The eight-centimeter middle has two hemispherical caps, each of radius three. The enclosing cylinder measures fourteen centimeters along its axis.</desc>
+  <rect width="360" height="284" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <rect x="40" y="63" width="280" height="120" fill="none" stroke-dasharray="5 4" stroke="#223950" stroke-width="1.5"/>
+    <path d="M 100 63 H 260 A 60 60 0 0 1 260 183 H 100 A 60 60 0 0 1 100 63 Z" fill="#ffe0bc" stroke="#223950" stroke-width="2"/>
+    <rect x="100" y="63" width="160" height="120" fill="#d3ede9" stroke="#223950" stroke-width="1.5"/>
+    <text x="180" y="35" fill="#223950" text-anchor="middle">Side view</text>
+    <text x="180" y="129" fill="#223950" text-anchor="middle">Cylinder</text>
+    <text x="70" y="214" fill="#223950" text-anchor="middle">3 cm</text>
+    <text x="180" y="214" fill="#223950" text-anchor="middle">8 cm</text>
+    <text x="290" y="214" fill="#223950" text-anchor="middle">3 cm</text>
+    <line x1="40" y1="230" x2="320" y2="230" stroke="#223950" stroke-width="2"/>
+    <line x1="40" y1="222" x2="40" y2="238" stroke="#223950" stroke-width="2"/>
+    <line x1="320" y1="222" x2="320" y2="238" stroke="#223950" stroke-width="2"/>
+    <text x="180" y="263" fill="#223950" text-anchor="middle">Overall length 14 cm</text>
+  </g>
+</svg>

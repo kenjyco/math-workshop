@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 530" width="720" height="1060" role="img" aria-labelledby="title desc">
+  <title id="title">Two partitions of one square</title>
+  <desc id="desc">In the first arrangement four matching right triangles surround one square on the hypotenuse. In the second they form two rectangles and leave the squares on the legs uncovered.</desc>
+  <rect width="360" height="530" fill="white"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#223950" text-anchor="middle">
+    <rect x="82" y="47" width="196" height="196" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <polygon points="82.000,47.000 166.000,47.000 82.000,159.000" fill="#d3ede9" stroke="#223950" stroke-width="1.6"/>
+    <polygon points="278.000,47.000 278.000,131.000 166.000,47.000" fill="#d3ede9" stroke="#223950" stroke-width="1.6"/>
+    <polygon points="278.000,243.000 194.000,243.000 278.000,131.000" fill="#d3ede9" stroke="#223950" stroke-width="1.6"/>
+    <polygon points="82.000,243.000 82.000,159.000 194.000,243.000" fill="#d3ede9" stroke="#223950" stroke-width="1.6"/>
+    <text x="124" y="34" fill="#223950" text-anchor="middle">a</text>
+    <text x="222" y="34" fill="#223950" text-anchor="middle">b</text>
+    <text x="65" y="109" fill="#223950" text-anchor="middle">b</text>
+    <text x="65" y="206" fill="#223950" text-anchor="middle">a</text>
+    <text x="180" y="151" fill="#223950" text-anchor="middle">c²</text>
+    <text x="142" y="117" fill="#223950" text-anchor="middle">c</text>
+    <rect x="82" y="309" width="196" height="196" fill="white" stroke="#223950" stroke-width="1.5"/>
+    <polygon points="166.000,393.000 166.000,309.000 278.000,393.000" fill="#d3ede9" stroke="#223950" stroke-width="1.6"/>
+    <polygon points="278.000,309.000 278.000,393.000 166.000,309.000" fill="#d3ede9" stroke="#223950" stroke-width="1.6"/>
+    <polygon points="166.000,505.000 82.000,505.000 166.000,393.000" fill="#d3ede9" stroke="#223950" stroke-width="1.6"/>
+    <polygon points="82.000,393.000 166.000,393.000 82.000,505.000" fill="#d3ede9" stroke="#223950" stroke-width="1.6"/>
+    <text x="180" y="293" fill="#223950" text-anchor="middle">Same four triangles</text>
+    <text x="124" y="357" fill="#223950" text-anchor="middle">a²</text>
+    <text x="222" y="455" fill="#223950" text-anchor="middle">b²</text>
+  </g>
+</svg>
